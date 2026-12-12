@@ -8,6 +8,7 @@
 	import { bootOffline } from '$lib/offline/boot';
 	import { AUTH_FROZEN } from '$lib/auth/freeze';
 	import UpdatePrompt from '$lib/components/offline/UpdatePrompt.svelte';
+	import { checkNow } from '$lib/notify/client';
 
 	let online = true;
 	let toolsMenuOpen = false;
@@ -38,6 +39,7 @@
 		{ href: '/cgpa-converter', label: 'CGPA Converter' },
 		{ href: '/upload-course-material', label: 'Upload Course Material' },
 		{ href: '/my-submissions', label: 'My Submissions' },
+		{ href: '/deadlines', label: 'Deadlines' },
 		{ href: '/whatsapp-groups', label: 'WhatsApp Groups' }
 	];
 
@@ -69,6 +71,8 @@
 
 		document.addEventListener('click', handleClickOutside);
 		const stopOffline = bootOffline();
+		// Deadline reminders: silent unless the student turned them on (src/lib/notify).
+		checkNow();
 
 		return () => {
 			stopOffline();
@@ -111,6 +115,7 @@
 	{:else}
 		<div class="nav-links">
 			<a href="/" class:current={$page.url.pathname === '/'}>Home</a>
+			<a href="/deadlines" class:current={$page.url.pathname === '/deadlines'}>Deadlines</a>
 			<a href="/login" class:current={$page.url.pathname === '/login'}>Login</a>
 		</div>
 	{/if}

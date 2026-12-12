@@ -4,6 +4,8 @@
 /// <reference lib="webworker" />
 
 import { build, files, version } from '$service-worker';
+import { runDeadlineCheck } from '$lib/notify/check';
+import { STATE_CACHE, SYNC_TAG } from '$lib/notify/state';
 
 const sw = self as unknown as ServiceWorkerGlobalScope;
 
@@ -52,7 +54,8 @@ sw.addEventListener('activate', (event) => {
 			.then((keys) =>
 				Promise.all(
 					keys
-						.filter((k) => k !== SHELL_CACHE && k !== RUNTIME_CACHE)
+						// STATE_CACHE holds the student's reminder settings; a release must not wipe it.
+						.filter((k) => k !== SHELL_CACHE && k !== RUNTIME_CACHE && k !== STATE_CACHE)
 						.map((k) => caches.delete(k))
 				)
 			)
@@ -109,4 +112,28 @@ sw.addEventListener('fetch', (event) => {
 	if (url.pathname.endsWith('/__data.json')) {
 		event.respondWith(networkFirst(request, false));
 	}
+});
+
+/*
+ * Deadline reminders (src/lib/notify). Periodic Background Sync runs the same check the page
+ * runs on open, from the precached feed, with no network and no server. Browsers without it
+ * (iOS, desktop Firefox) rely on the on-open check and the .ics file instead.
+ */
+type PeriodicSyncEvent = ExtendableEvent & { tag: string };
+
+sw.addEventListener('periodicsync' as keyof ServiceWorkerGlobalScopeEventMap, (event) => {
+	const e = event as unknown as PeriodicSyncEvent;
+	if (e.tag === SYNC_TAG) e.waitUntil(runDeadlineCheck(sw.registration).catch(() => 0));
+});
+
+sw.addEventListener('notificationclick', (event) => {
+	event.notification.close();
+	const target = new URL((event.notification.data?.url as string) || '/deadlines', sw.location.origin).href;
+	event.waitUntil(
+		sw.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((windows) => {
+			const open = windows.find((w) => new URL(w.url).origin === sw.location.origin);
+			if (open) return open.navigate(target).then((w) => w?.focus());
+			return sw.clients.openWindow(target);
+		})
+	);
 });
