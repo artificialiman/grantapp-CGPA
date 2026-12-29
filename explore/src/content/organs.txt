@@ -1,0 +1,106 @@
+@ heart
+# chambers | Chambers and valves | #c1554f | Turn on the cut to look inside.
+Right atrium = @right atrium: * of atrium | Receives used blood from both venae cavae. | The SA node lies at its top; The fossa ovalis is on its inner wall | Its pressure shows in the neck veins.
+Left atrium = @left atrium: * of atrium | Receives fresh blood from four pulmonary veins. | The most backward chamber, in front of the oesophagus | Enlarged in mitral stenosis. It can press the oesophagus.
+Right ventricle = @right ventricle: cavity of ventricle | Pumps to the lungs at about 25 mmHg. | Most of the front of the heart | A stab beside the sternum meets it first.
+Left ventricle = @left ventricle: cavity of ventricle | Pumps to the body at about 120 mmHg. | Forms the apex, fifth space, midclavicular line | Infarcts here are the most deadly.
+Ventricular muscle = wall of ventricle | The myocardium of both ventricles. | Left wall about 10 mm, right about 3; Fed from outside inwards, in diastole | So the inner layer dies first in an infarct.
+Papillary muscles = *papillary muscle* | Pull the cords that stop the valves from turning inside out. | They contract with the ventricle | One can rupture days after an infarct: sudden lung oedema.
+Mitral valve = * leaflet of mitral valve | Left atrium to left ventricle. Two leaflets. | Closes in the first heart sound | Stenosis: low rumbling murmur in diastole at the apex.
+Tricuspid valve = * leaflet of tricuspid valve | Right atrium to right ventricle. Three leaflets. | Closes in the first heart sound | Leaking gives a pulsing liver and large neck waves.
+Aortic valve = * cusp of aortic valve | Left ventricle to aorta. | Closes in the second heart sound; Second right space | Stenosis: harsh murmur in systole that spreads to the neck.
+Pulmonary valve = * cusp of pulmonary valve | Right ventricle to the lungs. | Second left space; Closes just after the aortic | The gap between the two widens on breathing in.
+# vessels | Great vessels | #7d8fc4 | What enters and what leaves.
+Aorta = ascending aorta, arch of aorta | Carries blood to the whole body. | Three branches from the arch: brachiocephalic, left common carotid, left subclavian | A tear in its lining gives pain that rips through to the back.
+Pulmonary trunk and arteries = pulmonary trunk*, pulmonary artery* | The only arteries that carry used blood. | Joined to the aorta before birth by the ductus arteriosus | A clot lodged here is a pulmonary embolism.
+Superior vena cava = superior vena cava | From the head, neck and arms. | Enters the top of the right atrium | A central line tip should lie just above the atrium.
+Pulmonary veins = *pulmonary vein | The only veins that carry fresh blood. | Two from each lung | Stray beats from here start atrial fibrillation.
+# coronary | Coronary vessels | #ef8354 | The heart feeds itself in diastole.
+Right coronary artery = @right coronary artery: trunk of coronary artery, * anterior ventricular branch*, * posterior ventricular branch*, *marginal branch of coronary artery, conus artery | Runs in the groove on the right. | SA node in about 60% of people, AV node in about 80 to 90% | Inferior infarct: II, III, aVF, with a slow pulse.
+Left coronary artery = @left coronary artery: trunk of coronary artery | A short trunk that splits in two. | Between the pulmonary trunk and the left atrium | Blocked here, most of the left ventricle is lost.
+Anterior interventricular artery = *anterior interventricular branch*, *anterior descending branch*, septal branch of anterior* | Runs down the front between the ventricles. | Front wall, apex, front two thirds of the septum | The commonest to block: V1 to V4.
+Circumflex artery = circumflex branch* | Winds round the left side. | Lateral wall | I, aVL, V5, V6.
+Posterior interventricular artery = posterior interventricular*, *branch of posterior interventricular* | Runs along the back between the ventricles. | Its parent decides which side is dominant | From the right coronary in most people.
+Coronary sinus and cardiac veins = coronary sinus, *cardiac vein, *interventricular vein, *marginal vein, posterior vein of ventricle | Drain the heart into the right atrium. | The sinus lies in the groove at the back | Pacing wires pass through it to the left ventricle.
+@ brain
+# cortex | Cortex | #dfae9b | Switch the cortex off to see what lies under it.
+Precentral gyrus = precentral gyrus | Primary motor cortex. | Leg on the inner surface, hand and face on the side | Middle cerebral stroke: face and arm worse than leg.
+Postcentral gyrus = postcentral gyrus | Primary touch cortex. | Same upside-down map as the motor strip | Loss of position sense and of shape by touch.
+Inferior frontal gyrus = inferior frontal gyrus | On the left, holds Broca's area. | Areas 44 and 45 | Halting speech with good understanding.
+Superior temporal gyrus = *superior temporal gyrus | Hearing, and on the left Wernicke's area. | Supplied by the lower division of the middle cerebral artery | Fluent nonsense.
+Other frontal gyri = superior frontal gyrus, middle frontal gyrus, orbital gyrus | Planning, eye movement, judgement. | The frontal eye field turns the eyes to the opposite side | In a stroke the eyes look towards the damaged side.
+Angular and supramarginal gyri = angular gyrus, supramarginal gyrus | Reading, writing, sums. | The inferior parietal lobule | Left side lost: cannot write, count, name fingers or tell left from right.
+Occipital lobe = occipital lobe | Primary visual cortex along the calcarine sulcus. | Posterior cerebral artery | The centre of sight is often spared.
+Cingulate gyrus = cingulate gyrus | Emotion, pain and drive. | Curves over the corpus callosum | Pushed under the falx when one side swells.
+Insula = insula | Hidden under the lateral sulcus. | Taste and gut feeling | Look for its lost edge on the scan of an early stroke.
+White matter = white matter of cerebral hemisphere | The wiring under the cortex. | Myelin from oligodendrocytes | Patches lose myelin in multiple sclerosis.
+# deep | Deep parts | #8fb8d8 | Memory, movement and relay, round the ventricles.
+Thalamus = thalamus | Relay for every sense but smell. | VPL body, VPM face, LGB light, MGB music | Small strokes here cause pure loss of feeling.
+Hypothalamus = hypothalamus, mammillary body, tuber cinereum | Temperature, thirst, hunger and the pituitary. | Supraoptic nucleus: ADH | Mammillary bodies bleed when thiamine runs out: confusion, eye palsy, ataxia.
+Caudate nucleus = caudate nucleus | A C-shaped part of the striatum. | Lies against the lateral ventricle | Shrinks in Huntington disease.
+Putamen and globus pallidus = putamen, globus pallidus | The lens-shaped nucleus. | Works with the substantia nigra | The commonest site of bleeding in high blood pressure.
+Internal capsule = internal capsule | All the traffic between cortex and brainstem in one narrow strip. | Front limb, genu, back limb; Genu: face | A tiny clot in the back limb weakens the whole opposite side.
+Hippocampus = hippocampus | Makes new memories. | In the floor of the lateral ventricle | First to fail in Alzheimer disease and after lack of oxygen.
+Amygdala = amygdala | Fear and its memory. | In front of the hippocampus | Lost on both sides: no fear, and everything goes in the mouth.
+Corpus callosum = corpus callosum | Joins the two halves. | Rostrum, genu, body, splenium | Splenium lost with the left occipital lobe: can write but not read.
+Ventricles = *ventricle, cerebral aqueduct, interventricular foramen | Spaces that hold brain fluid. | Lateral, foramen of Monro, third, aqueduct, fourth | The aqueduct is the narrowest point. Blocked, it causes hydrocephalus.
+# stem | Brainstem and cerebellum | #e2b963 | Rule of four: nerves I to IV above, V to VIII pons, IX to XII medulla.
+Midbrain = midbrain, peduncle of midbrain, *colliculus | III, IV, red nucleus and substantia nigra. | IV is the only nerve to leave from the back | Nigra cells die in Parkinson disease.
+Pons = pons | V, VI, VII, VIII. | Basilar artery on its front | Locked-in syndrome: only the eyes move.
+Medulla oblongata = medulla oblongata | IX, X, XII and the vital centres. | Pyramids in front, olives beside | Lateral stroke: hoarse, dizzy, and numb on one side of the face and the other side of the body.
+Cerebellum = cerebellum | Fine timing on its own side. | Vermis: trunk; Hemispheres: limbs; Purkinje cells are the only way out | Alcohol harms the vermis first: a wide, unsteady walk.
+Pituitary and pineal = pituitary gland, pineal body | Two glands, front and back of the third ventricle. | The pituitary hangs from the hypothalamus | Heavy bleeding at birth can kill the front pituitary.
+# nerves | Nerves of the eye | #f0d27a | Only the nerves around the eye are in this scan.
+Optic nerve = optic nerve, optic chiasm, optic tract | II. Sight. | Really a part of the brain, wrapped in its coverings | Raised pressure swells its head: papilloedema.
+Oculomotor nerve = *oculomotor nerve | III. Four eye muscles, the lid and the pupil. | Superior rectus, medial rectus, inferior rectus, inferior oblique | Palsy: eye down and out, lid drooped.
+Trochlear nerve = trochlear nerve | IV. Superior oblique. | The thinnest, with the longest path inside the skull | Double vision going down stairs.
+Ophthalmic nerve = ophthalmic nerve, frontal nerve, nasociliary nerve, lacrimal nerve, supra-orbital nerve, supratrochlear nerve | V1. Feeling from the forehead, cornea and nose. | Leaves by the superior orbital fissure | Shingles on the tip of the nose warns of the eye.
+# arteries | Circle of arteries | #d2483a | Two carotids in front, two vertebrals behind, joined in a ring.
+Internal carotid artery = internal carotid artery | Splits into anterior and middle cerebral. | First gives the ophthalmic artery | A curtain over one eye for minutes: a warning of stroke.
+Anterior cerebral artery = *anterior cerebral artery, pericallosal artery, callosomarginal artery | Inner surface, over the corpus callosum. | Leg area | Weak leg, spared face.
+Middle cerebral artery = *middle cerebral artery | The outer surface. | Face, arm, speech | The commonest stroke.
+Posterior cerebral artery = *posterior cerebral artery | The occipital lobe and lower temporal lobe. | From the basilar | Half the sight goes.
+Basilar artery = basilar artery | From the two vertebrals, on the pons. | Gives the superior and anterior inferior cerebellar arteries | Blockage can lock the patient in.
+Communicating arteries = *communicating artery | Close the ring. | One in front, two at the back | Most berry aneurysms sit at the front one. The back one presses III.
+@ pelvis
+# organs | Reproductive organs | #dc8fa0 | From a real adult woman. The same organs you meet in obstetrics.
+Uterus = fundus of uterus, body of uterus, *wall of uterus, lower uterine segment | A pear-shaped muscle that holds the pregnancy. | Fundus, body, isthmus, cervix; Tilted forward and bent forward in most women | The lower segment is where a caesarean cut is made.
+Cervix = uterine cervix, *cervical os | The neck of the womb. | Its lining changes from column to flat cells at the transformation zone | HPV cancer starts at that zone. Screen and vaccinate.
+Vagina = vagina | A muscular canal about 8 to 10 cm long. | The deepest recess behind the cervix touches the rectouterine pouch | Pus or blood in that pouch can be drained through it.
+Ovary = ovary | Stores eggs and makes oestrogen and progesterone. | Its artery comes from the aorta at L2 | Twisting cuts its blood: sudden pain. An emergency.
+Uterine tube = *uterine tube | Carries the egg. | Infundibulum, ampulla, isthmus, uterine part | Fertilisation and most ectopic pregnancies happen in the ampulla.
+Broad ligament = broad ligament of uterus, mesosalpinx, mesovarium | A fold of peritoneum over uterus and tubes. | Holds the tube, ovary and uterine vessels | The ureter runs under its base.
+Cardinal and uterosacral ligaments = cardinal ligament, uterosacral ligament | The real support of the cervix. | Cardinal ligament carries the uterine artery | At hysterectomy the ureter is tied here by mistake: "water under the bridge".
+Round and ovarian ligaments = round ligament of uterus, ovarian ligament, suspensory ligament of ovary | Remains of the gubernaculum, and the ovary's vessels. | The round ligament goes through the inguinal canal; The ovarian vessels run in the suspensory ligament | Stretching of the round ligament causes groin pain in pregnancy.
+# urinary | Bladder and bowel | #c9955f | The neighbours in front and behind.
+Bladder = fundus of urinary bladder, trigone*, urinary bladder* | In front of the uterus. | The trigone is smooth: two ureters and the urethra | Long labour can press a hole through it: fistula.
+Ureter = ureter | Passes under the uterine artery, about 1 to 2 cm from the cervix. | At risk in every hysterectomy | Look for it before you clamp.
+Rectum and sigmoid = rectum, *sigmoid* | Behind the uterus. | The rectouterine pouch lies between | The lowest point of the abdomen in a woman.
+# bones | Bones behind | #e6dcc0 | The back wall of the birth canal.
+Sacrum and coccyx = *sacrum, coccyx | The curve the baby's head follows. | The promontory to the pubis is the inlet | The coccyx moves back about 2 cm in labour.
+Lower lumbar vertebrae = lumbar vertebra * | L3 to L5. | Spinal block goes in here | Clear fluid shows the needle is in place.
+@ knee
+# bones | Bones | #e6dcc0 | The largest joint. Shape gives it little safety; ligaments give it all.
+Femur = femur, *condyle of*, intercondylar*, patellar surface* | Two rounded condyles roll on a flat tibia. | The medial condyle is longer, which locks the knee | Popliteus unlocks it.
+Tibia = tibia | The flat table. | The spines between the plateaus hold the cruciates apart | A car bumper breaks the lateral plateau.
+Fibula = fibula | Not part of the knee joint. | The fibular collateral and biceps tendon attach | The common fibular nerve is just below its head.
+Patella = patella | Slides in front. | Thickest cartilage in the body | Pain on stairs in the young.
+# soft | Ligaments | #7fc0a6 | Named by where they start on the tibia, or by the side they guard.
+Anterior cruciate ligament = anterior cruciate ligament | Stops the tibia sliding forward. | To the lateral condyle of the femur | A pop, then swelling within hours. Lachman and drawer tests.
+Posterior cruciate ligament = posterior cruciate ligament | Stops the tibia sliding back. | To the medial condyle; The stronger one | The knee strikes the dashboard.
+Tibial collateral ligament = tibial collateral ligament | Guards the inner side. | Tied to the medial meniscus | Torn by a blow to the outside of the knee.
+Fibular collateral ligament = fibular collateral ligament, anterolateral ligament* | Guards the outer side. | A cord, not joined to the lateral meniscus | Torn by a blow to the inside.
+Menisci = *disk of knee* | Two cartilage crescents that deepen the socket. | The outer third has blood; the inner part has none | Locking and clicking. Tears near the edge can heal.
+Patellar ligament = patellar ligament | The last part of the quadriceps tendon. | Tap it for the knee jerk, L3 and L4 | Pulls on the tuberosity in growing athletes.
+Articular cartilage = articular cartilage* | A smooth, bloodless surface. | Type II collagen; Fed by joint fluid | Wears away in osteoarthritis. It does not grow back.
+@ kidney
+# inside | Inside the kidney | #cf8a55 | Take off the capsule and cortex and follow the urine out.
+Capsule = kidney capsule | A thin tough skin that peels off a healthy kidney. | Fat outside it, then fascia | It sticks down when the kidney is scarred.
+Cortex = outer cortex of kidney | Holds every glomerulus. | Gets about 90% of the blood | Strep infection and lupus attack here.
+Renal columns = renal column | Cortex that dips between the pyramids. | Interlobar arteries run in them | A large one can look like a tumour on a scan.
+Pyramids = renal pyramid | The medulla. Loops of Henle and collecting ducts. | Salty: up to 1200 mOsm/kg at the tip | Poor in oxygen, so sickling starts here.
+Papillae = renal papilla | The tips, where urine drips out. | Each fits a minor calyx | They can die in diabetes, sickle cell disease and with painkillers.
+Minor calyces = minor calyx | Cups that catch urine. | Two or three join a major calyx | Cups turn to clubs when flow is blocked.
+Major calyces = major calyx | Two or three wide branches. | Open into the pelvis | A staghorn stone fills them all. Think Proteus.
+Renal pelvis = renal pelvis, hilum of kidney | The funnel to the ureter. | At the hilum, front to back: vein, artery, pelvis | The join with the ureter is the first place a stone sticks.
+Renal vessels = *renal artery, *renal vein | About a fifth of the heart's output. | The left vein is longer and gets the left gonadal vein | So a left kidney tumour can swell the left scrotal veins.

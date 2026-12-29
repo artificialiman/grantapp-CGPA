@@ -1,0 +1,18 @@
+Anatomy
+
+BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution 4.0 International.
+  Licence: https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html   https://creativecommons.org/licenses/by/4.0/
+  Paper: Mitsuhashi N et al. BodyParts3D: 3D structure database for anatomical concepts. Nucleic Acids Res. 2009;37:D782-5.
+  Used for: Human body, Heart, Brain.
+
+3D Reference Organ Set for Female v1.5 (2023), Kristen Browne and Heidi Schlehlein, Human Reference Atlas, HuBMAP. CC BY 4.0.
+  https://doi.org/10.48539/HBM352.BTSQ.586
+  Used for: Female pelvis, Kidney, Knee.
+
+Both were taken in the form prepared by github.com/ashemag/human-atlas (units, axes, first simplification).
+Changed by Grant App: fewer triangles, positions and directions rounded, packed by system, some parts moved to another
+system, hair left out, colours and teaching text added. The makers of the data do not endorse this app.
+
+The engine, jet, motor, column, frame, crystals and landforms are drawn by Grant App. They are teaching models, not to scale.
+
+Software: three.js, three-mesh-bvh, three-bvh-csg, meshoptimizer (MIT). Fonts: EB Garamond, Source Sans 3 (OFL).
