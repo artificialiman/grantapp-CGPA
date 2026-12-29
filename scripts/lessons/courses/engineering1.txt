@@ -1,0 +1,503 @@
+# Engineering Drawing|Three views of one object|geometry, design|general
+S One view cannot fix a solid. Three views at right angles can.
+## Projection
+l **First angle:** the plan is drawn below the front view. **Third angle:** above it.
+l Views line up. Width is shared by front and plan, height by front and side.
+## Lines carry meaning
+t Line|Meaning
+r Thick, continuous|visible edge
+r Thin, dashed|hidden edge
+r Thin, long dash and dot|centre line
+r Thin, continuous|dimension, hatching
+## Scale
+f \text{scale}=\frac{\text{length on drawing}}{\text{true length}}
+## Isometric
+l Three axes at 120°. Horizontal edges are drawn at 30°. Circles become ellipses.
+## Questions
+q A shaft 2.4 m long is drawn at 1:20. Find its length on paper.
+a 2400 ÷ 20 = 120 mm.
+q Why are shafts, bolts and ribs not hatched when cut lengthwise?
+a By convention, because hatching would hide their shape and suggest a different part.
+E 10|Explain orthographic projection and compare first angle with third angle projection.
++ 2|Meaning|Orthographic projection shows a solid by views drawn on planes at right angles, with projection lines perpendicular to each plane.
++ 2|Views|The front view gives width and height, the plan gives width and depth, and the side view gives height and depth.
++ 2|First angle|The object lies between the observer and the plane. The plan is below the front view, and the view from the left is drawn on the right.
++ 2|Third angle|The plane lies between the observer and the object. The plan is above, and the view from the left is drawn on the left.
++ 2|Use|The symbol of a cut cone states the method. First angle is common in Europe and Nigeria, and third angle in the United States.
+E 10|Discuss the purpose of sectional views and the rules for drawing them.
++ 2|Purpose|A section shows internal detail that would need many hidden lines.
++ 2|Types|Full, half, offset, revolved and local sections are used according to the shape.
++ 2|Cutting plane|It is shown by a chain line, thick at the ends, with arrows and letters giving the direction of view.
++ 2|Hatching|Cut surfaces carry thin lines at 45 degrees, evenly spaced. Neighbouring parts are hatched in opposite directions.
++ 2|Exceptions|Shafts, bolts, nuts, keys, pins and ribs cut along their length are not hatched.
+# Engineering Mathematics I|Rates, areas and series|mechanics, circuits|general
+S Differentiation gives the rate. Integration gives the total.
+## Maximum and minimum
+l Set the first derivative to zero. **Second derivative negative: maximum. Positive: minimum.**
+## Integration by parts
+f \int u\,dv=uv-\int v\,du
+l Choose u in this order: logarithm, inverse trig, algebra, trig, exponential.
+## Maclaurin series
+f f(x)=f(0)+f'(0)x+\frac{f''(0)}{2!}x^2+\cdots
+## Complex numbers
+f z=r(\cos\theta+i\sin\theta),\qquad z^n=r^n(\cos n\theta+i\sin n\theta)
+## Questions
+q A tank with a square base and no lid holds 32 m³. Find the base side for least material.
+a Area = x² + 128/x. Setting 2x = 128/x² gives x = 4 m.
+q Evaluate the integral of x eˣ from 0 to 1.
+a [x eˣ − eˣ] from 0 to 1 = 0 − (−1) = 1.
+E 10|State and prove De Moivre's theorem for positive whole numbers, and use it to express cos 3θ in terms of cos θ.
++ 2|Statement|For a positive whole number n, (cos θ + i sin θ) to the power n equals cos nθ + i sin nθ.
++ 3|Proof by induction|The result is true for n = 1. Assume it for n = k. Multiplying by (cos θ + i sin θ) and using the addition formulas gives cos (k+1)θ + i sin (k+1)θ, so it holds for k + 1 and for all n.
++ 3|Expansion|For n = 3, the real part of (c + is)³ is c³ − 3cs², where c = cos θ and s = sin θ.
++ 2|Result|Putting s² = 1 − c² gives cos 3θ = 4cos³θ − 3cos θ.
+E 10|A closed cylindrical can must hold 500 cm³. Find the radius and height that use the least metal, and prove that the area is a minimum.
++ 2|Setting up|With volume πr²h = 500, the height is h = 500/(πr²).
++ 2|Area|The surface area is S = 2πr² + 2πrh = 2πr² + 1000/r.
++ 3|Turning point|dS/dr = 4πr − 1000/r². Setting it to zero gives r³ = 250/π = 79.58, so r = 4.30 cm.
++ 3|Height and proof|Then h = 500/(π × 18.5) = 8.60 cm, which is twice the radius. The second derivative 4π + 2000/r³ is positive, so the area is a minimum.
+# Introduction to Engineering|What an engineer is responsible for|ethics, design, law|general
+S Engineering is design under constraint: cost, safety, time, law.
+## The team
+l **Engineer:** designs and takes responsibility. **Technologist:** applies. **Technician:** tests and maintains. **Craftsman:** makes.
+## Design process
+l Need, specification, ideas, selection, detail, prototype, test, produce, review.
+## Regulation in Nigeria
+l **COREN** registers engineers and approves programmes. **NSE** is the professional society.
+l Only a registered engineer may take responsibility for engineering work.
+## Safety
+l Remove the hazard, replace it, guard it, give instructions, then give protective wear.
+## Questions
+q A client asks you to reduce steel in a column below the code to save money. What do you do?
+a Refuse, explain the danger in writing, and offer a safe alternative.
+q Which body can remove an engineer's right to practise?
+a COREN.
+E 15|Discuss building collapse in Nigeria: causes, effects and the duty of the engineer in preventing it.
++ 2|Introduction|Building collapse is the failure of all or part of a structure so that it no longer carries its load. Cases have been repeated in Lagos, Abuja and other cities.
++ 4|Causes|Common causes are poor concrete and steel, no soil test, change of use or added floors, missing design, unqualified builders and weak inspection.
++ 3|Effects|Lives and property are lost, families are displaced, investment falls and trust in the profession is damaged.
++ 3|Duty of the engineer|The engineer must do a site investigation, design to code, test materials, supervise, refuse unsafe orders and report danger.
++ 3|Wider measures|Approval and stage inspection must be enforced, offenders prosecuted, and existing buildings checked.
+E 10|Describe the engineering design process using a water supply for a rural clinic.
++ 2|Need and specification|The need is measured: number of patients, daily demand, quality and budget. Limits such as power supply are listed.
++ 2|Ideas|Options include a borehole with a solar pump, rain harvesting and treatment of river water.
++ 2|Selection|Options are compared by cost, reliability, water quality and maintenance. A solar borehole with a tank may score best.
++ 2|Detail and test|Pump, pipe and tank sizes are calculated, water is tested and the system is trial run.
++ 2|Handover and review|Local staff are trained, spares supplied, and performance is checked after use.
+# Engineering Mathematics II|Matrices, differential equations and transforms|circuits, vibrations, control|general
+S Most systems obey a differential equation. The Laplace transform makes it algebra.
+## Second order with constant coefficients
+t Roots of the auxiliary equation|Solution
+r real, different|A e^{m₁x} + B e^{m₂x}
+r equal|(A + Bx) e^{mx}
+r complex, a ± ib|e^{ax}(A cos bx + B sin bx)
+## Laplace pairs
+f \mathcal{L}\{e^{at}\}=\frac{1}{s-a}\qquad \mathcal{L}\{\sin\omega t\}=\frac{\omega}{s^2+\omega^2}
+f \mathcal{L}\{y'\}=sY-y(0)
+## Eigenvalues
+f \det(A-\lambda I)=0
+l Check: their sum is the trace, and their product is the determinant.
+## Questions
+q Solve y″ + 4y′ + 13y = 0.
+a m = −2 ± 3i, so y = e^{−2x}(A cos 3x + B sin 3x).
+q Find the eigenvalues of rows (4, 1) and (2, 3).
+a λ² − 7λ + 10 = 0, so 2 and 5.
+E 10|Use the Laplace transform to solve y′ + 2y = 6, given y(0) = 1, and describe the solution.
++ 2|Transform|Taking transforms gives sY − 1 + 2Y = 6/s.
++ 2|Solve for Y|Y = (s + 6)/(s(s + 2)).
++ 2|Partial fractions|Y = 3/s − 2/(s + 2).
++ 2|Inverse|y = 3 − 2e to the power −2t.
++ 2|Meaning|At t = 0, y = 1, as given. As time passes the second term dies away and y approaches the steady value 3, with time constant 0.5.
+E 10|State the divergence theorem and Stokes' theorem and explain their physical meaning with engineering examples.
++ 3|Divergence theorem|The total flux of a vector field out of a closed surface equals the volume integral of its divergence inside.
++ 2|Meaning|What leaves the surface must come from sources inside. It gives the continuity equation for fluids and Gauss's law.
++ 3|Stokes' theorem|The line integral of a field round a closed curve equals the flux of its curl through any surface bounded by the curve.
++ 2|Meaning|Circulation round the edge equals total rotation inside. It links Ampere's law and Faraday's law with fields at a point.
+# Mechanics of Solids|Stress, bending and twisting|design, materials|mouauc
+S Find the force inside. Divide by the area that carries it. Compare with what the material allows.
+## Direct load
+f \sigma=\frac{F}{A}\qquad \varepsilon=\frac{\Delta L}{L}\qquad E=\frac{\sigma}{\varepsilon}
+## Bending
+f \frac{M}{I}=\frac{\sigma}{y}=\frac{E}{R}
+l Rectangle: I = bd³/12. Depth matters far more than width.
+## Torsion
+f \frac{T}{J}=\frac{\tau}{r}=\frac{G\theta}{L}
+l Solid shaft: J = πd⁴/32.
+## Buckling
+f P_{cr}=\frac{\pi^2EI}{L_e^2}
+## Questions
+q A beam's depth is doubled and its width is unchanged. How does I change?
+a It becomes 8 times as large, since I varies as d³.
+q A solid shaft of diameter 50 mm carries 1 kN m. Find the greatest shear stress.
+a 16T/πd³ = 16 × 10⁶ ÷ (π × 125 000) = 40.7 MPa.
+E 15|Derive the bending equation for a beam, stating the assumptions made.
++ 3|Assumptions|The beam is straight, the material is uniform and elastic with equal E in tension and compression, plane sections stay plane, and bending is pure.
++ 3|Strain|A fibre at distance y from the neutral axis changes from length Rθ to (R + y)θ, so its strain is y/R.
++ 2|Stress|By Hooke's law the stress is σ = Ey/R, which grows in proportion to y.
++ 3|Neutral axis|The total axial force is zero, so the integral of y dA is zero. The neutral axis therefore passes through the centroid.
++ 4|Moment|The moment is the integral of σy dA = (E/R) times the integral of y² dA = EI/R. Hence M/I = σ/y = E/R.
+E 10|Sketch and describe the stress-strain curve of mild steel in tension, and contrast it with cast iron.
++ 2|Elastic region|Stress is proportional to strain up to the limit of proportionality, and the slope is Young's modulus, about 200 GPa.
++ 2|Yield|At the yield point strain increases with little rise in stress, about 250 MPa for mild steel.
++ 2|Hardening and necking|Stress rises to the ultimate value, after which a neck forms and the load falls until fracture.
++ 2|Ductile fracture|The specimen shows large extension and a cup and cone break, which gives warning before failure.
++ 2|Cast iron|It has no clear yield, breaks at small strain with a flat surface, and is much stronger in compression than in tension.
+# Thermodynamics|Where the energy goes|chemistry, engines, power plant|general
+S First law: energy is counted. Second law: energy loses quality.
+## First law
+f Q-W=\Delta U\quad\text{(closed)}\qquad q-w=\Delta h+\frac{\Delta c^2}{2}+g\Delta z\quad\text{(steady flow)}
+## Ideal gas processes
+t Process|Constant|Work
+r Isobaric|p|p(V₂ − V₁)
+r Isochoric|V|0
+r Isothermal|T|mRT ln(V₂/V₁)
+r Adiabatic, reversible|pV^{γ}|(p₁V₁ − p₂V₂)/(γ − 1)
+## Second law
+f \eta_{Carnot}=1-\frac{T_c}{T_h}\qquad \Delta S\ge\int\frac{\delta Q}{T}
+## Cycles
+f \eta_{Otto}=1-\frac{1}{r^{\gamma-1}}
+## Questions
+q An Otto engine has compression ratio 8 and γ = 1.4. Find its ideal efficiency.
+a 1 − 1/8^{0.4} = 56.5 percent.
+q Someone claims 70 percent efficiency between 900 K and 300 K. Possible?
+a No. The Carnot limit is 66.7 percent.
+E 15|State the first and second laws of thermodynamics, explain their limits, and apply them to a steam power plant.
++ 3|First law|Energy cannot be created or destroyed. For a closed system, heat supplied less work done equals the change of internal energy.
++ 2|Its limit|It does not state the direction of a process or whether all heat can become work.
++ 3|Second law|Kelvin and Planck: no engine working in a cycle can convert all heat from one source to work. Clausius: heat does not pass from cold to hot without work.
++ 4|Rankine cycle|Water is pumped to high pressure, boiled and superheated, expanded in a turbine, and condensed at low pressure.
++ 3|Efficiency|Net work divided by heat supplied is about 35 to 45 percent. It rises with higher boiler pressure and temperature, lower condenser pressure, reheat and feed heating.
+E 10|Explain entropy and show why a reversible adiabatic process is isentropic.
++ 2|Definition|Entropy is a property whose change is dS = δQ/T for a reversible transfer of heat.
++ 2|Meaning|It measures the spreading of energy and the loss of ability to do work.
++ 2|Increase principle|The entropy of an isolated system never decreases. It stays constant only if the process is reversible.
++ 2|Reversible adiabatic|With δQ = 0 and no internal friction, dS = 0, so entropy is constant.
++ 2|Real machines|In a real turbine friction generates entropy, so the work is less than ideal. The ratio is the isentropic efficiency.
+# Hydraulics|Flow in pipes and open channels|fluid mechanics, water supply|mouauc
+S In a pipe, pressure drives the flow. In a channel, gravity does.
+## Pipe loss
+f h_f=\frac{fLv^2}{2gd}\qquad Re=\frac{\rho vd}{\mu}
+l Laminar below about 2000; turbulent above about 4000. In laminar flow f = 64/Re.
+## Open channel
+f v=\frac1nR^{2/3}S^{1/2}\qquad R=\frac{A}{P}
+f Fr=\frac{v}{\sqrt{gy}}
+l Fr below 1: calm. Above 1: rapid. **A hydraulic jump** goes from rapid to calm and loses energy.
+## Water hammer
+f \Delta p=\rho c\,\Delta v
+l Cure: slow valve closure, surge tank, air vessel.
+## Questions
+q A channel 3 m wide runs 1 m deep, n = 0.015, slope 0.001. Find the velocity.
+a R = 3/5 = 0.6; v = 66.7 × 0.711 × 0.0316 = 1.5 m/s.
+q Flow moves at 6 m/s and is 0.5 m deep. Can a jump form?
+a Yes. Fr = 6/2.21 = 2.7, which is above 1.
+E 15|Discuss water hammer in pipelines: cause, calculation, effects and control.
++ 2|Definition|Water hammer is the pressure surge produced when moving water in a pipe is stopped or changed suddenly.
++ 3|Mechanism|The momentum of the water is converted to pressure. The pressure wave travels to the reservoir and back, and repeats until friction ends it.
++ 4|Calculation|For sudden closure, when closing time is less than 2L/c, the rise is ρcΔv. With c = 1200 m/s and v = 2 m/s it is 2.4 MPa, about 240 m of water.
++ 3|Effects|Pipes and joints burst, valves and pumps are damaged, and low pressure may collapse thin pipes or draw in dirty water.
++ 3|Control|Valves close slowly, and surge tanks, air vessels, relief valves and pump flywheels are used.
+E 10|Explain specific energy and critical flow in an open channel.
++ 2|Definition|Specific energy is energy per unit weight measured from the bed: E = y + v²/2g.
++ 2|Curve|For a given discharge, E against depth has two depths for each energy: one calm and one rapid.
++ 2|Critical depth|At minimum energy the depth is critical. For a rectangular channel it is the cube root of q²/g.
++ 2|Froude number|At critical flow the Froude number is one, and E is 1.5 times the critical depth.
++ 2|Use|Weirs and flumes force critical flow, so discharge is found from one depth reading. Design avoids flow near critical because the surface is unstable.
+# Soil Mechanics|Water decides the strength of soil|foundations, geology|mouauc
+S Total stress is shared by grains and water. Only the grains resist.
+## Phase relations
+f e=\frac{V_v}{V_s}\qquad n=\frac{e}{1+e}\qquad Se=wG_s
+## Effective stress
+f \sigma'=\sigma-u
+## Consistency
+f PI=LL-PL
+l High plasticity index: more clay, more swelling.
+## Permeability and strength
+f q=ki\qquad \tau=c'+\sigma'\tan\phi'
+## Settlement
+l **Sand:** settles at once. **Clay:** consolidates for years, as water is squeezed out slowly.
+## Questions
+q Saturated soil, γ = 20 kN/m³, water table at the surface. Find effective stress at 5 m.
+a 100 − 49 = 51 kPa.
+q LL = 55, PL = 25. Find PI and comment.
+a 30. A clay of high plasticity.
+E 15|Discuss consolidation of clay: mechanism, laboratory test and use in predicting settlement.
++ 2|Definition|Consolidation is the slow reduction in volume of a saturated clay as water is squeezed out under load.
++ 3|Mechanism|The load is first carried by pore water. As water drains, pressure falls and effective stress rises, until the soil skeleton carries all the load.
++ 3|Test|In the oedometer a thin sample held in a ring is loaded in steps for 24 hours each, and its thickness is recorded with time.
++ 4|Results|Void ratio against log of pressure gives the compression index and preconsolidation pressure. Settlement is H × Cc/(1 + e₀) × log of the final to initial effective stress.
++ 3|Rate and control|Time varies with the square of the drainage path. Preloading and vertical drains shorten it.
+E 10|Describe the field and laboratory investigations needed before building a four-storey block on clay.
++ 2|Desk study and visit|Maps, old records and nearby buildings are studied, and the site is walked for signs of filling, water and cracks.
++ 2|Boreholes|Boreholes go to at least 1.5 times the foundation width, and the water table is recorded.
++ 2|Field tests|Standard or cone penetration and vane shear tests give strength at depth.
++ 2|Laboratory tests|Moisture, Atterberg limits, grading, triaxial and oedometer tests are done on samples.
++ 2|Report|The report gives soil layers, bearing capacity, expected settlement and a recommended foundation, such as a raft or piles.
+# Structural Analysis|Statics first, then stiffness|mechanics of solids, design|mouauc
+S Count the unknowns. If equilibrium cannot find them all, use deflection.
+## Determinacy
+f \text{plane truss: } m+r-2j=\text{degree of indeterminacy}
+## Standard beams
+t Case|Greatest moment|Greatest deflection
+r Simple, central load W|WL/4|WL³/48EI
+r Simple, uniform w|wL²/8|5wL⁴/384EI
+r Cantilever, end load W|WL|WL³/3EI
+r Fixed ends, uniform w|wL²/12 at supports|wL⁴/384EI
+## Methods for indeterminate structures
+l **Force method:** remove supports, restore by compatibility.
+l **Moment distribution:** lock joints, release, share by stiffness 4EI/L, carry over half.
+## Influence lines
+l They show how one effect changes as a unit load moves.
+## Questions
+q A truss has 9 members, 3 reactions and 6 joints. Is it determinate?
+a 9 + 3 − 12 = 0. Yes.
+q Fixing both ends of a uniformly loaded beam cuts the deflection by what factor?
+a 5, from 5/384 to 1/384.
+E 15|Explain the moment distribution method and list its steps, using a continuous beam as an example.
++ 2|Basis|The method, due to Hardy Cross, solves indeterminate beams and frames by successive correction, without simultaneous equations.
++ 3|Fixed-end moments|All joints are locked. For a uniform load the fixed-end moment is wL²/12.
++ 3|Stiffness and factors|Stiffness is 4EI/L for a far end fixed and 3EI/L for a far end pinned. The distribution factor is the member's share of the total at the joint.
++ 4|Balancing|At each joint the unbalanced moment is reversed and shared by the factors. Half of each share is carried to the far end, and the process repeats until corrections are small.
++ 3|Results|The columns are added to give the final moments, from which shear forces, reactions and bending moment diagrams are drawn.
+E 10|Discuss influence lines and their use in bridge design.
++ 2|Definition|An influence line shows the value of a reaction, shear or moment at one section as a unit load moves across the structure.
++ 2|Difference from a moment diagram|A bending moment diagram shows all sections for a fixed load. An influence line shows one section for a moving load.
++ 2|Shape|For determinate beams the lines are straight. For moment at midspan of a simple beam, the peak is L/4.
++ 2|Müller-Breslau|The influence line has the shape of the deflected structure when the restraint is released and given a unit movement.
++ 2|Use|The effect of wheels is the sum of load times ordinate, and uniform load is placed over positive areas to find the greatest value.
+# Highway Engineering|From traffic to pavement|soil mechanics, surveying|mouauc
+S Traffic and soil decide the thickness. Drainage decides the life.
+## Geometry
+f \text{stopping distance}=vt+\frac{v^2}{2g(f\pm G)}
+f R=\frac{V^2}{127(e+f)}\quad V\text{ in km/h}
+## Flexible pavement, top to bottom
+l **Surfacing, binder, base, sub-base, subgrade.**
+l CBR measures the soil's strength. Lower CBR needs a thicker pavement.
+l One heavy axle does much more harm than many cars: damage rises with about the **fourth power** of load.
+## Failures
+t Sign|Usual cause
+r Rutting|weak layer or overload
+r Crocodile cracks|fatigue
+r Potholes|water entering cracks
+## Questions
+q V = 100 km/h, e = 0.06, f = 0.12. Find the least radius.
+a 10 000 ÷ (127 × 0.18) = 437 m.
+q Axle load doubles. By what factor does damage rise?
+a About 2⁴ = 16.
+E 15|Discuss the causes of failure of Nigerian highways and measures to prevent it.
++ 2|Introduction|A road fails when it can no longer carry traffic safely and comfortably. Failure may be of the structure or of the surface.
++ 4|Causes from design and construction|Poor soil investigation, thin layers, low compaction, weak laterite and poor bitumen control shorten life.
++ 3|Drainage|Blocked or missing drains let water weaken the base and subgrade. This is the commonest cause of early failure.
++ 3|Traffic|Overloaded lorries, more use since rail declined, and lack of weighbridges cause rutting and fatigue.
++ 3|Prevention|Proper testing and supervision, good drainage, axle load control, routine maintenance and revived rail transport are needed.
+E 10|Compare flexible and rigid pavements.
++ 2|Structure|A flexible pavement has layers of bitumen and stone. A rigid pavement is a concrete slab on a sub-base.
++ 2|Load transfer|The flexible type passes load from grain to grain and deforms with the soil. The slab spreads it widely by bending.
++ 2|Life and maintenance|Flexible roads last 10 to 20 years with frequent repair. Concrete lasts 30 years or more with little repair.
++ 2|Cost and construction|Flexible roads cost less at first and open quickly. Concrete costs more and needs joints and curing.
++ 2|Choice|Concrete suits heavy traffic, weak soil and wet areas. Bitumen suits stage construction and lighter traffic.
+# Reinforced Concrete Design|Concrete in compression, steel in tension|structural analysis, materials|mouauc
+S Design for the ultimate limit state. Check the serviceability limit state.
+## Loads, BS 8110
+f \text{ultimate load}=1.4G_k+1.6Q_k
+## Beam in bending, BS 8110
+f K=\frac{M}{bd^2f_{cu}}\qquad z=d\left[0.5+\sqrt{0.25-\frac{K}{0.9}}\right]\qquad A_s=\frac{M}{0.95f_yz}
+l If K is 0.156 or less, no compression steel is needed.
+## Under-reinforced
+l Steel yields before concrete crushes. The beam **cracks and sags as a warning**.
+## Cover
+l Protects from corrosion and fire, and gives bond. More cover in severe exposure.
+## Questions
+q G = 20 kN/m and Q = 10 kN/m on a 6 m simple span. Find the design moment.
+a w = 44 kN/m; M = 44 × 36 ÷ 8 = 198 kN m.
+q b = 300, d = 500 mm, f_cu = 30. Is compression steel needed?
+a K = 198 × 10⁶ ÷ (300 × 250 000 × 30) = 0.088. No.
+E 15|Explain the limit state philosophy and the design of a singly reinforced rectangular beam in bending.
++ 3|Limit states|A structure must not reach a state where it is unfit for use. The ultimate limit state concerns collapse; the serviceability limit state concerns deflection, cracking and vibration.
++ 2|Safety factors|Loads are increased and material strengths reduced by partial factors, which allow for variation in loads, materials and workmanship.
++ 3|Assumptions|Plane sections remain plane, concrete carries no tension, concrete strain at failure is 0.0035, and steel follows an idealised stress-strain curve.
++ 4|Procedure|Loads and moment are found, a section is chosen, K is calculated and compared with 0.156, the lever arm is found, and the steel area is computed and provided as bars.
++ 3|Checks|Minimum and maximum steel, spacing, shear, deflection by span to depth ratio, bond and cover are checked and detailed.
+E 10|Discuss the factors that affect the strength and durability of concrete.
++ 2|Water to cement ratio|Strength falls as the ratio rises, because spare water leaves pores.
++ 2|Materials|Fresh cement, clean well-graded aggregate and clean water are needed. Salt and clay do harm.
++ 2|Placing and compaction|Five percent of air voids may lose about 30 percent of strength. Vibration removes air without separating the mix.
++ 2|Curing|Concrete is kept moist for at least seven days so that hydration continues.
++ 2|Exposure and testing|Chlorides, sulphates and carbonation attack it. Cubes are tested at 7 and 28 days and cover is checked.
+# Water Resources Engineering|From rainfall to reservoir|hydraulics, environment|mouauc
+S Every design begins with a balance: what enters, what leaves, what is stored.
+## Water balance
+f P-Q-E-G=\Delta S
+## Peak runoff, rational method
+f Q=0.278\,C\,i\,A\quad(\text{m}^3/\text{s, mm/h, km}^2)
+## Groundwater
+f Q=KiA\quad\text{(Darcy)}
+f Q=\frac{\pi K(h_2^2-h_1^2)}{\ln(r_2/r_1)}\quad\text{unconfined well}
+## Return period
+f \text{risk in }n\text{ years}=1-\left(1-\frac1T\right)^n
+## Questions
+q C = 0.6, i = 50 mm/h, A = 2 km². Find peak flow.
+a 0.278 × 0.6 × 50 × 2 = 16.7 m³/s.
+q A bridge is designed for a 50-year flood. Find the risk of a larger flood in 50 years.
+a 1 − 0.98⁵⁰ = 64 percent.
+E 15|Discuss the planning of a dam: purposes, site selection, types and environmental effects.
++ 2|Purposes|Dams supply water, irrigate land, generate power, control floods and support fishing. Kainji, Jebba and Shiroro are examples.
++ 4|Site selection|A good site has a narrow valley with a wide basin upstream, strong watertight rock, enough flow, low silt, nearby materials, access and few people to move.
++ 3|Types|Gravity dams resist by weight, arch dams pass load to the sides, buttress dams save concrete, and earth or rock dams suit weaker foundations.
++ 3|Spillway and safety|The spillway must pass the design flood, because overtopping destroys earth dams. Seepage, stability and movement are monitored.
++ 3|Environmental effects|Land and homes are flooded, fish movement is blocked, silt is held back, and malaria and bilharzia may rise. Impact assessment and fair resettlement are required.
+E 10|Describe the unit hydrograph and its use.
++ 2|Definition|A unit hydrograph is the direct runoff produced by one unit of effective rain, falling evenly over a catchment for a stated duration.
++ 2|Assumptions|Rain is uniform in time and area, the base time is constant, and response is linear and does not change with time.
++ 2|Derivation|Base flow is separated from a storm hydrograph, and ordinates are divided by the depth of effective rain.
++ 2|Use|Ordinates are multiplied by later rainfall and added with time shifts to predict floods.
++ 2|Limits|It is less reliable for areas over about 5000 km², uneven storms and catchments that have changed.
+# Construction Management|Time, cost, quality, safety|economics, law|mouauc
+S A plan shows the order. The critical path shows what cannot be late.
+## Critical path
+f \text{total float}=LS-ES=LF-EF
+l Activities with **zero float** form the critical path.
+## PERT time
+f t_e=\frac{a+4m+b}{6}
+## Earned value
+f CPI=\frac{EV}{AC}\qquad SPI=\frac{EV}{PV}
+l Below 1 is bad: over cost, or behind time.
+## Contracts
+l **Lump sum:** fixed price. **Remeasurement:** paid by quantity. **Cost plus:** cost and a fee. **Design and build:** one party does both.
+## Questions
+q a = 4, m = 6, b = 14 days. Find the expected time.
+a (4 + 24 + 14) ÷ 6 = 7 days.
+q EV = ₦40m, AC = ₦50m, PV = ₦45m. State the position.
+a CPI 0.80 and SPI 0.89: over cost and behind time.
+E 15|Discuss the causes of delay and cost overrun in Nigerian construction projects and how to control them.
++ 2|Introduction|Delay is completion after the agreed date. Overrun is final cost above the contract sum. They often occur together.
++ 4|Client and consultant causes|Late payment, changes in design, slow approval, incomplete drawings and poor feasibility study are common.
++ 3|Contractor and external causes|Poor planning, weak cash flow, shortage of plant and skilled labour, rising prices, exchange rate, weather and community disputes add to these.
++ 3|Effects|Results include claims, disputes, loss of profit, poor quality and abandoned projects.
++ 3|Control|Complete design before tender, prompt payment, realistic programmes by CPM, monthly earned value review, fluctuation clauses and early settlement of disputes reduce the problem.
+E 10|Discuss safety management on a construction site.
++ 2|Hazards|Falls from height, falling objects, collapse of trenches, electricity, machinery and dust are the main hazards.
++ 2|Policy and planning|A written policy, risk assessment and method statements are prepared before work starts.
++ 2|Control measures|Guard rails, scaffold inspection, trench support, guarded machines and safe wiring come before helmets and boots.
++ 2|People|Workers receive induction and daily talks, and a safety officer has authority to stop work.
++ 2|Records and response|Accidents and near misses are recorded and investigated. First aid, fire equipment and an emergency plan are ready.
+# Steel Structure Design|Members, joints and stability|structural analysis, materials|mouauc
+S Steel rarely fails by strength alone. It buckles, or its joint gives way.
+## Tension
+f N_t=p_yA_e\quad\text{net area after bolt holes}
+## Compression
+f \lambda=\frac{L_e}{r}\qquad \text{higher }\lambda,\text{ lower strength}
+## Beams
+l **Moment capacity** M = p_y S for a compact, restrained section.
+l Unrestrained: check **lateral torsional buckling**.
+## Connections
+l Bolts: **shear, bearing, tension**. Friction grip bolts work by clamping.
+l Fillet weld throat = **0.7 × leg**.
+## Fire
+l At about 550 °C steel keeps roughly 60 percent of its yield strength. Protect it.
+## Questions
+q A beam carries M = 150 kN m with p_y = 275 MPa, fully restrained. Find S needed.
+a 150 × 10⁶ ÷ 275 = 545 cm³.
+q A fillet weld has leg 6 mm and strength 220 MPa. Find strength per mm.
+a 0.7 × 6 × 220 = 924 N/mm.
+E 15|Discuss the design of a steel column under axial load.
++ 2|Introduction|A column carries compression. A short one fails by yielding, and a slender one by buckling at a lower load.
++ 3|Effective length|It depends on the ends: 1.0L for pinned, 0.7L in practice for fixed, and 2.0L or more for a cantilever.
++ 3|Slenderness|It is the effective length divided by the radius of gyration, taken for both axes. The larger value governs.
++ 4|Procedure|The factored load is found, a section is assumed and classified for local buckling, slenderness and compressive strength are found from tables, and capacity is strength times gross area.
++ 3|Economy and base|The section is changed until capacity just exceeds load. A base plate spreads load to the concrete, and bolts hold the column.
+E 10|Compare bolted and welded connections in steel structures.
++ 2|Bolted|Bolts are quick to fix on site, need little skill, and can be removed. Holes reduce the net area.
++ 2|Welded|Welds give rigid, neat, light joints with no holes, and suit workshop work.
++ 2|Failure|Bolted joints fail by shear, bearing, tearing or tension. Welds fail through the throat or by defects such as cracks and poor fusion.
++ 2|Inspection|Bolts are checked by eye and torque. Welds need visual, dye, ultrasonic or X-ray tests and skilled welders.
++ 2|Practice|Most structures are welded in the shop and bolted on site.
+# Fluid Mechanics|Bernoulli, momentum and similarity|hydraulics, machines|general
+S Three balances: mass, energy, momentum. Choose by what is asked.
+## Statics
+f p=\rho gh\qquad F=\rho g\bar hA
+l Floating body is stable when the **metacentre is above the centre of gravity**.
+## Flow
+f A_1v_1=A_2v_2\qquad \frac{p}{\rho g}+\frac{v^2}{2g}+z=\text{constant}
+l Bernoulli needs steady flow, no friction, constant density, along a streamline.
+## Force on a bend or plate
+f F=\dot m(v_2-v_1)
+## Similarity
+l Pipes: match Reynolds number. Ships and spillways: match Froude number.
+## Questions
+q Water speeds up from 2 to 6 m/s in a level pipe. Find the pressure drop.
+a ½ × 1000 × (36 − 4) = 16 kPa.
+q A jet of 5 kg/s at 20 m/s hits a flat plate squarely. Find the force.
+a 5 × 20 = 100 N.
+E 15|Derive Bernoulli's equation, state its limits, and apply it to the venturi meter.
++ 4|Derivation|Newton's second law is applied to a small element along a streamline. Pressure and weight forces give dp/ρ + v dv + g dz = 0.
++ 2|Integration|For constant density this gives p/ρg + v²/2g + z = constant, the sum of pressure, velocity and height heads.
++ 3|Limits|Flow must be steady, without friction, incompressible, along a streamline, and with no pump or turbine between points.
++ 4|Venturi|Between inlet and throat, continuity gives v₂ in terms of v₁. Theoretical flow is A₂ times the square root of 2gh divided by (1 − (A₂/A₁)²).
++ 2|Real flow|The result is multiplied by a discharge coefficient of about 0.98, because of friction.
+E 10|Discuss the boundary layer and separation, and their importance in engineering.
++ 2|Definition|The boundary layer is the thin region near a surface where velocity rises from zero to 99 percent of the free stream.
++ 2|Laminar and turbulent|It starts laminar and becomes turbulent when the Reynolds number along a plate is about 5 × 10⁵. The turbulent layer is thicker and has higher friction.
++ 2|Separation|Where pressure rises in the flow direction, slow fluid near the wall reverses and the layer leaves the surface.
++ 2|Effects|A wide wake and high form drag result. Wings stall and diffusers lose efficiency.
++ 2|Control|Streamlined shape, roughness such as golf ball dimples, suction and vortex generators delay it.
+# Machine Design I|Safe size for shafts, screws and joints|mechanics of solids, materials|general
+S Load, stress, material, factor of safety, size. Then check fatigue.
+## Factor of safety
+f n=\frac{\text{strength}}{\text{working stress}}
+## Shaft with bending and torque
+f d^3=\frac{16}{\pi\tau}\sqrt{M^2+T^2}
+## Fatigue
+l Repeated load breaks parts **below the yield stress**.
+f \frac{\sigma_a}{S_e}+\frac{\sigma_m}{S_{ut}}=\frac1n\quad\text{(Goodman)}
+l Start points: sharp corners, keyways, scratches, corrosion.
+## Power
+f P=\frac{2\pi NT}{60}
+## Questions
+q A shaft sends 15 kW at 955 rev/min. Find the torque.
+a 15 000 × 60 ÷ (2π × 955) = 150 N m.
+q M = 200, T = 150 N m, allowable shear 40 MPa. Find d.
+a d³ = 16 × 250 000 ÷ (π × 40) = 31 831 mm³, so d = 31.7 mm; use 35 mm.
+E 15|Discuss fatigue failure of machine parts: mechanism, factors, testing and prevention.
++ 2|Definition|Fatigue is failure under repeated or changing stress at a level below the static strength.
++ 3|Mechanism|A crack begins at a surface defect or stress concentration, grows a little each cycle, and ends in sudden fracture. The surface shows beach marks and a rough final zone.
++ 3|Testing|A rotating beam test gives the S-N curve. Steel has an endurance limit near half its tensile strength. Aluminium has none.
++ 3|Factors|Surface finish, size, temperature, reliability, stress concentration and corrosion lower the limit.
++ 4|Prevention|Large fillets, smooth surfaces, shot peening, removal of sharp notches, inspection and lower working stress prevent it.
+E 10|Discuss the selection of materials for machine parts, with examples.
++ 2|Function|The load, motion, temperature and environment of the part are listed first.
++ 2|Properties|Strength, stiffness, toughness, hardness, fatigue and corrosion resistance are matched to the function.
++ 2|Manufacture|The material must suit casting, forging, machining or welding in the quantity needed.
++ 2|Cost and supply|Price, weight, local availability and repair are compared.
++ 2|Examples|Crankshafts use forged alloy steel for toughness, machine beds use cast iron for damping, and bearings use bronze or white metal for low friction.
+# Manufacturing Processes|Cast it, form it, cut it, join it|materials, design|general
+S Choose by shape, quantity and strength needed.
+## Four families
+t Family|Best for|Weakness
+r Casting|complex shapes|porosity
+r Forming|strength, large numbers|cost of dies
+r Machining|accuracy|waste
+r Welding|assembly|heat-affected zone
+## Cutting
+f v=\frac{\pi DN}{1000}\qquad VT^n=C
+l Taylor: a small rise in speed greatly shortens tool life.
+## Forming
+l **Hot work:** above recrystallisation, low force. **Cold work:** accurate, stronger, less ductile.
+## Limits and fits
+l **Clearance, transition, interference.** Tolerance = upper limit − lower limit.
+## Questions
+q A 50 mm bar is turned at 30 m/min. Find the spindle speed.
+a 1000 × 30 ÷ (π × 50) = 191 rev/min.
+q n = 0.25 and the speed doubles. What happens to tool life?
+a It falls to (½)⁴ = 1/16.
+E 15|Describe sand casting and discuss casting defects, with causes and remedies.
++ 2|Principle|Molten metal is poured into a sand mould made round a pattern and takes its shape on cooling.
++ 5|Procedure|A pattern larger than the part is made for shrinkage, sand is rammed round it in a two-part box, the pattern is withdrawn, cores, runner and riser are fitted, metal is poured, and the casting is broken out and cleaned.
++ 2|Uses and limits|It suits any size and most metals at low tooling cost, but surface and accuracy are poor.
++ 4|Defects|Blowholes come from gas and wet sand, shrinkage cavities from poor risers, cold shuts from low pouring temperature, and misruns from thin sections.
++ 2|Remedies|Sand is dried and vented, risers feed the last metal to freeze, and pouring temperature is controlled.
+E 10|Compare arc welding, gas welding and resistance welding.
++ 2|Arc welding|An electric arc of about 6000 °C melts metal and filler. Flux or gas shields it. It suits structures and pipelines.
++ 2|Gas welding|An oxy-acetylene flame of about 3200 °C is slower and easier to control. It suits thin sheet and repair.
++ 2|Resistance welding|Heavy current through pressed sheets makes heat I²Rt at the joint. It needs no filler and suits car bodies.
++ 2|Quality|Defects include porosity, undercut, cracks and lack of fusion. Joints are tested visually, by dye, ultrasound or X-ray.
++ 2|Safety|Eyes, skin and lungs are protected, cylinders are secured, and fire is guarded against.

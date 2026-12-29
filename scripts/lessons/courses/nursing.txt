@@ -1,0 +1,511 @@
+# Anatomy for Nursing|Finding structures from the skin|physiology, injections, first aid|general
+S Every procedure starts from a landmark you can see or feel.
+## Position and planes
+l **Anatomical position:** standing, face forward, palms forward. Every direction word assumes it.
+l **Proximal** is nearer the trunk. **Distal** is farther from it.
+l **Sagittal** divides left from right; **coronal** front from back; **transverse** upper from lower.
+## Four landmarks a nurse uses daily
+t Task|Landmark|Structure to avoid
+r Deltoid injection|2 to 3 finger widths below the acromion|axillary and radial nerves
+r Thigh injection|middle third, outer side|femoral vessels, which lie medially
+r Drawing blood|median cubital vein, front of elbow|brachial artery, which lies deeper
+r Apex beat|fifth left intercostal space, midclavicular line|breast tissue; lift it first
+## Cavities and what lies in them
+l **Thorax:** heart in the mediastinum, a lung on each side.
+l **Abdomen:** liver right upper, spleen left upper, appendix right lower.
+l **Pelvis:** bladder in front, rectum behind, uterus between them in women.
+## Questions
+q Why is the lower inner part of the buttock never used for injection?
+a The sciatic nerve passes through it.
+q A patient has pain in the right upper abdomen. Name two organs beneath it.
+a The liver and the gallbladder.
+E 10|Describe the surface landmarks used for intramuscular injection in an adult, and state the structure at risk at each site.
++ 2|Meaning of a landmark|A surface landmark is a structure that can be seen or felt through the skin and is used to locate deeper structures.
++ 2|Deltoid|The injection is given into the thick part of the deltoid, two to three finger widths below the acromion. The axillary nerve, and the radial nerve lower down, are at risk.
++ 2|Vastus lateralis|The middle third of the outer thigh is used. It is free of large vessels and nerves, which makes it the preferred site in infants.
++ 2|Ventrogluteal|The palm is placed on the greater trochanter, the index finger on the anterior superior iliac spine, and the middle finger is spread along the iliac crest. The injection goes between the fingers, away from the sciatic nerve.
++ 2|Dorsogluteal|If it is used at all, only the upper outer quadrant is safe, because the sciatic nerve and superior gluteal vessels lie medially and below.
+E 10|Give an account of the heart: its position, chambers, valves and the path of blood through it.
++ 2|Position|The heart lies in the middle mediastinum behind the sternum, two thirds of it to the left of the midline. Its apex is at the fifth left intercostal space.
++ 2|Chambers|There are two atria, which receive blood, and two ventricles, which pump it. The left ventricle has the thickest wall because it supplies the whole body.
++ 2|Valves|The tricuspid and mitral valves lie between atria and ventricles. The pulmonary and aortic valves lie at the exits of the ventricles. All four prevent backflow.
++ 2|Right side|Blood low in oxygen enters the right atrium from the venae cavae, passes to the right ventricle, and leaves by the pulmonary trunk to the lungs.
++ 2|Left side|Blood rich in oxygen returns in four pulmonary veins to the left atrium, passes to the left ventricle, and leaves by the aorta.
+# Physiology for Nursing|Homeostasis and the vital signs|anatomy, medical-surgical nursing|general
+S A vital sign is a controlled quantity. An abnormal reading shows which control has failed.
+## The control loop
+l A **receptor** detects change. A **control centre** compares it with the set point. An **effector** corrects it.
+l **Negative feedback** opposes the change. Temperature, glucose and blood pressure use it.
+l **Positive feedback** increases the change. Labour contractions and clotting use it.
+## Blood pressure
+f \text{BP}=\text{cardiac output}\times\text{peripheral resistance}
+f \text{cardiac output}=\text{heart rate}\times\text{stroke volume}
+l After bleeding, stroke volume falls. Heart rate and resistance rise to hold the pressure.
+l So a **fast pulse with cold skin** comes before a low pressure.
+## Temperature
+l **Heat gain:** shivering, vessels in the skin constrict.
+l **Heat loss:** sweating, vessels in the skin dilate.
+l **Fever:** the hypothalamus raises the set point, so the patient shivers while already hot.
+## Questions
+q Heart rate is 80 per minute and stroke volume is 70 mL. Find the cardiac output.
+a 80 × 70 = 5600 mL per minute, or 5.6 litres.
+q Why does a patient with rising fever feel cold?
+a Body temperature is below the new, higher set point.
+E 10|With the aid of examples, explain homeostasis and distinguish negative from positive feedback.
++ 2|Definition|Homeostasis is the keeping of the internal environment within narrow limits despite changes outside the body.
++ 2|Components|It needs a receptor to detect change, a control centre to compare it with a set point, and an effector to correct it.
++ 2|Negative feedback|The response opposes the original change. Most controlled variables use this type.
++ 2|Example of negative feedback|When blood glucose rises after a meal, the pancreas releases insulin, cells take up glucose, and the level returns to normal.
++ 2|Positive feedback with example|The response increases the original change until an end point. In labour, stretching of the cervix releases oxytocin, which strengthens contractions until the baby is born.
+E 10|Explain how the body responds to the loss of one litre of blood, and relate each response to what the nurse observes.
++ 2|First effect|Loss of volume lowers venous return, stroke volume and cardiac output, so arterial pressure begins to fall.
++ 2|Nervous response|Baroreceptors detect the fall and sympathetic activity rises. The nurse finds a fast, weak pulse.
++ 2|Vessels|Arterioles in the skin and gut constrict to protect the brain and heart. The skin is pale, cold and clammy, and capillary refill is slow.
++ 2|Kidney and hormones|Renin, aldosterone and antidiuretic hormone conserve salt and water. Urine output falls below 0.5 mL per kg per hour.
++ 2|Nursing meaning|Blood pressure may be normal at first, so pulse, skin and urine output are watched closely, and a rising pulse is reported without waiting for the pressure to fall.
+# Nursing Foundations I|The nursing process|ethics, communication, vital signs|udus
+S Assess, diagnose, plan, implement, evaluate. Each step uses the result of the step before it.
+## The five steps
+t Step|Question it answers
+r Assessment|What is happening?
+r Diagnosis|What does it mean for this patient?
+r Planning|What result do we want, and by when?
+r Implementation|What did we do?
+r Evaluation|Did it work?
+## Two kinds of data
+l **Subjective:** what the patient says. "I feel dizzy."
+l **Objective:** what is measured or seen. Blood pressure 90/60 mmHg.
+## Writing a nursing diagnosis
+l Three parts: **problem**, **related to** cause, **as evidenced by** signs.
+s Ineffective airway clearance, related to thick secretions, as evidenced by noisy breathing and a weak cough.
+l "Pneumonia" is a medical diagnosis. It names a disease, not the patient's response.
+## Questions
+q "The patient will feel better." What is wrong with this goal?
+a It cannot be measured and has no time limit.
+q Rewrite it for a patient in pain.
+a The patient will report pain of 3 or less out of 10 within one hour.
+E 15|Discuss the nursing process and apply it to a patient admitted with severe pain after surgery.
++ 2|Definition|The nursing process is a systematic, patient-centred method of planning and giving individual care in five linked steps.
++ 3|Assessment|The nurse collects subjective data, such as the site and score of the pain, and objective data, such as pulse, blood pressure, facial expression and the state of the wound.
++ 3|Diagnosis|The data are interpreted: acute pain, related to surgical injury of tissue, as evidenced by a pain score of 8 out of 10 and guarding of the abdomen.
++ 2|Planning|A measurable goal is set with the patient: the pain score will be 3 or less within one hour.
++ 3|Implementation|The nurse gives prescribed analgesia, positions the patient, supports the wound during coughing, and records each action and its time.
++ 2|Evaluation|The pain score is checked again. If the goal is not met, the nurse reassesses, looks for complications and revises the plan.
+E 10|Discuss four ethical principles in nursing, with one clinical example of each.
++ 2|Introduction|Ethical principles guide decisions where law or routine does not give a full answer, and they protect both patient and nurse.
++ 2|Autonomy|A competent adult has the right to accept or refuse treatment. A nurse respects a patient who declines an injection after a full explanation.
++ 2|Beneficence|The nurse acts for the patient's good, for example by turning a bedridden patient to prevent pressure ulcers.
++ 2|Non-maleficence|The nurse avoids harm, for example by checking the drug, dose and identity before giving a medicine.
++ 2|Justice|Care is given fairly, by need and not by wealth, tribe or religion. The sickest patient in the emergency room is seen first.
+# Medical-Surgical Nursing I|Care before, during and after surgery|anatomy, pharmacology, infection control|udus
+S Most complications after surgery can be predicted before it.
+## Before
+l **Consent:** the surgeon explains; the nurse confirms that it is signed and understood.
+l **Fasting:** usually 6 hours for food and 2 hours for clear fluid, to prevent aspiration.
+l **Teach now:** deep breathing, coughing, leg exercises.
+## During
+l Three checks: before anaesthesia, before the cut, before the patient leaves theatre.
+l Swabs, needles and instruments are counted before closure.
+## After
+t Time|Likely problem|Watch
+r First hours|blocked airway, bleeding|breathing, pulse, dressing
+r Days 1 to 2|lung collapse, urine retention|chest, temperature, output
+r Days 3 to 5|wound or urine infection|temperature, wound
+r Days 5 to 10|clot in the leg, wound opening|calf, wound edges
+## Questions
+q One hour after surgery the pulse is 124, the skin is cold and the pressure is normal. What do you suspect?
+a Bleeding. The pressure falls late.
+q The wound opens and bowel is visible. What is the first action?
+a Cover it with sterile dressings wet with saline, call for help, and give nothing by mouth. Do not push the bowel back.
+E 15|Discuss the nursing management of a patient in the first 24 hours after abdominal surgery.
++ 3|Airway and breathing|The patient is placed on the side until awake, the airway is kept clear, oxygen is given as prescribed, and respiratory rate and oxygen saturation are recorded.
++ 3|Circulation|Pulse, blood pressure and skin are checked every 15 minutes at first. The dressing and drains are inspected for bleeding, and a rising pulse is reported.
++ 2|Pain|Pain is scored and prescribed analgesia is given on time, because pain prevents deep breathing and movement.
++ 3|Fluids and elimination|Intravenous fluid is maintained, intake and output are charted, and urine below 0.5 mL per kg per hour is reported. Oral fluid begins when ordered and tolerated.
++ 2|Prevention of complications|Deep breathing, leg exercises and early walking reduce lung collapse and deep vein thrombosis.
++ 2|Wound, comfort and records|The wound is kept dry and handled by aseptic technique, the patient and family are kept informed, and all care is documented.
+E 10|Explain the inflammatory response and the nursing care of a patient with an infected surgical wound.
++ 2|Definition|Inflammation is the local response of living tissue to injury or infection. It limits damage and begins repair.
++ 2|Vascular changes|Vessels dilate and become leaky, which causes redness, heat and swelling.
++ 2|Cellular changes|Neutrophils and then macrophages move into the tissue, engulf bacteria and form pus. Chemical mediators cause pain and loss of function.
++ 2|Assessment|The nurse records the wound's size, colour, smell and discharge, takes the temperature, and collects a swab before antibiotics begin.
++ 2|Care|Dressings are changed by aseptic technique, prescribed antibiotics and analgesics are given, protein and vitamin C are encouraged, and hand hygiene prevents spread.
+# Nutrition and Dietetics|Nutrients, energy and diet in illness|physiology, community health|udus
+S Six groups of nutrients. Three give energy. All six are needed.
+## Energy
+t Nutrient|Energy, kcal per gram|Main job
+r Carbohydrate|4|fuel
+r Protein|4|growth and repair
+r Fat|9|energy store, carries vitamins A, D, E, K
+l Vitamins, minerals and water give no energy.
+## Deficiency signs
+t Lack of|Condition
+r Vitamin A|night blindness
+r Thiamine|beriberi
+r Vitamin C|scurvy
+r Vitamin D|rickets in children
+r Iodine|goitre
+r Iron|anaemia
+## Two forms of severe malnutrition
+l **Marasmus:** wasting, no oedema, an old-looking face. Total energy is too low.
+l **Kwashiorkor:** oedema, skin and hair changes, a swollen abdomen.
+## Diet in illness
+l **Diabetes:** regular meals, high fibre, little refined sugar.
+l **Hypertension:** less salt, more fruit and vegetables.
+l **Nephrotic or liver disease with oedema:** less salt.
+## Questions
+q A meal has 60 g carbohydrate, 20 g protein and 10 g fat. Find its energy.
+a 240 + 80 + 90 = 410 kcal.
+q Which single sign separates kwashiorkor from marasmus?
+a Oedema of both feet.
+E 15|Discuss protein-energy malnutrition in children under five in Nigeria: types, features, management and prevention.
++ 2|Definition and types|Protein-energy malnutrition is a range of disorders caused by too little energy and protein, often with infection. The severe forms are marasmus, kwashiorkor and marasmic kwashiorkor.
++ 3|Features|Marasmus shows severe wasting, loose skin and no oedema. Kwashiorkor shows oedema of both feet, apathy, pale brittle hair and peeling skin.
++ 2|Causes|Early or poor weaning foods, repeated diarrhoea and measles, poverty, large families and poor maternal knowledge all contribute.
++ 4|Management|Low blood sugar, low temperature, dehydration and infection are treated first. Feeding begins with small, frequent, low-protein milk feeds, and energy is increased as appetite returns.
++ 2|Role of the nurse|The nurse weighs the child daily, keeps the child warm, charts feeds and stools, and teaches the mother throughout.
++ 2|Prevention|Exclusive breastfeeding for six months, local weaning foods such as enriched pap with beans or groundnut, immunisation and growth monitoring prevent most cases.
+E 10|Explain diet therapy, and plan the dietary advice for an adult newly diagnosed with type 2 diabetes using Nigerian foods.
++ 2|Meaning|Diet therapy is the planned change of a normal diet to treat a disease or support recovery.
++ 2|Aims|The aims are steady blood glucose, a healthy weight, and lower risk of heart and kidney disease.
++ 2|Carbohydrates|Meals are regular and portions of eba, rice, yam and fufu are controlled. Whole grains and beans are preferred because they raise glucose more slowly.
++ 2|Other foods|Vegetables such as ugu and ewedu fill half of the plate. Fish, beans and lean meat supply protein, and palm oil and fried foods are limited.
++ 2|Avoid and follow up|Soft drinks, malt drinks and added sugar are avoided, alcohol is limited, and weight and glucose are reviewed regularly.
+# Pharmacology for Nurses|Giving a drug safely|physiology, calculation, ethics|general
+S Absorb, distribute, metabolise, excrete. Every precaution protects one of these steps.
+## What the body does to the drug
+l **Absorption:** complete at once by vein, slower by muscle, slowest by mouth.
+l **Metabolism:** mainly the liver. Drugs taken by mouth pass through it first.
+l **Excretion:** mainly the kidney. In kidney failure many doses must be reduced.
+l **Half-life:** time for the plasma level to fall by half. About 5 half-lives clear a drug.
+## Two calculations
+f \text{volume}=\frac{\text{dose ordered}}{\text{dose in stock}}\times\text{volume in stock}
+f \text{drops per minute}=\frac{\text{volume in mL}\times\text{drop factor}}{\text{time in minutes}}
+## The rights
+l Right **patient, drug, dose, route, time, documentation**.
+l Also the right reason, and the right to refuse.
+## Questions
+q Order: 75 mg. Stock: 100 mg in 2 mL. Find the volume.
+a 75 ÷ 100 × 2 = 1.5 mL.
+q 1000 mL is to run in 8 hours with a set of 20 drops per mL. Find the rate.
+a 1000 × 20 ÷ 480 = 41.7, so 42 drops per minute.
+E 10|Discuss the responsibilities of the nurse before, during and after giving a medicine.
++ 2|Checking the order|The nurse confirms that the prescription is complete, legible and signed, and questions any dose that seems unsafe.
++ 2|Assessing the patient|Allergies, relevant signs, pregnancy, kidney and liver function are checked. The apical pulse is counted before digoxin, for example.
++ 2|The rights|The right patient, drug, dose, route and time are confirmed, using two identifiers for the patient.
++ 2|Giving|The purpose is explained, the nurse stays until the drug is taken, and asepsis is used for injections.
++ 2|Afterwards|The dose is recorded at once, the effect and any adverse reaction are observed, and errors are reported without delay.
+E 10|Describe the fate of a drug taken by mouth, and explain how liver and kidney disease change it.
++ 2|Absorption|The drug dissolves and passes through the wall of the small intestine. Food, acidity and gut movement alter the rate.
++ 2|First pass|Portal blood carries it to the liver, where part of it may be broken down before it reaches the general circulation.
++ 2|Distribution|It travels in plasma, partly bound to albumin. Only the free part acts.
++ 2|Metabolism and liver disease|Liver enzymes change it to forms that are easier to excrete. In liver disease this is slower and albumin is lower, so the effect is stronger and longer.
++ 2|Excretion and kidney disease|The kidney removes the drug and its products. In kidney disease they build up, so the dose is reduced or the interval lengthened.
+# Community Health Nursing I|Primary health care and the health of a population|epidemiology, nutrition, immunisation|udus
+S The patient is the community. The aim is to act before illness.
+## Primary health care
+l Declared at **Alma-Ata in 1978**: essential care, accessible to all, at a cost the community can afford.
+l Principles: **equity, community participation, sectors working together, appropriate technology, prevention**.
+## Levels of prevention
+t Level|Aim|Example
+r Primary|stop disease starting|immunisation, clean water
+r Secondary|find and treat early|blood pressure screening
+r Tertiary|limit disability|physiotherapy after stroke
+## Measuring disease
+f \text{incidence rate}=\frac{\text{new cases in a period}}{\text{population at risk}}\times1000
+f \text{prevalence}=\frac{\text{all cases at a time}}{\text{population}}\times1000
+l Incidence measures risk. Prevalence measures burden.
+## Questions
+q A community of 5000 had 40 new cases of cholera this year. Find the incidence rate.
+a 40 ÷ 5000 × 1000 = 8 per 1000.
+q A treatment prolongs life but does not cure. What happens to prevalence?
+a It rises, because people live longer with the disease.
+E 15|Discuss primary health care: its meaning, components, principles and the problems of delivering it in Nigeria.
++ 2|Meaning|Primary health care is essential care made accessible to individuals and families by means acceptable to them, with their full participation, and at a cost they can afford.
++ 4|Components|These include health education, food and nutrition, safe water and sanitation, maternal and child care with family planning, immunisation, control of local diseases, treatment of common ailments, and essential drugs. Nigeria adds mental and dental health.
++ 3|Principles|The principles are equity, community participation, cooperation between sectors, appropriate technology and emphasis on prevention.
++ 3|Problems|Problems include poor funding, few and unevenly spread staff, shortage of drugs, poor roads and power, and weak community involvement.
++ 3|Solutions and nurse's role|Regular funding, incentives for rural staff and active village health committees would help. The nurse educates, immunises, visits homes, refers, and keeps records for planning.
+E 10|Describe how you would carry out a community assessment in a rural community.
++ 2|Purpose|The assessment identifies health needs and resources so that programmes answer real problems.
++ 2|Entry|The nurse first visits the traditional ruler, religious leaders and health committee, explains the aim and obtains permission.
++ 2|Data to collect|Data cover population, housing, water, waste disposal, occupations, food, common illnesses, deaths, and existing health services.
++ 2|Methods|Methods include a walk through the community, interviews, questionnaires, focus groups and review of clinic records.
++ 2|Analysis and feedback|Findings are analysed, needs are ranked with the community, and a plan with responsibilities and dates is agreed.
+# Maternal and Child Health Nursing|Pregnancy, birth and the first years|midwifery, nutrition, immunisation|udus
+S Most maternal deaths come from a few causes, and each has a point where it can be prevented.
+## Antenatal care
+l WHO recommends at least **8 contacts**, the first within 12 weeks.
+l Each contact: blood pressure, urine, fetal growth, danger signs, iron and folate, malaria and tetanus protection.
+f \text{EDD}=\text{first day of last period}+7\text{ days}+9\text{ months}
+## Causes of maternal death
+l **Bleeding, high blood pressure, infection, obstructed labour, unsafe abortion.**
+l **Three delays:** deciding to seek care, reaching it, and receiving it.
+## The child
+t Age|Usual milestone
+r 3 months|holds head steady
+r 6 to 8 months|sits without support
+r 12 months|stands, first words
+r 18 months|walks well
+l **Exclusive breastfeeding:** the first 6 months, no water.
+## Questions
+q The last period began on 10 March 2026. Find the expected date of delivery.
+a 17 December 2026.
+q A woman at 34 weeks has headache, blurred vision and pressure of 160/110. What is suspected?
+a Severe pre-eclampsia. It needs urgent hospital care.
+E 15|Discuss the causes of maternal mortality in Nigeria and the role of the nurse in reducing it.
++ 2|Definition|Maternal death is the death of a woman while pregnant or within 42 days of the end of pregnancy, from a cause related to or made worse by it, and not from accident.
++ 4|Direct causes|The main direct causes are haemorrhage, hypertensive disorders, infection, obstructed labour and unsafe abortion.
++ 2|Indirect causes|Anaemia, malaria, HIV and heart disease make pregnancy more dangerous.
++ 3|The three delays|Deaths follow delay in deciding to seek care, in reaching a facility, and in receiving proper treatment there. Poverty, distance and poor staffing lie behind them.
++ 4|Role of the nurse|The nurse gives antenatal care, teaches danger signs and birth planning, uses the labour chart, manages the third stage actively, refers early, and offers family planning after birth.
+E 10|Discuss the benefits and technique of exclusive breastfeeding.
++ 2|Meaning|Exclusive breastfeeding is giving only breast milk for the first six months, without water or other food, except prescribed medicines.
++ 2|Benefits to the baby|Breast milk supplies complete nutrition and antibodies, and reduces diarrhoea, chest infection and malnutrition.
++ 2|Benefits to the mother|It helps the uterus contract, delays the return of ovulation, costs nothing, and lowers the risk of breast cancer.
++ 2|Technique|The baby's body faces the mother, the mouth is wide open, and most of the areola is inside it. Feeding begins within one hour of birth and continues on demand.
++ 2|Common problems|Sore nipples are usually due to poor attachment, and engorgement is relieved by frequent feeding. The nurse observes a feed and corrects the position.
+# Medical-Surgical Nursing II|Fluids, breathing and circulation in illness|physiology, pharmacology|udus
+S Three systems decide the next hour: fluid, oxygen, circulation.
+## Fluid and electrolytes
+t Finding|Suggests
+r Dry mouth, poor skin turgor, dark urine|too little fluid
+r Swollen legs, crackles, rising weight|too much fluid
+r Weak muscles, irregular pulse|low potassium
+r Tall T waves on ECG|high potassium
+l **Potassium is never given as a rapid push into a vein.** It can stop the heart.
+## Oxygen
+l **Asthma:** narrow airways, wheeze, reversible.
+l **COPD:** long-term, not fully reversible. Oxygen is titrated to 88 to 92 percent.
+l **Pneumonia:** alveoli full of fluid; fever, productive cough.
+## Heart
+l **Left failure:** fluid backs up into the lungs. Breathless when lying flat.
+l **Right failure:** fluid backs up into the body. Swollen legs, large liver.
+## Questions
+q A patient gains 2 kg in two days. About how much fluid is that?
+a About 2 litres. One litre weighs one kilogram.
+q In severe asthma the wheeze disappears. Is this improvement?
+a No. A silent chest means that very little air is moving.
+E 15|Discuss the nursing management of a patient admitted with congestive heart failure.
++ 2|Definition|Heart failure is the inability of the heart to pump enough blood for the needs of the body. In congestive failure both sides are affected.
++ 3|Assessment|The nurse looks for breathlessness, crackles, raised neck veins, leg swelling and fatigue, and records weight, vital signs and oxygen saturation.
++ 3|Position and oxygen|The patient sits upright with legs down to reduce venous return and ease breathing. Oxygen is given as prescribed if saturation is low.
++ 3|Medicines|Diuretics, ACE inhibitors, beta blockers and sometimes digoxin are given. The nurse checks potassium, blood pressure and pulse.
++ 2|Fluid balance|Daily weight at the same time, strict intake and output, and salt restriction show whether treatment is working.
++ 2|Teaching|The patient learns to take medicines daily, limit salt, weigh each morning, and report a gain of 2 kg in three days.
+E 10|Compare diabetic ketoacidosis with hypoglycaemia, and state the nursing care of each.
++ 2|Cause|Ketoacidosis results from lack of insulin, often with infection. Hypoglycaemia results from too much insulin, a missed meal or unusual exercise.
++ 2|Onset and signs|Ketoacidosis develops over hours to days, with thirst, dry skin, deep breathing and a fruity smell. Hypoglycaemia develops in minutes, with sweating, shaking and confusion.
++ 2|Blood results|In ketoacidosis glucose and ketones are high and pH is low. In hypoglycaemia glucose is below 4 mmol per litre in a treated diabetic.
++ 2|Care of ketoacidosis|Intravenous saline, soluble insulin and potassium are given as ordered, with hourly glucose and urine output.
++ 2|Care of hypoglycaemia|Fast sugar is given by mouth if the patient is awake, or glucose by vein if not, followed by a meal and a search for the cause.
+# Mental Health and Psychiatric Nursing|Recognising mental illness and responding to it|psychology, law, community health|udus
+S Look at change: in thinking, mood, behaviour, and ability to live as before.
+## Main groups
+t Disorder|Central feature
+r Schizophrenia|lost contact with reality: delusions, hallucinations
+r Depression|low mood or loss of interest for 2 weeks or more
+r Bipolar disorder|episodes of mania and depression
+r Anxiety disorders|fear out of proportion to danger
+r Dementia|slow loss of memory and function
+r Delirium|sudden confusion that comes and goes; look for illness
+## Two words often confused
+l **Delusion:** a false fixed belief, not shared by the person's culture.
+l **Hallucination:** a perception with nothing there to cause it.
+## Therapeutic communication
+l Listen, use open questions, reflect feelings, allow silence.
+l Avoid arguing with a delusion, false reassurance and "why" questions.
+s "I understand that the voices are real to you. I do not hear them. How do they make you feel?"
+## Questions
+q A patient says that the radio is sending him orders. Is this a delusion or a hallucination?
+a A delusion. There is a real radio, and the belief about it is false.
+q An elderly woman became confused last night, with fever. Dementia or delirium?
+a Delirium. The onset is sudden and there is an infection to find.
+E 15|Discuss schizophrenia under the headings: definition, features, treatment and nursing care.
++ 2|Definition|Schizophrenia is a severe, long-term disorder of thinking, perception and behaviour in which contact with reality is lost.
++ 3|Positive features|These are added experiences: delusions, hallucinations, most often voices, and disordered speech or behaviour.
++ 2|Negative features|These are losses: flat emotion, little speech, loss of drive and withdrawal from others.
++ 3|Treatment|Antipsychotic drugs are the basis, together with family education, psychological therapy and rehabilitation. The nurse watches for stiffness, restlessness and weight gain.
++ 3|Nursing care|The nurse builds trust, keeps the environment calm and safe, does not argue with delusions, encourages food, hygiene and activity, and ensures that medicine is taken.
++ 2|Family and community|The family learns the early signs of relapse and the need for continued treatment. Stigma is addressed with facts.
+E 10|Discuss the attitude of Nigerian communities to mental illness and the role of the nurse in changing it.
++ 2|Beliefs|Mental illness is often explained by curses, witchcraft or punishment, so help is first sought from traditional and faith healers.
++ 2|Effects|Stigma leads to delay, chaining or neglect, loss of work and marriage, and silence within families.
++ 2|Law|The National Mental Health Act signed in January 2023 replaced the old Lunacy law and protects the rights of people with mental illness.
++ 2|Education|The nurse teaches in clinics, schools, churches, mosques and markets that mental illness has causes and treatment.
++ 2|Working with healers|The nurse works with healers and leaders to stop harmful practice and to refer early, and follows patients up at home.
+# Nursing Research|From a question to evidence|statistics, ethics|udus
+S The question chooses the design. The design chooses the analysis.
+## The steps
+l Problem, literature, question or hypothesis, design, sample, data, analysis, report.
+## Designs
+t Design|What it can show
+r Descriptive survey|how common something is
+r Case-control|past exposure in sick and well people
+r Cohort|who becomes ill after exposure
+r Randomised trial|whether a treatment causes the result
+r Qualitative|what an experience means to people
+## Validity and reliability
+l **Reliable:** the tool gives the same result again.
+l **Valid:** the tool measures what it should. A scale that always reads 2 kg high is reliable, not valid.
+## Ethics
+l Informed consent, confidentiality, freedom to withdraw, approval by an ethics committee.
+## Questions
+q A study asks how mothers feel about caesarean birth. Which approach fits?
+a Qualitative. It looks for meaning, not numbers.
+q p = 0.03 with a limit of 0.05. State the decision.
+a Reject the null hypothesis. The result is statistically significant.
+E 10|Explain the steps you would follow to carry out a study of hand hygiene among nurses in a hospital.
++ 2|Problem and review|The problem is stated, for example low compliance with hand hygiene, and earlier studies are reviewed to find the gap.
++ 2|Objectives|Clear objectives or questions are set, such as the level of compliance and the factors that affect it.
++ 2|Design and sample|A descriptive cross-sectional design suits the aim. The sample size is calculated and nurses are chosen by stratified random sampling across wards.
++ 2|Tool and ethics|A tested observation checklist and questionnaire are used, after ethical approval and informed consent.
++ 2|Analysis and report|Data are summarised in tables and percentages, associations are tested with chi-square, and findings are shared with the hospital for action.
+E 10|Distinguish between quantitative and qualitative research, with examples from nursing.
++ 2|Purpose|Quantitative research measures and tests relationships. Qualitative research explores meaning and experience.
++ 2|Sample|Quantitative studies use large, often random samples. Qualitative studies use small samples chosen because they know the experience.
++ 2|Data collection|The first uses questionnaires, scales and measurements. The second uses interviews, focus groups and observation.
++ 2|Analysis|Numbers are analysed with statistics. Words are analysed by grouping them into themes.
++ 2|Examples|Measuring the effect of a new dressing on healing time is quantitative. Exploring how patients live with a colostomy is qualitative.
+# Paediatric Nursing|A child is not a small adult|growth, nutrition, pharmacology|udus
+S Children have different normal values, smaller reserves, and doses by weight.
+## Normal values at rest
+t Age|Pulse per minute|Breaths per minute
+r Newborn|120 to 160|30 to 60
+r 1 to 5 years|80 to 140|20 to 40
+r Over 12|60 to 100|12 to 20
+## Fast breathing in a child with cough
+l 60 or more under 2 months; 50 or more from 2 to 11 months; 40 or more from 1 to 5 years.
+l With **chest indrawing or danger signs**, the child needs urgent care.
+## Dehydration
+l **Some:** restless, sunken eyes, drinks eagerly, skin pinch goes back slowly.
+l **Severe:** very sleepy, cannot drink, skin pinch goes back very slowly.
+l Treat with low-osmolarity **ORS and zinc**; severe cases need fluid by vein.
+## Questions
+q A child of 8 months breathes 54 times a minute. Is this fast?
+a Yes. The limit is 50 from 2 to 11 months.
+q A child is drowsy and cannot drink. Is oral rehydration enough?
+a No. This is severe dehydration and needs intravenous fluid at once.
+E 15|Discuss the nursing management of a two-year-old child admitted with diarrhoea and severe dehydration.
++ 3|Assessment|The nurse checks consciousness, eyes, ability to drink, skin pinch, pulse, breathing and weight. A drowsy child who cannot drink and has a very slow skin pinch is severely dehydrated.
++ 4|Fluid replacement|Ringer's lactate or normal saline is given by vein as prescribed. The usual WHO plan is 100 mL per kg in stages. ORS is started as soon as the child can drink.
++ 2|Monitoring|Pulse, breathing, urine, stools and vomiting are recorded, and the child is reassessed often for overload or shock.
++ 2|Zinc and feeding|Zinc is given for 10 to 14 days, and breastfeeding or normal food continues to prevent malnutrition.
++ 2|Infection control|Hands are washed, linen and stools are handled safely, and antibiotics are used only when indicated.
++ 2|Teaching the mother|She is shown how to mix ORS, recognise danger signs, wash hands and keep food and water clean.
+E 10|Discuss the effects of hospital admission on a child and how the nurse can reduce them.
++ 2|Effects by age|Toddlers fear separation, preschool children may see illness as punishment, and school children fear pain and loss of control.
++ 2|Signs of distress|The child may cry and protest, become withdrawn, then appear detached. Bed-wetting and poor feeding may return.
++ 2|Parents|Parents stay with the child and share in feeding and washing, which is the strongest protection.
++ 2|Preparation and play|Procedures are explained in simple, honest words, and play with dolls or drawings lets the child express fear.
++ 2|Environment|A bright ward, familiar toys, the same nurses, and pain relief before procedures reduce stress.
+# Midwifery|Normal labour and its limits|anatomy, maternal health|udus
+S Labour is normal only when judged against time. The labour chart shows when to act.
+## Stages of labour
+t Stage|From|To
+r First|regular contractions|full dilatation, 10 cm
+r Second|full dilatation|birth of the baby
+r Third|birth of the baby|delivery of the placenta
+r Fourth|placenta out|first hours of recovery
+## What is recorded
+l Fetal heart rate: normal **110 to 160** per minute.
+l Dilatation, descent of the head, contractions in 10 minutes.
+l Mother's pulse, blood pressure, temperature, urine.
+## Third stage, managed actively
+l **Oxytocin** within one minute of birth.
+l Controlled cord traction with the uterus supported.
+l Check the tone of the uterus, and check that the placenta is complete.
+## Bleeding after birth
+l Loss of **500 mL or more** after vaginal birth.
+l Causes, the four T's: **Tone, Trauma, Tissue, Thrombin.** Tone is the most common.
+## Questions
+q The uterus is soft and the mother is bleeding. What is the first action?
+a Massage the uterus, call for help and give oxytocin as ordered.
+q The uterus is firm but bright blood keeps flowing. Which T?
+a Trauma. Look for a tear.
+E 15|Discuss the management of the third stage of labour and of primary postpartum haemorrhage.
++ 2|Definition of the stage|The third stage runs from the birth of the baby to the complete delivery of the placenta and membranes, and is the time of greatest risk of bleeding.
++ 3|Active management|An oxytocic is given within one minute of birth, after a second baby is excluded. The placenta is delivered by controlled cord traction with support of the uterus.
++ 2|Examination|Uterine tone is checked, and the placenta, membranes and birth canal are inspected.
++ 2|Definition of haemorrhage|Primary postpartum haemorrhage is loss of 500 mL or more, or any loss that harms the mother, within 24 hours of birth.
++ 2|Causes|The causes are poor tone, trauma, retained tissue and clotting defects. Poor tone is the most common.
++ 4|Management|The midwife calls for help, massages the uterus, gives oxytocin, tranexamic acid and fluids as ordered, empties the bladder, repairs tears, and uses bimanual compression while arranging transfer if bleeding continues.
+E 10|Describe the immediate care of the newborn.
++ 2|Warmth|The baby is dried at once, placed skin to skin on the mother, and covered, because heat is lost quickly.
++ 2|Breathing|Breathing, colour and tone are assessed while drying. A baby who does not breathe is given bag and mask ventilation within the first minute.
++ 2|Apgar score|Appearance, pulse, grimace, activity and respiration are scored at one and five minutes.
++ 2|Cord and eyes|The cord is clamped after one to three minutes and kept clean, with chlorhexidine gel where it is advised. Eye ointment and vitamin K are given.
++ 2|Feeding and identity|Breastfeeding starts within one hour. The baby is weighed, examined, labelled and given the birth vaccines.
+# Nursing Management and Leadership|Running a ward|ethics, communication, budgeting|udus
+S Management gets the work done today. Leadership makes people want to do it well.
+## Functions of management
+l **Plan, organise, staff, direct, control.**
+## Leadership styles
+t Style|Who decides|Best use
+r Autocratic|the leader|emergency
+r Democratic|the team|planning change
+r Laissez-faire|each person|expert staff
+r Transformational|shared vision|raising standards
+## Delegation
+l Right **task, circumstance, person, direction, supervision**.
+s The task can be delegated. Accountability cannot.
+## Staffing
+f \text{nursing hours per patient day}=\frac{\text{nursing hours in 24 h}}{\text{patients}}
+## Questions
+q A ward has 24 patients and 12 nurses each work 8 hours in a day. Find the nursing hours per patient day.
+a 96 ÷ 24 = 4 hours.
+q During a cardiac arrest, which style fits?
+a Autocratic. There is no time for discussion.
+E 15|Discuss the functions of a ward manager, using the five functions of management.
++ 2|Introduction|Management is the process of achieving goals through people and resources. The ward manager links hospital policy with patient care.
++ 3|Planning|The manager sets objectives, prepares duty rosters and budgets, and predicts needs for staff and supplies.
++ 3|Organising|Work is divided, beds, equipment and stock are arranged, and lines of reporting are made clear.
++ 2|Staffing|Staff are matched to patient need by number and skill, and new staff are oriented and trained.
++ 3|Directing|The manager leads, communicates, delegates, motivates and settles conflict.
++ 2|Controlling|Care is compared with standards by audit, records and incident reports, and problems are corrected.
+E 10|Discuss conflict among staff on a ward and how a nurse leader should manage it.
++ 2|Meaning|Conflict is disagreement arising from differences in goals, values, roles or resources.
++ 2|Causes|Common causes are unclear roles, unfair rosters, shortage of staff, poor communication and personality differences.
++ 2|Effects|Unresolved conflict lowers morale and endangers patients. Well handled, it can reveal problems and improve practice.
++ 2|Strategies|The leader may avoid, accommodate, compete, compromise or collaborate. Collaboration is best when time allows.
++ 2|Steps|The leader meets the parties in private, hears each side, agrees on the facts, seeks a shared solution, records it and follows up.
+# Critical Care Nursing|The first minutes, then hour by hour|physiology, pharmacology, ethics|udus
+S Airway, breathing, circulation, disability, exposure. Treat each before going to the next.
+## Adult basic life support
+l Check safety and response. Call for help.
+l No normal breathing: start compressions, **100 to 120 per minute, 5 to 6 cm deep**.
+l **30 compressions to 2 breaths.** Use a defibrillator as soon as it arrives.
+## Consciousness: Glasgow Coma Scale
+t Response|Best score
+r Eyes|4
+r Voice|5
+r Movement|6
+l Range **3 to 15**. A score of 8 or less usually means that the airway needs protection.
+## Perfusion
+f \text{MAP}\approx\frac{\text{systolic}+2\times\text{diastolic}}{3}
+l The usual target in shock is a MAP of **65 mmHg** or more.
+## Types of shock
+t Type|Problem
+r Hypovolaemic|too little volume
+r Cardiogenic|pump failure
+r Distributive|vessels too wide: sepsis, anaphylaxis
+r Obstructive|blocked flow: tamponade, large clot in the lung
+## Questions
+q Blood pressure is 90/60. Find the MAP.
+a (90 + 120) ÷ 3 = 70 mmHg.
+q Eyes open to pain (2), sounds only (2), withdraws from pain (4). Find the score.
+a 8.
+E 15|Discuss the nursing care of an unconscious patient on a mechanical ventilator.
++ 3|Airway and ventilator|The tube position is checked and secured, secretions are cleared when needed, and ventilator settings, alarms and oxygen saturation are recorded.
++ 2|Prevention of pneumonia|The head of the bed is raised 30 to 45 degrees, mouth care is regular, and hands are washed before each contact.
++ 2|Circulation|Pulse, pressure, temperature and urine output are watched closely, and lines are kept sterile.
++ 2|Neurological care|The Glasgow Coma Scale and pupils are checked, and sedation is reviewed daily.
++ 2|Skin, eyes and limbs|The patient is turned every two hours, eyes are kept moist and closed, and joints are moved to prevent contracture.
++ 2|Nutrition and elimination|Feeding by tube starts early, bowels are observed, and catheter care prevents infection.
++ 2|Communication and family|The nurse speaks to the patient before each action, because hearing may remain, and keeps the family informed.
+E 10|Describe the recognition and immediate management of septic shock.
++ 2|Definition|Sepsis is life-threatening organ dysfunction caused by the body's abnormal response to infection. In septic shock the pressure stays low despite fluid and vasopressors are needed.
++ 2|Recognition|Signs include fever or low temperature, fast pulse and breathing, confusion, low pressure and little urine.
++ 2|Cultures and antibiotics|Blood cultures are taken and broad-spectrum antibiotics are given as soon as possible, ideally within one hour.
++ 2|Fluids and vasopressors|Crystalloid fluid is given rapidly as ordered, and noradrenaline is added if MAP stays below 65 mmHg.
++ 2|Monitoring and source|Lactate, urine output and oxygen are monitored, and the source, such as an abscess or infected line, is found and removed.

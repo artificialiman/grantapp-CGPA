@@ -1,0 +1,492 @@
+# Pharmacology|Drugs for the heart, brain and pain|physiology, medicine|ccmasm
+S Name the step in the disease. Then name the drug that blocks it.
+## Hypertension
+t Class|Acts by|Watch for
+r ACE inhibitor|less angiotensin II|dry cough, high potassium
+r Calcium channel blocker|arterioles relax|ankle swelling
+r Thiazide|sodium loss|low potassium, gout
+r Beta blocker|less cardiac output|bronchospasm
+l In Black adults without other disease, a **calcium channel blocker or thiazide** is a usual first choice.
+## Pain
+l **Paracetamol**, then **NSAID**, then weak and strong **opioid**.
+l NSAIDs block cyclo-oxygenase: ulcers, kidney injury.
+## Epilepsy and Parkinson's
+l Valproate must be avoided in pregnancy: neural tube defects.
+l Levodopa crosses into the brain; carbidopa stops its loss outside.
+## Questions
+q A patient on lisinopril coughs all night. What replaces it?
+a An angiotensin receptor blocker such as losartan.
+q A child with a viral fever is given aspirin. What is the danger?
+a Reye's syndrome: liver and brain injury.
+E 15|Discuss the drug treatment of hypertension.
++ 2|Aim|Treatment lowers the risk of stroke, heart failure and kidney disease. The usual target is below 140/90 mmHg, and lower if tolerated.
++ 2|Lifestyle|Less salt, weight loss, exercise, less alcohol and no smoking support every drug.
++ 3|Diuretics and calcium channel blockers|Thiazides cause sodium loss and later relax vessels. Amlodipine relaxes arterioles. Both work well in Black patients.
++ 3|Drugs on the renin system|ACE inhibitors and receptor blockers suit diabetes, kidney disease and heart failure, and are avoided in pregnancy.
++ 3|Other drugs|Beta blockers suit angina and heart failure. Methyldopa, labetalol and nifedipine are used in pregnancy.
++ 2|Combination and adherence|Most patients need two drugs, best in one tablet. Cost, side effects and lack of symptoms are discussed to maintain adherence.
+E 10|Discuss non-steroidal anti-inflammatory drugs: mechanism, uses and adverse effects.
++ 2|Mechanism|They inhibit cyclo-oxygenase and so the synthesis of prostaglandins. Aspirin does this irreversibly.
++ 2|Actions|They reduce pain, fever and inflammation, and aspirin prevents platelets from clumping.
++ 2|Uses|They are used in arthritis, period pain, gout, injury and, for low-dose aspirin, prevention after heart attack.
++ 2|Stomach and kidney|Loss of protective prostaglandins causes ulcers and bleeding, and reduces renal blood flow.
++ 2|Other effects and cautions|They may trigger asthma and raise cardiovascular risk. They are avoided late in pregnancy and in kidney failure.
+# Chemotherapy|Killing the invader and sparing the host|microbiology, pharmacology|general
+S Selective toxicity: attack what the organism has and the patient does not.
+## Antibacterial targets
+t Target|Drugs
+r Cell wall|penicillins, cephalosporins, vancomycin
+r Ribosome 30S|gentamicin, tetracycline
+r Ribosome 50S|erythromycin, chloramphenicol, clindamycin
+r DNA gyrase|ciprofloxacin
+r Folate|sulfonamide, trimethoprim
+## Malaria
+l Uncomplicated: **artemisinin combination**, by mouth, 3 days.
+l Severe: **artesunate by vein or muscle**, then a full oral course.
+## Tuberculosis
+l Two months **RHZE**, then four months **RH**.
+l R orange urine; H nerve damage, give B6; Z gout; E eye nerve.
+## Cancer drugs
+l They kill dividing cells, so marrow, gut and hair suffer first.
+## Questions
+q Why does penicillin not harm human cells?
+a Human cells have no peptidoglycan wall.
+q A patient on TB drugs cannot tell red from green. Which drug?
+a Ethambutol.
+E 15|Discuss the principles of rational antibiotic therapy.
++ 3|Is it needed|An antibiotic is given only when bacterial infection is proved or likely. Colds and most sore throats are viral.
++ 3|Culture and choice|Specimens are taken before treatment. The first choice is guided by site and local resistance, then narrowed to the result.
++ 3|Host factors|Allergy, age, pregnancy, kidney and liver function alter the choice. Tetracycline is avoided in children and pregnancy.
++ 3|Dose, route and duration|The drug must reach the site above the inhibitory concentration for long enough. Intravenous treatment changes to oral as the patient improves.
++ 3|Combination and review|Combinations are used for tuberculosis, HIV, mixed infection or to delay resistance. Response is reviewed at 48 hours.
+E 10|Describe the drug treatment of severe malaria and the reasons for combination therapy.
++ 2|Recognition|Severe malaria shows coma, fits, severe anaemia, acidosis, low glucose, kidney failure or shock with Plasmodium falciparum.
++ 3|First treatment|Artesunate is given by vein or muscle at once, at 12 and 24 hours, then daily until oral treatment is possible.
++ 2|Follow-on|A full three-day course of an artemisinin combination completes the cure.
++ 3|Reason for combination|The artemisinin clears parasites quickly and the long-acting partner kills those that remain. Resistance to both together is unlikely.
+# Introduction to Clinical Methods|History, examination, reasoning|anatomy, communication, ethics|general
+S Most diagnoses come from the history. The examination tests it.
+## Order of the history
+l Biodata, **presenting complaint with duration**, history of it, past, drugs and allergy, family, social, systems review.
+## Pain, by SOCRATES
+l **S**ite, **O**nset, **C**haracter, **R**adiation, **A**ssociated features, **T**iming, **E**xacerbating and relieving, **S**everity.
+## Examination
+l General: pallor, jaundice, cyanosis, clubbing, nodes, oedema.
+l Each system: **inspect, palpate, percuss, auscultate.** In the abdomen, listen before pressing.
+## Chest signs
+t Sign|Solid|Fluid|Air
+r Percussion|dull|stony|hollow
+r Breath|bronchial|less|less
+r Voice|more|less|less
+l Solid is consolidation, fluid is effusion, air is pneumothorax.
+## Questions
+q Stony dull base with reduced breath sounds. Name the finding.
+a Pleural effusion.
+q Why is "malaria and typhoid" a poor presenting complaint?
+a It is a diagnosis. Record the symptom and its duration, in the patient's words.
+E 15|Describe how you would take a history from a patient with chest pain, giving the reason for each group of questions.
++ 2|Introduction|The doctor introduces himself, confirms identity, obtains consent and ensures privacy, while checking that the patient is not in immediate danger.
++ 4|The pain|Site, onset, character, radiation, timing, relieving factors and severity are asked. Crushing pain spreading to the arm suggests the heart, and sharp pain on breathing suggests the pleura.
++ 3|Associated features|Breathlessness, sweating, cough, fever, vomiting and leg swelling point to infarction, pneumonia, embolism or reflux.
++ 3|Risk factors|Hypertension, diabetes, smoking, family history, recent surgery or travel are asked.
++ 3|Drugs, social history and summary|Drugs and allergies affect treatment. The doctor summarises, checks the patient's concerns and lists likely diagnoses.
+E 10|Discuss the examination of a patient with an enlarged liver and the common causes in Nigeria.
++ 2|Preparation|The patient lies flat, exposed from nipples to knees, with consent and a chaperone.
++ 3|Method|Starting in the right lower abdomen, the hand moves up with each breath until the edge is felt. The upper border is percussed and the span measured.
++ 2|Description|Size, edge, surface, consistency, tenderness, pulsation and bruit are recorded.
++ 3|Causes|Common causes are hepatitis, cirrhosis, liver cell cancer, heart failure, sickle cell disease, malaria in children and amoebic abscess.
+# Obstetrics and Gynaecology I|Antenatal care and complications of pregnancy|midwifery, physiology|ccmasm
+S Two patients at every visit. Check both.
+## Dates and size
+l Height above the pubis in cm is about equal to weeks, from 20 to 36.
+l Early ultrasound gives the best dating.
+## Bleeding in pregnancy
+t Time|Think of
+r Early, with pain|ectopic pregnancy, miscarriage
+r Late, painless|placenta praevia
+r Late, painful, hard uterus|abruption
+l **No vaginal examination in late bleeding** until placenta praevia is excluded.
+## Pre-eclampsia
+l After 20 weeks: pressure **140/90 or more** with protein in urine or organ damage.
+l **Magnesium sulphate** prevents and treats fits. Delivery is the cure.
+## Rhesus
+l Rh-negative mother, Rh-positive fetus: give anti-D by 72 hours.
+## Questions
+q A woman at 7 weeks has one-sided pain and faints. What must be excluded first?
+a Ruptured ectopic pregnancy.
+q Magnesium is running and knee reflexes disappear. What now?
+a Stop it. This is toxicity; calcium gluconate is the antidote.
+E 15|Discuss pre-eclampsia and eclampsia: definition, risk factors, features, complications and management.
++ 2|Definition|Pre-eclampsia is new hypertension after 20 weeks with proteinuria or organ dysfunction. Eclampsia is the addition of fits.
++ 2|Risk factors|First pregnancy, twins, previous disease, chronic hypertension, diabetes, obesity and extremes of age raise the risk.
++ 2|Features|Severe headache, blurred vision, upper abdominal pain, swelling and brisk reflexes suggest severe disease.
++ 3|Complications|The mother may suffer stroke, kidney failure, lung oedema, abruption and HELLP syndrome. The baby may be small, preterm or stillborn.
++ 4|Management|The airway is protected, magnesium sulphate is given, and pressure is lowered with labetalol, hydralazine or nifedipine. Fluids are restricted and the baby is delivered once the mother is stable.
++ 2|Prevention|Low-dose aspirin from 12 weeks for women at risk, calcium where intake is low, and regular antenatal checks reduce harm.
+E 10|Discuss the causes and management of bleeding before labour in late pregnancy.
++ 2|Definition|Antepartum haemorrhage is bleeding from the genital tract from 24 weeks, or from 28 weeks in some Nigerian units, until birth.
++ 2|Placenta praevia|The placenta lies over or near the cervix. Bleeding is painless and bright, and the uterus is soft.
++ 2|Abruption|The placenta separates early. Pain, a hard tender uterus and shock beyond the visible loss are typical.
++ 2|Immediate care|Help is called, blood is cross-matched, fluids and oxygen are given, and no vaginal examination is done before ultrasound.
++ 2|Definitive care|Major praevia is delivered by caesarean section. In abruption delivery is hastened, and clotting is checked and corrected.
+# Paediatrics I|Growth, feeding and the common killers|nutrition, community health|general
+S Plot the child. A falling line warns before the disease shows.
+## Growth
+l Birth weight doubles by **5 months**, trebles by **1 year**.
+f \text{weight (kg), 1 to 6 years}\approx2\times\text{age}+8
+## Immunisation in Nigeria, main points
+t Age|Vaccines
+r Birth|BCG, oral polio, hepatitis B
+r 6, 10, 14 weeks|pentavalent, polio, pneumococcal, rotavirus
+r 9 and 15 months|measles; yellow fever and meningitis at 9 months
+## Main causes of death under five
+l Newborn problems, **pneumonia, malaria, diarrhoea**, with malnutrition behind many.
+## Newborn jaundice
+l In the **first 24 hours it is always abnormal**: think of blood group or G6PD.
+## Questions
+q Estimate the weight of a healthy child aged 4.
+a 2 × 4 + 8 = 16 kg.
+q A baby is yellow at 10 hours. Is it physiological?
+a No. Measure bilirubin and look for haemolysis at once.
+E 15|Discuss neonatal jaundice: causes, assessment, complications and management.
++ 2|Definition|Jaundice is yellow colour of skin and eyes from raised bilirubin. Physiological jaundice starts after 24 hours, peaks on days 3 to 5 and fades by two weeks in a term baby.
++ 4|Causes|In the first day the cause is usually haemolysis, from Rh or ABO incompatibility or G6PD deficiency, or infection. Later causes include prematurity, breast milk, bruising and, if conjugated, biliary atresia.
++ 3|Assessment|Time of onset, feeding, stool colour, mother's blood group and use of camphor are asked. Total and direct bilirubin, blood groups, Coombs, blood count and G6PD are tested.
++ 2|Complications|Unconjugated bilirubin crosses into the brain and causes kernicterus, with deafness and cerebral palsy.
++ 4|Management|Feeding is supported, infection treated, and phototherapy or exchange transfusion given according to age and level. Sunlight at home is not a safe substitute.
+E 10|Discuss the management of acute respiratory infection in a child under five.
++ 2|Assessment|Breaths are counted for one full minute in a calm child, and chest indrawing, oxygen saturation and danger signs are sought.
++ 2|Classification|Cough without fast breathing is a cold. Fast breathing or indrawing is pneumonia. Danger signs make it severe.
++ 2|Pneumonia|Oral amoxicillin is given at home, with review in two to three days.
++ 2|Severe pneumonia|The child is admitted for oxygen, injectable ampicillin and gentamicin, fluids and feeding.
++ 2|Prevention|Vaccination, breastfeeding, good nutrition, vitamin A and smoke-free kitchens reduce cases.
+# Surgery I|Shock, wounds and the acute abdomen|anatomy, physiology|general
+S First find what will kill in minutes. The diagnosis can follow.
+## Trauma: primary survey
+l **A** airway with neck protection, **B** breathing, **C** circulation, **D** disability, **E** exposure.
+## Blood loss
+t Class|Loss|Pulse|Pressure
+r I|under 15 percent|normal|normal
+r II|15 to 30|over 100|normal
+r III|30 to 40|over 120|falls
+r IV|over 40|over 140|very low
+## Acute abdomen
+l Pain moving from umbilicus to right lower side: **appendicitis**.
+l Sudden severe pain, rigid abdomen: **perforation**.
+l Colic, vomiting, distension, no flatus: **obstruction**.
+## Wound healing
+l Inflammation, proliferation, remodelling. Diabetes, infection, poor nutrition and steroids delay it.
+## Questions
+q After a crash: pulse 125, pressure 85/60, confused. Which class?
+a Class III, 30 to 40 percent.
+q Hyper-resonant chest, low pressure, trachea pushed away. What first?
+a Release the tension pneumothorax with a needle or finger. Do not wait for X-ray.
+E 15|Discuss acute appendicitis: pathology, features, differential diagnosis, treatment and complications.
++ 2|Pathology|The lumen is blocked by faecolith or swollen lymphoid tissue. Pressure rises, bacteria multiply, and the wall becomes ischaemic and may perforate.
++ 3|Symptoms|Pain begins around the umbilicus and moves to the right iliac fossa, with loss of appetite, nausea and slight fever.
++ 2|Signs|There is tenderness at McBurney's point, guarding and rebound tenderness. Rovsing's sign may be positive.
++ 3|Differential diagnosis|Ectopic pregnancy, ovarian torsion, pelvic infection, ureteric stone, typhoid perforation and mesenteric adenitis are considered. A pregnancy test is essential in women of child-bearing age.
++ 3|Treatment|Fluids, analgesia and antibiotics are given, followed by open or laparoscopic removal of the appendix.
++ 2|Complications|Perforation, peritonitis, abscess and wound infection may follow delay.
+E 10|Describe the initial management of a patient with major trauma after a road accident.
++ 2|Airway and neck|The airway is cleared and opened by jaw thrust with the neck protected.
++ 2|Breathing|Oxygen is given and tension pneumothorax, open chest wound and massive haemothorax are found and treated.
++ 2|Circulation|External bleeding is pressed, two wide cannulae are placed, blood is cross-matched and given early, and tranexamic acid is given within three hours.
++ 2|Disability and exposure|Glasgow score, pupils and glucose are checked. The patient is fully examined and kept warm.
++ 2|Next steps|A head-to-toe survey, chest and pelvic X-ray and ultrasound follow, with referral and records.
+# Systemic Pharmacology|Drugs system by system|medicine, physiology|ccmasm
+S One disease, one mechanism, one danger for each drug.
+## Asthma
+l **Reliever:** fast beta-2 agonist. **Controller:** inhaled steroid.
+l Current guidelines avoid reliever alone, even in mild asthma.
+## Diabetes
+t Drug|Acts by|Danger
+r Metformin|less glucose from liver|lactic acidosis in kidney failure
+r Sulfonylurea|more insulin release|low glucose
+r SGLT2 inhibitor|glucose lost in urine|genital infection
+r Insulin|replaces the hormone|low glucose
+## Blood
+l **Heparin:** by injection, acts at once, antidote protamine.
+l **Warfarin:** by mouth, takes days, antidote vitamin K, checked by INR.
+## Stomach
+l Ulcer with *H. pylori*: **proton pump inhibitor plus two antibiotics**.
+## Questions
+q Why is heparin started together with warfarin?
+a Warfarin takes days, and early on it lowers protein C, which favours clotting.
+q Which diabetic drug does not cause low glucose when used alone?
+a Metformin.
+E 15|Discuss the management of type 2 diabetes with drugs.
++ 2|Basis|Type 2 diabetes combines insulin resistance with falling insulin secretion. Drugs are added to diet, weight loss and exercise.
++ 3|Metformin|It lowers glucose production in the liver and is the usual first choice. It causes stomach upset and is avoided in severe kidney failure.
++ 3|Drugs that release insulin|Sulfonylureas such as glimepiride are cheap and effective but cause weight gain and low glucose. DPP-4 inhibitors are milder.
++ 3|Drugs with heart and kidney benefit|SGLT2 inhibitors and GLP-1 agonists lower weight and protect heart and kidney, but cost limits their use.
++ 2|Insulin|It is used in severe hyperglycaemia, pregnancy, surgery, infection or failure of tablets.
++ 2|Monitoring|HbA1c, blood pressure, lipids, kidney, eyes and feet are checked. The patient learns to recognise low glucose.
+E 10|Compare heparin and warfarin.
++ 2|Mechanism|Heparin activates antithrombin, which blocks thrombin and factor Xa. Warfarin blocks vitamin K recycling, so factors II, VII, IX and X are not completed.
++ 2|Route and onset|Heparin is injected and acts at once. Warfarin is taken by mouth and takes several days.
++ 2|Monitoring|Unfractionated heparin is monitored by APTT and warfarin by INR.
++ 2|Pregnancy|Heparin does not cross the placenta and is preferred. Warfarin harms the fetus.
++ 2|Adverse effects and antidotes|Both cause bleeding. Heparin may lower platelets. Protamine reverses heparin; vitamin K and clotting factors reverse warfarin.
+# Community Health II|Health systems, environment and occupation|economics, law|general
+S A health system is judged by who is left out.
+## Levels in Nigeria
+l **Primary:** local government. **Secondary:** state. **Tertiary:** federal.
+l The NHIA Act of 2022 made health insurance mandatory by law.
+## Environment
+l Safe water: protect, settle, filter, **chlorinate**.
+l Refuse: sort, collect, landfill, compost. Burning in the open is not disposal.
+## Occupation
+t Exposure|Disease
+r Silica dust, quarry|silicosis
+r Asbestos|mesothelioma
+r Lead, battery repair|anaemia, wrist drop
+r Noise|deafness
+l Control in order: **remove, replace, engineer, organise, protect.** Masks come last.
+## Screening
+l Worth doing when the disease is common and serious, has an early stage, a safe test and a treatment.
+## Questions
+q A factory gives earplugs but leaves the machine unshielded. What was skipped?
+a Engineering control, which is higher in the order.
+q Why is screening for a disease with no treatment questioned?
+a It adds worry without benefit.
+E 15|Discuss the organisation and financing of health care in Nigeria and suggest reforms.
++ 3|Organisation|Care is given at primary, secondary and tertiary levels, run mainly by local, state and federal governments, with a large private sector and traditional care beside them.
++ 3|Financing|Money comes from government budgets, insurance, donors and households. Out-of-pocket payment remains the largest source, which pushes families into poverty.
++ 3|Insurance|The National Health Insurance Authority Act of 2022 makes cover mandatory and creates a fund for vulnerable groups, but coverage is still low.
++ 3|Problems|Poor funding, loss of staff abroad, weak primary care, strikes and uneven distribution reduce quality.
++ 3|Reforms|Primary care should be funded and staffed first, insurance extended to informal workers, funds tracked in public, and rural staff given incentives.
+E 10|Discuss the prevention of occupational disease using a quarry as an example.
++ 2|Hazards|Quarry workers face silica dust, noise, vibration, falling rock, explosives and heat.
++ 2|Disease|Silica causes silicosis, a fibrosis that cannot be reversed and raises the risk of tuberculosis.
++ 3|Control at source|Wet drilling, enclosure and extraction reduce dust and noise and are better than masks alone.
++ 3|Workers and law|Rotation, training, fitted respirators, ear protection and regular chest and hearing checks are added. Employers must obey the Factories Act and compensate injury.
+# Internal Medicine II|Long-term diseases a Nigerian ward sees daily|pharmacology, physiology|general
+S Define, classify, find the cause, find the damage, treat all three.
+## Chronic kidney disease
+l Damage or GFR below 60 for **more than 3 months**.
+l Main causes in Nigeria: hypertension, glomerulonephritis, diabetes.
+## Sickle cell disease
+l Valine replaces glutamic acid at position 6 of beta globin.
+l Crises: **painful, aplastic, sequestration, haemolytic.**
+## Stroke
+l **CT first.** Bleeding excluded, then aspirin or clot-dissolving drug.
+## Hepatitis B
+t Marker|Meaning
+r HBsAg|infected now
+r Anti-HBs|immune
+r Anti-HBc IgM|recent infection
+r HBeAg|high infectivity
+## Questions
+q HBsAg negative, anti-HBs positive, anti-HBc negative. How did immunity arise?
+a By vaccine. Past infection would leave anti-HBc.
+q A sickle cell patient has sudden severe anaemia with very low reticulocytes. Which crisis?
+a Aplastic, usually from parvovirus B19.
+E 15|Discuss sickle cell disease: genetics, pathophysiology, complications and management.
++ 2|Genetics|It is inherited as an autosomal recessive condition. Two carriers have a one in four chance of an affected child in each pregnancy.
++ 3|Pathophysiology|Haemoglobin S forms fibres when oxygen is low, so cells become rigid. They block small vessels and break early, causing pain and anaemia.
++ 4|Complications|These include painful crisis, acute chest syndrome, stroke, splenic sequestration in children, infection, leg ulcers, bone necrosis, priapism and gallstones.
++ 3|Treatment of crisis|Analgesia is given early, by opioid if needed, with fluids, oxygen if saturation is low, warmth, and treatment of infection. Transfusion is for clear indications.
++ 3|Long-term care|Folic acid, penicillin in childhood, vaccines, malaria prevention, hydroxyurea and genetic counselling improve survival. Stem cell transplant can cure selected patients.
+E 10|Discuss the investigation and management of a patient with stroke.
++ 2|Recognition|Stroke is a sudden focal loss of brain function of vascular origin. Facial droop, arm weakness and slurred speech are the common signs.
++ 2|Investigation|Glucose is checked at once and CT is done to separate bleeding from infarction. ECG, lipids and blood count follow.
++ 2|Acute infarct|Selected patients receive thrombolysis within 4.5 hours. Others receive aspirin after bleeding is excluded.
++ 2|Supportive care|Swallowing is tested before feeding. Pressure sores, clots, fever and high glucose are prevented or treated.
++ 2|Secondary prevention|Pressure, diabetes and lipids are controlled, smoking stops, anticoagulants are given for atrial fibrillation, and rehabilitation starts early.
+# Psychiatry|The interview is the instrument|behavioural science, ethics|general
+S Exclude a physical cause first. Then assess risk. Then name the disorder.
+## Mental state examination
+l **Appearance, behaviour, speech, mood, thought, perception, cognition, insight.**
+## Core syndromes
+t Disorder|Time needed
+r Depressive episode|2 weeks
+r Mania|1 week
+r Schizophrenia|1 month (ICD-11), 6 months (DSM-5)
+## Drugs
+t Group|Example|Watch for
+r Antipsychotic|haloperidol, olanzapine|stiffness; weight gain
+r Antidepressant|fluoxetine|early agitation
+r Mood stabiliser|lithium|narrow safe range, thyroid, kidney
+## Two emergencies
+l **Neuroleptic malignant syndrome:** fever, rigidity, high CK. Stop the drug.
+l **Acute dystonia:** neck or eye spasm. Give an anticholinergic.
+## Questions
+q A man on haloperidol has fever of 40 °C and is rigid. What now?
+a Stop the drug and treat as neuroleptic malignant syndrome.
+q Lithium level must be checked after starting which common tablets for pressure?
+a Thiazides and ACE inhibitors. They raise lithium.
+E 15|Discuss the causes, features and management of depression.
++ 2|Definition|A depressive episode is low mood or loss of interest for at least two weeks, with other symptoms and loss of function.
++ 3|Causes|Causes are biological, such as heredity and illness; psychological, such as loss and early hardship; and social, such as unemployment and isolation.
++ 3|Features|There are changes in sleep, appetite, energy and concentration, with guilt and hopelessness. In Nigeria body complaints, such as heat or crawling in the head, are common.
++ 2|Assessment|A full history, mental state examination and assessment of safety are done, and thyroid disease, anaemia and drugs are excluded.
++ 3|Treatment|Mild cases respond to psychological and social support. Moderate and severe cases receive an SSRI such as fluoxetine, with cognitive behavioural therapy.
++ 2|Follow-up|Treatment continues for at least six months after recovery. Family education and return to work prevent relapse.
+E 10|Distinguish delirium from dementia and describe the management of delirium.
++ 2|Onset and course|Delirium starts in hours to days and fluctuates. Dementia develops over months to years and progresses.
++ 2|Attention and consciousness|These are disturbed in delirium and preserved until late in dementia.
++ 2|Causes of delirium|Infection, drugs, alcohol withdrawal, metabolic disorder, hypoxia and head injury are common.
++ 2|Treatment of cause|The cause is found and treated, and unnecessary drugs are stopped.
++ 2|Care|The patient is nursed in a calm, lit room with familiar people, and fluids, sleep and pain are managed. Sedation is a last step.
+# Surgery II|Lumps, hernias and common cancers|pathology, anatomy|general
+S Every lump: site, size, shape, surface, edge, consistency, mobility, skin, nodes.
+## Hernia
+t Type|Relation|Risk
+r Indirect inguinal|through deep ring, lateral to inferior epigastric vessels|may reach scrotum
+r Direct inguinal|medial to the vessels|rarely strangulates
+r Femoral|below and lateral to pubic tubercle|often strangulates
+l **Tender, irreducible, with vomiting:** strangulated. Operate urgently.
+## Breast lump
+l **Triple assessment:** examination, imaging, tissue.
+l Hard, irregular, fixed, with nodes: cancer until proved otherwise.
+## Thyroid
+l Moves on swallowing. Moves on tongue protrusion as well: thyroglossal cyst.
+## Prostate
+l Benign enlargement: weak stream, frequency at night. Cancer: hard, irregular gland, bone pain.
+## Questions
+q Why does a femoral hernia strangulate more often than a direct one?
+a The femoral ring is narrow and rigid.
+q A midline neck lump rises when the tongue is put out. Name it.
+a Thyroglossal cyst.
+E 15|Discuss carcinoma of the breast: risk factors, presentation, assessment and treatment.
++ 3|Risk factors|These include female sex, age, family history and BRCA mutation, early first period, late menopause, no breastfeeding, obesity and alcohol.
++ 3|Presentation|There is a painless hard lump, skin dimpling, nipple retraction or discharge, ulcer, or nodes in the axilla. In Nigeria many present late and at a younger age.
++ 3|Triple assessment|Clinical examination, ultrasound or mammography and core biopsy are combined. Receptors for oestrogen, progesterone and HER2 are tested.
++ 2|Staging|The TNM system uses tumour size, nodes and metastasis, with imaging of chest, liver and bone when indicated.
++ 4|Treatment|Surgery conserves or removes the breast. Radiotherapy, chemotherapy, hormone treatment such as tamoxifen and trastuzumab are added according to stage and receptors, with support for the patient and family.
+E 10|Discuss intestinal obstruction: causes, features and initial management.
++ 2|Causes|In adults, adhesions, hernia, tumour and volvulus are common. In infants, intussusception is important.
++ 2|Features|The four main features are colicky pain, vomiting, distension and constipation. Vomiting is early in high obstruction and distension marked in low.
++ 2|Strangulation|Constant pain, tenderness, fever and fast pulse suggest loss of blood supply.
++ 2|Investigation|Erect and supine X-ray shows fluid levels. CT locates the cause. Electrolytes are measured.
++ 2|Management|The bowel is rested and drained by nasogastric tube, fluids and electrolytes are replaced, urine is charted, and strangulation is operated on urgently.
+# Internal Medicine III (Finals)|The emergency and the long case|pharmacology, clinical methods|general
+S In finals, state the first action, then the test, then the diagnosis.
+## Emergencies
+t Case|First action
+r Diabetic ketoacidosis|saline, then insulin; watch potassium
+r Acute severe asthma|oxygen, nebulised salbutamol, steroid
+r Heart attack with ST rise|aspirin, urgent reperfusion
+r High potassium with ECG change|calcium gluconate
+r Acute lung oedema|sit up, oxygen, nitrate, frusemide
+r Fits over 5 minutes|benzodiazepine
+## HIV
+l Treat **all**, whatever the CD4 count. Usual first choice: tenofovir, lamivudine, dolutegravir.
+l Undetectable virus is not passed on by sex.
+## The long case
+l One-sentence summary, problem list, differential, tests, plan, follow-up.
+## Questions
+q Why is potassium added in ketoacidosis although it may be normal at first?
+a Insulin moves potassium into cells, so the blood level falls quickly.
+q Potassium 7.2 with wide QRS. What is given first, and what does it do?
+a Calcium gluconate. It protects the heart; it does not lower potassium.
+E 15|Discuss the management of an adult with diabetic ketoacidosis.
++ 2|Diagnosis|Three findings are required: high glucose, ketones in blood or urine, and acidosis with low bicarbonate.
++ 2|Causes|Infection, missed insulin, new diabetes and heart attack are searched for.
++ 3|Fluids|Normal saline is given, commonly one litre in the first hour and then more slowly, with care in the old and in heart failure.
++ 3|Insulin|Soluble insulin runs by vein at 0.1 unit per kg per hour. It continues until ketones clear, with dextrose added when glucose falls.
++ 2|Potassium|Potassium is replaced once it is below about 5.5 mmol per litre and urine is flowing. Insulin is delayed if it is very low.
++ 3|Monitoring and prevention|Glucose hourly and electrolytes often are checked, and brain swelling and low glucose are watched for. The patient is taught sick-day rules before discharge.
+E 10|Discuss the causes and approach to a patient with prolonged fever.
++ 2|Definition|Fever of unknown origin is a temperature above 38.3 °C on several occasions for three weeks without diagnosis after basic tests.
++ 3|Causes|The groups are infection, such as tuberculosis, abscess, endocarditis and HIV; cancer, such as lymphoma; and connective tissue disease. Drugs are also considered.
++ 2|History and examination|Travel, contacts, drugs, weight loss, nodes, murmurs, spleen and skin are reviewed repeatedly.
++ 3|Tests|Blood cultures, malaria film, HIV, ESR, chest X-ray and abdominal scan come first, then CT, marrow or node biopsy. Blind treatment is avoided if the patient is stable.
+# Obstetrics and Gynaecology II|Abnormal labour and common gynaecology|surgery, midwifery|general
+S In labour, three things can be wrong: power, passenger, passage.
+## Obstructed labour
+l Descent stops despite strong contractions. Signs: moulding, caput, blood in urine, Bandl's ring.
+l Results: rupture of the uterus, **vesicovaginal fistula**, infection, death of the baby.
+## Caesarean section
+l Common reasons: failure to progress, fetal distress, breech, placenta praevia, previous scars.
+## Fibroids
+l Heavy periods, pressure, infertility. Common in Black women. Shrink after menopause.
+## Contraception
+t Method|Typical failure in a year
+r Implant, IUD|under 1 percent
+r Injectable|about 4 percent
+r Pill|about 7 percent
+r Male condom|about 13 percent
+## Cervical cancer
+l Cause: **HPV**, types 16 and 18. Vaccine for girls 9 to 14; screening finds changes before cancer.
+## Questions
+q After 3 days of labour, a woman leaks urine continuously. What has formed?
+a A vesicovaginal fistula, from pressure necrosis.
+q Which cancer in women can a vaccine largely prevent?
+a Cancer of the cervix.
+E 15|Discuss obstructed labour: causes, features, complications, management and prevention.
++ 2|Definition|Labour is obstructed when the presenting part cannot descend despite good contractions, because of a mechanical block.
++ 3|Causes|These include a small or deformed pelvis, a large baby, malposition or malpresentation, and pelvic tumours.
++ 3|Features|The mother is exhausted and dehydrated. The bladder is distended, there is severe moulding and caput, urine is bloodstained, and Bandl's ring may be seen.
++ 3|Complications|Uterine rupture, fistula, sepsis, haemorrhage and death of mother or baby may follow.
++ 2|Management|Fluids, antibiotics, catheter and blood are arranged, followed by urgent caesarean section or laparotomy. Oxytocin is not used.
++ 2|Prevention|Good nutrition of girls, delay of early marriage, antenatal care, use of the labour chart and prompt referral prevent it.
+E 10|Discuss the evaluation of an infertile couple.
++ 2|Definition|Infertility is failure to conceive after 12 months of regular unprotected intercourse, or 6 months if the woman is over 35.
++ 2|Causes|Male factors, ovulation failure, tubal disease, uterine causes and unexplained causes are found. In Nigeria tubal damage after infection is common.
++ 2|History and examination|Both partners are seen. Periods, past infection, surgery, drugs and sexual history are taken, and both are examined.
++ 2|First tests|Semen analysis, a mid-luteal progesterone, pelvic ultrasound and a test of the tubes are done.
++ 2|Management|The cause is treated, by ovulation induction, surgery or assisted conception, with counselling and without blame of the woman.
+# Paediatrics II|Fits, hearts and long-term disease in children|physiology, pharmacology|general
+S Ask first whether the child looks well. Then ask why.
+## Fits with fever
+l **Simple febrile seizure:** 6 months to 5 years, under 15 minutes, once in 24 hours, whole body.
+l Exclude **meningitis and cerebral malaria**.
+## Congenital heart disease
+t Colour|Flow|Example
+r Pink|left to right|ventricular septal defect
+r Blue|right to left|tetralogy of Fallot
+l Fallot: pulmonary stenosis, VSD, aorta over the septum, thick right ventricle.
+## Nephrotic syndrome
+l Heavy protein in urine, low albumin, oedema, high lipids. Most children respond to steroids.
+## Fluid by weight, for each day
+f 100\text{ mL/kg for first }10\text{ kg}+50\text{ for next }10+20\text{ after}
+## Questions
+q Find the daily maintenance fluid for a child of 14 kg.
+a 1000 + 4 × 50 = 1200 mL.
+q A blue child squats after running. Why does it help?
+a It raises systemic resistance, so more blood goes to the lungs.
+E 15|Discuss the management of a three-year-old child with fits and fever.
++ 3|Immediate care|The child is placed on the side, the airway is cleared, oxygen is given and glucose is checked. A fit lasting over five minutes is stopped with diazepam or midazolam.
++ 3|Differential diagnosis|Cerebral malaria, meningitis, simple febrile seizure, encephalitis, low glucose and electrolyte disturbance are considered.
++ 3|History and examination|Duration and type of fit, vaccination, drugs, neck stiffness, coma score, rash and anaemia are recorded.
++ 3|Tests|Malaria film or rapid test, blood count, glucose, electrolytes, cultures and lumbar puncture, unless there is raised pressure, are done.
++ 3|Treatment and teaching|Artesunate or antibiotics are given at once if severe malaria or meningitis is possible. Parents learn what to do during a fit, and that traditional burning or cow's urine is harmful.
+E 10|Discuss nephrotic syndrome in childhood.
++ 2|Definition|It is heavy proteinuria, low albumin and oedema, usually with high cholesterol.
++ 2|Pathology|Damage to the glomerular filter lets albumin pass. Minimal change disease is the commonest type in many countries; other types and infection are important in Nigeria.
++ 2|Features|Swelling begins around the eyes in the morning, then legs, abdomen and scrotum.
++ 2|Complications|Infection, clots, low volume and kidney injury may occur.
++ 2|Management|Prednisolone, salt restriction, careful diuretics, vaccination and daily urine testing are used. Resistance or relapse needs a specialist and perhaps biopsy.
+# Surgery III (Finals)|Decisions at the bedside|anatomy, anaesthesia, pathology|general
+S State whether to operate, when, and what must be corrected first.
+## Before any operation
+l Diagnosis, fitness, consent, blood, antibiotics, clot prevention, marking of the side.
+## Fluid for burns, first 24 hours
+f \text{volume (mL)}=4\times\text{weight (kg)}\times\%\text{ burn}
+l Half in the first **8 hours from the burn**, half in the next 16.
+## Limb without blood
+l **Pain, pallor, pulseless, paraesthesia, paralysis, perishing cold.** About 6 hours to act.
+## Head injury
+l Talked, then became drowsy: **extradural bleed**. One pupil widens on that side.
+## Fever after operation
+l Wind, water, wound, walking, wonder drugs: lung, urine, wound, clot, drugs.
+## Questions
+q A 60 kg man has 30 percent burns. Find the fluid for the first 8 hours.
+a 4 × 60 × 30 = 7200 mL; half is 3600 mL.
+q He arrives 2 hours after the burn. Over how long is the first half given?
+a 6 hours. Time counts from the burn.
+E 15|Discuss the management of a patient with 30 percent burns.
++ 2|First aid|The burning is stopped and the area is cooled with running water for 20 minutes. Oil, eggs and pap are not applied.
++ 3|Primary survey|The airway is checked for burnt nose hairs, hoarse voice and soot, and tube placement is early if inhalation is likely. Oxygen and two cannulae are placed.
++ 2|Assessment|Depth and area are estimated by the rule of nines or a Lund and Browder chart. Tetanus status is checked.
++ 3|Fluids|Ringer's lactate is given by the Parkland formula, half in the first eight hours from injury, and adjusted to a urine output of 0.5 mL per kg per hour.
++ 3|Wound and pain|Opioids are given by vein. The wound is cleaned and dressed, circular deep burns are released, and deep burns are excised and grafted.
++ 2|Support|Early feeding, infection control, physiotherapy and psychological care reduce death and contracture.
+E 10|Discuss the prevention and management of wound infection after surgery.
++ 2|Patient factors|Diabetes, anaemia, malnutrition and smoking are corrected before operation when possible.
++ 2|Before incision|The patient bathes, hair is clipped and not shaved, skin is cleaned with alcohol chlorhexidine, and antibiotic is given within one hour.
++ 2|During operation|Asepsis, gentle handling, control of bleeding, warmth and short operating time reduce risk.
++ 2|Recognition|Pain, redness, swelling, discharge and fever usually appear from day 3 to 7.
++ 2|Treatment|The wound is opened and drained, a swab is taken, dressings are changed, and antibiotics are given if infection spreads.

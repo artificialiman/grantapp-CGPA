@@ -33,7 +33,7 @@
 	{#if state === 'opening'}
 		<p class="lead">Opening your questions…</p>
 	{:else if state === 'ready' && data.packKey}
-		{#key data.packKey}<LocalTest packKey={data.packKey} title={data.name} lessons={data.lessons} backHref={data.back} />{/key}
+		{#key data.packKey}<LocalTest packKey={data.packKey} title={data.name} lessons={data.lessons} essays={data.essays} backHref={data.back} />{/key}
 	{:else}
 		<h1>{data.name}</h1>
 		<p class="lead">{state === 'none' ? 'There is no test for this course yet.' : 'These questions are not on your phone yet. Connect once and they stay.'}</p>

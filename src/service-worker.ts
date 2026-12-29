@@ -29,7 +29,7 @@ const ASSETS = [
 	...build.filter((f) => !f.endsWith('.woff')),
 	...files.filter((f) => /^\/(icon-|favicon|apple-touch|manifest\.|brand\/|feeds\/deadlines\.json)/.test(f))
 ];
-const SCREENS = /^\/(dashboard|deadlines|lessons|settings|analytics|offline|cgpa-calculator|cgpa-converter|whatsapp-groups|signup|login|onboarding|faculties)(\/|$)/;
+const SCREENS = /^\/(dashboard|deadlines|lessons|essays|settings|analytics|offline|cgpa-calculator|cgpa-converter|whatsapp-groups|signup|login|onboarding|faculties)(\/|$)/;
 const isScreen = (path: string) => SCREENS.test(path) && !path.endsWith('/mastery');
 
 async function get(url: string, init?: RequestInit): Promise<Response> {

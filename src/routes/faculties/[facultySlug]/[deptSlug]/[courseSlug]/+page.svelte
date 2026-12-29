@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { WHATSAPP_URL } from '$lib/content/contact';
+	import { essayCount, essayHref } from '$lib/content/essays';
 	import { lessonHref, minutes } from '$lib/content/lessons';
 	import Icon from '$lib/components/shell/Icon.svelte';
 	import Row from '$lib/components/shell/Row.svelte';
@@ -54,6 +55,7 @@
 
 	<div class="do">
 		{#if data.questions}<a class="btn btn-primary" href="{base}/quick-test">Take a test <Icon name="arrow" size={18} /></a>{/if}
+		{#if data.essays}<a class="btn {data.questions ? 'btn-secondary' : 'btn-primary'}" href={essayHref(data.essays)}>{essayCount(data.essays.count)} <Icon name="write" size={18} /></a>{/if}
 		<a class="btn btn-secondary" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer"><Icon name="chat" size={18} /> Get 1-on-1 tutorial</a>
 	</div>
 
@@ -67,7 +69,7 @@
 	{#if data.questions}
 		<p class="origin"><b>Test questions from:</b> general NUC-level questions, not one university<br /><b>Mostly for:</b> every university that teaches this course</p>
 	{:else}
-		<p class="lead">There is no test for this course yet. Past questions sent to the group are used to write one.</p>
+		<p class="lead">There is no objective test for this course yet. Past questions sent to the group are used to write one.</p>
 	{/if}
 
 	{#if status?.id}

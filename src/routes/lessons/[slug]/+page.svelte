@@ -1,6 +1,7 @@
 <script lang="ts">
 	import type { PageData } from './$types';
 	import { WHATSAPP_URL } from '$lib/content/contact';
+	import { essayCount, essayHref } from '$lib/content/essays';
 	import { lessonHref } from '$lib/content/lessons';
 	import Icon from '$lib/components/shell/Icon.svelte';
 	export let data: PageData;
@@ -15,6 +16,7 @@
 	<p class="origin"><b>From:</b> {data.lesson.from}<br /><b>Mostly for:</b> {data.lesson.for}</p>
 	<div class="do">
 		{#if data.course?.testHref}<a class="btn btn-primary" href={data.course.testHref}>Take a test <Icon name="arrow" size={18} /></a>{/if}
+		{#if data.essays}<a class="btn btn-secondary" href={essayHref(data.essays)}>{essayCount(data.essays.count)} <Icon name="write" size={18} /></a>{/if}
 		{#if data.next}<a class="btn btn-secondary" href={lessonHref(data.next)}>Next: {data.next.title} <Icon name="arrow" size={18} /></a>{/if}
 		<a class="btn btn-secondary" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer"><Icon name="chat" size={18} /> Get 1-on-1 tutorial</a>
 	</div>

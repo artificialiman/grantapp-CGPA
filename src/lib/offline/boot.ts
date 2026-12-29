@@ -39,7 +39,7 @@ let working = false;
  * lesson in it opens with no network. Only what is missing is fetched. A newer version of a bank already saved is an
  * update, and updates ask first (UpdatePrompt).
  */
-export async function saveForDepartment(p: { courses: { packKey: string | null }[]; lessons: { slug: string }[] }): Promise<void> {
+export async function saveForDepartment(p: { courses: { packKey: string | null; essays?: { slug: string } | null }[]; lessons: { slug: string }[] }): Promise<void> {
 	if (working || !navigator.onLine) return;
 	working = true;
 	try {
@@ -50,7 +50,7 @@ export async function saveForDepartment(p: { courses: { packKey: string | null }
 			const download = manifest.packs.filter((m) => want.has(m.key) && !held.has(m.key));
 			await applyPlan(manifest, { download, remove: [], bytes: 0, exceedsCeiling: false, upToDate: false });
 		}
-		await saveLessons(p.lessons);
+		await saveLessons(p.lessons, essayFiles(p));
 	} catch {
 		// Weak line or blocked storage. What was saved stays, and the next visit goes on from there.
 	} finally {
@@ -63,13 +63,16 @@ export const LESSON_CACHE = 'lessons-v1';
 const PLAYER = ['/lesson-player/index.html', '/lesson-player/katex.css', '/brand/cap-cream.webp', ...['eb-garamond-latin', 'source-sans-3-latin', 'source-sans-3-latin-ext', 'source-sans-3-greek', 'source-sans-3-extra'].map((f) => `/lesson-player/fonts/${f}-wght-normal.woff2`), ...['Main-Regular', 'Main-Bold', 'Math-Italic', 'Size1-Regular', 'Size2-Regular', 'Size3-Regular', 'Size4-Regular', 'AMS-Regular'].map((f) => `/lesson-player/fonts/KaTeX_${f}.woff2`)];
 const dataUrl = (slug: string) => `/lesson-player/data/${slug}.json`;
 
+/** The essay questions of these courses, saved in the same place as the lessons. */
+export const essayFiles = (p: { courses: { essays?: { slug: string } | null }[] }) => Array.from(new Set(p.courses.flatMap((c) => (c.essays ? [`/lesson-player/essays/${c.essays.slug}.json`] : []))));
+
 /** True when every one of these lessons, and the page that draws them, is on the phone. */
-export async function saveLessons(lessons: { slug: string }[]): Promise<boolean> {
+export async function saveLessons(lessons: { slug: string }[], more: string[] = []): Promise<boolean> {
 	if (!lessons.length || !('caches' in window)) return !lessons.length;
 	try {
 		const cache = await caches.open(LESSON_CACHE);
 		let ok = true;
-		for (const url of [...PLAYER, ...lessons.map((l) => dataUrl(l.slug))]) {
+		for (const url of [...PLAYER, ...lessons.map((l) => dataUrl(l.slug)), ...more]) {
 			if (await cache.match(url)) continue;
 			const res = await fetch(url).catch(() => null);
 			if (res?.status === 200) await cache.put(url, res);

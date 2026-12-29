@@ -6,7 +6,7 @@
 	import { AUTH_FROZEN, firstName, forgetProgramme, rememberFirstName } from '$lib/auth/freeze';
 	import { currentProgramme, type Programme } from '$lib/home/programme';
 	import { packsStore } from '$lib/offline/db';
-	import { lessonsSaved, saveLessons } from '$lib/offline/boot';
+	import { essayFiles, lessonsSaved, saveLessons } from '$lib/offline/boot';
 	import { WHATSAPP_URL } from '$lib/content/contact';
 
 	let programme: Programme | null = null;
@@ -58,7 +58,7 @@
 	}
 	async function keepLessons() {
 		saving = true;
-		failed = !(await saveLessons(programme?.lessons ?? []));
+		failed = !(await saveLessons(programme?.lessons ?? [], programme ? essayFiles(programme) : []));
 		await count();
 		saving = false;
 	}

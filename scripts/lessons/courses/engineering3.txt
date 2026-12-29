@@ -1,0 +1,743 @@
+# Drilling Engineering|Pressure control in the hole|fluid mechanics, geology|iuopet
+S Mud pressure must stay above pore pressure and below fracture pressure.
+## Hydrostatic pressure
+f p=0.052\times\text{MW}\times\text{TVD}\quad(\text{psi, ppg, ft})
+## Rig systems
+l **Hoisting, circulating, rotating, power, well control.**
+## Mud does five jobs
+l Lifts cuttings, controls pressure, cools the bit, supports the wall, carries information.
+## Kick
+l Signs: flow increases, pit level rises, well flows with pumps off.
+l **Shut in, read pressures, circulate out, kill mud in.**
+f \text{kill MW}=\text{MW}+\frac{SIDPP}{0.052\times TVD}
+## Casing
+l Conductor, surface, intermediate, production. Checked for **burst, collapse, tension**.
+## Questions
+q Mud of 10 ppg at 10 000 ft. Find the pressure.
+a 5200 psi.
+q SIDPP is 260 psi at that depth. Find the kill mud weight.
+a 10 + 260 ÷ 520 = 10.5 ppg.
+E 15|Discuss kicks and blowouts: causes, warning signs, prevention and control.
++ 2|Definitions|A kick is an entry of formation fluid into the well. A blowout is a kick that flows without control.
++ 3|Causes|Mud weight too low, failure to fill the hole on trips, swabbing, lost circulation and abnormal pressure cause kicks.
++ 3|Signs|Return flow and pit volume rise, the well flows with pumps off, drilling suddenly speeds up, and pump pressure falls.
++ 4|Control|The well is shut in with the blowout preventer. Drill pipe and casing pressures are read. The driller's method uses two circulations; the wait and weight method uses one, with kill mud, while bottom hole pressure is kept constant with the choke.
++ 3|Prevention|Correct mud weight, trip tanks, tested preventers, trained crew and pore pressure prediction prevent blowouts.
+E 10|Describe the functions and properties of drilling fluid.
++ 2|Functions|It lifts cuttings, controls formation pressure, cools and lubricates the bit, and supports the wall.
++ 2|Density|It is raised with barite to control pressure, but kept below fracture pressure.
++ 2|Viscosity and gel strength|These carry cuttings and hold them when circulation stops.
++ 2|Filtration|A thin, tight filter cake limits loss of fluid. A thick cake causes stuck pipe.
++ 2|Types|Water-based mud is cheap and safer. Oil-based mud suits shale and high temperature, but its waste must be treated.
+# Petroleum Geology|Five things needed for an oil field|geology, geophysics|iuopet
+S Source, maturity, reservoir, trap and seal, and the right timing. If one is missing, the well is dry.
+## Source and maturity
+l Organic shale. Oil forms at about **60 to 120 °C**; gas above that.
+t Kerogen|Gives
+r Type I, lake algae|oil
+r Type II, marine|oil and gas
+r Type III, land plants|mainly gas
+## Reservoir
+l Sandstone or limestone with **porosity** and **permeability**.
+## Traps
+l **Structural:** anticline, fault, salt dome. **Stratigraphic:** pinch-out, reef.
+## Niger Delta
+t Formation|Role
+r Benin|fresh-water sands, top
+r Agbada|reservoirs and seals
+r Akata|marine shale, source
+l Main traps: **growth faults and rollover anticlines.**
+## Questions
+q A trap formed after migration ended. What will it hold?
+a Water. Timing failed.
+q Area 1000 acres, thickness 50 ft, porosity 0.2, S_w 0.25, B_o 1.2. Find oil in place.
+a 7758 × 1000 × 50 × 0.2 × 0.75 ÷ 1.2 = 48.5 million barrels.
+E 15|Describe the petroleum geology of the Niger Delta.
++ 2|Setting|The delta lies in the Gulf of Guinea and has built seaward since the Eocene, with sediment up to about 12 km thick.
++ 5|Stratigraphy|The Akata Formation at the base is marine shale with some turbidite sand. The Agbada above is alternating sand and shale. The Benin at the top is continental sand that holds fresh water.
++ 3|Source and maturity|The source is Akata shale and lower Agbada shale, with mixed type II and III kerogen, so both oil and gas are found.
++ 3|Reservoirs and seals|Agbada sands have porosity up to 40 percent and high permeability. Shale between them and clay along faults form seals.
++ 2|Traps|Growth faults with rollover anticlines are typical, with shale diapirs and deep-water turbidites offshore.
+E 10|Explain primary and secondary migration of petroleum.
++ 2|Primary migration|Petroleum is expelled from the source rock as pressure rises with burial and conversion of kerogen.
++ 2|Its path|It moves through tiny pores and microfractures into a carrier bed.
++ 2|Secondary migration|It moves through the porous carrier bed to the trap.
++ 2|Forces|Buoyancy drives it upward, capillary pressure opposes it, and water flow may help or hinder.
++ 2|Accumulation|It stops at a seal whose pores are too small to enter. Gas lies above oil and oil above water.
+# Reservoir Engineering I|Rock and fluid properties|physics, geology|iuopet
+S Porosity says how much. Saturation says how much is oil. Permeability says how fast.
+## Rock
+f \phi=\frac{V_p}{V_b}\qquad S_o+S_w+S_g=1
+f q=\frac{kA\,\Delta p}{\mu L}\quad(\text{Darcy, cm}^3/\text{s})
+## Wettability and capillary pressure
+f p_c=\frac{2\sigma\cos\theta}{r}
+l Water-wet rock usually gives better recovery by water flood.
+## Relative permeability
+l With two fluids, each flows less well. Their sum is below 1.
+## Oil properties
+l **Bubble point:** first gas appears. **B_o** is greatest there. **Viscosity** is least there.
+## Questions
+q A core 5 cm long, area 5 cm², µ = 1 cP, Δp = 2 atm, q = 0.4 cm³/s. Find k.
+a 0.4 × 1 × 5 ÷ (5 × 2) = 0.2 darcy, or 200 mD.
+q Pressure falls below the bubble point. What happens to oil viscosity?
+a It rises, because gas leaves the oil.
+E 15|Discuss porosity and permeability: definition, measurement, controlling factors and importance.
++ 3|Porosity|It is pore volume divided by bulk volume. Effective porosity counts only connected pores. It is primary if formed with the rock and secondary if formed later by solution or fracture.
++ 3|Permeability|It is the ability to pass fluid, defined by Darcy's law. One darcy passes 1 cm³ per second of a 1 cP fluid through 1 cm² under 1 atm per cm.
++ 3|Measurement|Porosity is found from cores by helium expansion or saturation, and from density, neutron and sonic logs. Permeability is found from cores and well tests, with Klinkenberg correction for gas.
++ 3|Factors|Sorting, grain packing, cement and compaction control porosity. Grain size affects permeability strongly but porosity little.
++ 3|Importance|Porosity gives the oil in place and permeability the rate. Shale has high porosity but almost no permeability.
+E 10|Describe the types of reservoir fluid with a phase diagram.
++ 2|Diagram|A pressure-temperature diagram has bubble-point and dew-point curves that meet at the critical point.
++ 2|Black oil|Reservoir temperature is well below critical. Gas-oil ratio is low and colour is dark.
++ 2|Volatile oil|It lies near the critical point and shrinks greatly when pressure falls.
++ 2|Retrograde gas|It lies between critical temperature and cricondentherm. Liquid drops out in the reservoir below the dew point and may be lost.
++ 2|Wet and dry gas|Wet gas gives liquid only at the surface. Dry gas gives none.
+# Reservoir Engineering II|Material balance, drive and flow to a well|calculus, reservoir engineering|iuopet
+S What came out equals expansion plus what came in.
+## Drive mechanisms
+t Drive|Typical recovery
+r Solution gas|5 to 30 percent
+r Gas cap|20 to 40 percent
+r Water|35 to 75 percent
+r Gravity drainage|up to 80 percent
+## Oil in place, volumetric
+f N=\frac{7758\,Ah\phi(1-S_w)}{B_{oi}}
+## Steady radial flow
+f q=\frac{0.00708\,kh(p_e-p_w)}{\mu B_o[\ln(r_e/r_w)+s]}
+l **Skin s:** positive is damage, negative is stimulation.
+## Gas
+f \frac pz=\frac{p_i}{z_i}\left(1-\frac{G_p}{G}\right)
+## Questions
+q p/z falls from 4000 to 3600 psi after 10 Bcf. Find gas in place.
+a 10 ÷ 0.1 = 100 Bcf.
+q ln(r_e/r_w) = 8 and s = 8. What rate is gained by removing the damage?
+a It doubles: 16 becomes 8.
+E 15|Discuss natural drive mechanisms of oil reservoirs and how each is recognised.
++ 3|Solution gas drive|Gas leaves the oil below the bubble point and pushes it out. Pressure falls quickly, gas-oil ratio rises then falls, and little water appears.
++ 3|Gas cap drive|A gas cap expands. Pressure falls slowly and gas-oil ratio rises in wells high on the structure.
++ 3|Water drive|An aquifer moves in. Pressure stays high, gas-oil ratio is steady, and water comes early to low wells.
++ 3|Gravity and combination|In thick or steep beds oil drains down and gas rises. Most reservoirs have more than one drive, measured by drive indices.
++ 3|Use|Recognition decides well position and rate, and when to inject water or gas to hold pressure.
+E 10|Explain the material balance equation, its data and its limits.
++ 2|Principle|Reservoir volume withdrawn equals expansion of oil and dissolved gas, gas cap, rock and water, plus water entering.
++ 2|Uses|It estimates oil in place, water influx and drive indices and predicts performance.
++ 2|Data|It needs cumulative oil, gas and water, average pressure and PVT data.
++ 2|Straight line form|Havlena and Odeh arranged it as a line, so slope and intercept give oil in place and gas cap size.
++ 2|Limits|The reservoir is treated as one tank with one pressure and no direction, so results are poor early or in large, slow reservoirs.
+# Production Engineering|From the reservoir to the tank|fluid flow, reservoir|iuopet
+S The well produces where inflow meets outflow. To gain rate, move one of the curves.
+## Inflow
+f J=\frac{q}{p_r-p_{wf}}
+f \frac{q}{q_{max}}=1-0.2\frac{p_{wf}}{p_r}-0.8\left(\frac{p_{wf}}{p_r}\right)^2\ \text{(Vogel)}
+## Artificial lift
+t Method|Best for
+r Gas lift|deviated, sandy, gas available
+r ESP|high rate
+r Rod pump|low rate, onshore
+r PCP|heavy oil, sand
+## Stimulation
+l **Acid** dissolves damage. **Fracturing** makes a new path in tight rock.
+## Surface
+l Wellhead, manifold, separator, treater, tank. Water below about **0.5 percent** for sale.
+## Questions
+q p_r = 3000, p_wf = 2400 psi, q = 1200 bbl/day. Find J.
+a 2 bbl/day per psi.
+q A well makes sand. Name two controls.
+a Gravel pack and screens; also a lower rate.
+E 15|Discuss artificial lift methods and the basis for selecting one.
++ 2|Need|When reservoir pressure can no longer lift fluid at the wanted rate, energy is added.
++ 3|Gas lift|Gas injected through valves lightens the column. It suits offshore, deviated and sandy wells, but needs compressors and gas.
++ 3|Electrical submersible pump|A multistage pump driven by a motor downhole gives very high rate, but dislikes sand, gas and poor power.
++ 3|Rod and progressing cavity pumps|Rod pumps are simple for shallow, low-rate land wells. PCPs handle viscous, sandy oil at shallow depth.
++ 4|Selection|Rate, depth, gas-oil ratio, sand, viscosity, deviation, power, cost and location are compared. Gas lift is common in the Niger Delta because gas is available and wells are deviated.
+E 10|Describe formation damage and its treatment.
++ 2|Definition|It is reduction of permeability near the wellbore, shown by a positive skin.
++ 2|Causes in drilling|Mud solids and filtrate enter, and clays swell.
++ 2|Causes in production|Fines move, and scale, wax, asphaltene, water and emulsions block pores.
++ 2|Detection|Pressure build-up tests, falling productivity and comparison with nearby wells show it.
++ 2|Treatment and prevention|Hydrochloric acid treats carbonate and mud acid treats sandstone. Solvents, fracturing and clean, compatible fluids are also used.
+# Well Logging|Reading rock from the wellbore|physics, geology|iuopet
+S Three questions in order: is it clean sand, is it porous, does it hold oil?
+## Logs by question
+t Question|Log
+r Shale or sand|gamma ray, SP
+r Porosity|density, neutron, sonic
+r Fluid|resistivity
+r Gas|neutron low, density porosity high: crossover
+## Porosity from density
+f \phi=\frac{\rho_{ma}-\rho_b}{\rho_{ma}-\rho_f}
+l Sandstone 2.65, limestone 2.71 g/cm³.
+## Archie
+f S_w=\left(\frac{a\,R_w}{\phi^mR_t}\right)^{1/n}
+l Often a = 1, m = n = 2.
+## Questions
+q ρ_b = 2.32 in sandstone, fluid 1.0. Find porosity.
+a 0.33 ÷ 1.65 = 0.20.
+q R_w = 0.05, R_t = 20 ohm-m, porosity 0.20. Find S_w.
+a √(0.05 ÷ (0.04 × 20)) = 0.25, so 75 percent hydrocarbon.
+E 15|Explain how a suite of logs is used to find and evaluate a hydrocarbon zone.
++ 3|Find the reservoir|Low gamma ray and SP deflection separate sand from shale. Shale volume is calculated from the gamma ray index.
++ 3|Check the hole|The caliper shows washout, where density readings are poor, and mud cake, which suggests permeability.
++ 3|Find porosity|Density and neutron are read together. Crossover suggests gas, and separation in the other direction suggests shale.
++ 4|Find saturation|High deep resistivity in porous sand suggests hydrocarbon. Archie's equation gives water saturation, with correction for shale.
++ 2|Decide|Cut-offs for porosity, saturation and shale give net pay. Cores, tests and pressure samples confirm.
+E 10|Compare wireline logging with logging while drilling.
++ 2|Method|Wireline tools are lowered on a cable after drilling. LWD tools are part of the drill string.
++ 2|Timing|LWD records before much mud enters the rock. Wireline records after invasion.
++ 2|Data|Wireline sends more data with high detail. LWD sends limited data by mud pulses and stores the rest.
++ 2|Hole conditions|LWD suits deviated and horizontal wells and allows steering. Wireline may not pass in such wells without pipe or tractors.
++ 2|Cost|LWD saves rig time offshore. Wireline is cheaper on simple land wells.
+# Natural Gas Engineering|Measuring, cleaning and moving gas|thermodynamics, fluid flow|iuopet
+S Real gas needs z. Wet gas needs drying. Sour gas needs sweetening.
+## Real gas
+f pV=znRT\qquad B_g=0.0283\frac{zT}{p}\ \text{ft}^3/\text{scf}
+## Hydrates
+l Ice-like solids of water and gas at **high pressure and low temperature**. Prevent by drying, heating, or methanol and glycol.
+## Treatment
+t Impurity|Process
+r Water|glycol (TEG), molecular sieve
+r H₂S and CO₂|amine
+r Heavy ends|cooling, turbo-expander
+## LNG
+l About **−162 °C**; volume falls about **600 times**.
+## Questions
+q z = 0.9, T = 620 °R, p = 3000 psia. Find B_g.
+a 0.0283 × 0.9 × 620 ÷ 3000 = 0.00526 ft³/scf.
+q A gas line freezes at a valve in warm weather. Why?
+a Expansion cools the gas and hydrates form.
+E 15|Discuss gas flaring in Nigeria: causes, effects and ways of using the gas.
++ 2|Meaning|Flaring is the burning of associated gas that comes with oil when it is not collected.
++ 3|Causes|Early fields had no gas market or pipelines, penalties were low, and sites are scattered and insecure.
++ 3|Effects|It wastes energy and income, adds carbon dioxide, methane and soot, and harms health, crops and buildings of nearby communities.
++ 4|Uses|Gas can be reinjected, piped to power plants, made into LNG at Bonny, LPG for cooking, CNG for vehicles, fertiliser and methanol.
++ 3|Policy|The Petroleum Industry Act of 2021 and the gas flare commercialisation programme set penalties and offer flare gas to investors. Metering and enforcement decide success.
+E 10|Describe glycol dehydration of natural gas.
++ 2|Reason|Water causes hydrates, corrosion and loss of heating value, so pipeline gas is dried to about 7 lb per million cubic feet.
++ 3|Absorption|Wet gas rises through a contactor against lean triethylene glycol, which absorbs water.
++ 3|Regeneration|Rich glycol is flashed, filtered, heated to about 200 °C to remove water, cooled and pumped back.
++ 2|Problems|Foaming, glycol loss and emission of benzene occur. Molecular sieves are used when very dry gas is needed for LNG.
+# Petroleum Economics|Deciding under uncertainty|engineering economics, law|iuopet
+S A field is worth its future cash, discounted, after royalty, tax and risk.
+## Net cash flow
+f NCF=\text{revenue}-\text{royalty}-\text{capex}-\text{opex}-\text{tax}
+## Decline
+f q=q_ie^{-Dt}\qquad N_p=\frac{q_i-q}{D}
+## Expected value
+f EMV=P_s\times NPV_{success}-(1-P_s)\times\text{cost of dry hole}
+## Contracts
+l **Joint venture:** costs shared. **Production sharing:** contractor pays, recovers cost oil, shares profit oil. **Service:** paid a fee.
+## Questions
+q Chance 0.25, success worth $200m, dry hole $40m. Find EMV.
+a 50 − 30 = $20m. Drill, if you can bear the loss.
+q q_i = 1000 bbl/day, D = 0.2 a year. Find the rate after 5 years.
+a 1000 e⁻¹ = 368 bbl/day.
+E 15|Discuss the types of petroleum contract used in Nigeria.
++ 2|Background|Petroleum in the ground belongs to the Federal Government. Companies obtain rights by licence, lease or contract, now under the Petroleum Industry Act of 2021.
++ 3|Joint venture|NNPC and companies share cost and oil by equity. Delay in government cash calls has slowed projects.
++ 4|Production sharing|The contractor carries the risk and cost. Production is divided into royalty oil, cost oil, tax oil and profit oil. It is used mainly in deep water.
++ 3|Service and marginal field|Risk service contractors are paid from production if successful. Marginal fields are given to local companies.
++ 3|Comparison|Joint ventures need government money. Production sharing avoids this but complicates cost control. Stability and clear terms attract investors.
+E 10|Explain reserve classification.
++ 2|Resources and reserves|Resources are all quantities estimated. Reserves are discovered, recoverable, commercial and remaining.
++ 2|Proved, 1P|There is at least 90 percent probability that recovery will equal or exceed this quantity.
++ 2|Probable, 2P|Proved plus probable has at least 50 percent probability.
++ 2|Possible, 3P|All three together have at least 10 percent probability.
++ 2|Methods|Analogy, volumetric, material balance, decline curve and simulation are used, with better accuracy as data grow.
+# Farm Power and Machinery|Matching tractor to implement|mechanics, soil|abuagr
+S Work done per hour depends on width, speed and wasted time.
+## Field capacity
+f C=\frac{S\times W\times e}{10}\quad(\text{ha/h; km/h, m})
+## Drawbar power
+f P=\frac{F\times S}{3.6}\quad(\text{kW; kN, km/h})
+l Drawbar power is about 50 to 70 percent of engine power, less on soft soil.
+## Machines in order
+l **Plough, harrow, plant, spray, harvest.**
+## Sprayer
+f Q\ (\text{L/ha})=\frac{600\,q\ (\text{L/min})}{S\times W}
+## Questions
+q A 2 m harrow at 6 km/h, efficiency 80 percent. Find hectares per hour.
+a 6 × 2 × 0.8 ÷ 10 = 0.96 ha/h.
+q A plough needs 15 kN at 5 km/h. Find drawbar power.
+a 20.8 kW.
+E 15|Discuss the problems of farm mechanisation in Nigeria and suggest solutions.
++ 2|Meaning|Mechanisation is the use of hand, animal and engine power and tools to raise output and reduce drudgery.
++ 4|Problems|Farms are small and scattered, machines are costly, credit is scarce, spare parts are few, operators are untrained and land is poorly cleared.
++ 3|Effects|Land is prepared late, area is limited, losses at harvest are high and young people leave farming.
++ 4|Solutions|Hiring centres and cooperatives, small machines suited to local farms, local manufacture, training of operators and mechanics, and credit are needed.
++ 2|Role of the engineer|The engineer selects, adapts and tests machines, plans maintenance and teaches safe use.
+E 10|Describe primary and secondary tillage and their implements.
++ 2|Purpose|Tillage loosens soil, buries weeds and prepares a seedbed.
++ 2|Primary|It cuts and turns soil to 15 to 30 cm with mouldboard, disc or chisel ploughs.
++ 2|Choice of plough|Disc ploughs suit stony, sticky or root-filled soil. Mouldboards suit clean land and bury weeds well.
++ 2|Secondary|Harrows, cultivators and ridgers break clods and level or ridge the soil at shallow depth.
++ 2|Conservation tillage|Zero or minimum tillage keeps residue, saves fuel and reduces erosion, but may need herbicide.
+# Post-Harvest Engineering|Dry it, clean it, keep it|heat transfer, biology|abuagr
+S Moisture decides storage life. Remove water before mould and insects begin.
+## Moisture content
+f M_{wb}=\frac{W_w}{W_w+W_d}\qquad M_{db}=\frac{W_w}{W_d}
+f W_2=W_1\frac{100-M_1}{100-M_2}\quad\text{(wet basis)}
+## Safe storage, wet basis
+l Maize and rice about **12 to 13 percent**; groundnut 7 to 8; cowpea about 12.
+## Drying
+l Needs heat, moving air and low humidity.
+## Storage
+t Store|Note
+r Crib|dries and stores cobs
+r Rhumbu|dry north
+r Metal silo|must be cool and dry
+r Hermetic bag|insects die without oxygen
+## Questions
+q 1000 kg of maize at 25 percent is dried to 13 percent. Find final weight.
+a 1000 × 75 ÷ 87 = 862 kg.
+q Water drips inside a metal silo at night. Why?
+a Moist air condenses on the cold wall. Aerate, and store dry grain.
+E 15|Discuss post-harvest losses in Nigeria: extent, causes and engineering control.
++ 2|Meaning and extent|These are losses of quantity and quality from harvest to use. They may be about 10 to 20 percent in grain and 30 to 50 percent in fruit and vegetables.
++ 4|Causes|Late harvest, rough handling, poor drying, insects, rodents, mould, heat, bad roads and lack of cold storage cause them.
++ 3|Drying and cleaning|Improved cribs, solar tent dryers and flat-bed dryers bring grain to safe moisture, and cleaning removes infested material.
++ 3|Storage|Silos with aeration, hermetic bags and cool rooms protect produce. Evaporative coolers suit vegetables in dry areas.
++ 3|Transport and processing|Ventilated crates replace baskets, and processing to garri, flour, paste or juice near the farm reduces loss.
+E 10|Explain the theory of grain drying.
++ 2|Equilibrium|Grain loses or gains moisture until its vapour pressure equals that of the air. This is the equilibrium moisture content.
++ 2|Constant rate|Free surface water evaporates at a rate set by the air.
++ 2|Falling rate|Below critical moisture, movement from inside the grain controls. Most grain drying is in this period.
++ 2|Factors|Air temperature, humidity, flow and depth of the bed affect rate.
++ 2|Limits|Air above about 43 °C kills seed, and about 60 °C is the usual limit for food grain, since fast drying cracks kernels.
+# Soil and Water Engineering|Holding soil and water on the land|hydrology, soil mechanics|abuagr
+S Slow the water, spread it, let it enter. Erosion falls when speed falls.
+## Soil loss
+f A=R\,K\,LS\,C\,P\quad\text{(USLE)}
+l Farmers can change **C** (cover) and **P** (practice) most easily.
+## Infiltration
+f F=at^{b}\qquad\text{(Kostiakov)}
+## Available water
+f d=\frac{FC-PWP}{100}\times\frac{\rho_b}{\rho_w}\times D
+## Stages of water erosion
+l **Splash, sheet, rill, gully.**
+## Structures
+l Contour bunds, terraces, grassed waterways, check dams.
+## Questions
+q FC = 24, PWP = 12 percent, bulk density 1.4, root depth 0.8 m. Find available water.
+a 0.12 × 1.4 × 800 = 134 mm.
+q Mulch lowers C from 0.5 to 0.1. How does soil loss change?
+a It falls to one fifth.
+E 15|Discuss gully erosion in south-eastern Nigeria: causes, effects and control.
++ 2|Description|Gullies are channels too deep for normal tillage. Large ones threaten towns in Anambra, Imo, Enugu and Abia.
++ 4|Causes|Heavy rain falls on loose sandy soil, slopes are cleared for farms, roads and roofs concentrate runoff, drains end without outlets, and sand is dug.
++ 3|Effects|Land, houses, roads and pipelines are lost, rivers fill with silt, and families are displaced.
++ 4|Control|Runoff is diverted and led to safe outlets, slopes are graded, check dams and drop structures reduce speed, and vetiver, bamboo and trees hold soil.
++ 2|Prevention|Drainage must be complete when roads are built, land use controlled and communities involved in maintenance.
+E 10|Explain the universal soil loss equation and its use in planning.
++ 2|Equation|A = R K LS C P gives average yearly soil loss from sheet and rill erosion.
++ 2|Natural factors|R is rainfall erosivity and K is soil erodibility.
++ 2|Land factors|LS combines slope length and steepness, C is cover and P is conservation practice.
++ 2|Use|A is compared with tolerable loss, often about 11 tonnes per hectare a year for deep soil, and C or P is changed until it is met.
++ 2|Limits|It does not predict gullies, single storms or deposition, and factors need local data.
+# Bioresources Engineering|Turning biomass into value|microbiology, thermodynamics|abuagr
+S Water content chooses the route: wet biomass is digested, dry biomass is burnt or gasified.
+## Routes
+t Route|Feed|Product
+r Anaerobic digestion|dung, food waste|biogas, fertiliser
+r Fermentation|cassava, cane, sorghum|ethanol
+r Transesterification|palm, jatropha oil|biodiesel
+r Gasification|dry wood, husks|fuel gas
+r Pyrolysis|dry biomass|char, oil, gas
+## Biogas
+l About **50 to 70 percent methane**. Best near 35 °C, pH 6.8 to 7.4, C:N 20 to 30.
+f V_{digester}=\text{daily feed}\times\text{retention time}
+## Questions
+q 50 litres of slurry enter daily and stay 30 days. Find the liquid volume.
+a 1.5 m³.
+q Gas stops and the digester smells sour. Why?
+a Acid has built up. Stop feeding, and add lime carefully.
+E 15|Discuss the design and operation of a biogas plant for a Nigerian piggery.
++ 2|Principle|Bacteria break down waste without oxygen in four steps: hydrolysis, acid formation, acetate formation and methane formation.
++ 4|Sizing|Daily waste is found from the number of pigs, water is added to about 8 percent solids, and volume is daily feed multiplied by a retention time of about 30 days, with space for gas.
++ 3|Type|A fixed dome of brick is cheap and lasts long. A floating drum gives constant pressure but the steel rusts. A plastic bag is cheapest but short-lived.
++ 3|Operation|Feed is regular, pH near 7 and temperature steady. Antibiotics and too much ammonia harm the bacteria.
++ 3|Products and safety|Gas is used for cooking and power after removal of hydrogen sulphide. Slurry is fertiliser. Methane explodes, so joints are tested and flames kept away.
+E 10|Compare first-, second- and third-generation biofuels.
++ 2|First|They come from food crops: ethanol from cassava or maize and biodiesel from palm oil. Technology is simple but competes with food.
++ 2|Second|They come from residues and wood. Lignin must be broken by pretreatment, which raises cost.
++ 2|Third|They come from algae, with high yield and no farmland, but growing and drying are expensive.
++ 2|Environment|Benefits depend on land use, fertiliser and energy used. Clearing forest may cancel them.
++ 2|Nigeria|Cassava peel, rice husk and palm waste offer second-generation feed without loss of food.
+# Food Process Engineering|Heating, cooling and drying food safely|microbiology, heat transfer|abuagr
+S Destroy the organism. Keep the food. Time and temperature decide both.
+## Killing by heat
+f D=\frac{t}{\log N_0-\log N}\qquad z=\frac{T_2-T_1}{\log D_1-\log D_2}
+l **12D** process for *Clostridium botulinum* in low-acid cans: about 2.5 minutes at 121 °C.
+## Pasteurisation of milk
+l **72 °C for 15 seconds**, or 63 °C for 30 minutes.
+## Freezing time, Plank
+f t=\frac{\rho L}{T_f-T_a}\left(\frac{Pa}{h}+\frac{Ra^2}{k}\right)
+## Water activity
+l Below **0.6** no microbe grows. Most bacteria stop below 0.9.
+## Questions
+q D at 121 °C is 0.2 minute. Time to go from 10⁶ to 10⁻² per can?
+a 8 × 0.2 = 1.6 minutes.
+q Why is acid fruit canned at 100 °C and beans at 121 °C?
+a Below pH 4.6 botulinum spores cannot grow.
+E 15|Discuss methods of food preservation and the principle behind each.
++ 2|Causes of spoilage|Microorganisms, enzymes, oxidation, insects and moisture spoil food.
++ 3|Heat|Blanching stops enzymes, pasteurisation kills pathogens, and sterilisation with sealing gives long storage at room temperature.
++ 3|Cold|Chilling at 0 to 5 °C slows growth. Freezing at −18 °C stops it and makes water unavailable. Fast freezing gives small crystals and better texture.
++ 3|Removal of water|Sun, hot-air, spray and freeze drying, salt and sugar lower water activity.
++ 2|Chemical and biological|Acid, smoke, permitted preservatives and fermentation, as in ogi, iru and garri, prevent growth.
++ 2|Packaging and new methods|Modified atmosphere, irradiation and high pressure are used, with hygiene and HACCP throughout.
+E 10|Explain HACCP and apply it to sachet water production.
++ 2|Meaning|Hazard analysis and critical control points is a system that prevents hazards instead of relying on testing the final product.
++ 2|Hazards|Biological hazards are coliforms, chemical hazards are excess chlorine and heavy metals, and physical hazards are particles.
++ 2|Critical points|Filtration, ultraviolet or ozone treatment, and sealing are critical.
++ 2|Limits and monitoring|Lamp dose, filter pressure and seal quality have limits that are checked and recorded each shift.
++ 2|Correction and verification|Production stops if a limit is broken, water is treated again, and laboratory tests and NAFDAC rules verify the system.
+# Irrigation and Drainage Engineering|How much, how often, how to remove|hydraulics, soil|abuagr
+S Give what the crop used. Drain what the roots cannot bear.
+## Crop water
+f ET_c=K_c\times ET_0
+f \text{interval}=\frac{\text{readily available water}}{ET_c}
+## Gross water
+f d_g=\frac{ET_c-P_e}{E_a}
+## Methods
+t Method|Efficiency
+r Furrow, basin|50 to 70 percent
+r Sprinkler|70 to 80 percent
+r Drip|85 to 95 percent
+## Leaching
+f LR=\frac{EC_w}{5EC_e-EC_w}
+## Drain spacing, Hooghoudt
+f L^2=\frac{8Kdh+4Kh^2}{q}
+## Questions
+q ET₀ = 6 mm/day, K_c = 1.1, usable water 66 mm. Find the interval.
+a 66 ÷ 6.6 = 10 days.
+q Net need 60 mm, efficiency 60 percent, area 5 ha. Find the volume.
+a 100 mm on 5 ha = 5000 m³.
+E 15|Compare surface, sprinkler and drip irrigation, and recommend one for tomato in Kano.
++ 3|Surface|Water flows over land by gravity in basins, borders or furrows. Cost and energy are low, but levelling is needed and losses are high.
++ 3|Sprinkler|Water is sprayed under pressure. It suits uneven land and sandy soil, but wind and evaporation reduce efficiency and leaves stay wet.
++ 3|Drip|Water drips at the root through emitters. Efficiency is highest and fertiliser can be added, but cost is high and emitters clog.
++ 3|Conditions in Kano|The dry season is hot and windy, water comes from canals and shallow wells, and tomato suffers from wet leaves.
++ 3|Recommendation|Drip with filters and solar pumps is best where money allows. Improved furrows with short length suit farmers with small capital.
+E 10|Discuss salinity and waterlogging in irrigated land.
++ 2|Causes|Too much water, canal seepage and lack of drains raise the water table. Evaporation leaves salt at the surface.
++ 2|Effect on crops|Roots lack oxygen, and salt makes water harder to absorb. Yield falls and white crust appears.
++ 2|Diagnosis|Water table depth, electrical conductivity and sodium are measured. Saline soil has conductivity above 4 dS/m.
++ 2|Treatment|Drains are installed, salts are leached with extra water, and gypsum treats sodic soil.
++ 2|Prevention|Canals are lined, water is measured, tolerant crops are used and drainage is built with the scheme.
+# Farm Structures|Housing for animals, crops and people|structures, heat transfer|abuagr
+S Shelter in the tropics is mostly about removing heat and moisture.
+## Orientation
+l Long axis **east to west**: less sun on the side walls. Open sides face the wind.
+## Space for stock, deep litter
+t Animal|Space
+r Layer|about 0.2 m² each
+r Broiler|about 0.1 m² each
+r Dairy cow, loose|6 to 8 m²
+## Wind load
+f q=0.613\,v^2\quad(\text{N/m}^2,\ \text{m/s})
+## Silo wall pressure, Janssen
+f p=\frac{\gamma R}{\mu}\left(1-e^{-\mu Kh/R}\right)
+l Wall pressure reaches a limit with depth, because the wall carries part of the grain.
+## Questions
+q A pen for 500 broilers. Find the floor area.
+a About 50 m².
+q Wind is 30 m/s. Find the pressure.
+a 0.613 × 900 = 552 N/m².
+E 15|Discuss the design of a poultry house for 1000 layers in a humid part of Nigeria.
++ 3|Site and direction|The site is high, drained, away from dwellings and near water and road. The long axis runs east to west and width is not above about 10 m for cross ventilation.
++ 3|Space|At 0.2 m² for each bird about 200 m² is needed, for example 10 m by 20 m, with feeders, drinkers and one nest for each five hens.
++ 4|Structure|Low walls of about 0.6 m with wire mesh above, a concrete floor, and a high ridged roof with wide overhang and open ridge keep the house cool and dry. Reflective sheets reduce heat.
++ 3|Health|Footbath, bird-proof mesh, separate brooding house, proper litter and waste disposal prevent disease.
++ 2|Cost and services|Local materials, light for 16 hours, water storage and future expansion are included in the estimate.
+E 10|Describe farmstead planning and the factors considered.
++ 2|Meaning|Farmstead planning is the arrangement of buildings, roads and services for efficient and safe work.
++ 2|Site|Slope, drainage, soil, wind, water, power and access are studied.
++ 2|Zones|Dwelling, machinery, storage and livestock are separated, with livestock downwind and away from the well.
++ 2|Movement|Distances for feed, produce and waste are short, and machines have turning space.
++ 2|Safety and growth|Fire gaps, fences, chemical stores and room for expansion are provided.
+# Renewable Energy in Agriculture|Sun, wind, water and biomass on the farm|electricity, thermodynamics|abuagr
+S Find the load first. Then size the source for the worst month.
+## Solar pump
+f E_h=\frac{\rho gVH}{3.6\times10^6}\ \text{kWh}
+f P_{pv}=\frac{E_h}{\text{sun hours}\times\eta}
+## Wind
+f P=\tfrac12\rho Av^3C_p,\quad C_p\le0.593
+## Small hydro
+f P=\rho gQH\eta
+## Which one
+t Place|Source
+r North|solar
+r Hilly, with streams|small hydro
+r Livestock farm|biogas
+r Rice mill|husk
+## Questions
+q Lift 40 m³ a day through 30 m. Find hydraulic energy.
+a 1000 × 9.81 × 40 × 30 ÷ 3.6 × 10⁶ = 3.27 kWh.
+q With 5 sun hours and 40 percent efficiency, find the array size.
+a 3.27 ÷ 2 = 1.6 kW.
+E 15|Discuss the prospects and problems of renewable energy for Nigerian farms.
++ 2|Need|Many farms lie beyond the grid, and petrol and diesel are costly, so pumping, drying and cooling are limited.
++ 4|Prospects|Solar radiation is about 4 kWh per m² a day in the south and 7 in the north. Biomass is plentiful, small rivers exist in hilly areas, and wind is moderate in the far north.
++ 3|Uses|Solar pumps, dryers, cold rooms and lamps, biogas for cooking, and rice husk gasifiers for mills are proven.
++ 3|Problems|High first cost, poor quality panels and batteries, few technicians, theft and weak credit slow adoption.
++ 3|Solutions|Pay-as-you-go plans, cooperative ownership, standards, local training and matching loans to harvest income would help.
+E 10|Describe a solar dryer and compare it with open sun drying.
++ 2|Parts|It has a collector with a transparent cover and black plate, a drying chamber with trays, and a chimney or fan.
++ 2|Working|Air warms in the collector, its relative humidity falls, and it takes moisture from the crop as it rises.
++ 2|Types|Direct dryers expose the crop to sun. Indirect dryers keep it in shade and protect colour and vitamins. Mixed types do both.
++ 2|Comparison|Open drying is free but slow and exposed to rain, dust and insects. Solar dryers are faster and cleaner but cost more.
++ 2|Limits|Output falls in the rains, so a biomass heater is often added.
+# Materials Science|Structure decides properties|chemistry, physics|abumet
+S Bonding, crystal, defects, microstructure. Change one and the property changes.
+## Bonding
+t Class|Bond|Result
+r Metal|metallic|ductile, conducts
+r Ceramic|ionic, covalent|hard, brittle
+r Polymer|covalent chains, weak between|light, soft
+## Crystals
+l **BCC:** packing 0.68, iron at room temperature. **FCC:** 0.74, copper, aluminium. **HCP:** 0.74, zinc.
+f n\lambda=2d\sin\theta
+## Defects
+l **Vacancy** allows diffusion. **Dislocation** allows slip.
+f \sigma_y=\sigma_0+kd^{-1/2}\quad\text{(Hall-Petch)}
+l Finer grains: **stronger and tougher**.
+## Lever rule
+f W_\alpha=\frac{C_L-C_0}{C_L-C_\alpha}
+## Questions
+q C₀ = 40, C_L = 50, C_α = 20 percent. Find the fraction of solid.
+a 10 ÷ 30 = 0.33.
+q Why does cold work make copper harder?
+a Dislocations multiply and block one another.
+E 15|Discuss crystal defects and their effect on the properties of materials.
++ 2|Introduction|Real crystals contain irregularities in the arrangement of atoms, and many useful properties depend on them.
++ 4|Point defects|These are vacancies, interstitials and substitutional atoms. Vacancies increase with temperature and allow diffusion. Foreign atoms strain the lattice and strengthen it.
++ 4|Line defects|Edge and screw dislocations allow slip at stresses far below the ideal strength. Blocking them by work, alloying, grains or particles strengthens metal.
++ 3|Surface and volume defects|Grain boundaries hinder slip but allow faster diffusion. Pores and inclusions reduce strength and start cracks.
++ 2|Use|Doping of silicon, carbon in steel and cold rolling are controlled uses of defects.
+E 10|Explain a binary eutectic phase diagram using lead-tin.
++ 2|Axes and lines|Temperature is plotted against composition, with liquidus, solidus and solvus lines.
++ 2|Eutectic point|At 183 °C and 61.9 percent tin, liquid changes to two solids together.
++ 2|Cooling of eutectic alloy|It freezes at one temperature into fine layers of alpha and beta.
++ 2|Cooling of other alloys|A primary solid forms first, and the remaining liquid freezes as eutectic.
++ 2|Use|The lever rule gives amounts of each phase. Solder near the eutectic melts low and freezes quickly.
+# Mineral Processing|Break, separate, concentrate|physics, chemistry|abumet
+S Free the mineral first. Then use one property that differs.
+## Size reduction
+f W=10W_i\left(\frac1{\sqrt{P_{80}}}-\frac1{\sqrt{F_{80}}}\right)\ \text{kWh/t, µm}
+## Property and method
+t Difference|Method|Example
+r Density|jig, shaking table, spiral|tin, gold
+r Magnetism|magnetic separator|magnetite, columbite
+r Surface|froth flotation|lead, zinc, copper sulphides
+r Conductivity|electrostatic|zircon, rutile
+## Recovery
+f R=\frac{c(f-t)}{f(c-t)}\times100
+l Higher **grade** usually means lower **recovery**.
+## Questions
+q f = 2, c = 40, t = 0.4 percent. Find recovery.
+a 40 × 1.6 ÷ (2 × 39.6) = 80.8 percent.
+q Which method would you try first for Jos cassiterite?
+a Gravity. It is dense, about 7, and the sand about 2.65.
+E 15|Describe froth flotation: principle, reagents, equipment and use.
++ 3|Principle|Air bubbles attach to particles that repel water and lift them to a froth, while wetted particles sink. The contact angle measures this tendency.
++ 5|Reagents|Collectors such as xanthate make sulphides repel water. Frothers such as pine oil steady the bubbles. Activators such as copper sulphate help zinc blende, depressants such as cyanide hold it back, and lime controls pH.
++ 3|Equipment|Ore ground below about 0.1 to 0.2 mm is conditioned and passed through rougher, cleaner and scavenger cells.
++ 2|Selective flotation|In lead-zinc ore galena is floated first while sphalerite is depressed, and sphalerite is then activated and floated.
++ 2|Limits|Very fine slime and very coarse particles float poorly, and tailings water must be treated.
+E 10|Discuss comminution and its stages.
++ 2|Purpose|Size reduction frees valuable mineral from gangue and gives a suitable size for later steps.
++ 2|Crushing|Jaw and gyratory crushers are primary, and cone and roll crushers are secondary. They work dry by compression.
++ 2|Grinding|Rod and ball mills work wet by impact and abrasion to below 0.2 mm, in closed circuit with a cyclone.
++ 2|Energy|Bond's law relates energy to size. Grinding uses about half of a plant's power, so overgrinding is avoided.
++ 2|Control|Screens and classifiers return coarse particles and remove fines early.
+# Physical Metallurgy|Heat treatment of steel|materials science, mechanics|abumet
+S Same composition, different cooling, different steel.
+## Iron-carbon points
+l **0.8 percent C at 727 °C:** austenite becomes pearlite. Below 0.8: ferrite first. Above: cementite first.
+## Cooling from austenite
+t Treatment|Cooling|Result
+r Annealing|furnace|soft
+r Normalising|still air|finer, stronger
+r Quenching|water, oil|martensite, hard, brittle
+r Tempering|reheat 200 to 600 °C|tough
+## Alloying
+l **Cr** corrosion, hardness. **Ni** toughness. **Mo** stops temper brittleness. **Mn** ties up sulphur. Stainless needs about **10.5 percent Cr** or more.
+## Age hardening
+l Solution treat, quench, age. Used for aluminium with 4 percent copper.
+## Questions
+q A steel has 0.4 percent C. Find the pearlite fraction after slow cooling.
+a (0.4 − 0.02) ÷ (0.8 − 0.02) = 49 percent.
+q Why is a quenched gear tempered at once?
+a Martensite is brittle and holds stress. It may crack.
+E 15|Discuss heat treatment of plain carbon steel, with structures and uses.
++ 2|Basis|Heating forms austenite, and the rate of cooling decides what it becomes.
++ 3|Annealing and normalising|Slow furnace cooling gives coarse pearlite and ferrite for machining. Air cooling gives finer grains and higher strength.
++ 4|Hardening|Rapid quenching traps carbon in a body-centred tetragonal structure called martensite. It needs about 0.3 percent carbon or more, and cooling faster than the critical rate.
++ 3|Tempering|Reheating forms fine carbides in ferrite. Low temperature keeps hardness for tools, and high temperature gives toughness for shafts.
++ 3|Surface hardening|Carburising, nitriding and induction hardening give a hard skin with a tough core for gears and cams.
+E 10|Explain hardenability and the Jominy test.
++ 2|Meaning|Hardenability is the depth to which steel can be hardened. It differs from greatest hardness, which depends on carbon.
++ 2|Test|A bar 25 mm in diameter and 100 mm long is heated to austenite and quenched by water at one end only.
++ 2|Reading|Hardness is measured along the length. It falls quickly in plain steel and slowly in alloy steel.
++ 2|Factors|Cr, Mo, Mn and larger austenite grains raise hardenability.
++ 2|Use|Curves help choose steel for thick parts, which can then be quenched in oil with less distortion.
+# Ceramic Materials|Clay, glass and refractories|chemistry, materials|abumet
+S Strong bonds make ceramics hard and heat resistant. No slip makes them brittle.
+## Classes
+t Class|Example
+r Clay products|brick, porcelain
+r Glass|bottles, windows
+r Refractory|fireclay, alumina, magnesia
+r Engineering|alumina, silicon carbide
+## Making
+l **Prepare, shape, dry, fire.** Dry slowly or it cracks.
+l **Sintering:** particles join by diffusion below melting. Pores shrink.
+## Brittle strength
+f \sigma_f=\sqrt{\frac{2E\gamma}{\pi a}}\quad\text{(Griffith)}
+l Much stronger in **compression** than in tension.
+## Refractory choice
+l Acid slag: silica. Basic slag: **magnesia**. Match lining to slag.
+## Questions
+q A crack becomes 4 times as long. How does strength change?
+a It halves.
+q Why does a thick glass cup crack in hot water?
+a The inside expands before the outside, and the glass conducts heat poorly.
+E 15|Discuss refractories: properties, classification, manufacture and use in Nigerian industry.
++ 2|Definition|Refractories are materials that keep strength and shape at high temperature in contact with slag, metal and gas.
++ 3|Properties|High melting point, strength when hot, resistance to thermal shock and slag, low permeability and suitable conductivity are needed.
++ 3|Classification|Acid types are silica and fireclay, basic types are magnesia and dolomite, and neutral types are alumina, chromite and carbon.
++ 4|Manufacture|Raw clay or mineral is crushed, graded, mixed, pressed, dried and fired at 1300 to 1700 °C. Tests include refractoriness, porosity, shrinkage and cold crushing strength.
++ 3|Nigeria|Kaolin and fireclay occur in many states, yet steel, cement and glass plants import most linings. Local processing and testing could replace these.
+E 10|Describe glass: structure, manufacture and tempering.
++ 2|Structure|Glass is a solid without long-range order, made by cooling a melt too fast to crystallise.
++ 2|Composition|Soda-lime glass has silica as former, soda to lower melting, and lime for stability.
++ 2|Manufacture|The batch is melted near 1500 °C and shaped by blowing, pressing or floating on tin, then annealed.
++ 2|Tempering|The surface is cooled quickly with air. The centre then contracts and puts the surface in compression.
++ 2|Effect|Tempered glass is several times stronger and breaks into small blunt pieces.
+# Corrosion Engineering|Metal returning to its ore|electrochemistry, materials|abumet
+S Four things are needed: anode, cathode, electrolyte, metal path. Remove one.
+## Reactions
+f Fe\rightarrow Fe^{2+}+2e^-\qquad O_2+2H_2O+4e^-\rightarrow4OH^-
+## Rate
+f CR=\frac{87.6\,W}{\rho AT}\quad(\text{mm/yr; mg, g/cm}^3,\text{cm}^2,\text{h})
+## Forms
+t Form|Where
+r Galvanic|two metals joined
+r Pitting|stainless steel in chloride
+r Crevice|under gaskets
+r Stress corrosion|tension plus special liquid
+r Microbial|buried pipes, SRB
+## Protection
+l Design, material, coating, inhibitor, **cathodic protection**.
+l Buried steel is protected at **−0.85 V** against Cu/CuSO₄.
+## Questions
+q A steel bolt in a copper plate, or a copper bolt in a steel plate. Which is worse?
+a The steel bolt. A small anode with a large cathode corrodes fast.
+q Loss 100 mg, ρ = 7.86, A = 20 cm², 500 h. Find the rate.
+a 8760 ÷ 78 600 = 0.11 mm/yr.
+E 15|Discuss corrosion of buried pipelines in the Niger Delta and its control.
++ 2|Problem|Pipelines cross wet, salty and swampy soil with low resistivity. Leaks cause pollution, fire and loss.
++ 4|Causes|Different soils and oxygen levels form long-line cells. Sulphate-reducing bacteria grow where oxygen is absent, coatings are damaged, and carbon dioxide and hydrogen sulphide corrode inside.
++ 3|Coating|Fusion bonded epoxy or three-layer polyethylene is the first defence.
++ 3|Cathodic protection|Sacrificial magnesium or zinc anodes suit short lines. Impressed current suits long ones. Potential is kept at −0.85 V or more negative against copper sulphate, but not so far that coatings lift.
++ 3|Internal control and inspection|Gas is dried, inhibitors are added, pigs clean and inspect the line, and coupons and surveys track the rate.
+E 10|Explain passivity and pitting corrosion of stainless steel.
++ 2|Passivity|Chromium above about 10.5 percent forms a thin, self-healing oxide that stops corrosion.
++ 2|Breakdown|Chloride ions break the film at weak points such as manganese sulphide inclusions.
++ 2|Growth|The pit becomes acidic and rich in chloride, so it grows quickly while the rest of the surface acts as cathode.
++ 2|Danger|Weight loss is small but the wall may be pierced, and pits may start stress corrosion cracks.
++ 2|Prevention|Molybdenum grades such as 316, smooth clean surfaces, low chloride and no stagnant water reduce it.
+# Extractive Metallurgy|Three routes from ore to metal|chemistry, thermodynamics|abumet
+S Pyro uses heat, hydro uses solution, electro uses current. Grade and stability choose.
+## Ellingham diagram
+l The **lower line reduces the oxide of the higher line** at that temperature.
+l The CO line slopes down, so carbon reduces most oxides when hot enough.
+## By metal
+t Metal|Route
+r Iron|blast furnace, or direct reduction
+r Aluminium|Bayer, then Hall-Héroult
+r Copper|smelt and refine, or leach and electrowin
+r Gold|cyanide, then carbon or zinc
+r Zinc|roast, leach, electrowin
+## Faraday
+f m=\frac{MIt}{nF}
+## Questions
+q Why is aluminium not made with carbon in a blast furnace?
+a Its oxide is too stable below about 2000 °C, and carbide forms.
+q 10 000 A for 1 hour deposits how much copper?
+a 63.5 × 3.6 × 10⁷ ÷ (2 × 96 500) = 11.8 kg.
+E 15|Describe the extraction of iron in the blast furnace and compare with direct reduction.
++ 2|Charge|Iron ore, coke and limestone enter at the top, and hot air at about 1000 to 1200 °C enters through tuyeres.
++ 5|Reactions|Coke burns to carbon dioxide, which forms carbon monoxide. This reduces the oxides in steps from Fe₂O₃ to Fe₃O₄, FeO and Fe. Limestone gives lime, which joins silica to form slag.
++ 2|Products|Pig iron has about 4 percent carbon and goes to steelmaking. Slag is used in cement.
++ 3|Direct reduction|Gas from natural gas reduces pellets in the solid state at about 900 °C to sponge iron, which is melted in an electric furnace.
++ 3|Nigeria|Ajaokuta was designed for the blast furnace and Delta Steel, Aladja, for direct reduction. Gas is plentiful and coking coal scarce, so direct reduction has an advantage.
+E 10|Describe the production of aluminium from bauxite.
++ 2|Bayer digestion|Crushed bauxite is digested in hot caustic soda under pressure. Alumina dissolves and red mud remains.
++ 2|Precipitation|The solution is cooled and seeded, aluminium hydroxide forms and is calcined to alumina.
++ 2|Hall-Héroult cell|Alumina dissolved in molten cryolite at about 960 °C is electrolysed with carbon anodes.
++ 2|Energy|About 13 to 15 kWh is needed for each kilogram, so cheap power is essential, as at Ikot Abasi.
++ 2|Environment|Red mud, fluoride and carbon dioxide need control. Recycling uses about 5 percent of the energy.
+# Metal Casting and Welding|Solidification with and without a mould|physical metallurgy, heat transfer|abumet
+S Control where metal freezes last. Defects collect there.
+## Solidification time
+f t=C\left(\frac VA\right)^2\quad\text{(Chvorinov)}
+l The **riser must freeze after the casting**: larger V/A.
+## Gating
+f v=\sqrt{2gh}
+## Weld heat input
+f H=\frac{\eta VI}{v}
+## Zones of a weld
+l **Fusion zone, heat-affected zone, base metal.** Cracks often start in the HAZ.
+f CE=C+\frac{Mn}6+\frac{Cr+Mo+V}5+\frac{Ni+Cu}{15}
+l CE above about **0.45**: preheat.
+## Questions
+q A cube of side 60 mm and a plate 120 × 60 × 30 mm. Which freezes last?
+a The cube. V/A is 10 mm against 8.6 mm, for equal volume.
+q C 0.20, Mn 1.2, Cr 0.3 percent. Find CE.
+a 0.20 + 0.20 + 0.06 = 0.46. Preheat.
+E 15|Discuss weldability of steel and prevention of cracking.
++ 2|Meaning|Weldability is the ease with which sound joints with required properties are made.
++ 3|Hydrogen cracking|It occurs below about 200 °C, hours after welding, when hydrogen, hard martensite and stress are present together.
++ 3|Hot cracking|It occurs during solidification when sulphur and phosphorus form liquid films between grains. Manganese and correct bead shape reduce it.
++ 3|Carbon equivalent|This number estimates hardness of the HAZ. Low-carbon steel needs no preheat, and high values need preheat and slow cooling.
++ 4|Prevention|Low-hydrogen electrodes are baked, joints are cleaned and dried, preheat and interpass temperature are controlled, restraint is reduced, and post-weld heat treatment is used for thick parts. Joints are inspected 48 hours later.
+E 10|Compare sand casting, die casting and investment casting.
++ 2|Sand casting|A sand mould is used once. It suits any size and small numbers, but surface and accuracy are poor.
++ 2|Die casting|Metal is forced under pressure into a steel die. It is fast and accurate for zinc and aluminium.
++ 2|Investment casting|A wax pattern is coated with ceramic and melted out. It gives fine detail in alloys that are hard to machine.
++ 2|Cost|Sand has low tooling cost. Dies are expensive and need thousands of parts. Investment has high labour cost.
++ 2|Examples|Engine blocks, carburettor bodies and turbine blades are typical in that order.
+# Polymer Engineering|Chains, temperature and time|organic chemistry, materials|abumet
+S Below T_g a polymer is glass. Above it, rubber. Time acts like temperature.
+## Two families
+t |Thermoplastic|Thermoset
+r Links|none|cross-linked
+r Heating|softens|chars
+r Example|PE, PVC, PET|epoxy, Bakelite
+## Chain length
+f \overline{M_n}=\frac{\sum N_iM_i}{\sum N_i}\qquad \overline{X_n}=\frac1{1-p}\ \text{(step growth)}
+## Behaviour
+l **Creep:** strain grows under constant load. **Relaxation:** stress falls at constant strain.
+## Processing
+l Extrusion: pipe, film. Injection: buckets, crates. Blow: bottles.
+## Composite
+f E_c=E_fV_f+E_m(1-V_f)
+## Questions
+q Conversion p = 0.99 in step growth. Find the average number of units.
+a 100.
+q E_f = 70, E_m = 3 GPa, V_f = 0.5. Find E along the fibres.
+a 36.5 GPa.
+E 15|Compare addition and condensation polymerisation, with examples.
++ 3|Addition|Unsaturated monomers add to an active end in initiation, propagation and termination. No small molecule is lost. Polyethylene, PVC and polystyrene are examples.
++ 3|Condensation|Molecules with two functional groups join and usually lose water or another small molecule. Nylon 6,6, PET and phenolics are examples.
++ 3|Growth of chains|In addition, long chains form at once and monomer falls slowly. In condensation, long chains appear only at very high conversion.
++ 3|Control|Addition uses initiator, temperature and transfer agents. Condensation needs exact balance of groups and removal of water.
++ 3|Industrial methods|Bulk, solution, suspension and emulsion methods differ in removal of heat and purity.
+E 10|Discuss the effect of temperature and structure on the mechanical properties of polymers.
++ 2|Glass transition|Below it chains are frozen and the material is hard and brittle. Above it segments move and it is leathery or rubbery.
++ 2|Crystallinity|Regular chains pack and give higher strength, density and melting point, as in HDPE.
++ 2|Cross-links|Few links give rubber its return. Many make a rigid thermoset.
++ 2|Additives|Plasticisers lower Tg, fillers stiffen, and stabilisers resist sunlight and heat.
++ 2|Time|Slow loading or long time gives the same softening as higher temperature, so creep is included in design.

@@ -1,0 +1,636 @@
+# Control Systems|Feedback and stability|mathematics, circuits|general
+S Compare the output with the target. Act on the difference. Do not act too hard.
+## Closed loop
+f \frac{C}{R}=\frac{G}{1+GH}
+l Feedback reduces error and the effect of disturbance, but may cause **oscillation**.
+## Second order
+f \frac{\omega_n^2}{s^2+2\zeta\omega_ns+\omega_n^2}
+l ζ below 1: overshoot. ζ = 1: fastest without overshoot. ζ above 1: slow.
+## Stability
+l All poles must lie in the **left half** of the s-plane.
+l **Routh:** no sign change in the first column.
+## PID
+l **P** acts on error now, **I** on past error, **D** on its rate. Integral action removes steady error.
+## Questions
+q G = 10/(s + 2), H = 1. Find the closed-loop pole.
+a s + 12 = 0, so −12. Faster than −2.
+q s³ + 2s² + 3s + 10 = 0. Stable?
+a Routh: (6 − 10)/2 = −2. A sign change, so unstable.
+E 15|Compare open-loop with closed-loop control and explain PID control with an example.
++ 3|Open loop|The output is not measured. A toaster timer is an example. It is cheap and stable but cannot correct errors.
++ 3|Closed loop|The output is measured and compared with the set point, and the error drives the controller. An air conditioner with a thermostat is an example.
++ 2|Effect of feedback|It reduces error, disturbance and sensitivity, but adds cost and may become unstable.
++ 4|PID terms|Proportional action gives output in proportion to error. Integral action removes steady error but slows recovery. Derivative action opposes fast change and adds damping, but amplifies noise.
++ 3|Example and tuning|In a boiler level control, P opens the valve, I removes the remaining offset, and D limits overshoot. Gains may be set by the Ziegler-Nichols method.
+E 10|Explain stability and the use of the Routh-Hurwitz criterion.
++ 2|Meaning|A system is stable if a bounded input gives a bounded output.
++ 2|Poles|This needs all roots of the characteristic equation to have negative real parts.
++ 2|Necessary condition|All coefficients must be present and have the same sign.
++ 2|Array|Rows are formed from the coefficients, and the number of sign changes in the first column equals the number of roots in the right half-plane.
++ 2|Use|It gives the range of gain for stability without solving the equation. A row of zeros shows roots placed symmetrically, often on the imaginary axis.
+# Heat Transfer|Conduction, convection, radiation|thermodynamics, fluids|general
+S Heat meets resistance as current does. Add resistances in series.
+## Three laws
+f q=-kA\frac{dT}{dx}\qquad q=hA(T_s-T_\infty)\qquad q=\varepsilon\sigma A(T_s^4-T_{sur}^4)
+## Composite wall
+f q=\frac{T_1-T_2}{\sum R}\qquad R_{cond}=\frac{L}{kA}\qquad R_{conv}=\frac1{hA}
+## Dimensionless numbers
+l **Nu** = hL/k, **Pr** = μc/k, **Re**, **Bi** = hL/k of the solid.
+l Bi below 0.1: treat the body as one temperature.
+## Heat exchangers
+f q=UA\,\Delta T_{lm}\qquad \Delta T_{lm}=\frac{\Delta T_1-\Delta T_2}{\ln(\Delta T_1/\Delta T_2)}
+l **Counter flow** needs less area than parallel flow.
+## Questions
+q A wall 0.2 m thick, k = 0.8, has faces at 35 and 25 °C. Find heat flow per m².
+a 0.8 × 10 ÷ 0.2 = 40 W/m².
+q ΔT₁ = 60, ΔT₂ = 30 K. Find the log mean.
+a 30 ÷ ln 2 = 43.3 K.
+E 15|Discuss the three modes of heat transfer and show how they combine in a double-glazed window.
++ 3|Conduction|Heat passes through a material by vibration of particles and free electrons, by Fourier's law. Metals conduct well and still air poorly.
++ 3|Convection|Heat moves with a flowing fluid. It is natural when density differences drive it and forced when a fan or pump does.
++ 3|Radiation|Energy leaves as electromagnetic waves without a medium, in proportion to the fourth power of absolute temperature and to emissivity.
++ 4|Window|Heat passes by convection and radiation to the inner pane, by conduction through glass, by conduction and radiation across the gap, and again to the outside. Most resistance is in the trapped gas.
++ 2|Improvement|Argon filling, a low-emissivity coating and a gap of about 12 to 16 mm, where convection is small, reduce the loss.
+E 10|Compare parallel-flow and counter-flow heat exchangers.
++ 2|Arrangement|In parallel flow both fluids enter at the same end. In counter flow they enter at opposite ends.
++ 2|Temperature difference|Parallel flow starts with a large difference that falls quickly. Counter flow keeps it more even.
++ 2|Log mean|For the same end temperatures counter flow has the larger log mean difference and so needs less area.
++ 2|Outlet limit|In counter flow the cold fluid may leave hotter than the hot fluid's outlet. In parallel flow it cannot.
++ 2|Practice|Counter flow is usual. Parallel flow is used to limit wall temperature. Fouling is allowed for in the overall coefficient.
+# Machine Design II|Gears, bearings, belts and springs|machine design, dynamics|general
+S Transmit power without slip, wear or breakage. Each element has one weak mode.
+## Gears
+f \frac{N_1}{N_2}=\frac{z_2}{z_1}\qquad m=\frac{d}{z}
+f \sigma=\frac{F_t}{b\,m\,Y}\quad\text{(Lewis)}
+l Fails by tooth bending or surface pitting.
+## Rolling bearings
+f L_{10}=\left(\frac CP\right)^{a}\times10^6\text{ rev},\quad a=3\text{ ball},\ 10/3\text{ roller}
+## Belts
+f \frac{T_1}{T_2}=e^{\mu\theta}\qquad P=(T_1-T_2)v
+## Springs
+f \delta=\frac{8FD^3n}{Gd^4}
+## Questions
+q Load on a ball bearing doubles. What happens to its life?
+a It falls to one eighth.
+q A pinion of 20 teeth at 1500 rev/min drives a gear of 60. Find the gear speed.
+a 500 rev/min.
+E 15|Discuss the design of spur gears, including modes of failure and the reasons for the involute profile.
++ 2|Function|Spur gears transmit power between parallel shafts with a constant speed ratio.
++ 3|Involute profile|It gives constant velocity ratio and pressure angle even if centre distance changes slightly, and is easy to cut with a straight rack.
++ 4|Failure|Teeth break by bending fatigue, or surfaces pit under contact stress, wear by dirt, or score when the oil film fails.
++ 4|Procedure|Ratio and teeth are chosen to avoid interference, usually 17 or more. Module is found from the Lewis equation with a dynamic factor, and contact stress is checked.
++ 2|Material and lubrication|Hardened alloy steel is used for heavy load, with the pinion harder than the gear, and oil bath lubrication.
+E 10|Compare rolling and journal bearings.
++ 2|Principle|Rolling bearings carry load on balls or rollers. Journal bearings carry it on an oil film.
++ 2|Friction|Rolling bearings have low starting friction. Journal bearings have high friction at start but low when the film forms.
++ 2|Load and speed|Journal bearings suit heavy, shock and high-speed loads. Rolling bearings suit moderate load and frequent starting.
++ 2|Life and failure|Rolling bearings fail by fatigue after a predictable life. Journal bearings last long if the film is kept.
++ 2|Cost and use|Rolling bearings are standard and easily replaced, as in motors. Journal bearings are used in engines and turbines.
+# Automobile Engineering|How a car makes and controls power|thermodynamics, machine design|general
+S Engine, clutch, gearbox, propeller shaft, differential, wheels. Follow the torque.
+## Four strokes
+l **Intake, compression, power, exhaust:** two turns of the crankshaft.
+t |Petrol|Diesel
+r Ignition|spark|compression
+r Compression ratio|8 to 12|14 to 22
+r Efficiency|lower|higher
+## Power
+f P_b=\frac{2\pi NT}{60}\qquad P_i=\frac{p_mLANn}{60}\ (\text{four stroke: }N/2)
+## Differential
+l Lets the outer wheel turn faster in a bend.
+## Brakes
+l Hydraulic pressure is equal at all wheels. **ABS** releases and reapplies to prevent locking, so the car can still steer.
+## Questions
+q An engine gives 120 N m at 4000 rev/min. Find brake power.
+a 2π × 4000 × 120 ÷ 60 = 50.3 kW.
+q White smoke and falling coolant. What is likely?
+a Coolant is burning: a leaking head gasket.
+E 15|Compare spark-ignition and compression-ignition engines.
++ 3|Cycle and fuel|The petrol engine approximates the Otto cycle and draws in air with fuel, or injects it directly. The diesel engine draws in air only and injects fuel near the end of compression.
++ 3|Ignition and compression|A spark ignites petrol at ratios of 8 to 12, limited by knock. Diesel ignites by hot air at 14 to 22.
++ 3|Efficiency and torque|Diesel gives higher thermal efficiency and more torque at low speed. Petrol runs faster and more smoothly.
++ 3|Construction and cost|Diesel parts are heavier and the injection system costs more, but fuel use is lower.
++ 3|Emissions and use|Petrol produces more carbon monoxide and hydrocarbons; diesel more soot and nitrogen oxides. Petrol suits cars and diesel suits lorries and generators.
+E 10|Describe the engine cooling and lubrication systems and the effects of their failure.
++ 2|Need for cooling|About a third of the fuel's heat must be removed, or metal expands, oil breaks down and pistons seize.
++ 2|Water cooling|A pump moves coolant through the block and radiator. A thermostat holds it near 90 °C and a pressure cap raises the boiling point.
++ 2|Need for lubrication|Oil separates moving surfaces, removes heat, seals the rings and carries away dirt.
++ 2|Pressure system|A pump lifts oil from the sump through a filter to the bearings, camshaft and cylinder walls.
++ 2|Failure|Overheating warps the head and blows the gasket. Loss of oil pressure destroys bearings in minutes. Level and colour are checked regularly.
+# Industrial Engineering|Doing more with what you have|statistics, economics|general
+S Measure the work, find the bottleneck, improve it, measure again.
+## Work measurement
+f \text{normal time}=\text{observed}\times\text{rating}\qquad \text{standard}=\frac{\text{normal}}{1-\text{allowance}}
+## Inventory
+f EOQ=\sqrt{\frac{2DS}{H}}
+## Break-even
+f Q=\frac{F}{p-v}
+## Productivity
+f \text{productivity}=\frac{\text{output}}{\text{input}}
+## Quality
+l **Control chart limits:** mean ± 3 standard errors. A point outside means look for a special cause.
+## Questions
+q D = 1000 units a year, S = ₦2000, H = ₦100. Find the EOQ.
+a √(2 × 1000 × 2000 ÷ 100) = 200 units.
+q Fixed cost ₦600 000, price ₦500, variable cost ₦300. Find break-even.
+a 3000 units.
+E 15|Discuss inventory control and derive the economic order quantity.
++ 2|Purpose|Inventory protects against delay and changing demand, but ties up money and space.
++ 2|Costs|These are purchase, ordering, holding and shortage costs.
++ 5|Derivation|Annual cost is DS/Q + QH/2. Setting the derivative −DS/Q² + H/2 to zero gives Q = √(2DS/H). The second derivative is positive, so cost is least, and there ordering and holding costs are equal.
++ 3|Assumptions|Demand and lead time are known and constant, price does not change with quantity, and shortages are not allowed.
++ 3|Practice|A reorder point with safety stock is used. ABC analysis gives closest control to the few items of highest value, and just-in-time reduces stock further.
+E 10|Explain work study and its two parts, with an example from a Nigerian factory.
++ 2|Meaning|Work study examines human work to improve the use of people, machines and materials.
++ 2|Method study|It selects a job, records it with charts, examines each step, develops a better method, installs it and maintains it.
++ 2|Work measurement|It finds the time a qualified worker needs at a defined rate, by stopwatch, work sampling or standard data.
++ 2|Link|Method study comes first, since there is no value in timing a bad method.
++ 2|Example|In a sachet water plant, moving the sealing table beside the filler removes walking, and timing then sets a fair daily target.
+# Circuit Theory|Two theorems and one frequency|mathematics, electronics|unizik
+S Reduce the network seen by the load to one source and one resistance.
+## Theorems
+l **Thevenin:** open-circuit voltage in series with resistance seen with sources off.
+f P_{max}=\frac{V_{th}^2}{4R_{th}}\quad\text{when }R_L=R_{th}
+## Alternating current
+f Z=R+j\left(\omega L-\frac1{\omega C}\right)\qquad f_0=\frac1{2\pi\sqrt{LC}}
+l At series resonance Z = R, and current is greatest.
+## Transients
+f \tau_{RL}=\frac LR\qquad \tau_{RC}=RC
+l After 5 time constants the change is over 99 percent complete.
+## Power
+f S=P+jQ\qquad \text{pf}=\cos\phi
+## Questions
+q V_th = 12 V and R_th = 3 Ω. Find the greatest load power.
+a 144 ÷ 12 = 12 W.
+q L = 10 mH, C = 1 µF. Find the resonant frequency.
+a 1 ÷ (2π × 10⁻⁴) = 1.59 kHz.
+E 15|State Thevenin's and Norton's theorems, explain how to find the equivalents, and prove the maximum power transfer theorem.
++ 3|Thevenin|Any linear two-terminal network can be replaced by a voltage source equal to its open-circuit voltage in series with its equivalent resistance.
++ 2|Norton|It can also be replaced by a current source equal to its short-circuit current in parallel with the same resistance.
++ 3|Finding resistance|Independent voltage sources are short-circuited and current sources opened. With dependent sources, the open-circuit voltage is divided by the short-circuit current.
++ 5|Proof|Load power is P = V²R_L/(R_th + R_L)². Setting dP/dR_L = 0 gives (R_th + R_L) − 2R_L = 0, so R_L = R_th.
++ 2|Comment|The power is then V²/4R_th at 50 percent efficiency, so it suits communication circuits and not power supply.
+E 10|Discuss resonance in a series RLC circuit and its applications.
++ 2|Condition|Inductive and capacitive reactances are equal, so the circuit is purely resistive and power factor is one.
++ 2|Frequency|The resonant frequency is one over 2π√(LC).
++ 2|Behaviour|Current is greatest and equals V/R. Voltages across L and C are equal and opposite and may exceed the supply.
++ 2|Quality factor|Q = ω₀L/R = f₀ divided by bandwidth. A high Q gives a sharp response.
++ 2|Uses|It is used in radio tuning, filters, induction heating and wireless power. Unplanned resonance can destroy insulation.
+# Electrical Machines I|Transformers and energy conversion|circuit theory, magnetism|unizik
+S Changing flux links two windings. Volts per turn are the same in both.
+## Ideal transformer
+f \frac{V_1}{V_2}=\frac{N_1}{N_2}=\frac{I_2}{I_1}\qquad E=4.44fN\Phi_m
+## Losses
+l **Core loss:** constant, from the open-circuit test. **Copper loss:** varies with load², from the short-circuit test.
+l Greatest efficiency when **copper loss = core loss**.
+## Regulation
+f \frac{V_{NL}-V_{FL}}{V_{FL}}\times100
+## D.C. machine
+f E=\frac{P\Phi NZ}{60A}
+## Questions
+q A 50 kVA transformer has core loss 400 W and full-load copper loss 900 W. Efficiency at full load, unity power factor?
+a 50 000 ÷ 51 300 = 97.5 percent.
+q At what fraction of load is it most efficient?
+a √(400/900) = 0.67.
+E 15|Describe the open-circuit and short-circuit tests on a transformer and how results are used.
++ 2|Purpose|The tests give the equivalent circuit, losses, regulation and efficiency without loading the transformer.
++ 4|Open circuit|Rated voltage is applied to the low-voltage side with the other open. Current is small, so the wattmeter reads core loss, and core resistance and magnetising reactance are found.
++ 4|Short circuit|The low-voltage side is shorted and a small voltage, about 5 percent, drives rated current from the high-voltage side. The wattmeter reads copper loss, giving equivalent resistance and leakage reactance.
++ 3|Efficiency|Efficiency at load x is x·kVA·pf divided by the same plus core loss plus x² times copper loss.
++ 2|Regulation|It is approximately x(R cos φ + X sin φ) divided by rated voltage, with a positive sign for lagging load.
+E 10|Explain the principle of operation of the three-phase induction motor.
++ 2|Rotating field|Three-phase currents in the stator produce a field that rotates at the synchronous speed 120f/P.
++ 2|Induction|The field cuts rotor conductors and induces currents in them.
++ 2|Torque|These currents in the field produce torque in the direction of rotation.
++ 2|Slip|The rotor must run below synchronous speed, or nothing would be induced. Slip is usually 2 to 6 percent.
++ 2|Starting|Starting current is 5 to 7 times rated, so star-delta, autotransformer or soft starters are used.
+# Electronics I|Diodes and transistors at work|physics, circuit theory|unizik
+S Bias sets where the transistor sits. The signal moves it from there.
+## Diode
+l Silicon drops about **0.7 V** forward. Uses: rectifying, clipping, clamping, regulation with a Zener.
+f V_{dc}=\frac{2V_m}{\pi}\quad\text{full wave}
+## BJT
+f I_C=\beta I_B\qquad I_E=I_C+I_B
+t Region|Junctions|Use
+r Active|EB forward, CB reverse|amplifier
+r Saturation|both forward|switch on
+r Cut-off|both reverse|switch off
+## Common-emitter gain
+f A_v\approx-\frac{R_C}{r_e}\qquad r_e=\frac{25\text{ mV}}{I_E}
+## Questions
+q V_CC = 12 V, R_C = 2 kΩ, I_C = 3 mA. Find V_CE with the emitter grounded.
+a 12 − 6 = 6 V, in the middle: good bias.
+q Find the gain with I_E = 1 mA and R_C = 2.5 kΩ.
+a r_e = 25 Ω, so −100.
+E 15|Discuss biasing of the bipolar transistor and compare fixed bias with voltage-divider bias.
++ 2|Need|Biasing sets the d.c. operating point so that the whole signal is amplified without distortion.
++ 2|Q-point|It lies near the centre of the load line, or the output is clipped at cut-off or saturation.
++ 3|Fixed bias|One resistor supplies base current. It is simple, but collector current varies with β and temperature, and thermal runaway may occur.
++ 5|Voltage divider|Two resistors hold base voltage almost constant, and an emitter resistor gives negative feedback. If collector current rises, emitter voltage rises and base-emitter voltage falls, so current returns.
++ 3|Comparison|The divider is nearly independent of β and is standard for amplifiers. A bypass capacitor across the emitter resistor restores a.c. gain.
+E 10|Compare the BJT and the MOSFET.
++ 2|Control|The BJT is controlled by current into the base. The MOSFET is controlled by voltage on the gate.
++ 2|Carriers|The BJT uses electrons and holes. The MOSFET uses one type only.
++ 2|Input resistance|It is a few kilohms for a BJT and extremely high for a MOSFET, because the gate is insulated.
++ 2|Speed, noise and heat|The MOSFET switches faster and is less liable to thermal runaway. The BJT gives higher gain for the same current.
++ 2|Uses|BJTs are used in analogue amplifiers. MOSFETs dominate digital chips and power switching, but need care against static charge.
+# Control Engineering|Frequency response and compensation|circuit theory, mathematics|unizik
+S Plot gain and phase against frequency. The margins show how close the system is to oscillation.
+## From diagram to equation
+l Series blocks multiply. Parallel blocks add. **Mason's rule** handles signal flow graphs.
+## Bode margins
+l **Gain margin:** at the frequency where phase is −180°.
+l **Phase margin:** 180° plus phase where gain is 0 dB. Aim for **45 to 60°**.
+## Root locus
+l Shows how poles move as gain rises, from open-loop poles to zeros.
+## Compensation
+t Type|Effect
+r Lead|more phase margin, faster
+r Lag|less steady error, slower
+## State space
+f \dot x=Ax+Bu,\qquad y=Cx+Du
+l The eigenvalues of A are the poles.
+## Questions
+q Phase is −140° when gain is 0 dB. Find the phase margin.
+a 40°.
+q A type 1 system follows a step. Find its steady error.
+a Zero.
+E 15|Explain gain margin and phase margin with a Bode plot, and how lead compensation improves a system.
++ 3|Bode plot|Gain in decibels and phase in degrees are plotted against log frequency. Factors add, so straight-line approximations are quick.
++ 3|Gain margin|It is the gain in decibels that can be added before instability, read where phase is −180 degrees.
++ 3|Phase margin|It is 180 degrees plus the phase at the gain crossover. Low margin means large overshoot.
++ 4|Lead compensator|Its transfer function K(1 + aTs)/(1 + Ts), with a greater than 1, adds positive phase near crossover. The greatest phase is placed at the new crossover.
++ 2|Result|Phase margin and bandwidth rise, so response is faster with less overshoot, but high-frequency noise is amplified.
+E 10|Discuss steady-state error and system type.
++ 2|Definition|Steady-state error is the difference between input and output after transients have died.
++ 2|Type|The type number is the number of pure integrators in the open-loop transfer function.
++ 2|Step input|A type 0 system has error 1/(1 + Kp). Types 1 and 2 have none.
++ 2|Ramp input|Type 0 fails, type 1 has error 1/Kv, and type 2 has none.
++ 2|Trade-off|Raising gain or type lowers error but reduces stability, so integral action is combined with lead or derivative action.
+# Electronics II|Feedback, power and oscillation|electronics, control|unizik
+S Negative feedback trades gain for quality. Positive feedback makes an oscillator.
+## Negative feedback
+f A_f=\frac{A}{1+A\beta}
+l Gain falls; bandwidth, stability and linearity improve.
+## Oscillator condition
+f |A\beta|=1,\quad \text{phase shift}=0°\text{ or }360°
+## Op-amp
+t Circuit|Gain
+r Inverting|−R_f/R_1
+r Non-inverting|1 + R_f/R_1
+r Follower|1
+## Power amplifiers
+t Class|Conducts|Best efficiency
+r A|360°|25 percent, 50 with transformer
+r B|180°|78.5 percent
+r C|less than 180°|above 80 percent
+## Questions
+q A = 1000 and β = 0.05. Find the closed-loop gain.
+a 1000 ÷ 51 = 19.6, close to 1/β = 20.
+q Class B gives crossover distortion. What cures it?
+a A small forward bias: class AB.
+E 15|Discuss the effects of negative feedback on an amplifier, with derivation of the gain.
++ 4|Derivation|The output is A times the difference between input and βV_o. So V_o(1 + Aβ) = AV_i, and the gain is A/(1 + Aβ).
++ 3|Stability of gain|If Aβ is large the gain is nearly 1/β, set by resistors and independent of the transistor.
++ 3|Bandwidth and distortion|Bandwidth rises and distortion and noise fall by the factor 1 + Aβ.
++ 3|Impedance|Series mixing raises input resistance and shunt mixing lowers it. Voltage sampling lowers output resistance and current sampling raises it.
++ 2|Cost|Gain is reduced, so more stages are needed, and excess phase shift at high frequency may cause oscillation.
+E 10|Describe the operation of an oscillator and compare RC, LC and crystal types.
++ 2|Principle|An oscillator changes d.c. to an a.c. signal by positive feedback, started by noise.
++ 2|Barkhausen condition|The loop gain must be one and the total phase shift zero or 360 degrees.
++ 2|RC types|Phase shift and Wien bridge circuits suit audio frequencies. The Wien bridge frequency is 1/(2πRC) with an amplifier gain of 3.
++ 2|LC types|Hartley uses a tapped inductor and Colpitts a tapped capacitor. They suit radio frequencies.
++ 2|Crystal|A quartz crystal with very high Q gives excellent stability for clocks and transmitters.
+# Power Systems I|Generation, lines and the per-unit system|machines, circuits|unizik
+S Send power at high voltage. For the same power, current falls, and loss falls with current squared.
+## Line loss
+f P=\sqrt3VI\cos\phi\qquad P_{loss}=3I^2R
+## Per unit
+f Z_{base}=\frac{V_{base}^2}{S_{base}}\qquad Z_{pu,new}=Z_{pu,old}\frac{S_{new}}{S_{old}}\left(\frac{V_{old}}{V_{new}}\right)^2
+## Load
+f \text{load factor}=\frac{\text{average load}}{\text{peak load}}
+## Lines
+l Short: under 80 km. Medium: 80 to 250 km. Long: above 250 km.
+l Nigerian grid: **330 and 132 kV**, 50 Hz.
+## Questions
+q Voltage is raised 10 times for the same power. By what factor does loss fall?
+a 100.
+q A plant sends out 480 MWh in a day with a peak of 40 MW. Find the load factor.
+a 20 ÷ 40 = 50 percent.
+E 15|Discuss the problems of electricity supply in Nigeria and suggest engineering solutions.
++ 2|Structure|Generation companies, the transmission company and distribution companies supply power, mainly from gas and hydro plants. The Electricity Act of 2023 lets states regulate their own markets.
++ 3|Generation problems|Gas shortage, pipeline damage, poor maintenance and seasonal water levels keep output far below installed capacity.
++ 3|Transmission problems|A weak radial 330 kV grid, few spare lines, poor frequency control and vandalism cause repeated collapse.
++ 3|Distribution problems|Overloaded transformers, high losses, theft and poor metering reduce supply and income.
++ 4|Solutions|Useful steps include more gas supply, spinning reserve and automatic load shedding, new lines and SCADA, prepaid meters, capacitor banks, and embedded solar mini-grids.
+E 10|Explain power factor correction and its benefits.
++ 2|Meaning|Power factor is real power divided by apparent power. Motors and transformers make it lag.
++ 2|Effect of low value|Current is larger for the same power, so losses, voltage drop and equipment size rise, and tariffs may include a penalty.
++ 2|Method|Capacitors, synchronous condensers or static compensators supply reactive power near the load.
++ 2|Calculation|The capacitor rating is P(tan φ₁ − tan φ₂). For 100 kW raised from 0.7 to 0.95 it is 100(1.020 − 0.329) = 69 kvar.
++ 2|Benefits|Losses and bills fall, voltage improves, and existing plant can carry more load.
+# Power Systems II|Faults, load flow and stability|power systems, control|unizik
+S Plan for the normal day with load flow. Plan for the bad day with fault analysis.
+## Bus types
+t Bus|Known|Found
+r Slack|V, angle|P, Q
+r Generator|P, V|Q, angle
+r Load|P, Q|V, angle
+## Three-phase fault
+f S_{fault}=\frac{S_{base}}{X_{pu}}
+## Unsymmetrical faults
+l **Symmetrical components:** positive, negative, zero sequence.
+l Single line to ground is the most common. All three networks join in series.
+## Stability
+f P=\frac{EV}{X}\sin\delta
+l **Equal area criterion:** accelerating area must not exceed decelerating area.
+## Protection
+l Fast, selective, sensitive, reliable. **Distance, differential, overcurrent** relays.
+## Questions
+q Base 100 MVA, reactance to the fault 0.2 per unit. Find the fault level.
+a 500 MVA.
+q Which bus supplies the losses that are unknown before solution?
+a The slack bus.
+E 15|Discuss power system stability and methods of improving it.
++ 2|Definition|Stability is the ability of the system to return to steady operation after a disturbance, with machines in step.
++ 3|Types|Rotor angle, frequency and voltage stability are distinguished. Angle stability may be small-signal or transient.
++ 4|Swing and equal area|After a fault, electrical output falls and the rotor accelerates. The system is stable if the area gained during acceleration can be balanced before δ passes its limit. The fault must clear before the critical angle.
++ 4|Improvement|Fast breakers and automatic reclosing, high-speed excitation, parallel lines, series capacitors, fast valving, braking resistors and load shedding raise the limit.
++ 2|Nigerian example|A radial grid with little reserve is easily upset by loss of one large unit, which explains many collapses.
+E 10|Compare the Gauss-Seidel and Newton-Raphson methods of load flow.
++ 2|Purpose|Load flow finds voltage and angle at each bus, and the flow in each line, for planning and operation.
++ 2|Gauss-Seidel|Each voltage is updated in turn using latest values. It is simple and uses little memory.
++ 2|Its limit|Convergence is slow and the number of iterations grows with the system.
++ 2|Newton-Raphson|Power mismatches are reduced with a Jacobian matrix. It converges in about 3 to 5 iterations whatever the size.
++ 2|Choice|Newton-Raphson suits large systems but needs more memory and a good start. The fast decoupled method is a quicker form.
+# Telecommunications Engineering|Moving information through noise|signals, electronics|unizik
+S Bandwidth and noise set the limit. Modulation decides how near you come to it.
+## Shannon's limit
+f C=B\log_2(1+SNR)
+## Modulation
+t Type|Bandwidth|Note
+r AM|2f_m|simple, wastes power
+r SSB|f_m|saves power and bandwidth
+r FM|2(Δf + f_m)|resists noise
+## Sampling
+f f_s\ge2f_m
+## Radio link
+f L_{dB}=32.4+20\log f_{MHz}+20\log d_{km}
+## Noise figure
+l The **first stage** matters most, so a low-noise amplifier sits at the antenna.
+## Questions
+q B = 4 kHz and SNR = 1023. Find the capacity.
+a 4000 × 10 = 40 kbit/s.
+q Speech up to 3.4 kHz is sampled at 8 kHz with 8 bits. Find the bit rate.
+a 64 kbit/s.
+E 15|Compare amplitude and frequency modulation under bandwidth, power, noise and application.
++ 2|Definitions|In AM the carrier's amplitude varies with the message. In FM its frequency varies while amplitude is constant.
++ 3|Bandwidth|AM needs twice the message frequency. FM by Carson's rule needs 2(Δf + f_m), about 180 to 200 kHz for broadcasting.
++ 3|Power|At full modulation only one third of AM power is in the sidebands. FM power is constant, so efficient class C amplifiers can be used.
++ 3|Noise|Noise mostly changes amplitude. FM receivers limit amplitude, so quality is better above threshold.
++ 4|Application|AM travels far by ground and sky wave and suits wide coverage and aircraft. FM is line of sight, with better sound, and suits local stations.
+E 10|Describe the cellular principle in mobile communication.
++ 2|Cells|A service area is divided into cells, each with a low-power base station.
++ 2|Frequency reuse|The same channels are used again in cells far enough apart, so a small spectrum serves many users.
++ 2|Handover|A call passes to the next cell without a break as the user moves.
++ 2|Capacity|Capacity rises by splitting cells, sectoring antennas and adding small cells.
++ 2|Generations|2G brought digital voice, 3G data, 4G all-IP broadband, and 5G high speed and low delay. Power supply and fibre links are the main limits in Nigeria.
+# Chemical Reaction Engineering|Choosing and sizing the reactor|kinetics, mass balance|mouauch
+S Mole balance, rate law, stoichiometry, combine. Every reactor uses this order.
+## Rate
+f -r_A=kC_A^n\qquad k=Ae^{-E/RT}
+## Design equations
+t Reactor|Equation
+r Batch|t = N_{A0}∫dX/(−r_{A}V)
+r CSTR|V = F_{A0}X/(−r_{A})
+r PFR|V = F_{A0}∫dX/(−r_{A})
+l For positive order, a **PFR needs less volume** than a CSTR.
+## First order, constant volume
+f \tau_{CSTR}=\frac{X}{k(1-X)}\qquad \tau_{PFR}=\frac1k\ln\frac1{1-X}
+## Questions
+q k = 0.1 per minute and X = 0.9. Find the space time in each reactor.
+a CSTR 90 minutes; PFR 23 minutes.
+q The rate doubles from 300 K to 310 K. Find the activation energy.
+a R ln 2 ÷ (1/300 − 1/310) = 53.6 kJ/mol.
+E 15|Compare batch, continuous stirred tank and plug flow reactors.
++ 3|Batch|All reactants are charged and removed together. It is flexible and suits small, costly products such as drugs, but has dead time and high labour.
++ 3|CSTR|Feed and product flow steadily and mixing is perfect, so the reactor works at the exit concentration. Temperature control is easy.
++ 3|PFR|Fluid moves through a tube without mixing along its length, so concentration falls gradually. Conversion per volume is highest for positive orders.
++ 3|Sizing|On a plot of F_A0/(−r_A) against X, the CSTR volume is a rectangle and the PFR volume is the area under the curve.
++ 3|Choice|Heat effects, phase, selectivity and scale decide. Several CSTRs in series approach a PFR.
+E 10|Discuss catalysis and catalyst deactivation.
++ 2|Definition|A catalyst raises the rate by a path of lower activation energy and is not consumed. Equilibrium is unchanged.
++ 2|Types|Homogeneous catalysts share the phase of the reactants. Heterogeneous ones are usually solids and are easier to separate.
++ 3|Steps on a solid|Reactants diffuse to the surface and into pores, adsorb, react, desorb and diffuse out. The slowest step controls.
++ 3|Deactivation|Poisoning by sulphur, coking by carbon, and sintering by heat reduce activity. Feed cleaning, regeneration by burning, and temperature control are used.
+# Mass Transfer Operations|Separating by concentration difference|thermodynamics, transport|mouauch
+S A difference in concentration drives transfer. Equilibrium stops it.
+## Diffusion
+f J_A=-D_{AB}\frac{dC_A}{dz}\qquad N_A=k_c(C_{A1}-C_{A2})
+## Distillation
+f y=\frac{\alpha x}{1+(\alpha-1)x}
+f y=\frac{R}{R+1}x+\frac{x_D}{R+1}\quad\text{rectifying line}
+l **Total reflux:** fewest stages. **Minimum reflux:** infinite stages. Work at 1.2 to 1.5 times the minimum.
+## Absorption
+f \text{height}=HTU\times NTU
+l Favoured by **high pressure and low temperature**.
+## Drying
+l Constant rate first, then falling rate below the critical moisture.
+## Questions
+q α = 2.5 and x = 0.4. Find y at equilibrium.
+a 1.0 ÷ 1.6 = 0.625.
+q R = 3 and x_D = 0.96. Find the intercept of the rectifying line.
+a 0.96 ÷ 4 = 0.24.
+E 15|Describe the McCabe-Thiele method for finding the number of stages in binary distillation.
++ 3|Assumptions|Molar overflow is constant, heat losses are negligible, pressure is constant, and each ideal stage reaches equilibrium.
++ 2|Equilibrium curve|y against x for the more volatile component is drawn with the 45 degree line.
++ 5|Operating lines|The rectifying line starts at x_D on the diagonal with slope R/(R + 1). The feed line starts at x_F with slope q/(q − 1). The stripping line joins x_B to the crossing point.
++ 3|Stepping|Steps are drawn between the curve and the lines from x_D to x_B. Each is one ideal stage. The feed enters at the step that crosses the intersection.
++ 2|Real stages|The number is divided by tray efficiency, and the reboiler counts as one stage.
+E 10|Discuss gas absorption in packed columns, and compare with tray columns.
++ 2|Principle|A gas component dissolves in a liquid flowing down while gas rises, as in removing carbon dioxide with amines.
++ 2|Two-film theory|Resistance lies in thin gas and liquid films. A very soluble gas is controlled by the gas film.
++ 2|Design|Height is the height of a transfer unit times the number of units. Diameter is set below flooding.
++ 2|Packed columns|They have low pressure drop, suit corrosive or foaming liquids and small diameters.
++ 2|Tray columns|They suit large diameters, dirty liquids and wide changes in flow, and are easier to clean.
+# Process Fluid Mechanics|Pumps, packed beds and moving particles|fluid mechanics, mass transfer|mouauch
+S A pump adds head. Pipes, fittings and beds take it away.
+## Energy with a pump
+f h_p=\frac{\Delta p}{\rho g}+\frac{\Delta v^2}{2g}+\Delta z+h_f
+f P=\frac{\rho gQh}{\eta}
+## Cavitation
+l Keep **NPSH available above NPSH required**. Lower the pump, cool the liquid, widen the suction pipe.
+## Packed bed
+f \frac{\Delta p}{L}=\frac{150\mu v(1-\varepsilon)^2}{d_p^2\varepsilon^3}+\frac{1.75\rho v^2(1-\varepsilon)}{d_p\varepsilon^3}
+## Settling, small spheres
+f v_t=\frac{(\rho_p-\rho)gd^2}{18\mu}
+## Questions
+q Q = 0.02 m³/s of water, head 25 m, efficiency 70 percent. Find pump power.
+a 1000 × 9.81 × 0.02 × 25 ÷ 0.7 = 7.0 kW.
+q Particle diameter is halved in slow settling. How does velocity change?
+a It falls to one quarter.
+E 15|Discuss centrifugal pumps: operation, characteristic curves, cavitation and selection.
++ 3|Operation|A rotating impeller throws liquid outward and gives it velocity, which the volute changes to pressure. The pump must be primed.
++ 3|Curves|Head falls as flow increases, power rises, and efficiency has a peak. The operating point is where the pump curve meets the system curve.
++ 4|Cavitation|If pressure at the inlet falls below vapour pressure, bubbles form and collapse, causing noise, pitting and loss of head. Available NPSH must exceed the required value.
++ 2|Combination|Pumps in series add heads. Pumps in parallel add flows.
++ 3|Selection|Flow, head, viscosity, solids, corrosion and suction conditions are considered. Positive displacement pumps suit thick liquids and high pressure.
+E 10|Explain fluidisation and its industrial uses.
++ 2|Meaning|When fluid flows up through a bed fast enough, particles are lifted and the bed behaves like a liquid.
++ 2|Minimum velocity|It starts when pressure drop equals the weight of the bed per unit area. After that pressure drop stays almost constant.
++ 2|Types|Liquid beds expand smoothly. Gas beds form bubbles.
++ 2|Advantages and limits|Mixing and heat transfer are excellent, but particles wear, are carried away and erode the vessel.
++ 2|Uses|Catalytic cracking, drying, coal combustion and coating of tablets use it.
+# Heat Transfer Operations|Exchangers, evaporators and condensers|thermodynamics, fluids|mouauch
+S q = UAΔT. Find what limits U, and improve that side only.
+## Overall coefficient
+f \frac1U=\frac1{h_o}+R_{fo}+\frac{x}{k}+R_{fi}+\frac1{h_i}
+l The **smaller h** controls.
+## Exchanger types
+t Type|Use
+r Double pipe|small duty
+r Shell and tube|high pressure, most plants
+r Plate|food; easy to clean
+r Finned|gas on one side
+## Evaporator economy
+f \text{economy}=\frac{\text{kg water evaporated}}{\text{kg steam used}}
+l More effects: **more economy, same capacity**.
+## Questions
+q h_i = 2000, h_o = 50 W/m²K, thin clean wall. Find U.
+a 1 ÷ (0.0005 + 0.02) = 48.8.
+q Should you raise h_i or h_o?
+a h_o. It is the smaller, so fins go on that side.
+E 15|Discuss the design of a shell and tube heat exchanger.
++ 2|Duty|Heat load is found from q = mcΔT for one stream, and the missing outlet temperature from the balance.
++ 3|Temperature difference|The log mean for counter flow is calculated and multiplied by a correction factor for the number of passes, preferably above 0.8.
++ 4|Coefficients|U is assumed from experience, area is found, and tube size, number and passes are chosen. Film coefficients are then calculated and U is checked, with fouling factors.
++ 3|Which side|Dirty, corrosive or high-pressure fluid goes in the tubes. Viscous fluid or condensing vapour goes in the shell.
++ 3|Pressure drop and mechanics|Baffles raise shell-side velocity. Pressure drop on both sides, thermal expansion and cleaning are checked.
+E 10|Explain multiple-effect evaporation and its economy.
++ 2|Principle|Vapour from one evaporator heats the next, which works at lower pressure and so lower boiling point.
++ 2|Economy|Each effect reuses heat, so economy is a little below the number of effects.
++ 2|Capacity|The total temperature difference is shared, so capacity is about that of a single effect of one body's size.
++ 2|Feed arrangements|Forward feed needs no pumps between effects. Backward feed suits viscous products.
++ 2|Optimum|More effects save steam but cost more. Boiling point rise limits the number. Sugar and paper plants use three to six.
+# Plant Design|From flowsheet to a safe site|economics, safety, all unit operations|mouauch
+S A design is accepted when it works, pays and does not kill.
+## Documents
+l **BFD:** blocks. **PFD:** main equipment, flows, balances. **P&ID:** every pipe, valve and instrument.
+## Scale-up of cost
+f C_2=C_1\left(\frac{Q_2}{Q_1}\right)^{0.6}
+## Vessel wall
+f t=\frac{pD_i}{2SE-1.2p}+\text{corrosion allowance}
+## HAZOP
+l Guide words: **no, more, less, reverse, other than.** For each: cause, effect, safeguard, action.
+## Site
+l Raw material, market, water, power, transport, waste, labour, community, flood risk.
+## Questions
+q A 100 t/day plant costs ₦2 billion. Estimate the cost at 200 t/day.
+a 2 × 2^{0.6} = ₦3.03 billion.
+q Which drawing do you use to trace a relief valve?
+a The P&ID.
+E 15|Discuss the factors considered in locating and laying out a cement plant in Nigeria.
++ 3|Raw materials|Limestone is heavy and loses much mass on heating, so the plant is placed near the quarry, as at Obajana, Ewekoro and Gboko.
++ 3|Energy and water|Gas pipeline or coal supply, own power station and water for cooling and dust control are needed.
++ 3|Transport and market|Roads, rail and nearness to cities reduce delivery cost of a bulky, cheap product.
++ 3|Community and environment|Prevailing wind, dust, noise, blasting, waste and land rights are studied, and an impact assessment is approved.
++ 3|Layout|Flow is kept short and by gravity where possible. Hazardous units are spaced, access for cranes and fire engines is left, and offices are placed upwind with room to expand.
+E 10|Explain a HAZOP study and apply it to a reactor cooling water line.
++ 2|Meaning|A hazard and operability study is a team review of a design, line by line, to find deviations and their results.
++ 2|Method|A section is chosen, its intention stated, and guide words are applied to flow, temperature, pressure and level.
++ 2|No flow|Causes are pump failure or closed valve. The reactor overheats and may run away. Low-flow alarm, standby pump and trip are recommended.
++ 2|Less flow and high temperature|Fouling or a warm supply reduce cooling. Strainers, cleaning and a temperature alarm are added.
++ 2|Record|Each item has cause, consequence, safeguard, action and responsible person, and actions are closed before start-up.
+# Process Control|Holding a plant at its set point|mathematics, instruments|mouauch
+S Every loop has four parts: sensor, controller, valve, process.
+## First order with dead time
+f G(s)=\frac{Ke^{-\theta s}}{\tau s+1}
+l More dead time makes control harder.
+## Which controller
+t Variable|Usual choice
+r Flow|PI
+r Level|P or PI
+r Pressure|PI
+r Temperature|PID
+## Valve failure
+l Cooling water: **fail open**. Fuel: **fail closed**.
+## Beyond one loop
+l **Cascade:** fast inner loop. **Feedforward:** act before the error. **Ratio:** keep two flows in proportion.
+## Questions
+q K = 2 and τ = 5 min. After a unit step, find the output at 5 minutes.
+a 0.632 × 2 = 1.26.
+q Steam pressure varies and upsets a heater. Which scheme helps?
+a Cascade, with a steam flow or pressure inner loop.
+E 15|Discuss feedback, feedforward and cascade control using a heat exchanger.
++ 3|Feedback|Outlet temperature is measured and the steam valve is adjusted. It corrects any disturbance, but only after an error appears.
++ 4|Feedforward|Inlet flow and temperature are measured and steam is changed at once using a heat balance. It prevents error but needs a good model and cannot correct unmeasured disturbances.
++ 4|Cascade|The temperature controller sets the target of a steam flow controller. Changes in steam pressure are corrected in the inner loop before outlet temperature moves.
++ 2|Combination|Feedforward with feedback trim gives fast action and no remaining offset.
++ 2|Choice|Cost, size of disturbance and dead time decide. Cascade needs an inner loop at least three times faster.
+E 10|Describe the measurement of temperature, pressure, level and flow in a process plant.
++ 2|Temperature|Thermocouples cover a wide range; resistance thermometers are more accurate below about 600 °C.
++ 2|Pressure|Bourdon gauges show it locally. Strain gauge or capacitance transmitters send 4 to 20 mA.
++ 2|Level|Differential pressure, radar, float and ultrasonic devices are used.
++ 2|Flow|Orifice plates give flow in proportion to the square root of pressure drop. Magnetic, vortex and Coriolis meters are more accurate.
++ 2|Selection|Range, accuracy, speed, cost, corrosion and hazardous area rating are considered, and instruments are calibrated.
+# Petrochemical Engineering|From gas and naphtha to plastics|organic chemistry, reactors|mouauch
+S A few building blocks make most products: olefins, aromatics and synthesis gas.
+## Building blocks
+t Block|Main products
+r Ethylene|polyethylene, PVC, ethylene glycol
+r Propylene|polypropylene, acrylonitrile
+r Benzene|styrene, phenol, nylon
+r Synthesis gas|ammonia, methanol
+## Steam cracking
+l About **800 to 850 °C**, very short time, low pressure, steam added to reduce coke; then **rapid quench**.
+## Reforming
+f CH_4+H_2O\rightleftharpoons CO+3H_2
+l Heat is absorbed. High temperature favours it.
+## Ammonia
+f N_2+3H_2\rightleftharpoons 2NH_3
+l High pressure, about 450 °C, iron catalyst.
+## Questions
+q Why is steam used in cracking if it does not react much?
+a It lowers partial pressure, which favours olefins, and slows coke formation.
+q Name two large petrochemical or fertiliser sites in Nigeria.
+a Eleme (Indorama) and Lekki (Dangote).
+E 15|Describe the production of ethylene by steam cracking and discuss its importance to Nigeria.
++ 2|Feed|Ethane, propane or naphtha is used. Ethane from natural gas gives the highest ethylene yield.
++ 5|Process|Feed and steam are heated in furnace tubes to about 850 °C for less than a second, quenched at once, compressed, freed of acid gas and water, and separated by low-temperature distillation.
++ 3|Conditions|High temperature, low partial pressure and short time favour olefins. Longer time gives coke and methane.
++ 2|Products|Ethylene is polymerised to polyethylene or changed to PVC, glycol and ethanol.
++ 3|Nigerian context|Using ethane from associated gas reduces flaring, adds value, creates jobs and saves foreign exchange, but needs steady gas supply and power.
+E 10|Compare high-density and low-density polyethylene.
++ 2|Structure|HDPE has linear chains that pack closely. LDPE has many branches.
++ 2|Manufacture|LDPE is made at very high pressure with free radicals. HDPE is made at low pressure with Ziegler-Natta or chromium catalysts.
++ 2|Properties|HDPE has density of about 0.95 g per cm³, and is stronger and stiffer. LDPE is about 0.92, softer and clearer.
++ 2|Uses|HDPE makes jerrycans, pipes and crates. LDPE makes films, sachets and bags.
++ 2|Environment|Both persist for a long time. Sorting, recycling and less single use reduce blocked drains and pollution.
+# Process Economics|Will the plant pay?|plant design, accounting|mouauch
+S Money later is worth less than money now. Bring every flow to one date.
+## Costs
+l **Fixed capital** plus **working capital** = total investment.
+l **Fixed cost** does not change with output. **Variable cost** does.
+## Measures
+f NPV=\sum\frac{CF_t}{(1+i)^t}-C_0\qquad IRR:\ NPV=0
+f \text{payback}=\frac{\text{investment}}{\text{annual cash flow}}
+## Depreciation, straight line
+f D=\frac{C-S}{n}
+## Rule
+l NPV above zero: accept. If two projects exclude each other, choose the higher **NPV**, not the higher IRR.
+## Questions
+q Invest ₦100m; receive ₦40m a year for 4 years; i = 20 percent. Find NPV.
+a 40 × 2.589 − 100 = ₦3.5m. Accept.
+q Cost ₦50m, salvage ₦5m, life 9 years. Find yearly depreciation.
+a ₦5m.
+E 15|Discuss methods of evaluating the profitability of a chemical plant.
++ 3|Simple methods|Payback period and return on investment are quick and easy to explain, but ignore the time value of money and, for payback, all later income.
++ 4|Net present value|Future cash flows are discounted at the cost of capital and added. A positive value means that wealth is increased.
++ 3|Internal rate of return|It is the discount rate at which NPV is zero, and is compared with the required return. It may mislead when projects differ in size or cash flow changes sign.
++ 3|Risk|Sensitivity analysis changes price, cost and output one at a time. Break-even, scenarios and Monte Carlo methods show the range.
++ 2|Local factors|Inflation, exchange rate, tax holidays, gas price and power supply are included for Nigerian projects.
+E 10|Explain break-even analysis with a worked example and its limits.
++ 2|Meaning|Break-even is the output at which total income equals total cost.
++ 2|Formula|It is fixed cost divided by price less variable cost per unit.
++ 3|Example|With fixed cost ₦60m a year, price ₦50 000 and variable cost ₦30 000 per tonne, break-even is 3000 tonnes. In a 5000 tonne plant it is 60 percent of capacity.
++ 3|Limits|Price and unit cost are assumed constant, all output is sold, and one product is made. It ignores timing of money.

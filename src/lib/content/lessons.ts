@@ -5,6 +5,8 @@ export const LESSONS = index as Lesson[];
 
 const plain = (t: string) => t.toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
 
+export const samePlainTitle = (a: string, b: string) => plain(a) === plain(b);
+
 /** Lessons for a course: by its code, or by its title where a university numbers the course differently. */
 export function lessonsFor(course: { slug: string; name: string }): Lesson[] {
 	const t = plain(course.name);

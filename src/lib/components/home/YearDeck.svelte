@@ -39,7 +39,7 @@
 	/** Courses with no fixed semester are mostly the department's own core courses, so they come first. */
 	const inOrder = (y: Programme['years'][number]) => [...y.semesters].sort((a, b) => (a.semester ?? 0) - (b.semester ?? 0));
 	const all = (y: Programme['years'][number]) => y.semesters.flatMap((s) => s.courses);
-	const about = (y: Programme['years'][number]) => `${all(y).length} courses, ${all(y).filter((c) => c.questions).length} with tests`;
+	const about = (y: Programme['years'][number]) => `${all(y).length} courses, ${all(y).filter((c) => c.lessons).length} with lessons`;
 </script>
 
 {#if !open}

@@ -255,3 +255,12 @@ is edited.
 - **Merging (founder):** manchi does all merging.
 - The six-option, fill-in and essay screens (PR #4) are merged. They are still not in student tests: they show only at `/dev/formats` in development, no question uses them yet, and written answers are not scored.
 - **Deadlines (PR #14) merged** onto the new interface: `/deadlines`, a pill and a chat answer lead to it. Reminders are off until a student turns them on and stay on the phone. A reminder for a date worked out from last year's cycle now says that it is expected and not announced. Rest: `handoff/NOTIFICATIONS.md`.
+
+## 2026-12-29: Lessons and essay questions for the courses
+
+- **Founder:** lessons for every course, written to outlines published online; and exams are more than objective questions, so essays matter, above all for departmental courses.
+- **First batch: Medicine (30 courses), Nursing (15), Engineering (62).** Each has one short lesson (about 1.5 to 2 minutes) and two essay questions with a marking guide. Source `scripts/lessons/courses/*.txt`, one block per course; format in the README there.
+- **Source label.** The outline a lesson follows is named (Sokoto for Nursing, Umudike, Igbinedion, ABU and Nnamdi Azikiwe for Engineering, the national core curriculum for part of Medicine). Where no outline was read for that course the label says "general NUC-level course content, not one university". The words are Grant App's own.
+- **Essay page** `/essays/<course>`: write against the clock, then tick the points of the marking guide. The student gives the mark; no machine does. Draft and marks stay on the phone. "Send to a tutor" shares the answer to the WhatsApp group. It works offline once saved, and is saved with the department's lessons.
+- Essay marks are not in Results, and are never sent to the server.
+- **Not checked by a lecturer or clinician.** Medical and nursing lessons need a second reader; list in `handoff/vetting-log.md`.

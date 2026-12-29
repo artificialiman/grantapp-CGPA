@@ -1,0 +1,471 @@
+# Anatomy I|The upper limb: nerves decide the injury|physiology, surgery, embryology|general
+S Learn each nerve by three things: where it is exposed, what it moves, and what it feels.
+## The brachial plexus
+l From **C5 to T1**: roots, trunks, divisions, cords, branches.
+l Five end branches: musculocutaneous, axillary, radial, median, ulnar.
+## Injury by nerve
+t Nerve|Exposed at|Loss
+r Axillary|surgical neck of humerus|deltoid; skin over it
+r Radial|spiral groove|wrist drop
+r Median|wrist, carpal tunnel|thenar muscles; thumb to ring finger skin
+r Ulnar|behind medial epicondyle|small hand muscles; little finger skin
+## Two plexus injuries
+l **Upper, C5 and C6 (Erb):** arm hangs, turned inward, forearm pronated.
+l **Lower, C8 and T1 (Klumpke):** claw hand.
+## Questions
+q A man cannot extend his wrist after a fracture of the mid-shaft of the humerus. Which nerve?
+a Radial, in the spiral groove.
+q The same nerve is cut at the wrist instead. Is there wrist drop?
+a No. The muscles that extend the wrist are supplied higher up.
+E 15|Describe the brachial plexus and explain the effects of injury to its upper and lower parts.
++ 2|Formation|The plexus is formed by the anterior rami of C5 to T1 and supplies the upper limb.
++ 4|Arrangement|Five roots lie between the scalene muscles. They form upper, middle and lower trunks; each divides into anterior and posterior divisions; these form lateral, posterior and medial cords named by their relation to the axillary artery.
++ 3|Terminal branches|The lateral cord gives the musculocutaneous nerve, the posterior cord the axillary and radial, the medial cord the ulnar, and the lateral and medial cords together the median.
++ 3|Upper injury|Stretching of the neck and shoulder, at birth or in a fall, damages C5 and C6. The arm is adducted and medially rotated, the elbow extended and the forearm pronated.
++ 3|Lower injury|Upward pull on the arm damages C8 and T1. The small muscles of the hand are lost, giving a claw hand, and Horner's syndrome may occur.
+E 10|Write an account of the shoulder joint: type, movements, stability and common dislocation.
++ 2|Type|It is a synovial ball and socket joint between the head of the humerus and the shallow glenoid cavity of the scapula.
++ 2|Movements|It allows flexion, extension, abduction, adduction, rotation and circumduction, the widest range of any joint.
++ 3|Stability|Stability depends mainly on the rotator cuff: supraspinatus, infraspinatus, teres minor and subscapularis. The labrum, capsule and ligaments help.
++ 3|Dislocation|The head usually leaves forwards and below, where the cuff is absent. The axillary nerve may be injured, so sensation over the deltoid is tested before and after reduction.
+# Physiology I|From membrane potential to heartbeat|anatomy, pharmacology|general
+S A cell stores charge. An action potential spends it in a controlled way.
+## Resting potential
+l Potassium leaks out, so the inside is negative: about **−70 mV** in many neurons.
+f E_K=-61\log_{10}\frac{[K^+]_{in}}{[K^+]_{out}}
+## Action potential
+l **Up:** sodium channels open, sodium enters.
+l **Down:** sodium channels inactivate, potassium leaves.
+l **Refractory period:** the nerve cannot fire again until sodium channels recover.
+## Muscle
+l Nerve releases acetylcholine, calcium leaves the sarcoplasmic reticulum, binds **troponin C**, and actin slides on myosin.
+## Heart
+l Order: **SA node, atria, AV node, His bundle, Purkinje fibres, ventricles.**
+f \text{ejection fraction}=\frac{\text{stroke volume}}{\text{end-diastolic volume}}\times100
+## Questions
+q Potassium is 140 inside and 4 outside. Find its equilibrium potential at 37 °C.
+a −61 × log 35 = −94 mV.
+q Stroke volume is 70 mL and end-diastolic volume 120 mL. Find the ejection fraction.
+a 58 percent. Normal is about 55 to 70.
+E 15|Describe the ionic basis of the nerve action potential and how it is conducted.
++ 3|Resting state|At rest the membrane is mainly permeable to potassium, whose outward leak makes the inside about −70 mV. The sodium-potassium pump maintains the gradients.
++ 3|Depolarisation|A stimulus that reaches threshold opens voltage-gated sodium channels. Sodium enters and the potential rises to about +30 mV, by positive feedback.
++ 3|Repolarisation|Sodium channels inactivate and voltage-gated potassium channels open. Potassium leaves, and a brief hyperpolarisation follows.
++ 2|Refractory period|During the absolute period no stimulus works; during the relative period only a stronger one does. This limits frequency and keeps conduction one-way.
++ 2|Unmyelinated conduction|Local currents depolarise the next part of the membrane continuously, which is slow.
++ 2|Myelinated conduction|Current jumps between nodes of Ranvier. This saltatory conduction is faster and uses less energy.
+E 10|Discuss the factors that regulate cardiac output.
++ 2|Definition|Cardiac output is the volume pumped by each ventricle in one minute: heart rate multiplied by stroke volume, about 5 litres at rest.
++ 2|Heart rate|Sympathetic nerves raise the rate and vagal activity lowers it. Very fast rates reduce filling time.
++ 2|Preload|Greater venous return stretches the ventricle and increases the force of the next beat, by the Frank-Starling law.
++ 2|Contractility|Sympathetic activity and calcium increase force at the same filling. Hypoxia and acidosis reduce it.
++ 2|Afterload|A higher arterial pressure opposes ejection and lowers stroke volume in a weak heart.
+# Biochemistry I|Enzymes and the energy of glucose|physiology, chemistry|ccmasm
+S Follow the electrons. ATP comes mostly from where they end: oxygen.
+## Enzymes
+f v=\frac{V_{max}[S]}{K_m+[S]}
+l **Km:** the substrate level that gives half of Vmax. A low Km means high affinity.
+t Inhibitor|Km|Vmax
+r Competitive|rises|same
+r Non-competitive|same|falls
+## Glucose to pyruvate
+l In the cytosol. Net gain: **2 ATP and 2 NADH**.
+l Control step: **phosphofructokinase-1**.
+## Pyruvate onwards
+l With oxygen: acetyl-CoA, citric acid cycle, electron transport.
+l Without oxygen: lactate, which restores NAD⁺.
+## Questions
+q [S] equals 3 Km. What fraction of Vmax is the rate?
+a 3 ÷ (1 + 3) = 75 percent.
+q Why must pyruvate become lactate in a sprint?
+a To restore NAD⁺. Without it, glycolysis stops.
+E 15|Give an account of glycolysis, its regulation and its importance.
++ 2|Definition|Glycolysis is the breakdown of one glucose to two pyruvate in the cytosol of all cells, with or without oxygen.
++ 3|Investment phase|Two ATP are used by hexokinase and phosphofructokinase-1 to form fructose 1,6-bisphosphate, which is split into two three-carbon sugars.
++ 3|Payoff phase|Each three-carbon sugar yields one NADH and two ATP, so the total is four ATP and two NADH, a net gain of two ATP.
++ 3|Regulation|The control enzymes are hexokinase or glucokinase, phosphofructokinase-1 and pyruvate kinase. ATP and citrate inhibit phosphofructokinase-1; AMP and fructose 2,6-bisphosphate activate it.
++ 2|Fate of pyruvate|With oxygen it becomes acetyl-CoA. Without oxygen it becomes lactate, which regenerates NAD+.
++ 2|Importance|It is the only energy source of red cells, supports muscle in short hard exercise, and is increased in many tumours.
+E 10|Discuss the factors that affect the rate of an enzyme-catalysed reaction.
++ 2|Substrate|Rate rises with substrate until all active sites are filled, at Vmax. Km is the concentration that gives half of Vmax.
++ 2|Enzyme|With excess substrate, rate is proportional to the amount of enzyme.
++ 2|Temperature|Rate rises to an optimum near 37 °C in humans, then falls as the protein denatures.
++ 2|pH|Each enzyme has an optimum, near 2 for pepsin and 8 for trypsin, because charge at the active site matters.
++ 2|Inhibitors and activators|Competitive inhibitors raise Km, non-competitive ones lower Vmax, and allosteric effectors and cofactors change activity.
+# Behavioural Sciences in Medicine|Why people fall ill, seek help, or do not|community health, psychiatry, ethics|general
+S Illness is lived in a mind, a family and a culture. Treatment that ignores them fails.
+## Disease, illness, sickness
+l **Disease:** the abnormal process. **Illness:** the person's experience. **Sickness:** the role society gives.
+## Learning
+l **Classical conditioning:** a neutral signal gains a response. Nausea on seeing the clinic after chemotherapy.
+l **Operant conditioning:** results shape behaviour. Praise strengthens it.
+## The health belief model
+l A person acts if the illness seems **likely**, **serious**, and the action **useful and possible**.
+## The sick role, after Parsons
+l Two rights: excused from duties, not blamed.
+l Two duties: wish to recover, seek competent help.
+## Questions
+q A hypertensive man feels well and stops his tablets. Which belief is missing?
+a That the disease is serious although it has no symptoms.
+q Smoking after stress gives relief, so it is repeated. Which kind of learning?
+a Operant, by negative reinforcement: something unpleasant is removed.
+E 15|Discuss the factors that influence health-seeking behaviour in Nigeria, using the health belief model.
++ 2|Definition|Health-seeking behaviour is any action taken by people who believe themselves ill in order to find a remedy.
++ 4|The model|The health belief model states that action depends on perceived susceptibility, severity, benefits and barriers, together with cues to action and confidence in one's ability.
++ 3|Cultural factors|Illness explained by spiritual causes leads first to healers and prayer houses. The family head may take the decision.
++ 3|Economic and service factors|Out-of-pocket payment, distance, waiting time and the attitude of staff delay care, and the chemist's shop becomes the first stop.
++ 3|Application|Health workers can raise accurate awareness of risk, lower barriers by insurance and nearer clinics, and involve family and religious leaders.
+E 10|Explain the doctor-patient relationship and how communication affects the outcome of treatment.
++ 2|Meaning|It is a professional relationship of trust in which the patient gives information and the doctor uses skill for the patient's good.
++ 2|Models|It may be paternalistic, informative or shared. Shared decision making respects autonomy and suits long-term disease.
++ 3|Communication skills|Open questions, listening, empathy, plain language and checking of understanding improve accuracy and trust.
++ 3|Effect|Good communication improves diagnosis, adherence and satisfaction, and reduces complaints. Confidentiality and consent protect it.
+# Practical Physics|Measuring, plotting and stating the error|physics, statistics|general
+S A result without its uncertainty is incomplete.
+## Uncertainty
+l **Random:** scatter; repeat and average. **Systematic:** always the same way; find the cause.
+f \frac{\Delta Q}{Q}=\frac{\Delta a}{a}+\frac{\Delta b}{b}\quad\text{for }Q=ab\text{ or }a/b
+l For a power, multiply: if Q = a², the percentage error doubles.
+## A straight line from any law
+t Law|Plot|Slope
+r T = 2π√(l/g)|T² against l|4π²/g
+r 1/u + 1/v = 1/f|1/v against 1/u|−1
+r V = E − Ir|V against I|−r
+## Questions
+q T² against l has slope 4.05 s² per metre. Find g.
+a 4π² ÷ 4.05 = 9.75 m/s².
+q Length is known to 1 percent and period to 2 percent. Find the error in g.
+a 1 + 2 × 2 = 5 percent.
+E 10|Describe an experiment to determine the acceleration due to gravity with a simple pendulum, including precautions and sources of error.
++ 2|Set-up|A small dense bob hangs from a rigid support by a light thread. The length is measured from the support to the centre of the bob.
++ 2|Procedure|The bob is displaced by less than 10 degrees, and the time for 20 oscillations is taken and repeated for at least five lengths.
++ 2|Treatment of results|The period T is found and T squared is plotted against length. The slope is 4π² divided by g.
++ 2|Precautions|The angle is small, the bob swings in one plane, draughts are avoided, and timing starts at the centre of the swing.
++ 2|Errors|Reaction time is reduced by timing many swings. A stretched thread or wrong length gives a systematic error.
+E 10|Distinguish between accuracy and precision, and between random and systematic errors, with examples.
++ 2|Accuracy|Accuracy is closeness to the true value.
++ 2|Precision|Precision is closeness of repeated readings to one another. Readings may be precise and still wrong.
++ 3|Random error|It varies in size and sign, as in timing by hand. It is reduced by repeating and averaging.
++ 3|Systematic error|It is constant in direction, as in a balance not set to zero. Repeating does not reduce it; calibration does.
+# Anatomy II (Histology and Embryology)|Tissues, and the first eight weeks|physiology, pathology|general
+S Four tissues build every organ. Three germ layers build the four tissues.
+## Epithelium: shape follows function
+t Type|Where|Why
+r Simple squamous|alveoli, capillaries|diffusion
+r Simple columnar|intestine|absorption
+r Stratified squamous|skin, oesophagus|friction
+r Transitional|bladder|stretch
+r Ciliated, pseudostratified|trachea|moves mucus
+## Germ layers
+l **Ectoderm:** skin surface, nervous system.
+l **Mesoderm:** muscle, bone, blood, kidney, gonads.
+l **Endoderm:** lining of gut and airways, liver, pancreas.
+## Dates to know
+l Day 6: implantation begins. Week 3: gastrulation. Day 28: neural tube closed. Weeks 3 to 8: organs form; greatest risk from drugs.
+## Questions
+q The lower oesophagus is found lined by columnar cells. What has happened?
+a Metaplasia, called Barrett's oesophagus, from acid reflux.
+q Why is folic acid advised before conception?
+a The neural tube closes by day 28, often before pregnancy is known.
+E 15|Describe the first three weeks of human development.
++ 3|Fertilisation|A sperm fuses with a secondary oocyte in the ampulla of the uterine tube. The diploid number is restored, sex is fixed and cleavage begins.
++ 3|Cleavage and blastocyst|Mitosis produces the morula and then the blastocyst, with an inner cell mass and an outer trophoblast.
++ 3|Implantation|From about day 6 the blastocyst enters the endometrium. The trophoblast forms cytotrophoblast and syncytiotrophoblast, which secretes hCG.
++ 3|Second week|The inner cell mass forms epiblast and hypoblast, with the amniotic cavity and yolk sac on either side.
++ 3|Third week|The primitive streak appears, and epiblast cells move through it to form ectoderm, mesoderm and endoderm. The notochord then induces the neural plate.
+E 10|Classify epithelium and relate the structure of three types to their functions.
++ 2|General features|Epithelium covers surfaces and lines cavities. Its cells are close together, rest on a basement membrane and have no blood vessels.
++ 2|Classification|It is classed by number of layers, as simple, stratified or pseudostratified, and by cell shape, as squamous, cuboidal or columnar.
++ 2|Simple squamous|One thin layer in alveoli allows rapid diffusion.
++ 2|Simple columnar|Tall cells with microvilli in the intestine give a large surface for absorption.
++ 2|Stratified squamous|Many layers in skin resist friction, and keratin limits water loss.
+# Biochemistry II|Nitrogen, fats and genes|genetics, medicine|ccmasm
+S Carbon can be stored. Nitrogen cannot, so it must leave as urea.
+## Amino groups
+l **Transamination** moves the amino group to glutamate. It needs vitamin B6.
+l **Deamination** frees ammonia, which the liver turns into urea.
+f 2\,N + CO_2 \rightarrow \text{urea},\ \text{cost: 4 high-energy bonds}
+## Three inborn errors
+t Disease|Missing enzyme|Clue
+r Phenylketonuria|phenylalanine hydroxylase|musty smell, low intellect
+r Alkaptonuria|homogentisate oxidase|urine darkens on standing
+r Albinism|tyrosinase|no melanin
+## Fatty acid oxidation
+l Carnitine carries long chains into the mitochondrion.
+l Palmitate, C16: **7 cycles, 8 acetyl-CoA**, net 106 ATP.
+## Gene to protein
+l **Replication, transcription, translation.** PCR copies DNA: n cycles give 2ⁿ copies.
+## Questions
+q How many copies does one DNA molecule give after 10 cycles of PCR?
+a 2¹⁰ = 1024.
+q A child with liver failure becomes confused. Which waste is rising?
+a Ammonia. The urea cycle has failed.
+E 15|Describe the urea cycle, its regulation and its clinical importance.
++ 2|Purpose|Ammonia from amino acid breakdown is toxic to the brain. The liver converts it to urea, which the kidney excretes.
++ 5|Steps|Ammonia and carbon dioxide form carbamoyl phosphate in the mitochondrion. This joins ornithine to give citrulline, which moves to the cytosol. Citrulline and aspartate give argininosuccinate, which splits to fumarate and arginine. Arginase releases urea and restores ornithine.
++ 2|Energy|Four high-energy phosphate bonds are used for each urea. One nitrogen comes from ammonia and one from aspartate.
++ 3|Regulation|Carbamoyl phosphate synthetase I is the control step and needs N-acetylglutamate. A high-protein diet and starvation both increase the enzymes.
++ 3|Clinical importance|Liver failure or enzyme defects raise ammonia, causing vomiting, tremor and coma. Treatment lowers protein intake and uses lactulose or drugs that bind nitrogen.
+E 10|Describe the polymerase chain reaction and state its uses in medicine.
++ 2|Principle|PCR copies a chosen length of DNA many times in a tube, doubling it in each cycle.
++ 2|Components|It needs template DNA, two primers, heat-stable Taq polymerase, the four nucleotides and magnesium ions.
++ 3|Steps|DNA is separated near 95 °C, primers bind near 55 °C, and the polymerase extends them at 72 °C. Twenty to forty cycles are run.
++ 3|Uses|It detects infections such as HIV, tuberculosis and COVID-19, finds mutations such as sickle cell in the fetus, and supports forensic identification.
+# General Embryology|How one cell becomes three layers|anatomy, genetics, obstetrics|general
+S Position decides fate. Each tissue instructs the one beside it.
+## Gametes
+l **Spermatogenesis:** from puberty, four sperm from each primary spermatocyte.
+l **Oogenesis:** begins before birth, stops in prophase I, one ovum and polar bodies.
+## Neural tube
+l The notochord induces the ectoderm above it to fold and close.
+l Front end open: **anencephaly**. Tail end open: **spina bifida**.
+## Pharyngeal arches
+t Arch|Nerve|Muscle
+r 1|trigeminal|chewing
+r 2|facial|facial expression
+r 3|glossopharyngeal|stylopharyngeus
+r 4 and 6|vagus|pharynx and larynx
+## Twins
+l **Dizygotic:** two ova. **Monozygotic:** one zygote that splits.
+l Later splitting means more is shared. After day 13, conjoined twins.
+## Questions
+q Alpha-fetoprotein is high in the mother's blood. Which defect is considered?
+a An open neural tube defect, once dates and twins are checked.
+q Why does maternal age raise the risk of Down syndrome?
+a Oocytes wait in prophase I for decades, so chromosomes separate wrongly more often.
+E 10|Describe the formation of the neural tube and the defects that follow failure of closure.
++ 2|Induction|In the third week the notochord induces the ectoderm above it to thicken into the neural plate.
++ 2|Folding|The edges rise as neural folds and fuse in the midline, starting in the neck region and extending both ways.
++ 2|Closure|The cranial opening closes about day 25 and the caudal opening about day 28.
++ 2|Defects|Failure at the head end causes anencephaly. Failure at the tail end causes spina bifida, from a hidden bony gap to an exposed cord.
++ 2|Prevention and detection|Folic acid before conception and in early pregnancy lowers the risk. High alpha-fetoprotein and ultrasound detect open defects.
+E 10|Compare spermatogenesis with oogenesis.
++ 2|Timing|Spermatogenesis starts at puberty and continues for life. Oogenesis starts before birth, pauses, and ends at menopause.
++ 2|Product|One primary spermatocyte gives four sperm. One primary oocyte gives one ovum and up to three polar bodies.
++ 2|Division of cytoplasm|It is equal in the male and very unequal in the female, so the ovum keeps the food store.
++ 2|Arrest|The oocyte stops in prophase I until ovulation, then in metaphase II until fertilisation. Sperm have no such arrest.
++ 2|Clinical meaning|Long arrest explains the rise in chromosome errors with maternal age.
+# Introduction to Pharmacology|What the drug does, and what the body does|physiology, biochemistry|ccmasm
+S Two questions for every drug: how does it act, and how long does it stay?
+## Four targets
+l **Receptors, ion channels, enzymes, carriers.**
+## Dose and response
+l **Affinity:** how well it binds. **Efficacy:** how much effect it gives once bound.
+l **Agonist:** both. **Antagonist:** affinity without efficacy.
+l Competitive antagonist: the curve moves right, the maximum stays.
+## Kinetics
+f V_d=\frac{\text{dose}}{C_0}\qquad t_{1/2}=\frac{0.693\,V_d}{CL}
+f \text{loading dose}=V_d\times C_{target}
+## Safety
+f \text{therapeutic index}=\frac{TD_{50}}{ED_{50}}
+## Questions
+q 500 mg by vein gives a plasma level of 10 mg per litre at time zero. Find the volume of distribution.
+a 50 litres. More than plasma, so the drug enters tissue.
+q Clearance is 5 litres per hour. Find the half-life.
+a 0.693 × 50 ÷ 5 = 6.9 hours.
+E 10|Explain the terms agonist, antagonist, affinity, efficacy and potency with examples.
++ 2|Affinity|Affinity is the strength with which a drug binds its receptor.
++ 2|Efficacy|Efficacy is the ability to produce an effect after binding. It sets the maximum response.
++ 2|Agonist|An agonist has both. Morphine at mu receptors is a full agonist, and buprenorphine a partial one.
++ 2|Antagonist|An antagonist binds without effect and blocks the agonist. Naloxone is competitive and can be overcome; phenoxybenzamine is irreversible and cannot.
++ 2|Potency|Potency is the dose needed for a given effect. A more potent drug is not necessarily more effective.
+E 15|Discuss the factors that modify the response to a drug.
++ 3|Age and weight|Newborns have immature liver enzymes and the elderly have reduced kidney function, so doses are adjusted.
++ 3|Disease|Liver disease slows metabolism, kidney disease slows excretion, and heart failure reduces both.
++ 3|Genetics|Slow acetylators suffer more nerve damage from isoniazid. G6PD deficiency leads to haemolysis with primaquine.
++ 3|Drug interactions|Rifampicin induces enzymes and weakens oral contraceptives. Ketoconazole inhibits enzymes and raises levels.
++ 3|Tolerance and other factors|Repeated use may reduce response. Pregnancy, food, route, timing and adherence also change the effect.
+# Physiology II|Breathing, filtering and signalling|anatomy, medicine|general
+S Lungs control carbon dioxide. Kidneys control bicarbonate. Together they hold the pH.
+## Alveolar ventilation
+f \dot V_A=(V_T-V_D)\times f
+l Shallow fast breathing wastes air on dead space.
+## Filtration
+f GFR=\frac{U\times V}{P}
+l For a substance that is filtered and neither reabsorbed nor secreted, such as inulin.
+## Acid and base
+t pH|Carbon dioxide|Bicarbonate|Problem
+r low|high|normal or high|respiratory acidosis
+r low|low or normal|low|metabolic acidosis
+r high|low|normal or low|respiratory alkalosis
+r high|normal or high|high|metabolic alkalosis
+## Hormones
+l Feedback locates the fault: high TSH with low T4 means that the thyroid itself has failed.
+## Questions
+q Tidal volume 500 mL, dead space 150 mL, rate 12. Find alveolar ventilation.
+a 350 × 12 = 4200 mL per minute.
+q pH 7.20, carbon dioxide 28 mmHg, bicarbonate 11. Name the problem.
+a Metabolic acidosis. The low carbon dioxide is compensation.
+E 15|Discuss the role of the kidney in the regulation of blood pressure and body fluid.
++ 3|Filtration|About one fifth of renal plasma is filtered, giving 125 mL per minute. Autoregulation keeps it steady between mean pressures of about 80 and 180 mmHg.
++ 3|Renin and angiotensin|A fall in renal perfusion releases renin, which leads to angiotensin II. It constricts arterioles and stimulates aldosterone and thirst.
++ 3|Aldosterone|It increases sodium reabsorption and potassium loss in the distal nephron. Water follows sodium and volume rises.
++ 3|Antidiuretic hormone|It is released when plasma is concentrated or volume is low, and inserts water channels in the collecting duct.
++ 3|Opposing system|When the atria are stretched, natriuretic peptide increases sodium and water loss. These systems together set long-term pressure.
+E 10|Explain the oxygen dissociation curve of haemoglobin and the factors that shift it.
++ 2|Shape|The curve is S-shaped because binding of one oxygen makes binding of the next easier.
++ 2|Meaning of the shape|The flat upper part keeps saturation high in the lungs. The steep part releases much oxygen in tissues for a small fall in pressure.
++ 2|Right shift|High carbon dioxide, acid, temperature and 2,3-BPG lower affinity and release oxygen to active tissue.
++ 2|Left shift|Low temperature, alkalosis, fetal haemoglobin and carbon monoxide raise affinity.
++ 2|Clinical examples|Fetal haemoglobin takes oxygen from the mother. Carbon monoxide both occupies sites and holds back the remaining oxygen.
+# Community Health I|Epidemiology: counting to find causes|statistics, nursing|general
+S Ask who, where and when. The pattern points to the cause.
+## Rates
+f \text{infant mortality rate}=\frac{\text{deaths under 1 year}}{\text{live births}}\times1000
+## Comparing risk
+t |Ill|Well
+r Exposed|a|b
+r Not exposed|c|d
+f RR=\frac{a/(a+b)}{c/(c+d)}\qquad OR=\frac{ad}{bc}
+l **Cohort** gives relative risk. **Case-control** gives odds ratio.
+## A test on trial
+l **Sensitivity:** sick people who test positive. **Specificity:** well people who test negative.
+## Questions
+q Of 100 who ate the rice, 40 fell ill; of 100 who did not, 10 did. Find the relative risk.
+a 0.40 ÷ 0.10 = 4.
+q A test finds 90 of 100 infected people. What is its sensitivity?
+a 90 percent.
+E 15|Describe the steps in the investigation of an outbreak of cholera in a local government area.
++ 2|Confirm the diagnosis|Cases are examined and stool is cultured or tested for Vibrio cholerae.
++ 2|Confirm the outbreak|The number of cases is compared with the number usually expected in that place and season.
++ 2|Define and find cases|A case definition is written, and cases are listed by active search in clinics and homes.
++ 3|Describe|Cases are described by time with an epidemic curve, by place with a spot map, and by person by age, sex and occupation.
++ 3|Form and test a hypothesis|A likely source, such as a well, is proposed and tested by a case-control study and water testing.
++ 3|Control and report|Patients are rehydrated, water is treated, the source is closed, hygiene is taught and vaccine is considered. Authorities are notified, and a report with prevention advice is written.
+E 10|Discuss the control of malaria in Nigeria.
++ 2|Burden|Nigeria carries the largest share of malaria cases and deaths in the world, with children under five and pregnant women most affected.
++ 2|Vector control|Long-lasting insecticidal nets, indoor spraying and removal of standing water reduce contact with Anopheles mosquitoes.
++ 2|Drug prevention|Pregnant women receive intermittent sulfadoxine-pyrimethamine, and children in the Sahel receive seasonal medicine.
++ 2|Diagnosis and treatment|Suspected cases are tested by microscopy or rapid test, and confirmed cases receive artemisinin combinations.
++ 2|Vaccine and barriers|Malaria vaccine for young children has begun. Resistance, poverty and poor use of nets remain barriers.
+# General Pathology|How cells are injured and what follows|physiology, medicine|general
+S Injury, adaptation, death, repair. Every disease is a mixture of these.
+## Adaptation
+t Change|Meaning|Example
+r Hypertrophy|bigger cells|heart in hypertension
+r Hyperplasia|more cells|breast in pregnancy
+r Atrophy|smaller cells|limb in a cast
+r Metaplasia|one type replaces another|bronchus of a smoker
+r Dysplasia|disordered growth|cervix before cancer
+## Two kinds of cell death
+l **Necrosis:** many cells, swelling, inflammation. Always abnormal.
+l **Apoptosis:** single cells, shrinkage, no inflammation. May be normal.
+## Necrosis by type
+l Coagulative: heart, kidney. Liquefactive: brain, abscess. Caseous: tuberculosis. Fat: pancreas.
+## Benign or malignant
+l Malignant tumours **invade and spread**. That is the deciding feature.
+## Questions
+q An infarct in the brain becomes soft and fluid. Name the necrosis.
+a Liquefactive.
+q Virchow's three causes of thrombosis?
+a Damaged vessel wall, slow or turbulent flow, blood that clots too easily.
+E 15|Discuss acute inflammation: causes, vascular and cellular events, mediators and outcomes.
++ 2|Definition and causes|Acute inflammation is the rapid response of living tissue to infection, injury, dead tissue or immune reactions.
++ 3|Vascular events|Arterioles dilate, flow increases and then slows, and venules leak protein-rich fluid. This gives redness, heat and swelling.
++ 4|Cellular events|Neutrophils line the vessel wall, roll on selectins, adhere by integrins, pass through, move along chemical signals, and engulf and kill microbes.
++ 3|Mediators|Histamine acts first. Prostaglandins cause pain and fever, leukotriene B4 and C5a attract neutrophils, and TNF and IL-1 cause systemic effects.
++ 3|Outcomes|It may resolve, form an abscess, heal by scarring or become chronic.
+E 10|Compare benign and malignant tumours.
++ 2|Definition|A tumour is an abnormal mass of tissue whose growth is excessive and continues without the original stimulus.
++ 2|Growth|Benign tumours grow slowly and push tissue aside, often with a capsule. Malignant tumours grow faster and invade.
++ 2|Microscopy|Benign cells look like the parent tissue. Malignant cells vary in size, have dark nuclei and abnormal mitoses.
++ 2|Spread|Only malignant tumours spread, by lymph, blood or body cavities.
++ 2|Naming and effect|A benign tumour of gland is an adenoma and its malignant form an adenocarcinoma. Benign tumours may still kill by position, as in the brain.
+# General Pharmacology|Autonomic drugs from one table|physiology, medicine|ccmasm
+S Learn the receptors. The drugs, uses and side effects follow.
+## Receptors
+t Receptor|Main effect
+r Alpha-1|vessels constrict, pupil widens
+r Beta-1|heart faster and stronger
+r Beta-2|bronchi and vessels relax
+r Muscarinic|heart slows, gut moves, glands secrete
+r Nicotinic|skeletal muscle and ganglia
+## Drugs that follow
+l **Salbutamol:** beta-2 agonist, for asthma. Side effects: tremor, fast pulse.
+l **Propranolol:** blocks beta-1 and beta-2. Avoid in asthma.
+l **Atropine:** blocks muscarinic. Dry mouth, wide pupil, fast pulse.
+l **Neostigmine:** blocks acetylcholinesterase, for myasthenia gravis.
+## Organophosphate poisoning
+l Too much acetylcholine: small pupils, sweating, wet chest, slow pulse, weakness.
+l Treatment: remove clothing, oxygen, **atropine**, then **pralidoxime**.
+## Questions
+q A drug raises heart rate, widens bronchi and constricts skin vessels. Which one?
+a Adrenaline. It acts on alpha and beta receptors.
+q Why does atropine not correct the muscle weakness of organophosphates?
+a Weakness is nicotinic. Atropine blocks only muscarinic receptors.
+E 15|Classify drugs that act on the adrenergic system and discuss the uses and adverse effects of beta blockers.
++ 3|Agonists|They may act directly, such as adrenaline, phenylephrine and salbutamol; indirectly, such as amphetamine; or both, such as ephedrine.
++ 3|Antagonists|Alpha blockers include prazosin. Beta blockers may be non-selective, such as propranolol, or beta-1 selective, such as atenolol and bisoprolol. Labetalol and carvedilol block both.
++ 2|Action of beta blockers|They lower heart rate, force and renin release, so cardiac work and pressure fall.
++ 4|Uses|They are used in angina, after myocardial infarction, stable heart failure, some arrhythmias, thyrotoxicosis, migraine prevention, tremor and glaucoma.
++ 3|Adverse effects|They cause slow pulse, bronchospasm, cold hands and fatigue, and hide signs of low glucose. Sudden stopping may cause angina.
+E 10|Describe the features and management of organophosphate poisoning.
++ 2|Mechanism|Organophosphates, found in farm insecticides, inactivate acetylcholinesterase, so acetylcholine builds up.
++ 2|Muscarinic features|There are salivation, tears, sweating, diarrhoea, small pupils, slow pulse and bronchial secretions.
++ 2|Nicotinic and central features|There are muscle twitching, weakness, paralysis of breathing, confusion and fits.
++ 2|First steps|The rescuer wears protection, removes clothing, washes the skin, secures the airway and gives oxygen.
++ 2|Drugs|Atropine is repeated until the chest is dry, pralidoxime is given early to restore the enzyme, and diazepam controls fits.
+# Medical Microbiology|From specimen to organism|infection control, pharmacology|ccmasm
+S Site, Gram stain, two tests: most common bacteria are named in that order.
+## Gram-positive cocci
+l **Catalase positive:** staphylococci. Coagulase positive is *S. aureus*.
+l **Catalase negative:** streptococci. Sort by haemolysis.
+## Common infections by site
+t Site|Usual organism
+r Urine|Escherichia coli
+r Lobar pneumonia|Streptococcus pneumoniae
+r Skin abscess|Staphylococcus aureus
+r Meningitis, epidemic|Neisseria meningitidis
+r Osteomyelitis in sickle cell|Salmonella, S. aureus
+## Resistance
+l Beta-lactamase breaks penicillin. MRSA has a changed target, PBP2a.
+l Genes spread by **plasmids** between bacteria.
+## Questions
+q CSF: cloudy, neutrophils high, glucose low, protein high. Bacterial or viral?
+a Bacterial. Viral meningitis has lymphocytes and normal glucose.
+q Gram-positive cocci, catalase positive, coagulase positive. Name it.
+a Staphylococcus aureus.
+E 15|Discuss antibiotic resistance: mechanisms, causes in Nigeria and control.
++ 2|Definition|Resistance is the ability of a microorganism to survive a drug that once killed it or stopped its growth.
++ 4|Mechanisms|Bacteria destroy the drug with enzymes such as beta-lactamase, change the target as in MRSA, reduce entry through porins, or pump the drug out.
++ 3|Spread|Resistance arises by mutation and spreads by plasmids, transposons, viruses and uptake of DNA. Use of antibiotics selects resistant strains.
++ 3|Causes in Nigeria|Sale without prescription, incomplete courses, substandard drugs, use in livestock and poor laboratory support drive it.
++ 3|Control|Control needs culture before treatment, prescription rules, full correct courses, hand hygiene, vaccination and surveillance.
+E 10|Describe the laboratory diagnosis of pulmonary tuberculosis.
++ 2|Specimen|Sputum is collected, preferably early morning, in a leak-proof container and handled in a safety cabinet.
++ 2|Microscopy|Ziehl-Neelsen stain shows red acid-fast bacilli on a blue background. It is quick but misses low counts.
++ 2|Molecular test|GeneXpert detects the DNA of the organism and rifampicin resistance in about two hours, and is the preferred first test.
++ 2|Culture|Culture on Lowenstein-Jensen medium takes three to eight weeks, is more sensitive, and allows drug testing.
++ 2|Supporting tests|Chest X-ray supports the diagnosis. A Mantoux test shows infection, not active disease. An HIV test is offered.
+# Neuroanatomy|Locating the lesion|anatomy, physiology, medicine|general
+S Two tracts and the level at which each crosses. Almost every localisation question uses them.
+## Three tracts
+t Tract|Carries|Crosses at
+r Corticospinal|voluntary movement|medulla
+r Dorsal column|fine touch, vibration, position|medulla
+r Spinothalamic|pain, temperature|spinal cord, near entry
+## Upper or lower motor neuron
+t Sign|Upper|Lower
+r Tone|raised|reduced
+r Reflexes|brisk|absent
+r Wasting|slight, late|marked, early
+r Plantar|up|down or absent
+## Half of the cord cut
+l **Same side:** weakness, loss of vibration and position.
+l **Opposite side:** loss of pain and temperature.
+## Questions
+q Right arm and face are weak, with loss of speech. Which artery?
+a The left middle cerebral.
+q Loss of outer half of vision in both eyes. Where is the lesion?
+a The optic chiasm, often a pituitary tumour.
+E 15|Describe the corticospinal tract and contrast upper with lower motor neuron lesions.
++ 2|Origin|Fibres arise from the motor, premotor and sensory cortex. Those for the leg arise medially and those for the arm and face laterally.
++ 4|Course|They pass through the posterior limb of the internal capsule, the cerebral peduncle, the pons and the pyramids of the medulla. Most, about 85 to 90 percent, cross there and descend as the lateral tract. The rest descend uncrossed.
++ 2|Ending|They act on lower motor neurons in the anterior horn, which supply skeletal muscle.
++ 4|Differences|Upper lesions give spastic weakness, brisk reflexes and an upgoing plantar. Lower lesions give flaccid weakness, wasting, twitching and lost reflexes.
++ 3|Examples|A stroke in the internal capsule causes weakness of the opposite half of the body. Poliomyelitis destroys anterior horn cells and causes flaccid weakness on the same side.
+E 10|Describe the blood supply of the brain and the effect of blocking one major artery.
++ 2|Sources|The brain is supplied by two internal carotid and two vertebral arteries.
++ 2|Circle of Willis|These join at the base through communicating arteries, which may protect if one vessel is blocked.
++ 3|Cerebral arteries|The anterior supplies the medial surface, including the leg area. The middle supplies the lateral surface. The posterior supplies the occipital lobe.
++ 3|Blockage of the middle cerebral|There is weakness and sensory loss of the opposite face and arm more than leg, with loss of speech if the dominant side is affected.

@@ -1,9 +1,10 @@
 import { getDepartment, groupByYearAndSemester, listCourses, type ListedCourse } from '$lib/catalog';
 import { packFor } from '$lib/content/packs';
 import { lessonsFor, lessonsForDepartment } from '$lib/content/lessons';
+import { essaysFor, type EssaySet } from '$lib/content/essays';
 import { PROGRAMME_COOKIE } from '$lib/auth/freeze';
 
-export type HomeCourse = ListedCourse & { questions: number; lessons: number; testHref: string; packKey: string | null };
+export type HomeCourse = ListedCourse & { questions: number; lessons: number; testHref: string; essays: EssaySet | null; packKey: string | null };
 
 /** Everything the home screen shows about one department. Read from the app itself: no request. */
 export function programmeFor(facultySlug: string, departmentSlug: string) {
@@ -13,7 +14,7 @@ export function programmeFor(facultySlug: string, departmentSlug: string) {
 	const courses: HomeCourse[] = listed.map((c) => {
 		const [, , f, d, slug] = c.href.split('/');
 		const pack = packFor(f, d, slug);
-		return { ...c, questions: pack?.count ?? 0, packKey: pack?.key ?? null, lessons: lessonsFor(c).length, testHref: `${c.href}/quick-test` };
+		return { ...c, questions: pack?.count ?? 0, packKey: pack?.key ?? null, lessons: lessonsFor(c).length, essays: essaysFor(c), testHref: `${c.href}/quick-test` };
 	});
 	const bySlug = new Map(courses.map((c) => [c.href, c]));
 	return {

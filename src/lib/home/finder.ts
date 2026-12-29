@@ -2,7 +2,7 @@
 // courses, the lessons and the tools), so it answers at once and with no network. Pure, so it is tested.
 
 export type Find = {
-	kind: 'test' | 'lesson' | 'course' | 'tool';
+	kind: 'test' | 'essay' | 'lesson' | 'course' | 'tool';
 	title: string;
 	sub: string;
 	href: string;
@@ -15,6 +15,7 @@ const SKIP = new Set(
 );
 const ASKS: [RegExp, Find['kind']][] = [
 	[/^(test|tests|quiz|practise|practice|question|questions|exam|exams)$/, 'test'],
+	[/^(essay|essays|theory|written|write|discuss)$/, 'essay'],
 	[/^(lesson|lessons|watch|learn|video|videos|explain|teach|study)$/, 'lesson'],
 	[/^(course|courses)$/, 'course']
 ];
