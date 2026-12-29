@@ -1,133 +1,78 @@
 <script lang="ts">
-	import type { PageData } from './$types';
-	export let data: PageData;
+	// Results from the phone first, so the page opens with no network. The online mastery sets are added when they arrive.
+	import { onMount } from 'svelte';
+	import { page } from '$app/stores';
+	import { readHistory, when, type History } from '$lib/offline/history';
+	import { currentProgramme } from '$lib/home/programme';
 
-	type MasteryRow = {
-		course_id: number;
-		cognitive_pattern: string;
-		information_type: string;
-		attempts: number;
-		correct: number;
-		mastery_score: number | null;
-		last_attempted_at: string;
-	};
+	type Row = { cognitive_pattern: string; information_type: string; attempts: number; correct: number; mastery_score: number | null; courses: { name: string } | null };
+	let history: History | null = null;
+	let blocked = false;
+	let mastery: Row[] = [];
+	let showAll = false;
 
-	const rows = data.mastery as MasteryRow[];
-
-	const byCourse = new Map<number, MasteryRow[]>();
-	for (const row of rows) {
-		if (!byCourse.has(row.course_id)) byCourse.set(row.course_id, []);
-		byCourse.get(row.course_id)!.push(row);
-	}
-	const courseIds = [...byCourse.keys()];
-
-	function scoreColor(score: number | null): string {
-		if (score === null) return 'var(--surface-2)';
-		if (score >= 0.75) return 'var(--green-dim)';
-		if (score >= 0.5) return 'var(--accent-dim)';
-		return 'var(--red-dim)';
-	}
-
-	function scoreBorder(score: number | null): string {
-		if (score === null) return 'var(--border-2)';
-		if (score >= 0.75) return 'var(--green)';
-		if (score >= 0.5) return 'var(--accent)';
-		return 'var(--red)';
-	}
+	onMount(async () => {
+		try {
+			history = await readHistory();
+		} catch {
+			blocked = true;
+		}
+		try {
+			const res = await fetch('/api/my-mastery');
+			if (res.ok) mastery = (await res.json()).rows;
+		} catch {
+			// No network: the results on the phone are already on screen.
+		}
+	});
+	$: courses = currentProgramme($page.data.student ?? null)?.courses ?? [];
+	const link = (key: string) => courses.find((c) => c.packKey === key)?.testHref ?? null;
+	$: tests = showAll ? (history?.tests ?? []) : (history?.tests ?? []).slice(0, 8);
 </script>
 
-<div class="wrap">
-	<h1 class="page-title">Analytics</h1>
-	<p class="page-intro">
-		Your mastery across cognitive patterns and information types, per course. Darker green is
-		stronger, red needs work.
-	</p>
+<svelte:head><title>Results | Grant App CGPA</title></svelte:head>
 
-	<!-- EXPERIENCE_CONTEXT.md §5's per-screen animation budget:
-	     "Analytics charts | No | Static render." No hover/transition
-	     effects on the grid cells below, on purpose. -->
-
-	{#each courseIds as courseId}
-		<h2 class="course-heading">{data.courseNames[courseId] ?? `Course ${courseId}`}</h2>
-		<div class="mastery-grid">
-			{#each byCourse.get(courseId) ?? [] as row}
-				<div
-					class="mastery-cell"
-					style="background: {scoreColor(row.mastery_score)}; border-color: {scoreBorder(row.mastery_score)};"
-				>
-					<div class="cell-combo">{row.cognitive_pattern} × {row.information_type}</div>
-					<div class="cell-score">
-						{row.mastery_score !== null ? `${Math.round(row.mastery_score * 100)}%` : 'Untried'}
-					</div>
-					<div class="cell-meta">{row.correct}/{row.attempts} correct</div>
-				</div>
+<div class="page">
+	<h1>Results</h1>
+	{#if blocked}
+		<p class="lead">This browser is not letting the app keep results. Private browsing does that; a normal window works.</p>
+	{:else if !history}
+		<p class="lead">Reading your results…</p>
+	{:else if !history.tests.length}
+		<p class="lead">No tests sat on this phone yet.</p>
+		<a class="btn btn-primary" href="/dashboard">Choose a test</a>
+	{:else}
+		{#if history.areas.length}
+			<h2>Weakest areas first</h2>
+			<ul class="areas">
+				{#each history.areas.slice(0, 6) as a}
+					<li><span>{a.label}</span><span class="n">{a.percent}%</span><span class="track"><span style="width: {a.percent}%"></span></span></li>
+				{/each}
+			</ul>
+		{/if}
+		<h2>Tests</h2>
+		<ul class="tests">
+			{#each tests as t (t.id)}
+				<li><span class="nm">{t.title}<small>{when(t.at)}</small></span><span class="n">{t.correct} of {t.total}</span>{#if link(t.key)}<a class="btn btn-secondary btn-sm" href={link(t.key)}>Next test</a>{/if}</li>
 			{/each}
-		</div>
-	{/each}
-
-	{#if courseIds.length === 0}
-		<p class="empty-state">No mastery data yet — it builds up as you answer questions in your courses.</p>
+		</ul>
+		{#if history.tests.length > 8 && !showAll}<button type="button" class="btn btn-secondary btn-sm" on:click={() => (showAll = true)}>All {history.tests.length} tests</button>{/if}
+	{/if}
+	{#if mastery.length}
+		<h2>100-day mastery sets</h2>
+		<ul class="tests">
+			{#each mastery as m}<li><span class="nm">{m.courses?.name ?? 'Course'}<small>{m.cognitive_pattern}, {m.information_type}</small></span><span class="n">{m.correct} of {m.attempts}</span></li>{/each}
+		</ul>
 	{/if}
 </div>
 
 <style>
-	.wrap {
-		max-width: 900px;
-		margin: 0 auto;
-		padding: 2rem;
-	}
-
-	.page-title {
-		font-size: clamp(1.75rem, 4vw, 2.25rem);
-		letter-spacing: -0.03em;
-		margin-bottom: 0.4rem;
-	}
-
-	.page-intro {
-		color: var(--muted);
-		margin-bottom: 1.75rem;
-	}
-
-	.course-heading {
-		font-size: 1rem;
-		margin: 1.75rem 0 0.75rem;
-	}
-
-	.mastery-grid {
-		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-		gap: 0.6rem;
-	}
-
-	.mastery-cell {
-		border: 1px solid;
-		border-radius: var(--radius-md);
-		padding: 0.75rem;
-		display: flex;
-		flex-direction: column;
-		gap: 0.2rem;
-	}
-
-	.cell-combo {
-		font-size: 0.72rem;
-		color: var(--muted);
-		text-transform: capitalize;
-	}
-
-	.cell-score {
-		font-family: var(--font-display);
-		font-size: 1.1rem;
-		font-weight: 700;
-	}
-
-	.cell-meta {
-		font-size: 0.68rem;
-		color: var(--muted);
-	}
-
-	.empty-state {
-		color: var(--muted);
-		text-align: center;
-		padding: 3rem 0;
-	}
+	h2 { font-size: 1.4rem; margin: 1.75rem 0 0.6rem; }
+	ul { list-style: none; }
+	.areas li { display: grid; grid-template-columns: 1fr auto; gap: 0.25rem 1rem; padding: 0.45rem 0; }
+	.track { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: var(--surface-2); overflow: hidden; }
+	.track span { display: block; height: 100%; background: var(--accent); }
+	.n { font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+	.tests li { display: flex; align-items: center; gap: 1rem; padding: 0.7rem 0; border-top: 1px solid var(--border); }
+	.nm { flex: 1; min-width: 0; line-height: 1.3; }
+	small { display: block; color: var(--muted); font-size: 0.95rem; }
 </style>

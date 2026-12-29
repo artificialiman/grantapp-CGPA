@@ -5,7 +5,7 @@ Status tags as in INVARIANTS.md. This file does not change INVARIANTS.md or DECI
 
 ## 1. What it does
 
-1. A student opens **Deadlines** (`/deadlines`, in the Tools menu and the signed-out nav).
+1. A student opens **Deadlines** (`/deadlines`, by the Deadlines pill, the chat bar and Settings).
 2. The page shows upcoming scholarship, fellowship and internship deadlines that Nigerians can apply for, soonest first, each with its official link and a WhatsApp share link.
 3. **Reminders** are off until the student taps *Turn on*. Then the phone shows a notification 30, 7 and 1 day before each deadline that matches the levels the student picked, and once when a tracked call opens.
 4. **Phone calendar file** (`/feeds/deadlines.ics`): one tap adds every deadline, with alarms 7 days and 1 day before, to the phone's own calendar. This path needs no permission, no installed app, and no data after download.

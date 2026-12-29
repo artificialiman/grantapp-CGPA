@@ -1,21 +1,96 @@
 {
-  "content_hash": "8885650eff7deaf5c8c8e0062087e21188cf4fd00656b2e4f3dc142d6c609554",
+  "content_hash": "cd75568b69eba514e726705904bdbf63ec89c81cb18d370cc603a31800cbf7f7",
   "format": 1,
   "packs": [
     {
-      "bytes": 3281,
-      "count": 8,
+      "bytes": 9246,
+      "count": 21,
+      "course": "engineering-drawing",
+      "departments": [
+        "*"
+      ],
+      "faculty": "engineering",
+      "gz_bytes": 2290,
+      "key": "engineering/engineering-drawing",
+      "path": "packs/engineering/engineering-drawing.d9b8eee2.json",
+      "released_on": "2026-12-29",
+      "sha256": "d9b8eee2d53db7da443ed7307b1cd07fccfa6f24f28dc858f2021345144ca4c6",
+      "starter": true
+    },
+    {
+      "bytes": 9211,
+      "count": 23,
       "course": "engineering-mathematics-i",
       "departments": [
         "*"
       ],
       "faculty": "engineering",
-      "gz_bytes": 881,
+      "gz_bytes": 1989,
       "key": "engineering/engineering-mathematics-i",
-      "path": "packs/engineering/engineering-mathematics-i.4a530ada.json",
-      "released_on": "2026-10-30",
-      "sha256": "4a530ada1bb72b0de0dbf8b068d718f06e75c61babba178e12358be266a850ee",
+      "path": "packs/engineering/engineering-mathematics-i.857fd053.json",
+      "released_on": "2026-12-29",
+      "sha256": "857fd053908e7f5c9fa58fd5c88ef6893b7c22b18cd42c6b5d9c3ea925c43472",
       "starter": true
+    },
+    {
+      "bytes": 8864,
+      "count": 21,
+      "course": "engineering-mathematics-ii",
+      "departments": [
+        "*"
+      ],
+      "faculty": "engineering",
+      "gz_bytes": 2054,
+      "key": "engineering/engineering-mathematics-ii",
+      "path": "packs/engineering/engineering-mathematics-ii.dd7c5bb4.json",
+      "released_on": "2026-12-29",
+      "sha256": "dd7c5bb42dfa66d9dd3a92f52ac96af82e6b81504dfbb167dbb4cca0bddb9055",
+      "starter": true
+    },
+    {
+      "bytes": 8503,
+      "count": 19,
+      "course": "introduction-to-engineering",
+      "departments": [
+        "*"
+      ],
+      "faculty": "engineering",
+      "gz_bytes": 2260,
+      "key": "engineering/introduction-to-engineering",
+      "path": "packs/engineering/introduction-to-engineering.a6ac06e3.json",
+      "released_on": "2026-12-29",
+      "sha256": "a6ac06e30f2a25214dbc5c97269bdcd3a403b728b869eb5b0e52d936735d391d",
+      "starter": true
+    },
+    {
+      "bytes": 10276,
+      "count": 21,
+      "course": "mechanics-of-solids",
+      "departments": [
+        "*"
+      ],
+      "faculty": "engineering",
+      "gz_bytes": 2398,
+      "key": "engineering/mechanics-of-solids",
+      "path": "packs/engineering/mechanics-of-solids.67d571b4.json",
+      "released_on": "2026-12-29",
+      "sha256": "67d571b47ceeee2aae1296e529b20cc34f8fb52037dbe1e45174b4423fb4832f",
+      "starter": true
+    },
+    {
+      "bytes": 10471,
+      "count": 22,
+      "course": "thermodynamics",
+      "departments": [
+        "*"
+      ],
+      "faculty": "engineering",
+      "gz_bytes": 2425,
+      "key": "engineering/thermodynamics",
+      "path": "packs/engineering/thermodynamics.89f0c556.json",
+      "released_on": "2026-12-29",
+      "sha256": "89f0c556957cd041d00dee9945ed984f53519242b74b069d006dc40e966b675b",
+      "starter": false
     },
     {
       "bytes": 5984,
@@ -105,7 +180,7 @@
       "path": "packs/general-studies/gst212.0c988f3e.json",
       "released_on": "2026-10-30",
       "sha256": "0c988f3e5d1ac54031441d19f36b953d9a16253683651cd1a0322a61eba61fb3",
-      "starter": true
+      "starter": false
     },
     {
       "bytes": 6057,
@@ -120,7 +195,7 @@
       "path": "packs/general-studies/gst312.0b2dd5f2.json",
       "released_on": "2026-10-30",
       "sha256": "0b2dd5f2956082084f7ff254f737aee388099e5e81b6bba8e5abbad37faff037",
-      "starter": true
+      "starter": false
     },
     {
       "bytes": 4357,
@@ -138,18 +213,18 @@
       "starter": true
     },
     {
-      "bytes": 3749,
-      "count": 8,
+      "bytes": 11143,
+      "count": 24,
       "course": "anatomy-i",
       "departments": [
         "human-medicine"
       ],
       "faculty": "medicine",
-      "gz_bytes": 1096,
+      "gz_bytes": 2730,
       "key": "medicine/anatomy-i",
-      "path": "packs/medicine/anatomy-i.1b5cf6fb.json",
-      "released_on": "2026-10-30",
-      "sha256": "1b5cf6fb8ca385f86f1c638753c86a66aefb8ab82fcdf21aaa4b66c199b72e34",
+      "path": "packs/medicine/anatomy-i.55ddd302.json",
+      "released_on": "2026-12-29",
+      "sha256": "55ddd302eaee013c11c83044b7b6c36b97042e279f8b056907ef417b039f0ae4",
       "starter": true
     },
     {
@@ -228,7 +303,7 @@
       "path": "packs/medicine/bio107.cbcde909.json",
       "released_on": "2026-10-30",
       "sha256": "cbcde909d52eeef2d830d75ec659f7ab6b26ae680ec6c7b0161c37ee03eb0efc",
-      "starter": true
+      "starter": false
     },
     {
       "bytes": 11852,
@@ -244,7 +319,22 @@
       "path": "packs/medicine/bio108.229a17ea.json",
       "released_on": "2026-10-30",
       "sha256": "229a17ea7168f93e4c3972de2e316c677639f4f7b497979afd9a0e4ca6f9ce49",
-      "starter": true
+      "starter": false
+    },
+    {
+      "bytes": 11222,
+      "count": 24,
+      "course": "biochemistry-i",
+      "departments": [
+        "human-medicine"
+      ],
+      "faculty": "medicine",
+      "gz_bytes": 2851,
+      "key": "medicine/biochemistry-i",
+      "path": "packs/medicine/biochemistry-i.f14353fc.json",
+      "released_on": "2026-12-29",
+      "sha256": "f14353fc7b72e266c7cfdee5ea90a2db3d4e4caa10b4c7e8dd286f23d20c5572",
+      "starter": false
     },
     {
       "bytes": 11545,
@@ -463,6 +553,36 @@
       "starter": false
     },
     {
+      "bytes": 12273,
+      "count": 24,
+      "course": "physiology-i",
+      "departments": [
+        "human-medicine"
+      ],
+      "faculty": "medicine",
+      "gz_bytes": 3244,
+      "key": "medicine/physiology-i",
+      "path": "packs/medicine/physiology-i.78d18568.json",
+      "released_on": "2026-12-29",
+      "sha256": "78d18568c728968165a9f9dbd1e23b0ffbfa821f1282d002469ad6bdd486f563",
+      "starter": false
+    },
+    {
+      "bytes": 9483,
+      "count": 20,
+      "course": "physiology-ii",
+      "departments": [
+        "human-medicine"
+      ],
+      "faculty": "medicine",
+      "gz_bytes": 2518,
+      "key": "medicine/physiology-ii",
+      "path": "packs/medicine/physiology-ii.4755ff87.json",
+      "released_on": "2026-12-29",
+      "sha256": "4755ff87673b85d7e4aa0bd43c638609ac7488dc55a33faedc02ce0813c58680",
+      "starter": false
+    },
+    {
       "bytes": 11871,
       "count": 20,
       "course": "pio201",
@@ -494,19 +614,79 @@
       "starter": false
     },
     {
-      "bytes": 3484,
-      "count": 8,
+      "bytes": 10010,
+      "count": 24,
       "course": "anatomy-for-nursing",
       "departments": [
         "nursing-science"
       ],
       "faculty": "nursing",
-      "gz_bytes": 1020,
+      "gz_bytes": 2370,
       "key": "nursing/anatomy-for-nursing",
-      "path": "packs/nursing/anatomy-for-nursing.565440b0.json",
-      "released_on": "2026-10-30",
-      "sha256": "565440b05cb9ae7d61ebc4790393ffb36163b51b2a9a126ce057378665e92bca",
+      "path": "packs/nursing/anatomy-for-nursing.31b4869b.json",
+      "released_on": "2026-12-29",
+      "sha256": "31b4869b9573650f503a3a6db90d5b8966fd1fb39d39b3e0f7d82a924b4751e9",
       "starter": true
+    },
+    {
+      "bytes": 8625,
+      "count": 18,
+      "course": "medical-surgical-nursing-i",
+      "departments": [
+        "nursing-science"
+      ],
+      "faculty": "nursing",
+      "gz_bytes": 2478,
+      "key": "nursing/medical-surgical-nursing-i",
+      "path": "packs/nursing/medical-surgical-nursing-i.a5ef9970.json",
+      "released_on": "2026-12-29",
+      "sha256": "a5ef9970da48cf7ae0c9f0b02e6df63008456d2219c18d1c3ad4cacfe84305ac",
+      "starter": true
+    },
+    {
+      "bytes": 11885,
+      "count": 24,
+      "course": "nursing-foundations-i",
+      "departments": [
+        "nursing-science"
+      ],
+      "faculty": "nursing",
+      "gz_bytes": 3287,
+      "key": "nursing/nursing-foundations-i",
+      "path": "packs/nursing/nursing-foundations-i.670f3394.json",
+      "released_on": "2026-12-29",
+      "sha256": "670f3394d9bd91ea84eb8ac14510ab3fc2eb5069b2e735f729734f3ac8eb5be2",
+      "starter": true
+    },
+    {
+      "bytes": 8253,
+      "count": 18,
+      "course": "pharmacology-for-nurses",
+      "departments": [
+        "nursing-science"
+      ],
+      "faculty": "nursing",
+      "gz_bytes": 2329,
+      "key": "nursing/pharmacology-for-nurses",
+      "path": "packs/nursing/pharmacology-for-nurses.18e0dce2.json",
+      "released_on": "2026-12-29",
+      "sha256": "18e0dce22bcefbc72559227573bccae20ac60f6887ea3b365fdbac8d08d867af",
+      "starter": true
+    },
+    {
+      "bytes": 9574,
+      "count": 22,
+      "course": "physiology-for-nursing",
+      "departments": [
+        "nursing-science"
+      ],
+      "faculty": "nursing",
+      "gz_bytes": 2477,
+      "key": "nursing/physiology-for-nursing",
+      "path": "packs/nursing/physiology-for-nursing.eea38d1f.json",
+      "released_on": "2026-12-29",
+      "sha256": "eea38d1fd4e688efd882d21677357c01de0a7d4014e22ebf9eabc651f829f70f",
+      "starter": false
     },
     {
       "bytes": 4312,
@@ -596,7 +776,7 @@
       "path": "packs/science/mcb203.55039f4a.json",
       "released_on": "2026-10-30",
       "sha256": "55039f4abd532631964e42451c984d5164f0dc52d80a6d9ce31326b03b116052",
-      "starter": true
+      "starter": false
     },
     {
       "bytes": 33412,
@@ -611,7 +791,7 @@
       "path": "packs/science/mcb301.aa53e780.json",
       "released_on": "2026-10-30",
       "sha256": "aa53e780edc79442eb97fbe727497ea49fcce8e555c65dfa5f3b6995cb7e99e0",
-      "starter": true
+      "starter": false
     },
     {
       "bytes": 15579,
@@ -626,7 +806,7 @@
       "path": "packs/science/mcb303.cd5aaeea.json",
       "released_on": "2026-10-30",
       "sha256": "cd5aaeeaf5a0cc25545511d2aa1f23f171a4d2b820cc704b8de099394d742fac",
-      "starter": true
+      "starter": false
     },
     {
       "bytes": 20172,
@@ -959,11 +1139,11 @@
       "starter": false
     }
   ],
-  "release": "2026-10-30",
+  "release": "2026-12-29",
   "totals": {
-    "packs": 63,
-    "questions": 1697,
-    "starter_gz_bytes": 74636,
+    "packs": 75,
+    "questions": 1998,
+    "starter_gz_bytes": 69008,
     "starter_packs": 25,
     "starter_questions": 505
   }

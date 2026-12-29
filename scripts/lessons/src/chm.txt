@@ -1,0 +1,241 @@
+@CHM102|1|Alkanes|Alkanes|covalent bonding, intermolecular forces, redox
+spine Alkanes have only single bonds, so they react by substitution. || Alkanes have only single bonds. So they react by substitution, not by addition.
+## The family
+f \mathrm{C}_n\mathrm{H}_{2n+2} || The general formula is C n, H two n plus two.
+t Class|Bond between carbons|Example|| Place alkanes among the hydrocarbons.
+r Alkane, saturated|single|ethane, C_2H_6 || Alkanes are saturated.
+r Alkene, unsaturated|one double|ethene, C_2H_4 || Alkenes and alkynes are unsaturated.
+r Alkyne, unsaturated|one triple|ethyne, C_2H_2 || 
+r Aromatic|benzene ring|benzene, C_6H_6 || Benzene and its derivatives are aromatic.
+l In methane, carbon is **sp^3**, tetrahedral, with bond angles of **109.5°**. || In methane, carbon is s p three hybridised, with angles of one hundred and nine point five degrees.
+## Physical trends
+t Change|Boiling point|Reason|| The only forces between molecules are van der Waals forces.
+r Longer chain|rises|larger surface, stronger van der Waals forces || A longer chain boils higher.
+r More branching|falls|more compact, less contact || Branching lowers the boiling point.
+l Butane boils at −0.5 °C. 2-Methylpropane boils at −12 °C. || Butane boils higher than two-methylpropane.
+l C_1 to C_4 are gases, C_5 to about C_{17} are liquids, and longer ones are solids. || The first four are gases at room temperature.
+n C_5 to C_7 are liquids and higher ones are solids.|At room temperature, C_5 to about C_{17} are liquids. Kerosene and diesel are in this range. || An annotation. The notes stop the liquids at seven carbons. The range runs to about seventeen.
+## Making them: same number of carbons
+e CH_2=CH_2 + H_2 ->[Ni, heat] CH_3–CH_3 || Add hydrogen to an alkene over nickel. This is the Sabatier Senderens reaction.
+e CH_3CH_2Br + 2[H] ->[Zn / HCl] CH_3CH_3 + HBr || Or reduce an alkyl halide with zinc and acid.
+e CH_3CH_2MgBr + H_2O ->[] CH_3CH_3 + Mg(OH)Br || Or add water to a Grignard reagent.
+## Making them: carbons change
+t Method|Carbons|| Now count the carbons.
+r Decarboxylation|one fewer || Decarboxylation removes one carbon.
+r Wurtz|doubled || The Wurtz reaction doubles the chain.
+r Kolbe electrolysis|two from each pair of ions, joined || Kolbe electrolysis joins two alkyl groups.
+e CH_3COONa + NaOH ->[CaO, heat] CH_4 + Na_2CO_3 || Sodium ethanoate with soda lime gives methane.
+e 2CH_3Br + 2Na ->[dry ether] CH_3–CH_3 + 2NaBr || Two bromomethanes with sodium give ethane.
+e 2CH_3COONa + 2H_2O ->[electrolysis] C_2H_6 + 2CO_2 + 2NaOH + H_2 || Kolbe electrolysis of sodium ethanoate also gives ethane.
+l **Limit of Wurtz:** two different halides give three alkanes that are hard to separate. || With two different halides, the Wurtz reaction gives a mixture of three alkanes.
+## Chlorination of methane
+e CH_4 + Cl_2 ->[UV light] CH_3Cl + HCl || In ultraviolet light, chlorine replaces hydrogen, one atom at a time.
+t Step|Reaction|| The mechanism uses free radicals. It has three stages.
+r Initiation|Cl_2 → 2Cl• || Initiation makes radicals.
+r Propagation|CH_4 + Cl• → CH_3• + HCl || In propagation, one radical is used and one is made.
+r Propagation|CH_3• + Cl_2 → CH_3Cl + Cl• || So the chain goes on.
+r Termination|two radicals join || In termination, two radicals join. A trace of ethane forms in this way.
+l Reactivity: F_2 > Cl_2 > Br_2 > I_2. || Fluorine is the most reactive, and iodine the least.
+## Other reactions
+t Reaction|Condition|Product|| Four more reactions.
+r Combustion|excess O_2|CO_2 + H_2O || Combustion gives carbon dioxide and water.
+r Isomerisation|AlCl_3 + HCl|branched alkane || Isomerisation gives branched chains.
+r Aromatisation|Cr_2O_3, 773 K, 10–20 atm|hexane → benzene || Hexane can be turned to benzene.
+r Cracking|high temperature|smaller alkane + alkene || Cracking gives a smaller alkane and an alkene.
+## Shapes of ethane
+d newman || Look along the carbon to carbon bond. In the staggered form the hydrogens are farthest apart. In the eclipsed form they line up, and the energy is about twelve kilojoules per mole higher.
+l This barrier is small, so at room temperature the bond turns all the time. || The barrier is small, so the bond keeps turning at room temperature.
+n The text gives a barrier of 120 kJ/mol. The graph gives 12.5 kJ/mol.|12.5 kJ/mol is the accepted value. || An annotation. The text of the notes gives one hundred and twenty kilojoules. The graph gives twelve point five, which is the accepted value.
+## Question one
+q Balance the complete combustion of butane. What volume of O_2 burns 2 dm^3 of butane? || Balance the combustion of butane. What volume of oxygen burns two cubic decimetres?
+e 2C_4H_{10} + 13O_2 -> 8CO_2 + 10H_2O || Two butane to thirteen oxygen.
+a 2 × 13/2 = 13 dm^3 || Thirteen cubic decimetres.
+## Working backwards
+q An alkane has relative molecular mass 72. It gives only one monochloro product. Name it. || In reverse. An alkane of relative molecular mass seventy-two gives only one monochloro product. Name it.
+f 12n + 2n + 2 = 72 \;\Rightarrow\; n = 5 || Twelve n, plus two n, plus two, is seventy-two. So n is five.
+a All 12 hydrogens must be alike: 2,2-dimethylpropane. || All twelve hydrogens must be alike. Two, two-dimethylpropane.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Formula|CₙH₂ₙ₊₂; sp³; 109.5° || 
+r Reaction type|free-radical substitution || 
+r Wurtz|joins two alkyl groups || 
+r Decarboxylation|one carbon fewer || 
+r Branching|lowers boiling point || 
+r Ethane|staggered is more stable || 
+
+@CHM102|2|Alkenes: isomers and making|Alkenes-Isomers-and-Making|hybridisation, polarity, elimination
+spine The pi bond stops rotation, and that creates cis and trans isomers. || The pi bond stops rotation. That creates cis and trans isomers.
+## The double bond
+f \mathrm{C}_n\mathrm{H}_{2n} || The general formula is C n, H two n.
+d pi || One bond is sigma, formed end to end. The other is pi, formed by sideways overlap above and below. The carbons are s p two, flat, with angles near one hundred and twenty degrees.
+l The π bond is weaker than the σ bond and its electrons are exposed. **It is where alkenes react.** || The pi bond is the weaker one, and its electrons are exposed. That is where alkenes react.
+## Cis and trans
+d cistrans || In cis, the like groups are on the same side. In trans, they are on opposite sides.
+l **Condition:** each carbon of the double bond must carry two **different** groups. || There is one condition. Each carbon of the double bond must carry two different groups.
+t Property|Cis|Trans|| Compare but-two-ene.
+r Polarity|polar|almost non-polar || 
+r Boiling point|higher|lower || Cis boils higher, because it is polar.
+r Melting point|lower|higher || Trans melts higher, because it packs better.
+r Stability|lower|higher || Trans is more stable, because its large groups are apart.
+## Question one
+q Which show cis-trans isomerism: propene, but-1-ene, but-2-ene, 2-methylbut-2-ene? || Which of these show cis trans isomerism?
+l Propene and but-1-ene end in =CH_2. 2-Methylbut-2-ene has two CH_3 on one carbon. || Propene and but-one-ene have two hydrogens on one carbon. Two-methylbut-two-ene has two methyl groups on one carbon.
+a Only but-2-ene. || Only but-two-ene.
+## Making alkenes: remove something
+t Start|Remove|Reagent|| Most methods remove two groups from neighbouring carbons.
+r Alkyl halide|HX|alcoholic KOH, heat || Remove H X from an alkyl halide with alcoholic potassium hydroxide.
+r Alcohol|H_2O|concentrated H_2SO_4, 170 °C || Remove water from an alcohol with hot concentrated acid.
+r 1,2-Dihalide|X_2|zinc, heat || Remove halogen from a one, two-dihalide with zinc.
+e CH_3CH_2Br + KOH ->[alcohol, heat] CH_2=CH_2 + KBr + H_2O || Bromoethane gives ethene.
+l **Watch the solvent:** aqueous KOH gives the alcohol instead. || Watch the solvent. Aqueous potassium hydroxide gives the alcohol instead.
+n BrCH_2–CH_2Br is labelled 1,1-dibromoethane.|The bromines are on different carbons: **1,2-dibromoethane**. || An annotation. The notes label this compound one, one. The bromines are on different carbons, so it is one, two-dibromoethane.
+## Saytzeff's rule
+l When two alkenes can form, the main one has **more alkyl groups on the double bond**. || When two alkenes can form, the main product has more alkyl groups on the double bond.
+e CH_3CH_2CHBrCH_3 ->[alc. KOH] CH_3CH=CHCH_3 || Two-bromobutane gives mainly but-two-ene.
+l The minor product is but-1-ene. || But-one-ene is the minor product.
+t Order of ease|| 
+r Halide: I > Br > Cl > F || Iodides react most easily.
+r Halide or alcohol: 3° > 2° > 1° || Tertiary reacts before secondary, and secondary before primary.
+## Making alkenes: from alkynes
+t Reagent|Product|| Add one molecule of hydrogen to an alkyne. The reagent decides the isomer.
+r H_2, Lindlar catalyst|cis || Lindlar catalyst gives cis.
+r Na in liquid NH_3|trans || Sodium in liquid ammonia gives trans.
+l Lindlar: palladium on BaSO_4 or CaCO_3, partly poisoned so the reaction stops at the alkene. || Lindlar catalyst is palladium that has been partly poisoned, so the reaction stops at the alkene.
+## Question two
+q Name the main product: 2-bromo-2-methylbutane with alcoholic KOH. || Name the main product. Two-bromo-two-methylbutane with alcoholic potassium hydroxide.
+e (CH_3)_2CBr–CH_2CH_3 ->[alc. KOH] (CH_3)_2C=CHCH_3 || Hydrogen leaves from the carbon with fewer hydrogens.
+a 2-Methylbut-2-ene. Three alkyl groups on the double bond. || Two-methylbut-two-ene. It has three alkyl groups on the double bond.
+## Working backwards
+q An alcohol C_4H_{10}O loses water to give only 2-methylpropene. It reacts very easily. Name the alcohol. || In reverse. An alcohol with four carbons loses water very easily, and gives only two-methylpropene. Name it.
+a 2-Methylpropan-2-ol, a tertiary alcohol. || Two-methylpropan-two-ol. It is tertiary, so it loses water easily.
+q Fill the gap: aqueous KOH gives ______; alcoholic KOH gives ______. || Fill the gaps. Aqueous potassium hydroxide gives what? Alcoholic gives what?
+a An alcohol; an alkene. || An alcohol, and an alkene.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Double bond|one σ, one π; sp²; about 120° || 
+r Cis-trans needs|two different groups on each carbon || 
+r Cis; trans|boils higher; melts higher || 
+r Saytzeff|more alkyl groups on C=C || 
+r Lindlar; Na/NH₃|cis; trans || 
+r Alcoholic KOH|elimination || 
+
+@CHM102|3|Alkenes: reactions|Alkenes-Reactions|carbocations, free radicals, oxidation
+spine The electrophile adds first, and it forms the more stable carbocation. || The electrophile adds first. It forms the more stable carbocation.
+## Why addition
+l The π bond is rich in electrons, so it attracts an **electrophile**, a species that accepts electrons. || The pi bond is rich in electrons. It attracts an electrophile, which accepts electrons.
+t Step|What happens|| Two steps.
+r 1|H^+ joins one carbon; a carbocation forms || First, H plus joins one carbon, and the other becomes a carbocation.
+r 2|the negative ion joins the carbocation || Then the negative ion joins it.
+l Stability: **3° > 2° > 1°**, because alkyl groups push electrons toward the charge. || Tertiary carbocations are the most stable, then secondary, then primary.
+## Markovnikov's rule
+l Hydrogen goes to the carbon that already has **more hydrogens**. || Hydrogen goes to the carbon that already has more hydrogens.
+e CH_3CH=CH_2 + HBr -> CH_3CHBrCH_3 || Propene and hydrogen bromide give two-bromopropane.
+l Reason: this route passes through a 2° carbocation, not a 1° one. || The reason is that this route passes through a secondary carbocation.
+l Rate: HI > HBr > HCl > HF. The H–I bond is the weakest. || Hydrogen iodide reacts fastest, because its bond is the weakest.
+## The peroxide exception
+e CH_3CH=CH_2 + HBr ->[peroxide] CH_3CH_2CH_2Br || With a peroxide, the product is one-bromopropane.
+t |No peroxide|With peroxide|| Compare the two.
+r First to add|H^+|Br• || Without peroxide, H plus adds first. With peroxide, a bromine radical adds first.
+r Middle species|2° carbocation|2° radical || In both cases, the more stable middle species forms.
+r Product|2-bromopropane|1-bromopropane || 
+l **This works for HBr only**, not for HCl or HI. || This works for hydrogen bromide only.
+## Other additions
+t Add|Condition|Product from ethene|| Four more additions.
+r H_2|Ni, heat|ethane || 
+r Br_2|CCl_4, room temperature|1,2-dibromoethane || Bromine loses its brown colour. This is the test for unsaturation.
+r H_2O|dilute acid catalyst|ethanol || Water adds with an acid catalyst, and follows Markovnikov.
+r Many ethene|heat, pressure, catalyst|poly(ethene) || Many ethene molecules join to form polythene.
+## Oxidation
+t Reagent|What it does|| Oxidation depends on strength.
+r Cold dilute KMnO_4|adds two OH groups; purple fades || Cold dilute permanganate adds two O H groups.
+r Hot concentrated KMnO_4|breaks the C=C || Hot concentrated permanganate breaks the double bond.
+r O_3, then Zn / H_2O|breaks the C=C, more gently || Ozone breaks it more gently.
+## What each end becomes
+t End of the double bond|Hot KMnO_4|O_3, Zn / H_2O|| Treat each end by itself.
+r =CH_2|CO_2 + H_2O|methanal || 
+r =CHR|carboxylic acid|aldehyde || One hydrogen gives an acid with permanganate, and an aldehyde with ozone.
+r =CR_2|ketone|ketone || No hydrogen gives a ketone with both.
+## Question one
+q Give the products when propene is treated with ozone, then zinc and water. || Give the products when propene is treated with ozone, then zinc and water.
+e CH_3CH=CH_2 ->[1. O_3  2. Zn/H_2O] CH_3CHO + HCHO || Cut the double bond, and put oxygen on each end.
+a Ethanal and methanal. || Ethanal and methanal.
+n Propene with ozone is shown giving two molecules of methanal.|Two methanal come from ethene. Propene gives ethanal and methanal. || An annotation. The notes show two molecules of methanal. That is the result for ethene.
+## Question two: a shift
+q HCl adds to 3-methylbut-1-ene. The main product is 2-chloro-2-methylbutane. Why? || Hydrogen chloride adds to three-methylbut-one-ene. The chlorine ends up on the next carbon. Why?
+e (CH_3)_2CH–CH^+–CH_3 ->[H shifts] (CH_3)_2C^+–CH_2CH_3 || The secondary carbocation forms first. A hydrogen then moves across with its electrons.
+a A 2° carbocation changes to a more stable 3° one by a hydride shift. || A secondary carbocation has become a tertiary one. This is a hydride shift.
+## Working backwards
+q An alkene gives only propanone with ozone, then zinc and water. Find its structure. || In reverse. An alkene gives only propanone on ozonolysis. Find its structure.
+l Remove the O from each of two molecules and join the carbons. || Remove the oxygens from two molecules, and join the carbons.
+e (CH_3)_2C=O + O=C(CH_3)_2 -> (CH_3)_2C=C(CH_3)_2 || Two propanones give a six-carbon alkene.
+a 2,3-Dimethylbut-2-ene. || Two, three-dimethylbut-two-ene.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Reaction type|electrophilic addition || 
+r Markovnikov|H to the carbon with more H || 
+r Peroxide|HBr only; reversed || 
+r Bromine test|brown to colourless || 
+r Hot KMnO₄|acid, ketone or CO₂ || 
+r Ozone, then Zn / H₂O|aldehyde or ketone || 
+
+@CHM102|4|Alkynes|Alkynes|hybridisation, acids and bases, polymerisation
+spine A triple bond can add twice, and a hydrogen on it is weakly acidic. || A triple bond can add twice, and a hydrogen on it is weakly acidic.
+## The triple bond
+f \mathrm{C}_n\mathrm{H}_{2n-2} || The general formula is C n, H two n minus two.
+t |Ethane|Ethene|Ethyne|| Compare the three.
+r Hybrid|sp³|sp²|sp || 
+r s character|25%|33%|50% || The s character rises to fifty per cent.
+r Angle|109.5°|120°|180° || Ethyne is linear.
+r C–C length, pm|154|134|120 || The bond gets shorter.
+r Bonds|σ|σ + π|σ + 2π || A triple bond is one sigma and two pi.
+## Making ethyne
+e CaC_2 + 2H_2O -> HC≡CH + Ca(OH)_2 || Water on calcium carbide gives ethyne.
+e CH_2Br–CH_2Br ->[alc. KOH] CH_2=CHBr ->[NaNH_2] HC≡CH || Or remove two molecules of hydrogen bromide from one, two-dibromoethane. The second needs a stronger base.
+e CHBr_2–CHBr_2 + 2Zn ->[heat] HC≡CH + 2ZnBr_2 || Or remove bromine from the tetrabromide with zinc.
+## The acidic hydrogen
+l In an sp carbon the electrons are held closer to the nucleus, so H^+ leaves more easily. || An s p carbon holds its electrons more closely, so H plus leaves more easily.
+t Acid strength|| 
+r H_2O > HC≡CH > NH_3 > CH_2=CH_2 > CH_3–CH_3 || Ethyne is a weaker acid than water, but stronger than ammonia.
+e HC≡CH + NaNH_2 ->[liq. NH_3] HC≡CNa + NH_3 || So sodamide removes the hydrogen. The product is sodium ethynide.
+l **Only a terminal alkyne** has this hydrogen. But-1-yne reacts; but-2-yne does not. || Only a terminal alkyne has this hydrogen.
+n Sodium ethynide is drawn as made from CH_2=CH_2.|The starting material is ethyne, HC≡CH. Ethene is not acidic enough. || An annotation. The notes draw ethene as the starting material. It should be ethyne.
+## Telling them apart
+t Test|Ethane|Ethene|Ethyne|| Two tests separate the three gases.
+r Bromine in CCl_4|no change|decolourised|decolourised || Bromine picks out the unsaturated ones.
+r Ammoniacal AgNO_3|no change|no change|white solid || Ammoniacal silver nitrate gives a white solid only with a terminal alkyne.
+## Building a longer chain
+e HC≡CNa + CH_3Br -> HC≡C–CH_3 + NaBr || The ethynide ion replaces a halogen. This makes a longer chain. Ethyne becomes propyne.
+## Adding twice
+e HC≡CH ->[Br_2] CHBr=CHBr ->[Br_2] CHBr_2–CHBr_2 || One molecule of bromine gives a dibromoalkene. A second gives a tetrabromide.
+e CH_3C≡CH ->[HBr] CH_3CBr=CH_2 ->[HBr] CH_3CBr_2CH_3 || Hydrogen bromide follows Markovnikov both times. Both bromines end on the same carbon.
+## Adding water
+e CH_3C≡CH + H_2O ->[HgSO_4, H_2SO_4] [CH_3C(OH)=CH_2] -> CH_3COCH_3 || Water adds with mercury sulphate and acid. The first product is an enol. It changes at once to a ketone.
+t Alkyne|Product with water|| 
+r Ethyne|ethanal, an aldehyde || Ethyne gives ethanal.
+r Any other|a ketone || Every other alkyne gives a ketone.
+n The first product from propyne is labelled vinyl alcohol.|Vinyl alcohol is the enol from ethyne. From propyne it is prop-1-en-2-ol. || An annotation. The notes call the first product vinyl alcohol. That name belongs to the enol from ethyne.
+## Adding hydrogen
+t Reagent|From but-2-yne|| Choose the reagent for the product you want.
+r H_2, Ni, excess|butane || 
+r H_2, Lindlar|cis-but-2-ene || Lindlar gives cis.
+r Na, liquid NH_3|trans-but-2-ene || Sodium in liquid ammonia gives trans.
+## Joining three
+d benz || Pass ethyne through a red-hot iron tube. Three molecules join to form one of benzene.
+## Oxidation
+t Alkyne|Hot KMnO_4 gives|| Hot permanganate breaks the triple bond.
+r CH_3C≡CCH_3|2 CH_3COOH || But-two-yne gives two molecules of ethanoic acid.
+r CH_3CH_2C≡CH|CH_3CH_2COOH + CO_2 || But-one-yne gives propanoic acid and carbon dioxide.
+## Question one
+q How many moles of H_2 change 0.5 mol of but-1-yne to butane? Volume at s.t.p.? || How many moles of hydrogen change half a mole of but-one-yne to butane? What volume at s t p?
+a 0.5 × 2 = 1.0 mol; 22.4 dm^3 || Two for each triple bond. One mole. Twenty-two point four cubic decimetres.
+## Working backwards
+q C_4H_6 gives a white solid with ammoniacal AgNO_3, and a ketone with water, Hg^{2+} and acid. Name both. || In reverse. C four H six gives a white solid with ammoniacal silver nitrate, and a ketone with water. Name both.
+a The solid shows a terminal alkyne: but-1-yne. The ketone is butanone. || The white solid shows a terminal alkyne. But-one-yne. The ketone is butanone.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Triple bond|one σ, two π; sp; 180° || 
+r Lab source|CaC₂ + water || 
+r Terminal H|weakly acidic; white solid with Ag⁺ || 
+r Water, Hg²⁺|ketone; ethyne gives ethanal || 
+r Lindlar; Na/NH₃|cis; trans || 
+r Red-hot iron|three ethyne to benzene || 

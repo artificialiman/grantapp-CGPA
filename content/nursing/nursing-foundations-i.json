@@ -1,0 +1,777 @@
+{
+  "faculty_slug": "nursing",
+  "course_slug": "nursing-foundations-i",
+  "department_slugs": [
+    "nursing-science"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The first step of the nursing process is",
+      "options": [
+        {
+          "id": "a",
+          "text": "assessment"
+        },
+        {
+          "id": "b",
+          "text": "planning"
+        },
+        {
+          "id": "c",
+          "text": "evaluation"
+        },
+        {
+          "id": "d",
+          "text": "implementation"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The order is assessment, diagnosis, planning, implementation, evaluation.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The single most effective way to prevent hospital-acquired infection is",
+      "options": [
+        {
+          "id": "a",
+          "text": "isolating every patient"
+        },
+        {
+          "id": "b",
+          "text": "wearing sterile gloves"
+        },
+        {
+          "id": "c",
+          "text": "hand hygiene"
+        },
+        {
+          "id": "d",
+          "text": "giving antibiotics early"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Hands carry most organisms between patients. Gloves do not replace hand hygiene.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Which of these is subjective data?",
+      "options": [
+        {
+          "id": "a",
+          "text": "The patient says, \"I feel dizzy.\""
+        },
+        {
+          "id": "b",
+          "text": "A rash on the forearm"
+        },
+        {
+          "id": "c",
+          "text": "Temperature of 38.5 °C"
+        },
+        {
+          "id": "d",
+          "text": "Blood pressure of 90/60 mmHg"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Subjective data is what the patient reports. The others can be measured or seen.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The normal resting pulse rate of a healthy adult is",
+      "options": [
+        {
+          "id": "a",
+          "text": "120 to 160 beats per minute"
+        },
+        {
+          "id": "b",
+          "text": "101 to 120 beats per minute"
+        },
+        {
+          "id": "c",
+          "text": "60 to 100 beats per minute"
+        },
+        {
+          "id": "d",
+          "text": "40 to 59 beats per minute"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "A rate below 60 is bradycardia and above 100 is tachycardia. The range 120 to 160 is typical of a newborn.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The normal respiratory rate of a resting adult is",
+      "options": [
+        {
+          "id": "a",
+          "text": "30 to 60 breaths per minute"
+        },
+        {
+          "id": "b",
+          "text": "12 to 20 breaths per minute"
+        },
+        {
+          "id": "c",
+          "text": "5 to 10 breaths per minute"
+        },
+        {
+          "id": "d",
+          "text": "21 to 30 breaths per minute"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "A rate above 20 is tachypnoea. Newborns breathe 30 to 60 times a minute.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "A blood pressure cuff that is too narrow for the arm gives a reading that is",
+      "options": [
+        {
+          "id": "a",
+          "text": "falsely high"
+        },
+        {
+          "id": "b",
+          "text": "impossible to hear"
+        },
+        {
+          "id": "c",
+          "text": "accurate"
+        },
+        {
+          "id": "d",
+          "text": "falsely low"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "A narrow cuff needs more pressure to close the artery. A cuff that is too wide reads low.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "A patient who has just drunk hot tea needs an oral temperature. The nurse should",
+      "options": [
+        {
+          "id": "a",
+          "text": "take it at once and subtract 1 °C"
+        },
+        {
+          "id": "b",
+          "text": "wait about 15 to 30 minutes"
+        },
+        {
+          "id": "c",
+          "text": "rinse the mouth and take it at once"
+        },
+        {
+          "id": "d",
+          "text": "record the last reading again"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Hot and cold drinks change the mouth temperature for a short time.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "A bedridden patient is usually turned at least every",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 hours"
+        },
+        {
+          "id": "b",
+          "text": "2 hours"
+        },
+        {
+          "id": "c",
+          "text": "8 hours"
+        },
+        {
+          "id": "d",
+          "text": "6 hours"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Turning relieves pressure over bony points and prevents pressure ulcers. High-risk patients may need it more often.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "A pressure injury with intact skin and redness that does not blanch is stage",
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Stage 2 has partial skin loss, stage 3 exposes fat, and stage 4 exposes muscle, tendon or bone.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "For a breathless patient, the most helpful position is",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trendelenburg"
+        },
+        {
+          "id": "b",
+          "text": "prone"
+        },
+        {
+          "id": "c",
+          "text": "high Fowler's"
+        },
+        {
+          "id": "d",
+          "text": "supine"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Sitting at 60 to 90 degrees lowers the diaphragm and lets the lungs expand.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "An unconscious patient who is breathing normally should be placed",
+      "options": [
+        {
+          "id": "a",
+          "text": "on the side"
+        },
+        {
+          "id": "b",
+          "text": "sitting upright"
+        },
+        {
+          "id": "c",
+          "text": "with the head lower than the feet"
+        },
+        {
+          "id": "d",
+          "text": "flat on the back"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The lateral (recovery) position keeps the airway open and lets fluid drain from the mouth.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "In the chain of infection, a contaminated bedpan is",
+      "options": [
+        {
+          "id": "a",
+          "text": "the portal of entry"
+        },
+        {
+          "id": "b",
+          "text": "an indirect mode of transmission"
+        },
+        {
+          "id": "c",
+          "text": "the infectious agent"
+        },
+        {
+          "id": "d",
+          "text": "the susceptible host"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "An object that carries organisms between people is a fomite.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "Used needles should be put",
+      "options": [
+        {
+          "id": "a",
+          "text": "recapped into a sharps container"
+        },
+        {
+          "id": "b",
+          "text": "recapped into a waste bag"
+        },
+        {
+          "id": "c",
+          "text": "uncapped into a waste bag"
+        },
+        {
+          "id": "d",
+          "text": "uncapped into a sharps container"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Recapping is a main cause of needle-stick injury.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q014",
+      "prompt": "Precautions needed for a patient with open pulmonary tuberculosis are",
+      "options": [
+        {
+          "id": "a",
+          "text": "none beyond hand hygiene"
+        },
+        {
+          "id": "b",
+          "text": "droplet only"
+        },
+        {
+          "id": "c",
+          "text": "contact only"
+        },
+        {
+          "id": "d",
+          "text": "airborne"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Tuberculosis spreads in very small particles, so a fitted respirator and a well-ventilated room are needed.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q015",
+      "prompt": "The order in Maslow's hierarchy means that the nurse attends first to",
+      "options": [
+        {
+          "id": "a",
+          "text": "learning needs"
+        },
+        {
+          "id": "b",
+          "text": "self-esteem"
+        },
+        {
+          "id": "c",
+          "text": "friendship"
+        },
+        {
+          "id": "d",
+          "text": "breathing"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Physiological needs come before safety, belonging, esteem and self-actualisation.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q016",
+      "prompt": "Before any procedure that is not an emergency, the nurse must first",
+      "options": [
+        {
+          "id": "a",
+          "text": "identify the patient and explain it"
+        },
+        {
+          "id": "b",
+          "text": "document that it is finished"
+        },
+        {
+          "id": "c",
+          "text": "call the relatives into the room"
+        },
+        {
+          "id": "d",
+          "text": "prepare the equipment and begin"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Correct identification and consent come before the procedure. Documentation follows it.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q017",
+      "prompt": "When a mistake is made in a paper record, the nurse should",
+      "options": [
+        {
+          "id": "a",
+          "text": "tear out the page and rewrite it"
+        },
+        {
+          "id": "b",
+          "text": "cover it with correction fluid"
+        },
+        {
+          "id": "c",
+          "text": "draw one line through it, then sign and date"
+        },
+        {
+          "id": "d",
+          "text": "scribble over it completely"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The first entry must stay readable, because the record is a legal document.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q018",
+      "prompt": "In a medical or non-sterile wash, the hands are held",
+      "options": [
+        {
+          "id": "a",
+          "text": "higher than the elbows"
+        },
+        {
+          "id": "b",
+          "text": "above the head"
+        },
+        {
+          "id": "c",
+          "text": "lower than the elbows"
+        },
+        {
+          "id": "d",
+          "text": "level with the shoulders"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Water then runs from the cleaner forearm to the dirtier hands. In a surgical scrub the hands are held higher.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q019",
+      "prompt": "Telling a patient the truth about care follows the principle of",
+      "options": [
+        {
+          "id": "a",
+          "text": "veracity"
+        },
+        {
+          "id": "b",
+          "text": "autonomy"
+        },
+        {
+          "id": "c",
+          "text": "justice"
+        },
+        {
+          "id": "d",
+          "text": "beneficence"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Justice is fairness, autonomy is the right to choose, and beneficence is doing good.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q020",
+      "prompt": "A patient refuses an injection after a full explanation. The nurse should",
+      "options": [
+        {
+          "id": "a",
+          "text": "give it later without telling him"
+        },
+        {
+          "id": "b",
+          "text": "respect the refusal, report and record it"
+        },
+        {
+          "id": "c",
+          "text": "give the injection while colleagues hold him"
+        },
+        {
+          "id": "d",
+          "text": "discharge him at once"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "A competent adult has the right to refuse treatment. Giving it by force is battery.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q021",
+      "prompt": "The site for checking the pulse of an unresponsive adult is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "radial artery"
+        },
+        {
+          "id": "b",
+          "text": "dorsalis pedis artery"
+        },
+        {
+          "id": "c",
+          "text": "popliteal artery"
+        },
+        {
+          "id": "d",
+          "text": "carotid artery"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "A central pulse remains longest when the pressure is low. In an infant the brachial artery is used.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q022",
+      "prompt": "A wound that is cleaned from the centre outwards is cleaned this way to",
+      "options": [
+        {
+          "id": "a",
+          "text": "make the wound dry faster"
+        },
+        {
+          "id": "b",
+          "text": "reduce pain at the edges"
+        },
+        {
+          "id": "c",
+          "text": "save dressing material"
+        },
+        {
+          "id": "d",
+          "text": "move organisms away from the wound"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The wound itself is treated as cleaner than the skin around it. A new swab is used for each stroke.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q023",
+      "prompt": "Orthostatic hypotension is a fall in systolic pressure on standing of at least",
+      "options": [
+        {
+          "id": "a",
+          "text": "50 mmHg"
+        },
+        {
+          "id": "b",
+          "text": "5 mmHg"
+        },
+        {
+          "id": "c",
+          "text": "20 mmHg"
+        },
+        {
+          "id": "d",
+          "text": "10 mmHg"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The usual definition is a fall of 20 mmHg systolic or 10 mmHg diastolic within three minutes.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q024",
+      "prompt": "Adults with normal kidneys should pass urine at a rate of at least about",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.05 mL per kg per hour"
+        },
+        {
+          "id": "b",
+          "text": "0.5 mL per kg per hour"
+        },
+        {
+          "id": "c",
+          "text": "5 mL per kg per hour"
+        },
+        {
+          "id": "d",
+          "text": "10 mL per kg per hour"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "For a 60 kg adult this is about 30 mL per hour. A lower rate is reported.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

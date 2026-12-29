@@ -39,7 +39,7 @@
 </script>
 
 <div class="wrap">
-	<h1 class="page-title">CGPA Converter</h1>
+	<h1 class="page-title">CGPA converter</h1>
 	<p class="page-intro">Nigerian 5.0-scale CGPA to an estimated US 4.0 GPA.</p>
 
 	<div class="form-group">
@@ -61,12 +61,11 @@
 	.wrap {
 		max-width: 600px;
 		margin: 0 auto;
-		padding: 2rem;
+		padding: 1.5rem clamp(1rem, 4vw, 2rem) 4rem;
 	}
 
 	.page-title {
 		font-size: clamp(1.75rem, 4vw, 2.25rem);
-		letter-spacing: -0.03em;
 		margin-bottom: 0.4rem;
 	}
 
@@ -84,10 +83,8 @@
 
 	.form-group label {
 		font-family: var(--font-mono);
-		text-transform: uppercase;
-		letter-spacing: 0.06em;
 		color: var(--muted);
-		font-size: 0.7rem;
+		font-size: 0.875rem;
 	}
 
 	.result-card {
@@ -101,7 +98,7 @@
 	.result-gpa {
 		font-family: var(--font-display);
 		font-size: 2.5rem;
-		font-weight: 800;
+		font-weight: 600;
 		color: var(--accent);
 	}
 
@@ -112,7 +109,7 @@
 
 	.result-note {
 		margin-top: 0.75rem;
-		font-size: 0.78rem;
+		font-size: 0.875rem;
 		color: var(--muted);
 	}
 </style>

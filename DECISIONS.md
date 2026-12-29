@@ -227,3 +227,31 @@ is edited.
 
 - **Students see course titles; codes are not shown** (founder: codes vary between universities). Applies to department lists, the dashboard, course and mastery pages, transcript, my-submissions and the upload picker. The admin screen keeps codes, and code detection in uploaded material still uses them.
 - **Same title in the same year = one course in lists.** `withoutRepeatedTitles()` in `src/lib/catalog.ts` keeps the later catalog entry (the newer national scheme). Left out of lists today: GST103 (GST112 kept), GST301 (GST312 kept), the codeless General Pathology (MAN326 kept). The left-out courses keep their pages.
+
+## 2026-12-29: New interface, lessons drawn by code, UTME's upgrades carried over
+
+- **Flow (founder):** sign-up, then the student's own department, which is also what the installed app opens on. The student's year is a card in front; the other years sit faint behind it, from the centre to the top, and clear on hover. On a phone a tap brings a year forward.
+- **Course cards (founder):** everything in a course is a pill (its test, each lesson topic). A "Get 1-on-1 tutorial" button beside each course opens the WhatsApp group, for now.
+- **Chat bar (founder):** at the bottom of every screen, with Dashboard and Settings beside the send button. It is the way around the whole app. It is not an AI: it searches what the app holds (`src/lib/home/navigator.ts`), so it works offline and costs nothing. The Tools menu is gone. The bar is hidden during a test.
+- **University annotation (founder):** every material says which university it is from and which it is mostly for. A university is named as the source only when the file names it; otherwise "University not named in the source". Kept in `scripts/lessons/build.py`. The question banks are general NUC-level questions and say so.
+- **Lessons are code, not video,** as in UTME. 33 lessons (BIO 102, PHY 102, CHM 102, GST 112, MCB 102), about 0.7 MB in all. Source `scripts/lessons/src`, built by `scripts/lessons/build.py`, drawn by `static/lesson-player/index.html`. A doubtful fact in a note is shown with an annotation, never changed in silence.
+- **Same title, same year, one bank.** `packFor()` applies the "Titles, not codes" rule to tests, which opens 70 course tests in the six Science departments that showed almost none in year 1.
+- **Order of questions,** as in UTME: nothing repeats until the bank has been met, then misses, then correct ones; weak areas open the test; options are dealt in a new order (`src/lib/offline/next.ts`).
+- **Offline,** as in UTME: one bare page opens every student screen. The first visit to the dashboard saves the department's question banks and lessons; updates to a saved bank still ask first. My record, submissions and 100-day mastery reopen from the last copy seen.
+- **The dashboard makes no database call.** The running CGPA moved to My record.
+- **Department chosen once.** The "Change my programme" link is gone. While sign-in is frozen, signing out clears the choice so the flow can be shown again.
+- **Open:** Adekunle Ajasin University and National Open University of Nigeria are not in `content/universities.json` (founder adds entries). The source university of the BIO 102 and CHM 102 notes, the PHY 102 lecture notes and three of the GST 112 files is not known.
+
+## 2026-12-29: Focus on Medicine, Nursing and Engineering
+
+- **Focus (founder):** content work goes first to Medicine, Nursing and Engineering.
+- 301 questions added: the six courses every Engineering department shares (119), years 1 and 2 of Human Medicine (84) and five Nursing courses (98). Source in `scripts/banks`; build with `python3 scripts/banks/build.py`.
+- `check-content.py` compares options with their symbols, so "−320 kJ" and "+320 kJ" are different answers. Before, signs and powers were ignored and valid maths options were refused.
+- Migration `0029` puts them in the online bank. Tests run from the packs and do not wait for it.
+
+## 2026-12-29: Universities added, older branches merged
+
+- Adekunle Ajasin University (`aaua`) and National Open University of Nigeria (`noun`) added to `content/universities.json`, on the founder's yes.
+- **Merging (founder):** manchi does all merging.
+- The six-option, fill-in and essay screens (PR #4) are merged. They are still not in student tests: they show only at `/dev/formats` in development, no question uses them yet, and written answers are not scored.
+- **Deadlines (PR #14) merged** onto the new interface: `/deadlines`, a pill and a chat answer lead to it. Reminders are off until a student turns them on and stay on the phone. A reminder for a date worked out from last year's cycle now says that it is expected and not announced. Rest: `handoff/NOTIFICATIONS.md`.

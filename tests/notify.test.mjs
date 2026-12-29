@@ -94,3 +94,11 @@ test('the shipped feed is valid, small and sorted', () => {
 	assert.deepEqual(keys, [...keys].sort());
 	for (const i of f.items) assert.ok(['open', 'route', 'check'].includes(i.a), i.id);
 });
+
+test('a reminder for a date nobody has announced says so', () => {
+	const item = { id: 'x', n: 'X', r: 'R', f: '', l: ['ug'], a: 'open', s: 'typical', u: '', d: '2027-01-05' };
+	const prefs = { enabled: true, levels: ['ug'], access: ['open'], offsets: [7] };
+	const run = (s) => dueReminders({ v: 1, checked: '2026-12-12', items: [{ ...item, s }] }, prefs, '2027-01-01', new Set()).due[0].body;
+	assert.match(run('typical'), /not announced yet/);
+	assert.doesNotMatch(run('confirmed'), /not announced/);
+});

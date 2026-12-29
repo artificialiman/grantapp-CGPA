@@ -48,6 +48,9 @@ jobs:
       - name: Install
         run: npm ci --no-audit --no-fund
 
+      - name: Lessons are current with their scripts
+        run: python3 scripts/lessons/build.py --check
+
       - name: Offline engine tests
         run: npm test
 

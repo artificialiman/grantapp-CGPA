@@ -3,6 +3,7 @@
 
 Input : content/{faculty}/{course}.json   (validated by scripts/check-content.py)
 Output: static/packs/manifest.json
+        src/lib/content/packIndex.json  the same list cut to what the screens need, bundled with the app
         static/packs/{faculty}/{course}.{hash8}.json   one pack per course
 
 Decisions this implements (DECISIONS 2026-10-30, INVARIANTS #23-#24):
@@ -34,6 +35,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 OUT = ROOT / "static" / "packs"
+INDEX = ROOT / "src" / "lib" / "content" / "packIndex.json"
 FORMAT = 1
 STARTER_TARGET = 500        # questions in the first install, spread across all faculties
 PACK_MAX_BYTES = 1_500_000  # one course pack; about 10,000 questions with answers is the design ceiling
@@ -59,11 +61,22 @@ def dumps(obj):
     return json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
 
 
+def is_live(q):
+    """Only formats the live test can show are shipped. Fill-in, essay and six-option questions
+    are valid in the depot but stay out of the packs until their interfaces go live (content/FORMATS.md)."""
+    return q.get("type", "mcq") == "mcq" and len(q.get("options", [])) <= 5
+
+
+WITHHELD = []  # (course key, question id) of approved questions kept out of the packs, reported by main()
+
+
 def load_courses():
     courses = []
     for path in sorted(CONTENT.glob("*/*.json")):
         doc = json.loads(path.read_text(encoding="utf-8"))
-        approved = [q for q in doc["questions"] if q.get("status") == "approved"]
+        approved = [q for q in doc["questions"] if q.get("status") == "approved" and is_live(q)]
+        WITHHELD.extend((f'{doc["faculty_slug"]}/{doc["course_slug"]}', q["id"]) for q in doc["questions"]
+                        if q.get("status") == "approved" and not is_live(q))
         if not approved:
             continue
         courses.append(
@@ -165,6 +178,9 @@ def main():
     courses = load_courses()
     if not courses:
         sys.exit("no approved questions in the depot")
+    if WITHHELD:
+        print(f"{len(WITHHELD)} approved question(s) are in a format that is not live yet and were left out of the packs: "
+              + ", ".join(f"{k}#{i}" for k, i in WITHHELD[:5]) + (" ..." if len(WITHHELD) > 5 else ""))
     starter = pick_starter(courses)
     prev = previous_release_dates()
 
@@ -218,6 +234,10 @@ def main():
     }
     files["manifest.json"] = (json.dumps(manifest, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode("utf-8")
 
+    index = "[\n" + ",\n".join(
+        json.dumps({k: p[k] for k in ("key", "faculty", "course", "departments", "count")}, ensure_ascii=False) for p in packs
+    ) + "\n]\n"
+
     on_disk = {str(p.relative_to(OUT)) for p in OUT.rglob("*") if p.is_file()} if OUT.exists() else set()
     wanted = set(k.replace("packs/", "", 1) if k.startswith("packs/") else k for k in files)
     stale = on_disk - wanted
@@ -233,6 +253,9 @@ def main():
         elif target.read_bytes() != fresh:
             drift.append(k)
 
+    if not INDEX.exists() or INDEX.read_text(encoding="utf-8") != index:
+        drift.append(str(INDEX.relative_to(ROOT)))
+
     if args.check:
         if stale or drift:
             print("packs are out of date:", sorted(stale | set(drift)))
@@ -247,6 +270,7 @@ def main():
         target = OUT / rel
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(data)
+    INDEX.write_text(index, encoding="utf-8")
     t = manifest["totals"]
     print(f'{t["packs"]} packs, {t["questions"]} questions; starter: {t["starter_packs"]} packs, '
           f'{t["starter_questions"]} questions, {t["starter_gz_bytes"]/1024:.1f} KB compressed')

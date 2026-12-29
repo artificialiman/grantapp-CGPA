@@ -1,0 +1,358 @@
+@GST112|1|Nigeria's cultural zones|Cultural-Zones|geography, trade routes, pre-colonial states
+spine Land, trade and religion shaped each zone. Compare zones by who holds authority. || Land, trade and religion shaped each cultural zone. Compare them by who holds authority.
+## What a cultural zone is
+l A region whose peoples share history, environment, language links and customs. || A cultural zone is a region whose peoples share history, environment and customs.
+l Zones **overlap**. They are tools for study, not political boundaries. || Zones overlap. They are tools for study, not political boundaries.
+l Nigeria has more than 250 ethnic groups and about 500 languages. || Nigeria has more than two hundred and fifty ethnic groups, and about five hundred languages.
+## The gate: who holds authority?
+t Type|Authority|Examples|| Ask who holds authority. There are two broad types.
+r Centralised|one ruler, with officials|Hausa emirates, Borno, Oyo, Benin, Nupe, Igala || Centralised societies have one ruler.
+r Decentralised, or acephalous|elders, titles, age grades, assemblies|Igbo, Tiv, Idoma || Acephalous means without a single head. Elders, title holders and age grades decide.
+l Acephalous does **not** mean without order or law. || It does not mean without law.
+## North-west
+t Item|Fact|| 
+r Peoples|Hausa, Fulani || The north-west is the home of the Hausa states and the Sokoto Caliphate.
+r Authority|emirs, under the Sultan of Sokoto || 
+r Turning point|jihad of Usman dan Fodio, from 1804 || The jihad of Usman dan Fodio began in eighteen hundred and four.
+r Economy|trans-Saharan trade, leather, groundnuts || 
+r Culture|Durbar, indigo dyeing, mud-brick building || 
+n Kanuri are listed among the north-west peoples.|Their centre is Borno, in the north-east, where the notes also list them. || An annotation. The notes list the Kanuri in the north-west as well. Their centre is Borno.
+## North-east
+t Item|Fact|| 
+r Peoples|Kanuri, Shuwa Arab, Bura, Margi || The north-east grew round the Kanem-Borno empire.
+r Authority|the Mai, later the Shehu of Borno || Its ruler was the Mai, and later the Shehu.
+r Economy|trans-Saharan trade, cattle, Lake Chad fishing || 
+r Languages|Kanuri is Nilo-Saharan; Bura and Margi are Chadic || Kanuri is not related to Hausa.
+## Middle Belt
+t Item|Fact|| 
+r Peoples|Tiv, Nupe, Igala, Idoma, Jukun, Birom || The Middle Belt has the greatest number of groups.
+r Authority|mixed: Nupe and Igala had kings; Tiv did not || Nupe and Igala had kings. The Tiv did not.
+r Culture|Nok terracotta; Tiv kwagh-hir theatre || 
+r Economy|yam, sorghum, tin on the Jos Plateau || 
+## South-west
+t Item|Fact|| 
+r Peoples|Yoruba || The south-west is the home of the Yoruba city states.
+r Authority|the Oba, limited by chiefs || The Oba ruled with chiefs who could limit him.
+r Check on power|in Oyo, the Oyo Mesi checked the Alaafin || In Oyo, the Oyo Mesi checked the Alaafin.
+r Centre of origin|Ile-Ife || 
+r Culture|Ifa, Egungun, Gelede, adire || 
+## South-east
+t Item|Fact|| 
+r Peoples|Igbo || In the south-east, most Igbo communities had no king.
+r Authority|assemblies, title holders, age grades || Assemblies, title holders and age grades governed.
+r Exceptions|Nri, Onitsha, Aro || There were exceptions, such as Nri and Onitsha.
+r Economy|yam, palm oil, the Aro trade network || 
+r Culture|Mbari houses, Uli, Mmanwu || 
+## South-south
+t Item|Fact|| 
+r Peoples|Ijaw, Edo, Urhobo, Ogoni, Efik, Ibibio, Ekoi || The south-south covers the Niger Delta, Edo and the Cross River area.
+r Authority|canoe houses, councils; the Oba in Benin || Delta traders formed canoe houses. Benin had an Oba.
+r Institution|Ekpe society, among the Efik and Ekoi || The Ekpe society kept order among the Efik and the Ekoi.
+r Economy|fishing, salt, palm oil trade; later crude oil || 
+## Where books disagree
+n The Edo are placed with the south-west, and the Efik, Ibibio and Ekoi with the south-east.|That is a cultural grouping. In today's six **geopolitical zones**, all of them are in the south-south. || An annotation. The notes place the Edo in the south-west, and the Efik in the south-east. Cultural zones are not the same as today's geopolitical zones.
+## Questions
+q Compare the Yoruba and Igbo systems in one sentence each. || Compare the Yoruba and Igbo systems.
+a Yoruba: a hereditary Oba checked by chiefs. Igbo: no king in most communities; assemblies, titles and age grades decide. || The Yoruba had a hereditary Oba, checked by chiefs. Most Igbo communities had assemblies, titles and age grades.
+q Give two ways the land shaped life in the Niger Delta. || Give two ways the land shaped life in the Niger Delta.
+a Creeks favoured fishing and canoe transport. Position on the coast made its peoples middlemen in Atlantic trade. || Creeks favoured fishing and canoe transport. The coast made its peoples middlemen in Atlantic trade.
+## Working backwards
+q A society has no single ruler, and the eldest of a lineage speaks with moral authority only. Name the type and one group. || In reverse. A society has no single ruler, and lineage elders speak with moral authority. Name the type, and one group.
+a Acephalous, organised by lineage. The Tiv. || Acephalous. The Tiv.
+## Facts to keep
+t Zone|Keep|| These are the facts to keep.
+r North-west|Hausa-Fulani, emirates, 1804 || 
+r North-east|Kanem-Borno, Mai, Lake Chad || 
+r Middle Belt|most diverse; Nok; Tiv || 
+r South-west|Yoruba, Oba, Oyo Mesi || 
+r South-east|Igbo, assemblies, age grades || 
+r South-south|Delta, Benin, Ekpe, canoe houses || 
+
+@GST112|2|Language families and minorities|Language-Families-and-Minorities|cultural zones, history, politics
+spine Language shows common origin. Minority is about number and power, not culture. || Language shows common origin. Minority status is about number and power, not culture.
+## Three language families
+t Family|Where|Languages|| Nigeria's languages fall into three families.
+r Niger-Congo|south and Middle Belt|Yoruba, Igbo, Tiv, Edo, Efik, Ijaw || Niger-Congo is the largest.
+r Afro-Asiatic|north|Hausa, Bura, Margi, Angas || Afro-Asiatic includes Hausa.
+r Nilo-Saharan|north-east|Kanuri, Teda || Nilo-Saharan includes Kanuri.
+l Hausa belongs to the **Chadic** branch of Afro-Asiatic. It is a distant relative of Arabic. || Hausa is in the Chadic branch. It is a distant relative of Arabic.
+## Language is not the same as religion
+l Hausa and Kanuri speakers share a region and a religion, yet their languages are **unrelated**. || Hausa and Kanuri speakers share a region and a religion. Their languages are unrelated.
+l Igala lives in the Middle Belt, yet is a close relative of **Yoruba**. || Igala is in the Middle Belt, but it is a close relative of Yoruba.
+l So neighbours may not be related, and relatives may not be neighbours. || Neighbours may not be related, and relatives may not be neighbours.
+## Who is a minority?
+l In Nigerian politics, minorities are the groups **outside** the Hausa-Fulani, Yoruba and Igbo. || In Nigerian politics, minorities are the groups outside the three largest.
+l The term is **relative**. The Tiv are a minority in Nigeria but the largest group in Benue State. || The term is relative. The Tiv are a minority in Nigeria, but the largest group in Benue State.
+l Population shares are estimates. Census figures have long been disputed. || Population shares are only estimates.
+## The Willink Commission
+t Item|Fact|| One event is often examined.
+r When|1957 to 1958 || The Willink Commission sat from nineteen fifty-seven to fifty-eight.
+r Why|minority fears before independence || It looked into minority fears before independence.
+r Finding|the fears were real || It found that the fears were real.
+r Advice|no new states; protect rights in the constitution || It did not advise new states. It advised written protection of rights.
+## Groups of the Middle Belt
+t Group|State|Remember|| Learn one institution for each group.
+r Tiv|Benue|no king; kwagh-hir theatre || The Tiv, kwagh-hir theatre.
+r Idoma|Benue|age grades; Alekwu ancestors || The Idoma, the Alekwu tradition.
+r Igala|Kogi|the Attah at Idah || The Igala, the Attah at Idah.
+r Nupe|Niger|the Etsu at Bida; glass and brass || The Nupe, glass beads and brass.
+r Jukun|Taraba|the Aku Uka; Kwararafa || The Jukun, heirs of Kwararafa.
+n A table places the Jukun among age-grade societies.|The same notes describe the Aku, a sacred king. That makes the system centralised. || An annotation. A table in the notes places the Jukun with age-grade societies. The same notes describe their sacred king.
+## Groups of the north-east and south
+t Group|State|Remember|| 
+r Kanuri|Borno|Kanem-Borno; the Shehu || The Kanuri, Kanem-Borno.
+r Ijaw|Bayelsa, Rivers, Delta|Ekine or Sekiapu masquerade || The Ijaw, water-spirit masquerades.
+r Urhobo|Delta|Udje dance and song || The Urhobo, Udje.
+r Ogoni|Rivers|MOSOP; Bill of Rights, 1990 || The Ogoni, and the Bill of Rights of nineteen ninety.
+r Efik|Cross River|Ekpe; Old Calabar trade || The Efik, Ekpe and Old Calabar.
+r Ekoi (Ejagham)|Cross River|Ekpe; Nsibidi signs || The Ekoi, also called Ejagham, are linked with Nsibidi signs.
+r Ibibio|Akwa Ibom|Ekpo masquerade || The Ibibio, Ekpo.
+## Nok
+l An ancient culture of central Nigeria, about 1500 BCE to 500 CE. || Nok is an ancient culture, not a living group.
+l Known for **terracotta figures** and early **iron smelting**. || It is known for terracotta figures and early iron working.
+l No one knows what language its people spoke. || Its language is not known.
+## What groups share
+t Common to most|Differs|| Compare across groups.
+r Extended family, respect for elders|king or council || 
+r Proverbs and oral history|religion || 
+r Masquerades and festivals|main work: farming, herding, fishing, trade || 
+r Hospitality|marriage customs, dress || Shared values are many. Authority, religion, work and dress differ.
+## Questions
+q Why is Hausa not in the same family as Yoruba? || Why is Hausa not in the same family as Yoruba?
+a Its basic words and grammar descend from Afro-Asiatic. Yoruba's descend from Niger-Congo. || Its basic words and grammar come from Afro-Asiatic. Those of Yoruba come from Niger-Congo.
+q Name one group that is a national minority and a state majority. || Name one group that is a national minority and a state majority.
+a The Tiv in Benue, or the Kanuri in Borno. || The Tiv in Benue. The Kanuri in Borno is another.
+## Working backwards
+q A language is spoken round Lake Chad and is unrelated to Hausa and to Yoruba. Name it and its family. || In reverse. A language of the Lake Chad area is unrelated to Hausa and to Yoruba. Name it, and its family.
+a Kanuri. Nilo-Saharan. || Kanuri. Nilo-Saharan.
+q True or false: a minority group has a less developed culture. || True or false. A minority group has a less developed culture.
+a False. The word describes number and political weight. || False. The word describes number and political weight.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Niger-Congo|largest; Yoruba, Igbo, Tiv, Ijaw || 
+r Afro-Asiatic|Hausa, Chadic branch || 
+r Nilo-Saharan|Kanuri || 
+r Willink|1957 to 1958; no new states || 
+r Nok|terracotta, iron || 
+r Minority|relative, not cultural || 
+
+@GST112|3|Nigeria under colonial rule|Colonial-Rule|pre-colonial states, trade, nationalism
+spine Britain ruled through local rulers. Where there were none, it made them. || Britain ruled through local rulers. Where there were none, it made them.
+## Before colonial rule
+t State|Area|| Organised states existed long before British rule.
+r Sokoto Caliphate, from 1804|north-west and beyond || 
+r Kanem-Borno|north-east || 
+r Oyo|south-west || 
+r Benin|south || 
+r Igbo communities|south-east, mostly without kings || 
+l Portuguese ships reached the coast in the 1470s. Trade in pepper and ivory was followed by trade in people. || Portuguese ships came in the fourteen seventies. Trade in pepper and ivory was followed by trade in people.
+## Steps to 1914
+t Year|Event|| Learn the steps in order.
+r 1807|Britain bans its slave trade || 
+r 1851|Britain bombards Lagos || Eighteen fifty-one. Britain bombards Lagos.
+r 1861|Lagos is annexed || Eighteen sixty-one. Lagos is annexed.
+r 1884–85|Berlin Conference || Eighteen eighty-four to eighty-five. The Berlin Conference.
+r 1886|Royal Niger Company gets its charter || 
+r 1900|two protectorates, North and South || Nineteen hundred. Northern and Southern Protectorates.
+r 1906|Lagos joins the South || Nineteen hundred and six. Lagos joins the South.
+r 1914|amalgamation under Lugard || Nineteen fourteen. Amalgamation under Lugard.
+l **Trap:** 1851 was the attack. 1861 was the annexation. || Eighteen fifty-one was the attack. Eighteen sixty-one was the annexation.
+n 1851: bombardment and annexation of Lagos.|The bombardment was in December 1851. The annexation was in August 1861. || An annotation. The notes place the bombardment and the annexation together in eighteen fifty-one. The annexation came in eighteen sixty-one.
+## Berlin
+l The conference set rules for claiming African land. A claim needed **effective occupation**. || The Berlin Conference set rules for claiming land. A claim needed effective occupation.
+l No African state took part. || No African state took part.
+## How control was won
+t Method|Example|| Four methods.
+r Force|Benin, 1897 || Force, as in Benin in eighteen ninety-seven.
+r Treaties|often signed under pressure || Treaties, often signed under pressure.
+r Trade control|Royal Niger Company || Control of trade.
+r Use of rivalry|support for one ruler against another || And use of local rivalries.
+## Resistance
+t Movement|Date|| People resisted.
+r Ekumeku, western Igbo|1898 to about 1911 || 
+r Anglo-Aro War|1901 to 1902 || The Anglo-Aro War, nineteen hundred and one to two.
+r Satiru rising, near Sokoto|1906 || The Satiru rising, nineteen hundred and six.
+r Women's War, Aba|1929 || And the Women's War of nineteen twenty-nine.
+## Indirect rule
+e Governor -> Resident -> Traditional ruler -> People || Orders passed from the Governor to a Resident, then to the traditional ruler, then to the people.
+l The **Native Authority** collected tax, kept order and ran local courts. || The Native Authority collected tax, kept order and ran courts.
+l It was cheap, and it used few British officers. || It was cheap, and used few British officers.
+## One policy, three results
+t Region|Fit|Why|| The same policy gave different results.
+r North|good|emirs already collected tax and ran courts || In the North it fitted, because emirs already collected tax.
+r Yoruba west|partial|Obas ruled with chiefs who checked them || In the west it fitted in part, because the Oba did not rule alone.
+r Igbo east|poor|no kings, so **warrant chiefs** were appointed || In the east it failed, because warrant chiefs had no traditional authority.
+## The Women's War
+l **Cause:** fear that women would be taxed, and anger at warrant chiefs. || The cause was fear of a tax on women, and anger at warrant chiefs.
+l **Who:** Igbo, Ibibio and other women of the south-east. || Igbo, Ibibio and other women took part.
+l **Result:** the plan to tax women was dropped, and the warrant chief system was reformed. || The tax plan was dropped, and the warrant chief system was reformed.
+## Effects
+t Area|Effect|| Effects fall under three heads.
+r Economy|cash crops for export: groundnuts, cotton, cocoa, palm produce || The economy turned to export crops.
+r Transport|railways ran from farms and mines to ports || Railways ran to the ports.
+r Education|mission schools grew faster in the South || Mission schools grew faster in the South.
+r Politics|many peoples under one government; women shut out of office || Many peoples came under one government.
+l Historians weigh these differently. Some stress new transport, schools and a common state. Others stress extraction, division and lost self-rule. || Historians weigh these effects differently.
+## Toward independence
+t Year|Event|| 
+r 1923|NNDP, Herbert Macaulay || Nineteen twenty-three. Herbert Macaulay's party.
+r 1944|NCNC, Macaulay and Azikiwe || Nineteen forty-four. The N C N C.
+r 1946|Richards Constitution || Nineteen forty-six. The Richards Constitution.
+r 1960|independence, 1 October || And independence on the first of October, nineteen sixty.
+## Questions
+q Why did indirect rule fail among the Igbo? || Why did indirect rule fail among the Igbo?
+a Most communities had no king to rule through. Warrant chiefs were appointed, and people did not accept their authority. || Most communities had no king. Warrant chiefs were appointed, and people did not accept them.
+## Working backwards
+q A district officer reports that chiefs were chosen by the government and that women are attacking native courts. Name the event, the year and the system. || In reverse. Government-chosen chiefs, and women attacking native courts. Name the event, the year and the system.
+a The Women's War, 1929. The warrant chief system. || The Women's War, nineteen twenty-nine. The warrant chief system.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Lagos|bombarded 1851, annexed 1861 || 
+r Protectorates|1900 || 
+r Amalgamation|1914, Lugard || 
+r Indirect rule|through Native Authorities || 
+r Warrant chiefs|appointed in the south-east || 
+r Independence|1 October 1960 || 
+
+@GST112|4|Coups and the civil war|Coups-and-the-Civil-War|federalism, colonial rule, the oil economy
+spine Each event led to the next. Learn the order, then the causes. || Each event led to the next. Learn the order, then the causes.
+## Why the First Republic fell
+t Year|Crisis|| Four crises weakened the First Republic.
+r 1962|emergency in the Western Region || 
+r 1962–63|disputed census || A disputed census.
+r 1964|disputed federal election || A disputed federal election.
+r 1965|violence after the Western election || And violence after the Western Region election.
+## January 1966
+l On 15 January, a group of army majors struck. Prime Minister **Balewa**, premiers **Ahmadu Bello** (North) and **Akintola** (West), and finance minister **Okotie-Eboh** were killed. || On the fifteenth of January, nineteen sixty-six, a group of majors struck. The Prime Minister, the premiers of the North and the West, and the finance minister were killed.
+l The coup failed to take power. General **Aguiyi-Ironsi** became head of state. || The plotters did not take power. General Ironsi did.
+l Most plotters were Igbo, and most of the dead were northern leaders, so many called it an Igbo coup. The plotters said their target was corruption. An Igbo officer, Unegbe, was also killed. || Many saw it as an Igbo coup, because of who planned it and who died. The plotters said their target was corruption.
+n The prime minister and "northern premiers" were killed, and no senior Igbo leader was harmed.|One northern premier, Bello, and the western premier, Akintola, were killed. Lt. Col. Arthur Unegbe, an Igbo officer, was also killed. || An annotation. The notes say northern premiers. The two killed were the premiers of the North and the West.
+## July 1966
+l Northern officers killed Ironsi. **Gowon** became head of state. || In July, northern officers killed Ironsi. Gowon became head of state.
+l Thousands of Igbo and other easterners were killed in the North that year. About a million or more fled east. || Thousands of easterners were killed in the North that year, and very many fled to the East.
+## Four steps to war
+t Date|Event|| Four steps in nineteen sixty-seven.
+r January|Aburi meeting in Ghana. The two sides later read the agreement differently || January. The Aburi meeting. The two sides later disagreed on what it meant.
+r 27 May|Gowon creates 12 states || Twenty-seventh of May. Gowon creates twelve states.
+r 30 May|Ojukwu declares Biafra || Thirtieth of May. Ojukwu declares Biafra.
+r 6 July|fighting begins || Sixth of July. Fighting begins.
+## The war
+t Stage|What happened|| The war had three stages.
+r 1967|Biafra enters the Mid-West, then is pushed back || First, Biafra entered the Mid-West, and was pushed back.
+r 1967–69|blockade and hunger in Biafra || Then came the blockade, and severe hunger.
+r January 1970|Ojukwu leaves; Effiong surrenders; war ends 15 January || In January nineteen seventy, Effiong surrendered. The war ended on the fifteenth.
+l **Deaths:** estimates run from about 500 000 to 3 million. Most were civilians who starved. || Estimates of deaths run from about half a million to three million. Most were civilians who starved.
+l **Recognised Biafra:** Tanzania, Gabon, Ivory Coast, Zambia, Haiti. **Armed the federal side:** Britain and the Soviet Union. France aided Biafra without recognising it. || Five states recognised Biafra. Britain and the Soviet Union armed the federal side.
+n Effiong signed the surrender on 12 January 1970.|He announced it by radio on 12 January. The formal surrender was on 15 January. || An annotation. The notes give the twelfth of January. That was the radio announcement. The formal surrender was on the fifteenth.
+## After the war
+t Policy|What it did|| 
+r No victor, no vanquished|no trials of Biafran leaders || Gowon declared no victor, no vanquished.
+r The 3 Rs|reconstruction, rehabilitation, reconciliation || The three Rs were reconstruction, rehabilitation and reconciliation.
+r £20 payment|flat sum to many Biafran account holders, whatever they had saved || Many account holders received only twenty pounds, whatever they had saved.
+r Abandoned property|disputes, mainly in Port Harcourt || Disputes over abandoned property lasted for years.
+n A ₦20 limit on bank withdrawals.|The sum was £20. The naira replaced the pound in 1973. || An annotation. The notes print twenty naira. It was twenty pounds. The naira came in nineteen seventy-three.
+## Later military changes
+t Date|Leader who took over|| Now the later changes of government.
+r July 1975|Murtala Muhammed || Nineteen seventy-five. Murtala Muhammed.
+r February 1976|Obasanjo, after Murtala is killed || Nineteen seventy-six. Obasanjo, after Murtala was killed.
+r 1979|civilian: Shagari || Nineteen seventy-nine. A civilian, Shagari.
+r December 1983|Buhari || Nineteen eighty-three. Buhari.
+r August 1985|Babangida || Nineteen eighty-five. Babangida.
+r November 1993|Abacha || Nineteen ninety-three. Abacha.
+r June 1998|Abdulsalami Abubakar || Nineteen ninety-eight. Abdulsalami Abubakar.
+r May 1999|civilian: Obasanjo || And nineteen ninety-nine. Civilian rule, under Obasanjo.
+## Causes and effects of coups
+t Causes|Effects|| Set causes beside effects.
+r Rigged elections|constitution suspended || 
+r Corruption|rule by decree || 
+r Economic decline|courts and press weakened || 
+r Rivalry within the army|more states created || 
+r Ethnic mistrust|12 June 1993 election annulled || 
+## Questions
+q State the difference between the January and July coups of 1966. || State the difference between the January and July coups of nineteen sixty-six.
+a January: majors, mostly Igbo, killed political leaders; Ironsi took over. July: northern officers killed Ironsi; Gowon took over. || January. Majors killed political leaders, and Ironsi took over. July. Northern officers killed Ironsi, and Gowon took over.
+q Why did the creation of 12 states matter to the East? || Why did the creation of twelve states matter to the East?
+a It split the Eastern Region into three and put most of the oil area outside Igbo control. || It split the Eastern Region into three, and placed most of the oil area outside Igbo control.
+## Working backwards
+q A leader was overthrown while attending an OAU summit. Name him, the year and his successor. || In reverse. A leader was overthrown while at an O A U summit. Name him, the year and his successor.
+a Gowon, 1975, Murtala Muhammed. || Gowon. Nineteen seventy-five. Murtala Muhammed.
+## Facts to keep
+t Date|Event|| These are the dates to keep.
+r 15 January 1966|first coup || 
+r 29 July 1966|counter-coup || 
+r 27 and 30 May 1967|12 states; Biafra || 
+r 6 July 1967 – 15 January 1970|civil war || 
+r 12 June 1993|election, later annulled || 
+r 29 May 1999|return to civilian rule || 
+
+@GST112|5|Nation building|Nation-Building|federalism, the constitution, resource sharing
+spine A state is a government with territory. A nation is a people who feel they belong together. || A state is a government with territory. A nation is a people who feel they belong together.
+## The term
+l **Nation building:** work to create a common identity and shared institutions among different peoples. || Nation building is the work of creating a common identity and shared institutions among different peoples.
+t Needs|| It needs five things.
+r A constitution that people accept || 
+r Working courts, legislature and executive || 
+r Fair sharing of resources || 
+r Armed forces under civilian control || 
+r A free press and active citizens || 
+## Five challenges
+t Challenge|Form it takes|| Group the challenges under five heads.
+r Colonial legacy|many peoples joined in 1914 without being asked || The colonial legacy.
+r Military rule|about 29 of the first 39 years || Military rule, for about twenty-nine of the first thirty-nine years.
+r Civil war|loss of life and trust || The civil war.
+r Resource sharing|oil, land, federal revenue || Resource sharing.
+r Religion and ethnicity|used in politics || And the use of religion and ethnicity in politics.
+n The North is called relatively prosperous under colonial rule.|The other GST notes say the reverse: Western schooling and new trade grew faster in the South. || An annotation. One set of notes calls the North relatively prosperous under colonial rule. The other set says that schooling and trade grew faster in the South.
+## Sources of ethnic tension
+t Source|Example|| Tension usually has a cause that can be named.
+r Oil|Niger Delta: pollution and unequal benefit || Oil, in the Niger Delta.
+r Land and water|farmers and herders in the Middle Belt || Land and water, in the Middle Belt.
+r Political office|claims of exclusion || Political office.
+r Indigene and settler|Jos || And indigene status, as in Jos.
+l Most of these conflicts are about resources and rights. Ethnic labels often follow the dispute. || Most such conflicts are about resources and rights.
+## Federal character
+l Section 14(3) of the 1999 Constitution: government should reflect the federal character, so that no few states or groups dominate. || Section fourteen, subsection three, of the nineteen ninety-nine Constitution says that no few states or groups should dominate the government.
+t Case for|Case against|| It has two sides.
+r includes smaller groups|can place origin before merit || Supporters say it includes smaller groups. Critics say it can place origin before merit.
+r reduces fear of domination|often applied unevenly || 
+## State creation
+t Year|Number|| State creation answered demands from minorities.
+r 1960|3 regions || Three regions in nineteen sixty.
+r 1963|4 regions || Four in sixty-three.
+r 1967|12 states || Twelve states in sixty-seven.
+r 1976|19 || Nineteen in seventy-six.
+r 1987|21 || Twenty-one in eighty-seven.
+r 1991|30 || Thirty in ninety-one.
+r 1996|36 || And thirty-six in ninety-six.
+## Did it work?
+t Gain|Cost|| 
+r minorities gained their own states|many states depend on federal funds || Minorities gained states. But many states depend on federal funds.
+r government came closer to people|new minorities inside new states || And each new state had new minorities.
+## Other measures
+t Measure|Purpose|| Other measures aimed at unity.
+r NYSC, 1973|graduates serve outside their home states || The youth service corps, nineteen seventy-three.
+r Unity schools|children of all states learn together || Unity schools.
+r Abuja, capital from 1991|a central site || The move of the capital to Abuja.
+r 13% derivation|a share of revenue to oil-producing states || And the thirteen per cent derivation for oil-producing states.
+## Two returns to civilian rule
+t |1979|1999|| Compare the two transitions.
+r Military leader|Obasanjo|Abdulsalami Abubakar || 
+r Elected president|Shagari|Obasanjo || 
+r Ended by|coup, December 1983|still in place || The first lasted four years. The second continues.
+l **2015:** for the first time, a sitting president lost an election and handed over to the opposition. || In twenty fifteen, for the first time, a sitting president lost an election and handed over.
+## Questions
+q Give one strength and one weakness of state creation. || Give one strength and one weakness of state creation.
+a Strength: it gave minorities a government of their own. Weakness: many states cannot fund themselves. || It gave minorities a government of their own. But many states cannot fund themselves.
+q How did indirect rule affect later unity? || How did indirect rule affect later unity?
+a It governed each group separately, so ethnic identity became the main political identity. || It governed each group separately, so ethnic identity became a political identity.
+## Working backwards
+q A policy moves graduates to states other than their own for one year. Name it, its year and its aim. || In reverse. A policy moves graduates to other states for one year. Name it, its year and its aim.
+a NYSC, 1973. National unity after the civil war. || The N Y S C, nineteen seventy-three. National unity after the civil war.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Nation and state|people; government with territory || 
+r Federal character|Section 14(3), 1999 Constitution || 
+r States|12, 19, 21, 30, 36 || 
+r Years|1967, 1976, 1987, 1991, 1996 || 
+r NYSC|1973 || 
+r First handover to opposition|2015 || 

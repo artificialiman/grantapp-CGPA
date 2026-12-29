@@ -52,7 +52,7 @@
 </script>
 
 <div class="wrap">
-	<h1 class="page-title">Path to First Class</h1>
+	<h1 class="page-title">Path to first class</h1>
 	<p class="page-intro">Your year-by-year trajectory toward a First Class CGPA (4.50+ on the NUC 5.0 scale).</p>
 
 	{#if overallCgpa !== null}
@@ -139,12 +139,11 @@
 	.wrap {
 		max-width: 900px;
 		margin: 0 auto;
-		padding: 2rem;
+		padding: 1.5rem clamp(1rem, 4vw, 2rem) 4rem;
 	}
 
 	.page-title {
 		font-size: clamp(1.75rem, 4vw, 2.25rem);
-		letter-spacing: -0.03em;
 		margin-bottom: 0.4rem;
 	}
 
@@ -167,9 +166,7 @@
 
 	.summary-label {
 		font-family: var(--font-mono);
-		text-transform: uppercase;
-		letter-spacing: 0.05em;
-		font-size: 0.65rem;
+		font-size: 0.875rem;
 		color: var(--muted);
 	}
 
@@ -200,7 +197,7 @@
 	}
 
 	.schema-note {
-		font-size: 0.78rem;
+		font-size: 0.875rem;
 		color: var(--muted);
 		background: var(--surface-2);
 		border: 1px solid var(--border-2);

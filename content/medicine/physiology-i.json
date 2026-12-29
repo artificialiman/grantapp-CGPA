@@ -1,0 +1,777 @@
+{
+  "faculty_slug": "medicine",
+  "course_slug": "physiology-i",
+  "department_slugs": [
+    "human-medicine"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The main cation of intracellular fluid is",
+      "options": [
+        {
+          "id": "a",
+          "text": "potassium"
+        },
+        {
+          "id": "b",
+          "text": "magnesium"
+        },
+        {
+          "id": "c",
+          "text": "sodium"
+        },
+        {
+          "id": "d",
+          "text": "calcium"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Potassium is about 140 mmol/L inside cells and 4 mmol/L outside. Sodium is the main cation outside the cell.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "In each cycle the sodium-potassium pump moves",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 sodium out and 3 potassium in"
+        },
+        {
+          "id": "b",
+          "text": "3 sodium out and 2 potassium in"
+        },
+        {
+          "id": "c",
+          "text": "3 sodium in and 2 potassium out"
+        },
+        {
+          "id": "d",
+          "text": "2 sodium in and 3 potassium out"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Each ATP moves 3 sodium ions out and 2 potassium ions in, so the pump carries one net positive charge out of the cell.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The resting membrane potential of a large nerve fibre lies closest to the equilibrium potential of",
+      "options": [
+        {
+          "id": "a",
+          "text": "sodium"
+        },
+        {
+          "id": "b",
+          "text": "bicarbonate"
+        },
+        {
+          "id": "c",
+          "text": "calcium"
+        },
+        {
+          "id": "d",
+          "text": "potassium"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "At rest the membrane is far more permeable to potassium than to sodium, so the potential sits near the potassium value of about -90 mV.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The rising phase of a nerve action potential is caused by",
+      "options": [
+        {
+          "id": "a",
+          "text": "sodium entering through voltage-gated channels"
+        },
+        {
+          "id": "b",
+          "text": "calcium leaving through exchangers"
+        },
+        {
+          "id": "c",
+          "text": "potassium leaving through leak channels"
+        },
+        {
+          "id": "d",
+          "text": "chloride entering through ligand-gated channels"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Voltage-gated sodium channels open and sodium rushes in. Potassium leaving the cell causes the falling phase.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "A second action potential cannot be produced by any stimulus during the",
+      "options": [
+        {
+          "id": "a",
+          "text": "after-hyperpolarisation"
+        },
+        {
+          "id": "b",
+          "text": "absolute refractory period"
+        },
+        {
+          "id": "c",
+          "text": "relative refractory period"
+        },
+        {
+          "id": "d",
+          "text": "resting state"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Sodium channels are inactivated in the absolute refractory period. In the relative period a stronger stimulus can succeed.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Conduction jumps from node to node in",
+      "options": [
+        {
+          "id": "a",
+          "text": "unmyelinated nerve fibres"
+        },
+        {
+          "id": "b",
+          "text": "smooth muscle fibres"
+        },
+        {
+          "id": "c",
+          "text": "myelinated nerve fibres"
+        },
+        {
+          "id": "d",
+          "text": "cardiac muscle fibres"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Myelin insulates the fibre between the nodes of Ranvier, so the impulse is renewed only at the nodes. This is saltatory conduction.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The transmitter released at the skeletal neuromuscular junction is",
+      "options": [
+        {
+          "id": "a",
+          "text": "glutamate"
+        },
+        {
+          "id": "b",
+          "text": "acetylcholine"
+        },
+        {
+          "id": "c",
+          "text": "dopamine"
+        },
+        {
+          "id": "d",
+          "text": "noradrenaline"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Motor nerve endings release acetylcholine, which acts on nicotinic receptors at the motor end plate.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "In skeletal muscle, calcium starts contraction by binding to",
+      "options": [
+        {
+          "id": "a",
+          "text": "calmodulin"
+        },
+        {
+          "id": "b",
+          "text": "myosin heads"
+        },
+        {
+          "id": "c",
+          "text": "tropomyosin"
+        },
+        {
+          "id": "d",
+          "text": "troponin C"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Calcium on troponin C moves tropomyosin off the binding sites of actin. Smooth muscle uses calmodulin instead.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "During contraction of a sarcomere, the band whose length does not change is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "I band"
+        },
+        {
+          "id": "b",
+          "text": "H zone"
+        },
+        {
+          "id": "c",
+          "text": "whole sarcomere"
+        },
+        {
+          "id": "d",
+          "text": "A band"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The A band is the length of the thick filaments, which do not shorten. The I band and H zone narrow.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Rigor mortis sets in because dead muscle lacks",
+      "options": [
+        {
+          "id": "a",
+          "text": "glucose to refill glycogen"
+        },
+        {
+          "id": "b",
+          "text": "calcium to bind troponin"
+        },
+        {
+          "id": "c",
+          "text": "sodium to depolarise the membrane"
+        },
+        {
+          "id": "d",
+          "text": "ATP to detach myosin from actin"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "ATP must bind the myosin head before it can let go of actin. Without ATP the cross-bridges stay locked.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The hormone that raises red cell production when tissue oxygen falls is",
+      "options": [
+        {
+          "id": "a",
+          "text": "erythropoietin"
+        },
+        {
+          "id": "b",
+          "text": "thrombopoietin"
+        },
+        {
+          "id": "c",
+          "text": "aldosterone"
+        },
+        {
+          "id": "d",
+          "text": "renin"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The kidney releases erythropoietin in hypoxia. Thrombopoietin controls platelets.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The average life span of a red blood cell is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "120 days"
+        },
+        {
+          "id": "b",
+          "text": "12 days"
+        },
+        {
+          "id": "c",
+          "text": "365 days"
+        },
+        {
+          "id": "d",
+          "text": "30 days"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Old red cells are removed after about 120 days, mainly in the spleen.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "The most numerous white blood cell in a healthy adult is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "eosinophil"
+        },
+        {
+          "id": "b",
+          "text": "monocyte"
+        },
+        {
+          "id": "c",
+          "text": "neutrophil"
+        },
+        {
+          "id": "d",
+          "text": "lymphocyte"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Neutrophils make up about 50 to 70 percent of white cells, and lymphocytes about 20 to 40 percent.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q014",
+      "prompt": "A person of blood group O has in the plasma",
+      "options": [
+        {
+          "id": "a",
+          "text": "neither antibody"
+        },
+        {
+          "id": "b",
+          "text": "anti-A antibodies only"
+        },
+        {
+          "id": "c",
+          "text": "anti-A and anti-B antibodies"
+        },
+        {
+          "id": "d",
+          "text": "anti-B antibodies only"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Group O red cells carry neither antigen, so the plasma contains both antibodies.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q015",
+      "prompt": "Haemolytic disease of the newborn from Rh incompatibility arises when the mother is",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rh negative and the fetus Rh negative"
+        },
+        {
+          "id": "b",
+          "text": "Rh negative and the fetus Rh positive"
+        },
+        {
+          "id": "c",
+          "text": "Rh positive and the fetus Rh negative"
+        },
+        {
+          "id": "d",
+          "text": "Rh positive and the fetus Rh positive"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "An Rh-negative mother can make anti-D antibodies against Rh-positive fetal cells. The antibodies cross the placenta.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q016",
+      "prompt": "Vitamin K is needed by the liver to make clotting factors",
+      "options": [
+        {
+          "id": "a",
+          "text": "III, IV, XI and XII"
+        },
+        {
+          "id": "b",
+          "text": "I, V, VIII and XIII"
+        },
+        {
+          "id": "c",
+          "text": "II, VII, IX and X"
+        },
+        {
+          "id": "d",
+          "text": "V, VII, VIII and XI"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Vitamin K is needed for carboxylation of factors II, VII, IX and X. Lack of it prolongs the prothrombin time.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q017",
+      "prompt": "The final step of coagulation is the change of",
+      "options": [
+        {
+          "id": "a",
+          "text": "fibrin to plasmin"
+        },
+        {
+          "id": "b",
+          "text": "prothrombin to fibrinogen"
+        },
+        {
+          "id": "c",
+          "text": "fibrinogen to fibrin"
+        },
+        {
+          "id": "d",
+          "text": "plasminogen to thrombin"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Thrombin converts soluble fibrinogen to fibrin, which forms the meshwork of the clot.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q018",
+      "prompt": "The normal pacemaker of the heart is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "Purkinje fibres"
+        },
+        {
+          "id": "b",
+          "text": "atrioventricular node"
+        },
+        {
+          "id": "c",
+          "text": "sinoatrial node"
+        },
+        {
+          "id": "d",
+          "text": "bundle of His"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The sinoatrial node has the fastest natural rate, so it sets the rhythm for the other tissues.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q019",
+      "prompt": "The P wave of the electrocardiogram represents",
+      "options": [
+        {
+          "id": "a",
+          "text": "atrial repolarisation"
+        },
+        {
+          "id": "b",
+          "text": "ventricular depolarisation"
+        },
+        {
+          "id": "c",
+          "text": "ventricular repolarisation"
+        },
+        {
+          "id": "d",
+          "text": "atrial depolarisation"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Ventricular depolarisation is the QRS complex, and ventricular repolarisation is the T wave. Atrial repolarisation is hidden in the QRS.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q020",
+      "prompt": "The first heart sound is produced by closure of the",
+      "options": [
+        {
+          "id": "a",
+          "text": "mitral and tricuspid valves"
+        },
+        {
+          "id": "b",
+          "text": "aortic and pulmonary valves"
+        },
+        {
+          "id": "c",
+          "text": "mitral and aortic valves"
+        },
+        {
+          "id": "d",
+          "text": "tricuspid and pulmonary valves"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The atrioventricular valves close at the start of ventricular systole. The semilunar valves give the second sound.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q021",
+      "prompt": "The delay of the cardiac impulse at the atrioventricular node allows",
+      "options": [
+        {
+          "id": "a",
+          "text": "the atria to contract after the ventricles"
+        },
+        {
+          "id": "b",
+          "text": "the ventricles to fill before they contract"
+        },
+        {
+          "id": "c",
+          "text": "the pacemaker to rest between beats"
+        },
+        {
+          "id": "d",
+          "text": "the coronary arteries to close"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The delay of about 0.1 second lets atrial contraction complete ventricular filling.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q022",
+      "prompt": "The Frank-Starling law states that the force of cardiac contraction rises with",
+      "options": [
+        {
+          "id": "a",
+          "text": "the heart rate"
+        },
+        {
+          "id": "b",
+          "text": "the blood viscosity"
+        },
+        {
+          "id": "c",
+          "text": "the arterial pressure"
+        },
+        {
+          "id": "d",
+          "text": "the end-diastolic volume"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Within limits, more filling stretches the muscle fibres and gives a stronger beat.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q023",
+      "prompt": "When arterial pressure falls suddenly, the baroreceptor reflex causes",
+      "options": [
+        {
+          "id": "a",
+          "text": "a rise in heart rate and vessel tone"
+        },
+        {
+          "id": "b",
+          "text": "a fall in heart rate with vessel constriction"
+        },
+        {
+          "id": "c",
+          "text": "a rise in heart rate with vessel dilation"
+        },
+        {
+          "id": "d",
+          "text": "a fall in heart rate and vessel tone"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Less firing from the carotid sinus and aortic arch raises sympathetic output and reduces vagal output.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q024",
+      "prompt": "The vessels that offer most of the resistance to blood flow are the",
+      "options": [
+        {
+          "id": "a",
+          "text": "venules"
+        },
+        {
+          "id": "b",
+          "text": "arterioles"
+        },
+        {
+          "id": "c",
+          "text": "large arteries"
+        },
+        {
+          "id": "d",
+          "text": "capillaries"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Arterioles have muscular walls and control resistance. Single capillaries are narrower, but there are very many in parallel.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

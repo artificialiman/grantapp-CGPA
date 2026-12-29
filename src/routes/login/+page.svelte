@@ -1,111 +1,34 @@
 <script lang="ts">
-	// Auth is frozen for testing and demos (src/lib/auth/freeze.ts): the form
-	// is for show. Nothing is sent anywhere and no entry is checked; the
-	// button is an ordinary link.
+	// Auth is frozen for testing and demos (src/lib/auth/freeze.ts): the form is for show. Nothing is sent
+	// anywhere and no entry is checked; the button is an ordinary link.
 	let email = '';
 	let password = '';
 </script>
 
-<div class="auth-container">
-	<div class="auth-card">
-		<div class="hero-eyebrow">Grant CGPA</div>
-		<h1>Sign In</h1>
+<svelte:head><title>Sign in | Grant App CGPA</title></svelte:head>
 
-		<form on:submit|preventDefault>
-			<div class="form-group">
-				<label for="email">Email</label>
-				<input id="email" type="email" bind:value={email} placeholder="you@example.com" />
-			</div>
-
-			<div class="form-group">
-				<label for="password">Password</label>
-				<input id="password" type="password" bind:value={password} placeholder="••••••••" />
-			</div>
-
-			<a href="/dashboard" class="btn btn-primary btn-full">Sign In</a>
-		</form>
-
-		<div class="toggle">
-			<p>Don't have an account? <a href="/signup">Sign Up</a></p>
-		</div>
-	</div>
+<div class="alone">
+	<img class="lt" src="/brand/cap-navy.webp" alt="Grant App CGPA" width="64" height="71" /><img class="dk" src="/brand/cap-cream.webp" alt="Grant App CGPA" width="64" height="71" />
+	<h1>Sign in</h1>
+	<form on:submit|preventDefault>
+		<label>Email <input type="email" bind:value={email} autocomplete="email" /></label>
+		<label>Password <input type="password" bind:value={password} autocomplete="current-password" /></label>
+		<a href="/dashboard" class="btn btn-primary" data-sveltekit-reload>Sign in</a>
+	</form>
+	<p class="other">New here? <a href="/signup">Create your account</a></p>
 </div>
 
 <style>
-	.auth-container {
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		min-height: 70vh;
-		padding: 2rem 1rem;
-	}
-
-	.auth-card {
-		width: 100%;
-		max-width: 400px;
-		padding: 2.5rem;
-		border: 1px solid var(--border);
-		border-radius: var(--radius-card);
-		background: var(--surface);
-	}
-
-	.hero-eyebrow {
-		text-align: center;
-		margin-bottom: 0.5rem;
-		font-family: var(--font-mono);
-		font-size: 0.7rem;
-		text-transform: uppercase;
-		letter-spacing: 0.08em;
-		color: var(--muted);
-	}
-
-	h1 {
-		margin-top: 0;
-		margin-bottom: 1.5rem;
-		text-align: center;
-		font-size: 1.6rem;
-	}
-
-
-	form {
-		display: flex;
-		flex-direction: column;
-		gap: 1.25rem;
-	}
-
-	.form-group {
-		display: flex;
-		flex-direction: column;
-		gap: 0.5rem;
-	}
-
-	label {
-		font-family: var(--font-mono);
-		text-transform: uppercase;
-		letter-spacing: 0.06em;
-		color: var(--muted);
-		font-size: 0.7rem;
-	}
-
-	.btn-full {
-		width: 100%;
-		justify-content: center;
-		padding: 0.75rem;
-	}
-
-	.toggle {
-		margin-top: 1.5rem;
-		text-align: center;
-		font-size: 0.9rem;
-		color: var(--muted);
-	}
-
-	.toggle a {
-		color: var(--accent);
-		font-weight: 600;
-	}
-
-
-
-
+	.alone { max-width: 460px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+	img { display: block; margin-bottom: 1.25rem; }
+	.dk { display: none; }
+	:global([data-theme='dark']) .lt { display: none; }
+	:global([data-theme='dark']) .dk { display: block; }
+	h1 { font-size: clamp(2rem, 7vw, 2.6rem); margin-bottom: 1.5rem; }
+	form { display: grid; gap: 1.25rem; }
+	label { display: grid; gap: 0.35rem; font-weight: 600; }
+	input { font-weight: 400; width: 100%; }
+	.btn { width: 100%; min-height: 52px; }
+	.other { margin-top: 1.5rem; color: var(--muted); }
+	.other a { color: var(--text); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 </style>

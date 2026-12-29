@@ -43,3 +43,27 @@ Held: none. Rejected: none.
 | science/zoo301.json | 46 | q001 to q046 | q004, q006, q012, q017, q026 |
 
 Total: 1141 questions in 28 files.
+
+## 2026-12-29: Medicine, Nursing and Engineering foundations
+
+Written and checked by manchi alone; no second reader yet. Engineering calculations are computed (`scripts/banks/calcs.py`), each wrong option from a named slip. General NUC-level questions, no university tag.
+
+| File | Questions added | Ids | Five to spot-check |
+|---|---|---|---|
+| engineering/engineering-drawing.json | 21 | q001 to q021 | q003, q010, q012, q018, q020 |
+| engineering/introduction-to-engineering.json | 19 | q001 to q019 | q001, q012, q013, q014, q017 |
+| engineering/mechanics-of-solids.json | 21 | q001 to q021 | q002, q004, q008, q012, q015 |
+| engineering/thermodynamics.json | 22 | q001 to q022 | q003, q011, q016, q018, q020 |
+| engineering/engineering-mathematics-i.json | 15 | q009 to q023 | q012, q015, q016, q020, q022 |
+| engineering/engineering-mathematics-ii.json | 21 | q001 to q021 | q006, q008, q014, q017, q019 |
+| medicine/anatomy-i.json | 16 | q009 to q024 | q013, q015, q017, q019, q024 |
+| medicine/physiology-i.json | 24 | q001 to q024 | q008, q009, q014, q016, q017 |
+| medicine/physiology-ii.json | 20 | q001 to q020 | q005, q010, q016, q017, q018 |
+| medicine/biochemistry-i.json | 24 | q001 to q024 | q004, q012, q013, q020, q024 |
+| nursing/anatomy-for-nursing.json | 16 | q009 to q024 | q011, q013, q014, q020, q024 |
+| nursing/physiology-for-nursing.json | 22 | q001 to q022 | q003, q006, q013, q014, q018 |
+| nursing/nursing-foundations-i.json | 24 | q001 to q024 | q010, q014, q015, q020, q021 |
+| nursing/pharmacology-for-nurses.json | 18 | q001 to q018 | q005, q007, q011, q017, q018 |
+| nursing/medical-surgical-nursing-i.json | 18 | q001 to q018 | q001, q007, q013, q015, q018 |
+
+Total: 301 questions in 15 files.

@@ -1,0 +1,489 @@
+@PHY102|1|Charges in a magnetic field|Charges-in-a-Magnetic-Field|circular motion, vectors, kinetic energy
+spine A magnetic force turns a moving charge. It never changes its speed. || A magnetic force turns a moving charge. It never changes its speed.
+## The force
+f F = qvB\sin\theta || The force is q v B sine theta. Theta is the angle between the velocity and the field.
+t Case|Force|| Three cases.
+r Charge at rest|zero || A charge at rest feels no magnetic force.
+r Moving along the field|zero || Moving along the field, no force.
+r Moving at 90°|qvB, the greatest || Moving at right angles, the force is greatest.
+l The force is at 90° to both v and B. The right-hand rule gives its direction for a positive charge. **Reverse it for an electron.** || The force is at right angles to both velocity and field. For an electron, reverse the direction.
+## Why the path is a circle
+d orbit || The force always points across the motion, so it acts as the centripetal force. The path is a circle.
+f qvB = \frac{mv^{2}}{r} \;\Rightarrow\; r = \frac{mv}{qB} || Set q v B equal to m v squared over r. The radius is m v over q B.
+## What changes the circle
+t Change|Radius|Period|| 
+r Speed doubled|doubled|same || Double the speed, and the radius doubles. The period stays the same.
+r Field doubled|halved|halved || Double the field, and both are halved.
+r Mass doubled|doubled|doubled || Double the mass, and both double.
+f T = \frac{2\pi m}{qB} || The period does not contain the speed.
+## Question one
+q An electron moves at 3 × 10^6 m/s at right angles to a field of 2 × 10^{−3} T. Find the force. || An electron moves at three times ten to the six metres per second, across a field of two millitesla. Find the force.
+f F = (1.6\times10^{-19})(3\times10^{6})(2\times10^{-3}) || Multiply charge, speed and field.
+f F = 9.6\times10^{-16}\ \text{N} || Nine point six times ten to the minus sixteen newtons.
+## Question two
+q A proton at 2 × 10^6 m/s enters a field of 4 × 10^{−5} T at right angles. Find the radius. m = 1.67 × 10^{−27} kg. || A proton enters the Earth's field at right angles. Find the radius of its path.
+f r = \frac{(1.67\times10^{-27})(2\times10^{6})}{(1.6\times10^{-19})(4\times10^{-5})} || Momentum on top. Charge times field below.
+f r = \frac{3.34\times10^{-21}}{6.4\times10^{-24}} = 522\ \text{m} || The radius is five hundred and twenty-two metres.
+l **Check the powers:** −21 − (−24) = +3, so the answer is in hundreds of metres. || Check the powers of ten. Minus twenty-one, minus minus twenty-four, is plus three.
+n The answer is given as 0.522 m.|The same working gives 522 m. The power of ten was dropped. || An annotation. The notes give zero point five two two metres. The same working gives five hundred and twenty-two.
+## When it enters at an angle
+l The angle between v and B is the **pitch angle**. || The angle between velocity and field is called the pitch angle.
+t Part of v|Effect|| Split the velocity into two parts.
+r v sin θ, across B|circle || The part across the field gives a circle.
+r v cos θ, along B|steady drift || The part along the field is a steady drift.
+l Together they make a **helix**. || Together they make a helix.
+## The magnetic mirror
+d bottle || Where the field grows stronger, the part of the velocity across the field grows. The speed is fixed, so the part along the field shrinks to zero, and the particle turns back.
+l The Earth's field traps particles this way. Those that reach the upper air near the poles cause the **aurora**. || The Earth's field traps charged particles in this way. Those that reach the air near the poles cause the aurora.
+## Working backwards
+q A particle of charge 1.6 × 10^{−19} C moves at 1 × 10^6 m/s in a field of 0.10 T. The radius is 0.21 m. Find its mass and name it. || In reverse. The radius is known. Find the mass, and name the particle.
+f m = \frac{qBr}{v} = \frac{(1.6\times10^{-19})(0.10)(0.21)}{1\times10^{6}} || Mass is q B r over v.
+f m = 3.36\times10^{-27}\ \text{kg} || Three point three six times ten to the minus twenty-seven kilograms.
+a About twice the proton mass, with one charge: a deuteron. || That is twice the mass of a proton, with one charge. A deuteron.
+## Quick check
+q How much work does a magnetic force do on a moving charge? || How much work does a magnetic force do on a moving charge?
+a None. The force is always at 90° to the motion. || None. It is always at right angles to the motion.
+## Facts to keep
+t Item|Formula|| These are the formulas to keep.
+r Force|F = qvB sin θ || 
+r Radius|r = mv / qB || 
+r Period|T = 2πm / qB, no v in it || 
+r Work done|zero || 
+r Entry at an angle|helix || 
+r Stronger field ahead|reflection, a magnetic mirror || 
+
+@PHY102|2|Magnetic fields of currents|Fields-of-Currents|current, area of a circle, Faraday's law
+spine First name the shape of the conductor. The shape chooses the formula. || First name the shape of the conductor. The shape chooses the formula.
+## The four shapes
+f \mu_0 = 4\pi\times10^{-7}\ \text{T m/A} || The constant is mu nought.
+t Shape|Field|| Four shapes cover the questions.
+r Long straight wire|B = μ₀I / 2πr || A long wire, at distance r.
+r Flat coil, at its centre|B = μ₀NI / 2R || A flat coil, at its centre.
+r Long solenoid|B = μ₀NI / L || A long solenoid.
+r Toroid|B = μ₀NI / 2πr || A toroid, inside the core.
+## The long wire
+d wire || The field lines are circles round the wire. Inside the wire, the field rises with r. Outside, it falls as one over r. It is greatest at the surface.
+f B_{\text{inside}} = \frac{\mu_0 I r}{2\pi R^{2}} || Inside, only the current within radius r counts.
+## Question one: outside
+q Find the field 88 cm from a long wire carrying 5 A. || Find the field eighty-eight centimetres from a long wire carrying five amperes.
+f B = \frac{(2\times10^{-7})(5)}{0.88} || Mu nought over two pi is two times ten to the minus seven. That shortens the work.
+f B = 1.14\times10^{-6}\ \text{T} = 1.14\ \mu\text{T} || One point one four microtesla.
+## Question two: inside
+q A wire of diameter 36 mm carries 2.8 A. Find the field 12 mm from its axis. || A wire of diameter thirty-six millimetres carries two point eight amperes. Find the field twelve millimetres from its axis.
+l R = 18 mm. Since 12 < 18, the point is **inside**. || The radius is eighteen millimetres, so the point is inside.
+f B = \frac{(2\times10^{-7})(2.8)(0.012)}{(0.018)^{2}} || Use the inside formula.
+f B = 2.07\times10^{-5}\ \text{T} = 20.7\ \mu\text{T} || Twenty point seven microtesla.
+l **Trap:** using the diameter as R gives 5.2 µT. || Using the diameter in place of the radius gives a quarter of the answer.
+## Solenoid and toroid
+d coil || The solenoid has a nearly uniform field inside. Bend it into a ring and it becomes a toroid, where the field stays inside the core.
+q A long solenoid, 96 cm, has 130 turns and carries 3.6 A. Find B inside. || A long solenoid of ninety-six centimetres has one hundred and thirty turns, and carries three point six amperes. Find B.
+f B = \frac{(4\pi\times10^{-7})(130)(3.6)}{0.96} = 0.613\ \text{mT} || Zero point six one three millitesla. The radius of the solenoid is not needed.
+## Question three: toroid
+q A toroid of mean diameter 4 cm has 105 turns and carries 4.2 A. Find the field in its core. || A toroid of mean diameter four centimetres has one hundred and five turns, and carries four point two amperes. Find the field in its core.
+f B = \frac{(2\times10^{-7})(105)(4.2)}{0.02} = 4.41\ \text{mT} || The radius is two centimetres. The field is four point four one millitesla.
+l A solenoid of 220 turns/cm, 110 cm long, has 220 × 110 = **24 200 turns**. Bending it changes no turns. || Bending a solenoid into a toroid does not change the number of turns.
+n The past question asks for the field at the centre of the toroid.|At the exact centre the field is zero. The option 4.41 mT is the field inside the core. || An annotation. The past question says at the centre of the toroid. The exact centre has no field. The option given is for the core.
+## Magnetic moment
+f m = NIA || The magnetic moment is N I A.
+q A coil of 230 turns, diameter 20 cm, carries 1.8 A. Find its magnetic moment. || Two hundred and thirty turns, diameter twenty centimetres, current one point eight amperes. Find the magnetic moment.
+f m = 230 \times 1.8 \times \pi(0.10)^{2} = 13.0\ \text{A m}^{2} || Thirteen ampere metre squared. The length of the coil is not used.
+## A changing current
+f \varepsilon = NA\,\frac{\Delta B}{\Delta t} || A changing field through a coil gives an e m f: N times A times the rate of change of B.
+q A 170-turn coil, diameter 2.6 cm, is 20 cm from a long wire. The current falls from 8.4 A to 2.6 A in 0.20 s. Find the emf. || The current in a long wire falls by five point eight amperes in zero point two seconds. Find the e m f in a small coil twenty centimetres away.
+f \Delta B = \frac{(2\times10^{-7})(5.8)}{0.20} = 5.8\ \mu\text{T} || First, the change in field. Five point eight microtesla.
+f \varepsilon = 170\,(5.31\times10^{-4})\,\frac{5.8\times10^{-6}}{0.20} = 2.6\ \mu\text{V} || Then the e m f. Two point six microvolts.
+n The past question prints the time as 20 s.|With 20 s the emf is 0.026 µV. The option 2.6 µV needs 0.20 s, which is used here. || An annotation. The past question prints twenty seconds. The option given fits zero point two seconds, which is used here.
+## Working backwards
+q A flat coil of 180 turns carries 2.4 A. The field at its centre is 177 mT. Find its radius. || In reverse. The field at the centre of a coil is known. Find its radius.
+f R = \frac{\mu_0 NI}{2B} = \frac{(4\pi\times10^{-7})(180)(2.4)}{2(0.177)} || Make R the subject.
+f R = 1.53\times10^{-3}\ \text{m} = 1.53\ \text{mm} || One point five three millimetres.
+## Facts to keep
+t Shape|Field|| These are the formulas to keep.
+r Wire, outside|μ₀I / 2πr || 
+r Wire, inside|μ₀Ir / 2πR² || 
+r Coil, centre|μ₀NI / 2R || 
+r Solenoid|μ₀NI / L || 
+r Toroid|μ₀NI / 2πr || 
+r Moment; emf|NIA; NAΔB / Δt || 
+
+@PHY102|3|Magnetic materials|Magnetic-Materials|electron spin, temperature, field lines
+spine The sign and size of the susceptibility name the material. || The sign and size of the susceptibility name the material.
+## Where magnetism comes from
+l Electrons act as small magnets, through their spin and orbital motion. || Each electron acts as a small magnet, through its spin and its orbital motion.
+l In paired electrons the effects cancel. **Unpaired electrons leave a moment.** || In a pair, the effects cancel. Unpaired electrons leave a magnetic moment.
+## Three kinds
+d dipoles || In a diamagnetic material, a weak moment is induced against the field. In a paramagnetic one, existing moments turn partly with the field. In a ferromagnetic one, whole domains line up.
+t Kind|In a magnet's field|Examples|| 
+r Diamagnetic|weakly repelled|bismuth, copper, water || Bismuth and copper are weakly repelled.
+r Paramagnetic|weakly attracted|aluminium, platinum, oxygen || Aluminium and platinum are weakly attracted.
+r Ferromagnetic|strongly attracted|iron, cobalt, nickel || Iron, cobalt and nickel are strongly attracted.
+## Three quantities
+t Quantity|Formula|Unit|| Three quantities describe the response.
+r Magnetisation, M|moment ÷ volume|A/m || Magnetisation is moment per unit volume.
+r Susceptibility, χ|M ÷ H|none || Susceptibility is M over H. It has no unit.
+r Relative permeability, μ_r|1 + χ|none || Relative permeability is one plus chi.
+f B = \mu_0(H + M) = \mu_0\mu_r H || The field inside is mu nought, mu r, H.
+## Reading the susceptibility
+t χ|Material|| Read the sign first, then the size.
+r small and negative|diamagnetic || Negative means diamagnetic.
+r small and positive|paramagnetic || Small and positive, paramagnetic.
+r large and positive|ferromagnetic || Large and positive, ferromagnetic.
+l **Limit:** a superconductor has χ = −1. It keeps the whole field out. || At the limit, a superconductor has chi equal to minus one.
+## Question one
+q A sample has M = 2500 A/m in a field H = 50 A/m. Find χ and μ_r. || M is two thousand five hundred, and H is fifty. Find chi and mu r.
+f \chi = \frac{2500}{50} = 50 \qquad \mu_r = 1 + 50 = 51 || Chi is fifty. Mu r is fifty-one.
+a Large and positive: ferromagnetic. || Large and positive. Ferromagnetic.
+## Question two
+q χ = −1.0 × 10^{−5}. Name the kind of material and find μ_r. || Chi is minus one times ten to the minus five. Name the kind, and find mu r.
+f \mu_r = 1 - 0.00001 = 0.99999 || Mu r is just below one.
+a Diamagnetic. It is pushed toward the weaker field. || Diamagnetic. It moves toward the weaker field.
+## Heat and magnetism
+l Heat disturbs the alignment of moments. || Heat disturbs the alignment.
+t Kind|When heated|| Each kind responds in its own way.
+r Diamagnetic|almost no change || Diamagnetism hardly changes.
+r Paramagnetic|weaker: χ = C ÷ T || Paramagnetism falls as temperature rises. This is Curie's law.
+r Ferromagnetic|lost at the Curie temperature || Ferromagnetism is lost at the Curie temperature.
+l Iron: 1043 K, about 770 °C. Above it, iron is **paramagnetic**, not non-magnetic. || For iron this is about seven hundred and seventy degrees Celsius. Above it, iron is still paramagnetic.
+n A past question asks what happens to magnetism above the Curie temperature. One option says it disappears for all materials.|Only ferromagnetism is lost. Paramagnetism remains, and grows weaker as temperature rises. || An annotation. One past question option says magnetism disappears for all materials above the Curie temperature. Only ferromagnetism is lost.
+## Hard and soft
+t Type|Keeps magnetism|Use|| Ferromagnets are chosen by how well they keep magnetism.
+r Soft iron|no|transformer cores, electromagnets || Soft iron loses it easily, so it suits transformer cores.
+r Steel|yes|permanent magnets || Steel keeps it, so it suits permanent magnets.
+## Question three
+q A paramagnetic salt has χ = 6.0 × 10^{−4} at 300 K. Find χ at 200 K. || A paramagnetic salt has chi of six times ten to the minus four at three hundred kelvin. Find chi at two hundred kelvin.
+f \chi_2 = \chi_1\frac{T_1}{T_2} = 6.0\times10^{-4}\times\frac{300}{200} = 9.0\times10^{-4} || Chi times T is constant. Nine times ten to the minus four.
+## Working backwards
+q A material has μ_r = 1.00002. Find χ and name the kind. || In reverse. Mu r is one point zero zero zero zero two. Find chi, and name the kind.
+f \chi = \mu_r - 1 = 2\times10^{-5} || Subtract one. Two times ten to the minus five.
+a Small and positive: paramagnetic. || Small and positive. Paramagnetic.
+q True or false: every material responds to a magnetic field. || True or false. Every material responds to a magnetic field.
+a True. Diamagnetism is present in all matter. It is often hidden by a stronger effect. || True. Diamagnetism is present in all matter.
+## Facts to keep
+t Kind|χ|μ_r|| These are the facts to keep.
+r Diamagnetic|small, −|just below 1 || 
+r Paramagnetic|small, +|just above 1 || 
+r Ferromagnetic|large, +|far above 1 || 
+r Relation|χ = M / H|μ_r = 1 + χ || 
+r Curie's law|χ = C / T|paramagnets || 
+r Above Curie point|ferro becomes para| || 
+
+@PHY102|4|Photons and electrons|Photons-and-Electrons|energy conservation, waves, straight-line graphs
+spine One photon gives its energy to one electron. || One photon gives all its energy to one electron.
+## Photon energy
+f E = hf = \frac{hc}{\lambda} || Photon energy is h f, or h c over lambda.
+l h = 6.63 × 10^{−34} J s. c = 3 × 10^8 m/s. 1 eV = 1.6 × 10^{−19} J. || Learn h, c and the electronvolt.
+q Find the energy of a photon of wavelength 400 nm. || Find the energy of a photon of wavelength four hundred nanometres.
+f E = \frac{(6.63\times10^{-34})(3\times10^{8})}{400\times10^{-9}} = 4.97\times10^{-19}\ \text{J} || Four point nine seven times ten to the minus nineteen joules.
+## The photoelectric effect
+d photo || A photon strikes a metal. Part of its energy frees the electron. This part is the work function. The rest is kinetic energy.
+f E_k = hf - \varphi || Greatest kinetic energy is h f minus the work function.
+## What the light controls
+t Change|Effect|| Separate frequency from brightness.
+r Higher frequency|faster electrons || Higher frequency gives faster electrons.
+r Brighter, same frequency|more electrons, same speed || Brighter light gives more electrons, not faster ones.
+r Below threshold|none, however bright || Below the threshold frequency, none are freed, however bright the light.
+f f_0 = \frac{\varphi}{h} \qquad eV_s = E_k || Threshold frequency is work function over h. Stopping potential gives the greatest kinetic energy.
+## The graph
+d kegraph || Plot kinetic energy against frequency. The slope is h. The line meets the frequency axis at the threshold. It meets the energy axis at minus the work function.
+## Question one
+q Light of 9 × 10^{14} Hz falls on a metal with φ = 3.5 × 10^{−19} J. Find the greatest kinetic energy and the stopping potential. || Light of nine times ten to the fourteen hertz falls on a metal. Find the greatest kinetic energy and the stopping potential.
+f hf = 5.97\times10^{-19}\ \text{J} || The photon carries five point nine seven times ten to the minus nineteen joules.
+f E_k = (5.97 - 3.5)\times10^{-19} = 2.47\times10^{-19}\ \text{J} || Subtract the work function. Two point four seven.
+f V_s = \frac{2.47\times10^{-19}}{1.6\times10^{-19}} = 1.54\ \text{V} || Divide by e. One point five four volts.
+## Question two
+q A metal has a work function of 2.2 eV. Find its threshold frequency. || A metal has a work function of two point two electronvolts. Find its threshold frequency.
+f \varphi = 2.2\times1.6\times10^{-19} = 3.52\times10^{-19}\ \text{J} || Change to joules first.
+f f_0 = \frac{3.52\times10^{-19}}{6.63\times10^{-34}} = 5.31\times10^{14}\ \text{Hz} || Then divide by h. Five point three one times ten to the fourteen hertz.
+## Matter as a wave
+l **de Broglie:** every moving particle has a wavelength. || De Broglie proposed that every moving particle has a wavelength.
+f \lambda = \frac{h}{mv} || Lambda is h over m v.
+## Working backwards
+q An electron has a wavelength of 8.28 pm. Estimate its speed. m = 9.11 × 10^{−31} kg. || In reverse. An electron has a wavelength of eight point two eight picometres. Estimate its speed.
+f v = \frac{h}{m\lambda} = \frac{6.63\times10^{-34}}{(9.11\times10^{-31})(8.28\times10^{-12})} || Speed is h over m lambda.
+f v = 8.79\times10^{7}\ \text{m/s} || Eight point seven nine times ten to the seven metres per second.
+l **Check:** the answer must be below 3 × 10^8 m/s. || Check that it is below the speed of light. It is.
+n The past question gives the option 8.79 Gm/s.|That is faster than light. The working gives 8.79 × 10^7 m/s, or 0.0879 Gm/s. || An annotation. The past question option is eight point seven nine gigametres per second, which is faster than light.
+## Atoms and light
+d levels || Absorption lifts an electron to a higher level. In spontaneous emission it falls by itself. In stimulated emission a passing photon makes it fall, and two matching photons leave. That is the basis of the laser.
+f hf = E_2 - E_1 || The photon energy equals the gap between the levels.
+## Facts to keep
+t Item|Formula|| These are the formulas to keep.
+r Photon|E = hf = hc / λ || 
+r Photoelectric|Eₖ = hf − φ || 
+r Threshold|f₀ = φ / h || 
+r Stopping potential|eVₛ = Eₖ || 
+r Matter wave|λ = h / mv || 
+r Level change|hf = E₂ − E₁ || 
+
+@PHY102|5|Electric force and potential|Electric-Force-and-Potential|vectors, work and energy, gravitation
+spine Force and field are vectors. Potential and energy are not. || Force and field are vectors. Potential and energy are scalars.
+## Coulomb's law
+d coul || Two charges act on each other with equal and opposite forces. Like charges repel. Unlike charges attract.
+f F = \frac{kq_1q_2}{r^{2}} \qquad k = 9\times10^{9} || F is k q one q two, over r squared.
+t Change|Force|| The square of the distance matters most.
+r r doubled|÷ 4 || Double the distance, and the force falls to a quarter.
+r r halved|× 4 || Halve it, and the force is four times as large.
+r one charge doubled|× 2 || Double one charge, and the force doubles.
+## Question one
+q Two equal charges 10 cm apart repel with 1 kN. Find each charge. || Two equal charges ten centimetres apart repel with a force of one kilonewton. Find each charge.
+f q^{2} = \frac{Fr^{2}}{k} = \frac{(1000)(0.10)^{2}}{9\times10^{9}} = 1.11\times10^{-9} || Make q squared the subject.
+f q = 3.33\times10^{-5}\ \text{C} = 33\ \mu\text{C} || Take the square root. Thirty-three microcoulombs.
+l **Check:** 9 × 10^9 × (33.3 × 10^{−6})^2 ÷ 0.01 = 1000 N. || Put it back in the formula. It gives one thousand newtons.
+n The nearest printed option is 3.3 µC.|The working gives 33 µC. With 3.3 µC the force would be only 10 N. || An annotation. The nearest printed option is three point three microcoulombs. The working gives thirty-three.
+## Question two
+q Charges of 1.2 nC and 1.5 nC act on each other with 2.3 × 10^{−26} N. How far apart are they? || Two charges in nanocoulombs act on each other with a very small force. How far apart are they?
+f r = \sqrt{\frac{(9\times10^{9})(1.2\times10^{-9})(1.5\times10^{-9})}{2.3\times10^{-26}}} || Distance is the square root of k q one q two over F.
+f r = \sqrt{7.04\times10^{17}} = 8.39\times10^{8}\ \text{m} || Eight point three nine times ten to the eight metres.
+## Field
+l **Electric field strength:** force per unit charge. Unit N/C, the same as V/m. || Electric field strength is force per unit charge. Its unit is newton per coulomb.
+f E = \frac{F}{q} = \frac{kQ}{r^{2}} || For a point charge, it is k Q over r squared.
+l Field lines leave positive charge and end on negative charge. They never cross. || Field lines leave positive charge, end on negative charge, and never cross.
+## Potential
+l **Potential:** work done per unit charge in bringing it from infinity. Unit: volt. || Potential is the work done per unit charge in bringing it from infinity.
+f V = \frac{kQ}{r} \qquad W = q\,\Delta V || For a point charge it is k Q over r. Work is charge times potential difference.
+t Quantity|Falls with distance as|| 
+r Force, field|1 / r² || Force and field fall as one over r squared.
+r Potential, energy|1 / r || Potential and energy fall as one over r.
+## Question three
+q +2.6 µC moves from 100 V to 20 V. Find the work done by the field. || Two point six microcoulombs moves from one hundred volts to twenty volts. Find the work done by the field.
+f W = (2.6\times10^{-6})(100 - 20) = 2.08\times10^{-4}\ \text{J} || Charge times the drop in potential.
+a 0.21 mJ, positive: a positive charge moves naturally to lower potential. || Zero point two one millijoules. It is positive, because a positive charge moves naturally to lower potential.
+n The nearest printed option is 21 mJ.|The working gives 0.21 mJ. || An annotation. The nearest printed option is twenty-one millijoules. The working gives zero point two one.
+## Sign of the work
+q 1.6 µC moves from 120 V to 100 V. Find the work done by the field, then by an outside agent. || One point six microcoulombs moves from one hundred and twenty volts to one hundred. Find the work done by the field, then by an outside agent.
+a By the field: +32 µJ. By an outside agent: −32 µJ. || By the field, plus thirty-two microjoules. By an outside agent, minus thirty-two.
+## Working backwards
+q At a point the field is 900 N/C and the potential is 1800 V, both from one point charge. Find r and Q. || In reverse. One point charge gives a field of nine hundred, and a potential of eighteen hundred volts. Find r and Q.
+f \frac{V}{E} = \frac{kQ/r}{kQ/r^{2}} = r = \frac{1800}{900} = 2\ \text{m} || Divide V by E. Everything cancels except r. Two metres.
+f Q = \frac{Vr}{k} = \frac{1800\times2}{9\times10^{9}} = 4\times10^{-7}\ \text{C} || Then Q is zero point four microcoulombs.
+## Facts to keep
+t Quantity|Formula|Type|| These are the formulas to keep.
+r Force|kq₁q₂ / r²|vector || 
+r Field|kQ / r²|vector || 
+r Potential|kQ / r|scalar || 
+r Work|qΔV|scalar || 
+r Units|N/C = V/m| || 
+
+@PHY102|6|Capacitors and dielectrics|Capacitors-and-Dielectrics|electric field, Gauss's law, energy
+spine Is the battery still connected? That decides what stays constant. || Ask one question. Is the battery still connected? That decides what stays constant.
+## Capacitance
+f C = \frac{Q}{V} \qquad C = \frac{\varepsilon_0 A}{d} || Capacitance is charge over voltage. For parallel plates it is epsilon nought A over d.
+l Larger plates raise C. A wider gap lowers C. **Charge and voltage do not change C.** || Larger plates raise it. A wider gap lowers it. Charge and voltage do not change it.
+q Plates of area 200 cm^2 are 0.40 cm apart in air. Find C. || Plates of two hundred square centimetres are zero point four centimetres apart. Find C.
+f C = \frac{(8.85\times10^{-12})(0.02)}{0.004} = 44\ \text{pF} || Change to metres first. Forty-four picofarads.
+## Question one: the gap
+q Plates of area 0.2 m^2 have a capacitance of 7.9 nF. Find the separation. || The area is zero point two square metres, and C is seven point nine nanofarads. Find the separation.
+f d = \frac{\varepsilon_0 A}{C} = \frac{(8.85\times10^{-12})(0.2)}{7.9\times10^{-9}} = 0.22\ \text{mm} || Make d the subject. Zero point two two millimetres.
+## Series and parallel
+d caps || In series, each capacitor holds the same charge. In parallel, each has the same voltage.
+f \frac{1}{C_s} = \frac12+\frac13+\frac15 = \frac{31}{30} \Rightarrow C_s = 0.97\ \mu\text{F} || Two, three and five microfarads in series give zero point nine seven.
+f C_p = 2 + 3 + 5 = 10\ \mu\text{F} || In parallel they give ten.
+l **Check:** the series value must be less than the smallest capacitor. || The series value is always less than the smallest one.
+## Charge and energy
+f Q = CV \qquad U = \tfrac12 CV^{2} = \frac{Q^{2}}{2C} || Energy has two useful forms. Use the first when V is fixed. Use the second when Q is fixed.
+q 4 µF is connected across 12 V. Find the charge. || Four microfarads across twelve volts. Find the charge.
+a Q = 4 × 12 = 48 µC || Forty-eight microcoulombs.
+q 50 µF is charged to 100 V. Find the energy. || Fifty microfarads charged to one hundred volts. Find the energy.
+f U = \tfrac12(50\times10^{-6})(100)^{2} = 0.25\ \text{J} || Zero point two five joules, or two hundred and fifty millijoules.
+n One past question prints 84 µC for 4 µF at 12 V.|The product is 48 µC. The digits were exchanged. || An annotation. One past question prints eighty-four. The product is forty-eight.
+## What a dielectric does
+d diel || A dielectric is an insulator between the plates. Charges appear on its faces, and their field opposes the original. The field falls by the factor kappa.
+f E = \frac{E_0}{\kappa} \qquad C = \kappa C_0 || The field is divided by kappa. The capacitance is multiplied by kappa.
+f q' = q\left(1 - \frac{1}{\kappa}\right) || The induced charge is always less than the free charge.
+## Gauss's law with a dielectric
+f \varepsilon_0\oint \kappa\,\vec E\cdot d\vec A = q || Gauss's law keeps its form. Kappa goes inside the integral.
+l Here q is the **free charge only**. The induced charge is already counted in κ. || Here q is the free charge only. The induced charge is already counted in kappa.
+## The gate question
+t Quantity|Battery removed|Battery connected|| Now slide in a dielectric that fills the gap.
+r Fixed|Q|V || With the battery removed, Q is fixed. With it connected, V is fixed.
+r C|× κ|× κ || C rises in both cases.
+r V|÷ κ|same || 
+r Q|same|× κ || 
+r E|÷ κ|same || 
+r Energy|÷ κ|× κ || The stored energy falls in the first case, and rises in the second.
+## Question two
+q 88.5 pF is charged to 100 V and the battery is removed. A slab of κ = 5 fills the gap. Find Q, C, V and the induced charge. || A capacitor of eighty-eight point five picofarads is charged to one hundred volts, and the battery is removed. A slab of kappa five fills the gap.
+f Q = (88.5\times10^{-12})(100) = 8.85\ \text{nC (fixed)} || Q is eight point eight five nanocoulombs, and stays fixed.
+f C = 5\times88.5 = 442.5\ \text{pF} \qquad V = \frac{100}{5} = 20\ \text{V} || C is five times larger. V falls to twenty volts.
+f q' = 8.85\left(1-\tfrac15\right) = 7.08\ \text{nC} || The induced charge is seven point zero eight nanocoulombs.
+## Working backwards: half-filled gap
+q The same plates are 2.0 mm apart, with 100 V before the slab. Now the slab of κ = 5 is only 1.0 mm thick. Find V and C. || Now the slab fills only half of a two millimetre gap. Find V and C.
+f E_0 = \frac{100}{0.002} = 50\ \text{kV/m} \qquad E = \frac{50}{5} = 10\ \text{kV/m} || The field is fifty kilovolts per metre in the air, and ten in the slab.
+f V = (50\,000)(0.001) + (10\,000)(0.001) = 60\ \text{V} || Add the two drops. Fifty volts and ten volts. Sixty.
+f C = \frac{8.85\ \text{nC}}{60\ \text{V}} = 147.5\ \text{pF} || C is Q over V. One hundred and forty-seven point five picofarads.
+## Facts to keep
+t Item|Formula|| These are the formulas to keep.
+r Plates|C = κε₀A / d || 
+r Series; parallel|same Q; same V || 
+r Energy|½CV² or Q² / 2C || 
+r Field in dielectric|E₀ / κ || 
+r Induced charge|q(1 − 1/κ) || 
+r Battery removed; connected|Q fixed; V fixed || 
+
+@PHY102|7|Energy in a magnetic field|Energy-in-a-Magnetic-Field|exponentials, a.c. circuits, capacitors
+spine An inductor stores energy in its field, and the energy depends on the current. || An inductor stores energy in its magnetic field. The energy depends on the current at that moment.
+## Where the energy comes from
+f \varepsilon = L\frac{di}{dt} + iR || Connect a battery to a coil. The battery's e m f is shared between the inductor and the resistance.
+f \varepsilon i = Li\frac{di}{dt} + i^{2}R || Multiply by the current. Every term is now a power.
+t Term|Power|| Read each term.
+r εi|given by the battery || The battery supplies this.
+r i²R|turned to heat || This becomes heat.
+r Li di/dt|stored in the field || The rest goes into the magnetic field.
+## The derivation
+f \frac{dU}{dt} = Li\frac{di}{dt} || The rate of storing energy is L i d i by d t.
+f dU = Li\,di || Cancel d t.
+f U = \int_0^{i} Li\,di = \tfrac12 Li^{2} || Integrate from zero to i. The energy is half L i squared.
+## Beside the capacitor
+t |Capacitor|Inductor|| Set the two stores side by side.
+r Stores in|electric field|magnetic field || 
+r Energy|½CV²|½Li² || Half C V squared, and half L i squared.
+r Energy per volume|½ε₀E²|B² / 2μ₀ || Per unit volume, both depend on the square of the field.
+## How the current grows
+d rl || The current does not jump to its final value. It rises along this curve. At one point two three time constants, it reaches zero point seven zero seven of the final value, and the energy is half.
+f i = \frac{\varepsilon}{R}\left(1 - e^{-t/\tau}\right) \qquad \tau = \frac{L}{R} || The time constant is L over R.
+## Question one
+q A coil of 40 mH and 0.50 Ω is connected to 6.0 V. Find the energy stored when the current is steady. || A coil of forty millihenries and half an ohm is connected to six volts. Find the energy stored when the current is steady.
+f i = \frac{6.0}{0.50} = 12\ \text{A} || When steady, only resistance limits the current. Twelve amperes.
+f U = \tfrac12(0.040)(12)^{2} = 2.9\ \text{J} || Half, times L, times one hundred and forty-four. Two point nine joules.
+## Question two: half the energy
+q For the same coil, when is the stored energy half its final value? || For the same coil, when is the stored energy half its final value?
+f \tfrac12 Li^{2} = \tfrac12\left(\tfrac12 Li_f^{2}\right) \Rightarrow i = \frac{i_f}{\sqrt2} || Half the energy means the current is the final value over root two. It is not half the current.
+f e^{-t/\tau} = 1 - \frac{1}{\sqrt2} = 0.293 \Rightarrow t = 1.23\,\tau || Then t is one point two three time constants.
+f \tau = \frac{0.040}{0.50} = 0.080\ \text{s} \qquad t = 0.098\ \text{s} || Tau is zero point zero eight seconds. So t is zero point zero nine eight seconds.
+## Energy density
+f u = \frac{B^{2}}{2\mu_0} || Energy per unit volume is B squared over two mu nought.
+q Find the energy in each cubic metre of a 0.50 T field. || Find the energy in each cubic metre of a field of half a tesla.
+f u = \frac{(0.50)^{2}}{2(4\pi\times10^{-7})} = 9.9\times10^{4}\ \text{J/m}^{3} || Ninety-nine thousand joules.
+## An inductor on a.c.
+f X_L = 2\pi fL \qquad V = IX_L || On alternating current, the coil opposes with reactance: two pi f L.
+q 400 mH, negligible resistance, carries 6 mA at 1000 Hz. Find the voltage across it. || Four hundred millihenries carries six milliamperes at one thousand hertz. Find the voltage.
+f X_L = 2\pi(1000)(0.4) = 2513\ \Omega || The reactance is two thousand five hundred and thirteen ohms.
+f V = (0.006)(2513) = 15.1\ \text{V} || The voltage is fifteen point one volts.
+l On steady d.c., f = 0, so X_L = 0. The coil acts as a plain wire. || On steady direct current the reactance is zero.
+n The nearest printed option is 15.72 V.|The working gives 15.08 V. || An annotation. The nearest printed option is fifteen point seven two. The working gives fifteen point zero eight.
+## Working backwards
+q A coil stores 0.36 J at 3.0 A. Find L. What current stores four times the energy? || In reverse. A coil stores zero point three six joules at three amperes. Find L, and the current that stores four times the energy.
+f L = \frac{2U}{i^{2}} = \frac{0.72}{9.0} = 0.080\ \text{H} || L is two U over i squared. Eighty millihenries.
+a 6.0 A. Energy follows the square of the current. || Six amperes. Energy follows the square of the current.
+## Facts to keep
+t Item|Formula|| These are the formulas to keep.
+r Stored energy|½Li² || 
+r Energy density|B² / 2μ₀ || 
+r Time constant|L / R || 
+r Final current|ε / R || 
+r Half energy|i = 0.707 of final, t = 1.23τ || 
+r Reactance|2πfL || 
+
+@PHY102|8|Mirrors, refraction and lenses|Mirrors-Refraction-and-Lenses|similar triangles, sine rule, waves
+spine One formula and one sign rule cover every mirror question. || One formula and one sign rule cover the mirror questions.
+## The formula and the signs
+f \frac1f = \frac1u + \frac1v \qquad f = \frac{R}{2} || One over f equals one over u plus one over v. The focal length is half the radius of curvature.
+t Quantity|Positive|Negative|| Real is positive. Virtual is negative.
+r f|concave mirror, converging lens|convex mirror, diverging lens || 
+r v|real image|virtual image || 
+f m = -\frac{v}{u} || Magnification is minus v over u. A negative value means the image is inverted.
+n A past question asks for the name of a curved mirror whose width is smaller than its radius of curvature.|That describes a small aperture. It fits both concave and convex mirrors. || An annotation. One past question describes a mirror whose width is less than its radius of curvature. That fits both concave and convex mirrors.
+## Law of reflection
+l Angle of incidence = angle of reflection. Both are measured **from the normal**, not from the surface. || The angle of incidence equals the angle of reflection. Both are measured from the normal.
+## Concave mirror
+d concave || With the object between C and F, the image is real, inverted and larger.
+q An object 1.50 cm high is 20.0 cm from a concave mirror with R = 30.0 cm. Find the position and height of the image. || An object one and a half centimetres high is twenty centimetres from a concave mirror. R is thirty centimetres. Find the image.
+f f = 15 \qquad \frac1v = \frac1{15} - \frac1{20} = \frac1{60} || F is fifteen. One over v is one over sixty.
+f v = 60\ \text{cm} \qquad m = -\frac{60}{20} = -3 || V is sixty centimetres. The magnification is minus three.
+a Real, inverted, 4.5 cm high, 60 cm from the mirror. || The image is real, inverted, and four point five centimetres high.
+## Convex mirror
+d convex || A convex mirror always gives a virtual, upright, smaller image of a real object. It also gives a wide view, so it is used for driving mirrors.
+q A driving mirror has R = 16 m. An object is 10 m away. Find v and m. || A driving mirror has a radius of curvature of sixteen metres. An object is ten metres away.
+f \frac1v = -\frac18 - \frac1{10} = -\frac{9}{40} \Rightarrow v = -4.4\ \text{m} || F is minus eight. So v is minus four point four metres.
+f m = -\frac{-4.4}{10} = +0.44 || The magnification is plus zero point four four. Upright and smaller.
+l **Trap:** forgetting the minus sign of f gives +40 m. || Leaving out the minus sign on f gives forty metres, which is wrong.
+## Refraction
+f n_1\sin\theta_1 = n_2\sin\theta_2 || Snell's law. N one sine theta one equals n two sine theta two.
+t Going into|Light bends|Angle|| 
+r a denser medium|toward the normal|smaller || Into a denser medium, light bends toward the normal, so the angle gets smaller.
+r a less dense medium|away from the normal|larger || Into a less dense medium, it bends away.
+## Total internal reflection
+d tir || Light goes from water toward air. As the angle grows, the refracted ray bends further. At the critical angle it runs along the surface. Beyond that, all the light is reflected.
+l **Two conditions:** light goes from dense to less dense, and the angle is greater than the critical angle. || There are two conditions. Dense to less dense, and an angle greater than the critical angle.
+q Find the critical angle for water, n = 1.33. || Find the critical angle for water.
+f \sin c = \frac{1}{1.33} = 0.752 \Rightarrow c = 48.8^{\circ} || Sine c is one over one point three three. The angle is about forty-nine degrees.
+## Lenses and interference
+l A **converging lens** brings parallel rays to one point, the focus. || A converging lens brings parallel rays to one point.
+t Interference|Waves meet|Result|| Interference has two types.
+r Constructive|in step|bright || In step, the waves add. This is constructive.
+r Destructive|half a wave out of step|dark || Half a wave out of step, they cancel. This is destructive.
+## Working backwards
+q A concave mirror with f = 12 cm gives a real image three times the size of the object. Find u and v. || In reverse. A concave mirror of focal length twelve centimetres gives a real image three times as large. Find u and v.
+f v = 3u \Rightarrow \frac1{12} = \frac1u + \frac1{3u} = \frac{4}{3u} || The image is real, so v is three u. Put it in the formula.
+f u = 16\ \text{cm} \qquad v = 48\ \text{cm} || U is sixteen centimetres. V is forty-eight.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Mirror, lens|1/f = 1/u + 1/v || 
+r Focal length|f = R / 2 || 
+r Convex mirror|f negative; virtual, upright, smaller || 
+r Snell|n₁ sin θ₁ = n₂ sin θ₂ || 
+r Critical angle|sin c = 1 / n || 
+r Interference|constructive, destructive || 
+
+@PHY102|9|Semiconductors and Maxwell|Semiconductors-and-Maxwell|electron shells, Gauss's law, induction
+spine Doping decides the carrier. Four equations describe every field. || Doping decides which carrier moves the current. Four equations describe electric and magnetic fields.
+## Conductor, insulator, semiconductor
+t Material|Energy gap|Example|| Materials differ in the energy gap an electron must cross.
+r Conductor|none|copper || A conductor has none.
+r Semiconductor|small, about 1 eV|silicon || A semiconductor has a small gap.
+r Insulator|large|glass || An insulator has a large one.
+l Heating a semiconductor frees more carriers, so its resistance **falls**. In a metal it rises. || Heating a semiconductor lowers its resistance. Heating a metal raises it.
+## Doping
+l **Doping:** adding a small, controlled amount of impurity. || Doping means adding a small, controlled amount of impurity.
+t Type|Impurity|Majority carrier|| Silicon has four outer electrons. Compare the impurity with four.
+r n-type|five outer electrons: phosphorus, arsenic|electrons || Phosphorus has five. The extra electron is free, so the material is n-type.
+r p-type|three outer electrons: boron, aluminium|holes || Boron has three. The missing electron is a hole, so the material is p-type.
+l **Both types are electrically neutral.** Every added atom brings equal protons and electrons. || Both types are still neutral. Each added atom brings equal numbers of protons and electrons.
+l Pure silicon is **intrinsic**. Doped silicon is **extrinsic**. || Pure silicon is intrinsic. Doped silicon is extrinsic.
+## The junction
+t Connection|Result|| Join p-type to n-type and you have a diode.
+r p to +, n to −: forward bias|conducts || Forward bias conducts.
+r p to −, n to +: reverse bias|almost no current || Reverse bias passes almost no current.
+l A diode therefore changes a.c. to d.c. This is rectification. || So a diode can change a c to d c. This is rectification.
+## Direct and alternating
+t Current|Direction|| 
+r d.c.|one direction || Direct current flows in one direction.
+r a.c.|reverses many times each second || Alternating current reverses.
+f I_{\text{rms}} = \frac{I_{\text{peak}}}{\sqrt2} || The effective value of an alternating current is the peak over root two.
+q A mains supply is 230 V r.m.s. Find its peak. || A mains supply is two hundred and thirty volts r m s. Find its peak.
+a 230 × 1.414 = 325 V || Three hundred and twenty-five volts.
+## Particles of the atom
+t Particle|Mass, kg|Charge|| The masses are worth knowing.
+r Electron|9.11 × 10^{−31}|− || The electron is the lightest.
+r Proton|1.673 × 10^{−27}|+ || The proton is about one thousand eight hundred times heavier.
+r Neutron|1.675 × 10^{−27}|0 || The neutron is slightly heavier than the proton.
+## Maxwell's four equations
+t Law|It says|| Four laws, one sentence each.
+r Gauss, electric|electric flux out of a surface = charge inside ÷ ε₀ || Gauss's law for electric fields. Charge produces electric flux.
+r Gauss, magnetic|magnetic flux out of any closed surface = 0 || Gauss's law for magnetism. There are no single magnetic poles.
+r Faraday|a changing magnetic field makes an electric field || Faraday's law. A changing magnetic field makes an electric field.
+r Ampère–Maxwell|a current or a changing electric field makes a magnetic field || The Ampere Maxwell law. A current, or a changing electric field, makes a magnetic field.
+l **Lenz's law and Coulomb's law are not on this list.** Lenz's law is the minus sign in Faraday's law. || Lenz's law is not a separate member. It is the minus sign in Faraday's law.
+## In symbols
+f \oint \vec E\cdot d\vec A = \frac{q}{\varepsilon_0} \qquad \oint \vec B\cdot d\vec A = 0 || The two flux laws.
+f \oint \vec E\cdot d\vec l = -\frac{d\Phi_B}{dt} || Faraday's law.
+f \oint \vec B\cdot d\vec l = \mu_0 I + \mu_0\varepsilon_0\frac{d\Phi_E}{dt} || And the Ampere Maxwell law.
+f c = \frac{1}{\sqrt{\mu_0\varepsilon_0}} = 3\times10^{8}\ \text{m/s} || Together they give the speed of light.
+## Questions
+q Silicon is doped with phosphorus. Name the type and the majority carrier. || Silicon is doped with phosphorus. Name the type and the majority carrier.
+a n-type. Electrons. || N-type. Electrons.
+q Which law says that a single north pole cannot exist? || Which law says that a single north pole cannot exist?
+a Gauss's law for magnetism. || Gauss's law for magnetism.
+## Working backwards
+q A sample of silicon conducts mainly by holes. How many outer electrons has the impurity? Name one. || In reverse. Silicon conducts mainly by holes. How many outer electrons has the impurity?
+a Three. Boron. || Three. Boron is one example.
+q True or false: n-type silicon is negatively charged. || True or false. N-type silicon is negatively charged.
+a False. It is neutral. || False. It is neutral.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r n-type|five outer electrons; phosphorus || 
+r p-type|three outer electrons; boron || 
+r Diode|conducts when p is positive || 
+r r.m.s.|peak ÷ √2 || 
+r No single pole|Gauss, magnetic || 
+r Changing B gives E|Faraday || 

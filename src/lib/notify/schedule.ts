@@ -17,7 +17,7 @@ export type FeedItem = {
 	f: string; // funding type
 	l: Level[]; // levels
 	a: Access; // Nigerian access
-	s: string; // date status
+	s: string; // date status; 'typical' = worked out from the last cycle, not announced
 	u: string; // official source
 	d?: string; // deadline, YYYY-MM-DD
 	o?: string; // opening date, YYYY-MM-DD
@@ -78,11 +78,14 @@ function plural(n: number): string {
 	return n === 1 ? '1 day' : `${n} days`;
 }
 
+/** Some dates are worked out from last year's cycle. A reminder must say so, or a student may plan on a date nobody announced. */
+const guess = (item: FeedItem) => (item.s === 'typical' && !/expected/i.test(item.dn ?? '') ? '. Expected date, not announced yet: check the official page.' : '');
+
 // COPY: IMAN — notification wording below is a placeholder for the founder to replace.
 function deadlineText(item: FeedItem, daysLeft: number): { title: string; body: string } {
 	const when = daysLeft === 0 ? 'closes today' : `closes in ${plural(daysLeft)}`;
 	const note = item.dn ? ` (${item.dn})` : '';
-	return { title: `${item.n} ${when}`, body: `${item.r}${note}` };
+	return { title: `${item.n} ${when}`, body: `${item.r}${note}${guess(item)}` };
 }
 
 function opensText(item: FeedItem): { title: string; body: string } {

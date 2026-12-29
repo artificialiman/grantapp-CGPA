@@ -4,6 +4,7 @@
 	// (INVARIANTS #10). Nothing on this page needs the network once the app is installed.
 	// All visible wording is a placeholder: COPY: IMAN.
 	import { onMount } from 'svelte';
+	import Icon from '$lib/components/shell/Icon.svelte';
 	import { readFeed, readState, ICS_URL } from '$lib/notify/state';
 	import { enableReminders, savePrefs, support, checkNow, type Support } from '$lib/notify/client';
 	import {
@@ -83,7 +84,7 @@
 		const left = daysBetween(today, item.d);
 		const d = new Date(item.d + 'T00:00:00Z');
 		const label = d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
-		return left === 0 ? `${label} · today` : `${label} · ${left} day${left === 1 ? '' : 's'}`;
+		return left === 0 ? `${label} (today)` : `${label} (${left} day${left === 1 ? '' : 's'} left)`;
 	}
 
 	function urgent(item: FeedItem): boolean {
@@ -91,64 +92,38 @@
 	}
 </script>
 
-<svelte:head><title>Deadlines · Grant CGPA</title></svelte:head>
+<svelte:head><title>Deadlines | Grant App CGPA</title></svelte:head>
 
-<div class="wrap">
-	<h1 class="page-title">Deadlines</h1>
-	<p class="page-intro">
+<div class="page">
+	<h1>Deadlines</h1>
+	<p class="lead">
 		Scholarships, fellowships and internships Nigerian students can apply for.
 		{#if feed}Dates checked {new Date(feed.checked + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}.{/if}
-		Always apply on the official page.
+		Apply only on the official page.
 	</p>
 
 	<section class="panel" aria-label="Reminders">
-		<div class="panel-row">
-			<div>
-				<div class="panel-title">Reminders</div>
-				<p class="panel-sub">
-					{#if !loaded}
-						…
-					{:else if !sup.notifications}
-						This browser cannot show reminders. Use the calendar file instead.
-					{:else if sup.permission === 'denied'}
-						Notifications are blocked for this site in your browser settings.
-					{:else if prefs.enabled}
-						On: 30, 7 and 1 day before each deadline{sup.periodicSync ? ', even when the app is closed' : ', checked when you open the app'}.
-					{:else}
-						Off. Nothing is sent until you turn this on.
-					{/if}
-				</p>
-			</div>
+		<div class="top">
+			<p>
+				<b>Reminders</b>
+				<span role="status">
+					{#if !loaded}…
+					{:else if !sup.notifications}This browser cannot show reminders. The calendar file works instead.
+					{:else if sup.permission === 'denied'}Notifications are blocked for this site in your browser settings.
+					{:else if prefs.enabled}On: 30, 7 and 1 day before each deadline{sup.periodicSync ? ', also when the app is closed' : ', checked when you open the app'}.
+					{:else}Off.{/if}
+				</span>
+			</p>
 			{#if sup.notifications && sup.permission !== 'denied'}
-				{#if prefs.enabled}
-					<button class="btn btn-ghost" on:click={turnOff}>Turn off</button>
-				{:else}
-					<button class="btn" disabled={busy} on:click={turnOn}>Turn on</button>
-				{/if}
+				{#if prefs.enabled}<button type="button" class="btn btn-secondary" on:click={turnOff}>Turn off</button>
+				{:else}<button type="button" class="btn btn-primary" disabled={busy} on:click={turnOn}>Turn on</button>{/if}
 			{/if}
 		</div>
-
-		<div class="chips" role="group" aria-label="Levels">
-			{#each ALL_LEVELS as level}
-				<button
-					class="chip"
-					class:on={prefs.levels.includes(level)}
-					aria-pressed={prefs.levels.includes(level)}
-					on:click={() => toggleLevel(level)}>{LEVEL_LABEL[level]}</button
-				>
-			{/each}
-			<button class="chip" class:on={prefs.access.includes('check')} aria-pressed={prefs.access.includes('check')} on:click={toggleCheckRows}
-				>Include “confirm eligibility”</button
-			>
+		<div class="pills" role="group" aria-label="Show">
+			{#each ALL_LEVELS as level}<button type="button" class="pill" class:strong={prefs.levels.includes(level)} aria-pressed={prefs.levels.includes(level)} on:click={() => toggleLevel(level)}>{LEVEL_LABEL[level]}</button>{/each}
+			<button type="button" class="pill" class:strong={prefs.access.includes('check')} aria-pressed={prefs.access.includes('check')} on:click={toggleCheckRows}>Eligibility not confirmed</button>
 		</div>
-
-		<a class="ics" href={ICS_URL} download="scholarship-deadlines.ics">
-			Add every deadline to my phone calendar
-			<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"
-				><path d="M7 3v2M17 3v2M4 8h16M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg
-			>
-		</a>
-		<p class="panel-sub small">The calendar file carries its own alarms (7 days and 1 day before), so it works on any phone, with no data.</p>
+		<a class="btn btn-secondary" href={ICS_URL} download="scholarship-deadlines.ics">Add all to my phone calendar <Icon name="arrow" size={18} /></a>
 	</section>
 
 	{#if loaded && !feed}
@@ -163,10 +138,11 @@
 				<div class="when">{when(item)}</div>
 				<div class="what">
 					<div class="name">{item.n}</div>
-					<div class="route">{item.r}{item.dn ? ` · ${item.dn}` : ''}</div>
+					<div class="route">{item.r}{item.dn ? `. ${item.dn}` : ''}</div>
 					<div class="meta">
-						<span class="tag tag-{item.a}">{ACCESS_LABEL[item.a]}</span>
-						<span class="levels">{item.l.map((l) => LEVEL_LABEL[l]).join(' · ')}</span>
+						{#if item.s === 'typical' && !/expected/i.test(item.dn ?? '')}<span>Expected date, not announced</span>{/if}
+						<span class="tag-{item.a}">{ACCESS_LABEL[item.a]}</span>
+						<span class="levels">{item.l.map((l) => LEVEL_LABEL[l]).join(', ')}</span>
 					</div>
 				</div>
 				<div class="actions">
@@ -179,188 +155,22 @@
 </div>
 
 <style>
-	.wrap {
-		max-width: 760px;
-		margin: 0 auto;
-		padding: 2rem 1rem calc(2rem + env(safe-area-inset-bottom));
-	}
-	.page-title {
-		font-size: clamp(1.75rem, 4vw, 2.25rem);
-		letter-spacing: -0.03em;
-		margin-bottom: 0.4rem;
-	}
-	.page-intro {
-		color: var(--muted);
-		margin-bottom: 1.5rem;
-	}
-	.panel {
-		background: var(--surface);
-		border: 1px solid var(--border-2);
-		border-radius: var(--radius-card);
-		padding: 1rem 1.1rem;
-		margin-bottom: 1.5rem;
-	}
-	.panel-row {
-		display: flex;
-		gap: 1rem;
-		align-items: center;
-		justify-content: space-between;
-	}
-	.panel-title {
-		font-family: var(--font-display);
-		font-weight: 700;
-	}
-	.panel-sub {
-		color: var(--muted);
-		font-size: 0.85rem;
-		margin: 0.2rem 0 0;
-	}
-	.panel-sub.small {
-		font-size: 0.78rem;
-	}
-	.btn {
-		min-height: 44px;
-		min-width: 44px;
-		padding: 0 1rem;
-		border-radius: var(--radius-md);
-		border: 1px solid var(--border-2);
-		background: var(--surface-2);
-		color: var(--text);
-		font: inherit;
-		white-space: nowrap;
-		cursor: pointer;
-	}
-	.btn:hover {
-		border-color: var(--accent);
-	}
-	.btn-ghost {
-		background: none;
-	}
-	.chips {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 0.5rem;
-		margin: 0.9rem 0;
-	}
-	.chip {
-		min-height: 36px;
-		padding: 0 0.8rem;
-		border-radius: var(--radius-full);
-		border: 1px solid var(--border-2);
-		background: none;
-		color: var(--muted);
-		font: inherit;
-		font-size: 0.82rem;
-		cursor: pointer;
-	}
-	.chip.on {
-		color: var(--text);
-		border-color: var(--accent);
-		background: var(--accent-dim);
-	}
-	.ics {
-		display: inline-flex;
-		align-items: center;
-		gap: 0.5rem;
-		min-height: 44px;
-		color: var(--text);
-		font-size: 0.9rem;
-	}
-	.ics svg {
-		color: var(--muted);
-		transition: color 0.2s ease, transform 0.2s ease;
-	}
-	.ics:hover svg {
-		color: var(--accent);
-		transform: translateX(2px);
-	}
-	.empty {
-		color: var(--muted);
-	}
-	.list {
-		list-style: none;
-		margin: 0;
-		padding: 0;
-		display: grid;
-		gap: 0.6rem;
-	}
-	.row {
-		display: grid;
-		grid-template-columns: 11.5rem 1fr auto;
-		gap: 0.9rem;
-		padding: 0.9rem 1rem;
-		background: var(--surface);
-		border: 1px solid var(--border);
-		border-radius: var(--radius-card);
-		scroll-margin-top: 5rem;
-	}
-	.row:target {
-		border-color: var(--accent);
-		box-shadow: 0 0 20px var(--accent-glow);
-	}
-	.row.urgent .when {
-		color: var(--accent);
-	}
-	.when {
-		font-family: var(--font-mono);
-		font-size: 0.8rem;
-		color: var(--muted);
-	}
-	.name {
-		font-weight: 600;
-	}
-	.route {
-		color: var(--muted);
-		font-size: 0.85rem;
-	}
-	.meta {
-		display: flex;
-		flex-wrap: wrap;
-		gap: 0.5rem;
-		align-items: center;
-		margin-top: 0.35rem;
-		font-size: 0.75rem;
-		color: var(--muted);
-	}
-	.tag {
-		border: 1px solid currentColor;
-		border-radius: var(--radius-full);
-		padding: 0 0.5rem;
-	}
-	.tag-open {
-		color: var(--green);
-	}
-	.tag-route {
-		color: var(--accent);
-	}
-	.tag-check {
-		color: var(--muted);
-	}
-	.actions {
-		display: flex;
-		flex-direction: column;
-		gap: 0.3rem;
-		font-size: 0.8rem;
-		text-align: right;
-	}
-	.actions a {
-		color: var(--muted);
-	}
-	.actions a:hover {
-		color: var(--text);
-	}
-	@media (max-width: 600px) {
-		.row {
-			grid-template-columns: 1fr;
-			gap: 0.4rem;
-		}
-		.actions {
-			flex-direction: row;
-			gap: 1rem;
-			text-align: left;
-		}
-		.panel-row {
-			align-items: flex-start;
-		}
-	}
+	.panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-card); padding: 1rem 1.1rem; margin-bottom: 1.5rem; }
+	.top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+	.top b { display: block; }
+	.top span { color: var(--muted); }
+	.pills { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 1rem 0; }
+	.empty { color: var(--muted); }
+	.list { list-style: none; padding: 0.25rem 1.1rem; }
+	.row { padding: 1rem 0; border-top: 1px solid var(--border); scroll-margin-top: 1rem; }
+	.row:first-child { border-top: 0; }
+	.row:target .name { color: var(--accent); }
+	.when { color: var(--muted); font-weight: 600; }
+	.urgent .when { color: var(--accent); }
+	.name { font-weight: 600; font-size: 1.15rem; line-height: 1.3; }
+	.route, .meta { color: var(--muted); line-height: 1.4; }
+	.meta { display: flex; flex-wrap: wrap; gap: 0 0.9rem; }
+	.tag-open { color: var(--green); }
+	.actions { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+	.actions a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: 3px; }
 </style>

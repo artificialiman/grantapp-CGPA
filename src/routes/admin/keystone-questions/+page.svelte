@@ -68,12 +68,11 @@
 	.wrap {
 		max-width: 760px;
 		margin: 0 auto;
-		padding: 2rem;
+		padding: 1.5rem clamp(1rem, 4vw, 2rem) 4rem;
 	}
 	h1 {
 		font-family: var(--font-display, inherit);
 		font-size: 1.75rem;
-		letter-spacing: -0.02em;
 	}
 	.sub {
 		color: var(--muted, #666);
@@ -102,7 +101,7 @@
 		gap: 0.5rem;
 		align-items: center;
 		margin-bottom: 0.75rem;
-		font-size: 0.75rem;
+		font-size: 0.875rem;
 	}
 	.course {
 		font-weight: 700;
@@ -111,8 +110,6 @@
 		background: var(--surface, #f2f2f2);
 		border-radius: 4px;
 		padding: 0.15rem 0.5rem;
-		text-transform: uppercase;
-		letter-spacing: 0.04em;
 		color: var(--muted, #666);
 	}
 	.prompt {
@@ -132,13 +129,12 @@
 		font-weight: 600;
 	}
 	.correct-label {
-		font-size: 0.7rem;
-		text-transform: uppercase;
+		font-size: 0.875rem;
 		color: #228b22;
 		margin-left: 0.4rem;
 	}
 	.explanation {
-		font-size: 0.85rem;
+		font-size: 0.95rem;
 		color: var(--muted, #666);
 		margin-bottom: 0.75rem;
 	}

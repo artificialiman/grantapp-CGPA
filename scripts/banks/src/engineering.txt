@@ -1,0 +1,67 @@
+@engineering/engineering-drawing *
+The drawing instrument used to draw parallel horizontal lines across a board is the | T-square | set square | protractor | divider | The T-square slides along the edge of the board. Set squares rest on it to give vertical and sloping lines. | P P 1
+A dimension line is drawn as a | thin continuous line with arrowheads | thick continuous line | thin dashed line | thick chain line | Visible outlines are thick and continuous. Dimension and projection lines are thin and continuous. | C A 1
+Hidden edges are shown by | dashed lines | thick continuous lines | long chain lines | wavy lines | A chain line shows a centre line or an axis of symmetry. | C A 1
+The line type used for a centre line is a | thin long-dash chain line | thick continuous line | thin dashed line | thin wavy line | It marks axes of holes, shafts and symmetrical parts. | C A 1
+In first angle projection the plan is drawn | below the front elevation | above the front elevation | to the left of the front elevation | to the right of the front elevation | The object lies between the observer and the plane, so the view from above falls below. In third angle projection it is above. | L A 2
+In third angle projection the view from the right is placed on the | right of the front view | left of the front view | top of the front view | bottom of the front view | Each view is placed next to the side it was seen from. In first angle it is on the opposite side. | L A 2
+An isometric drawing shows the two receding axes at an angle to the horizontal of | 30° | 45° | 60° | 15° | The three axes are then 120° apart. | M A 1
+In a cavalier oblique drawing the receding lines are drawn at | full true length | half true length | one-third true length | twice true length | A cabinet oblique drawing uses half length, which looks more natural. | L A 3
+A circle appears in an isometric drawing as | an ellipse | a circle | a parabola | a straight line | The circle is seen at an angle, so one axis looks shorter. | L A 1
+On a drawing with a scale of 1:50, a wall 6 m long is drawn with a length of | 120 mm | 300 mm | 12 mm | 83 mm | 6000 mm divided by 50 is 120 mm. | M M 1
+On a 2:1 scale, a pin that is 15 mm long is drawn | 30 mm long | 7.5 mm long | 15 mm long | 17 mm long | A 2:1 scale is an enlargement: the drawing is twice the real size. | M M 1
+A line 45 mm long on a 1:200 site plan represents a real length of | 9 m | 90 m | 0.9 m | 4.4 m | 45 mm × 200 = 9000 mm = 9 m. | M M 2
+The A-series paper with the largest area is | A0 | A1 | A3 | A4 | A0 has an area of 1 square metre. Each next size is half of the one before. | S E 1
+One A1 sheet can be cut into | 8 A4 sheets | 4 A4 sheets | 16 A4 sheets | 2 A4 sheets | A1 gives 2 A2, 4 A3 or 8 A4 sheets. | M M 2
+A section view is drawn to show | the inside details of a part | the true weight of a part | the back of a part only | the colour of a part | An imaginary plane cuts the part, and the cut faces are hatched. | L A 1
+Hatching lines on a cut face are normally drawn at | 45° | 30° | 60° | 90° | Adjacent parts are hatched in opposite directions or with different spacing. | C A 1
+Which part is normally not hatched when a section passes along its length? | A shaft | A flat plate | A bearing housing | A cylinder block | Shafts, bolts, rivets, keys and webs are left unhatched, because hatching them hides their shape. | C A 3
+On a drawing, the symbol Ø before a number means | diameter | radius | depth | angle | R is used for radius. | C E 1
+The development of a cylinder without its ends is a | rectangle | circle | triangle | sector of a circle | One side is the height and the other is the circumference, πd. | L A 2
+The development of the curved surface of a right cone is a | sector of a circle | triangle | rectangle | full circle | Its radius is the slant height and its arc is the circumference of the base. | L A 2
+The three-dimensional shape is shown with lines meeting at one or more vanishing points in | perspective drawing | isometric drawing | oblique drawing | orthographic drawing | In the other three, parallel edges stay parallel on paper. | L A 2
+@engineering/introduction-to-engineering *
+The body that registers engineers and regulates engineering practice in Nigeria is | COREN | NSE | SON | NAFDAC | COREN is set up by law. The Nigerian Society of Engineers (NSE) is the professional society. | C E 1
+The Nigerian agency responsible for product standards is | SON | COREN | NERC | FERMA | The Standards Organisation of Nigeria sets and enforces standards. NERC regulates electricity. | C E 1
+The first step of the engineering design process is to | define the problem | build a prototype | select the material | test the solution | Without a clear need and constraints, later steps may solve the wrong problem. | L P 1
+A prototype is built mainly to | test and improve a design | sell to the first customer | replace the final drawings | reduce the number of engineers | Faults found at this stage are cheaper to correct than faults found in production. | P P 1
+The SI base unit of mass is the | kilogram | gram | newton | tonne | The newton is the derived unit of force. | C E 1
+Which of these is an SI base unit? | Ampere | Volt | Watt | Joule | The seven base units are metre, kilogram, second, ampere, kelvin, mole and candela. | C E 2
+The dimensions of force are | M L T⁻² | M L² T⁻² | M L T⁻¹ | M L⁻¹ T⁻² | Force is mass times acceleration. M L² T⁻² is energy, M L T⁻¹ is momentum and M L⁻¹ T⁻² is pressure. | M M 2
+The dimensions M L² T⁻³ belong to | power | energy | force | pressure | Power is energy divided by time. | M M 2
+The prefix that stands for one million is | mega | kilo | giga | micro | Kilo is a thousand, giga is a thousand million, and micro is one millionth. | C E 1
+The factor of safety of a part is | failure stress divided by working stress | working stress divided by failure stress | load multiplied by area | strain divided by stress | A value above 1 leaves a margin for overload, defects and wear. | L E 2
+Repeated measurements that are close together but far from the true value are | precise but not accurate | accurate but not precise | both accurate and precise | neither accurate nor precise | A constant offset such as a zero error gives this result. | L E 2
+The branch of engineering most concerned with roads, bridges and water supply is | civil | mechanical | electrical | chemical | Structural, highway, geotechnical and water resources engineering are parts of it. | L E 1
+The branch that scales a laboratory reaction up to a factory process is | chemical engineering | civil engineering | electrical engineering | petroleum geology | Chemical engineers design reactors, separators and heat exchangers. | L E 1
+An engineer finds that a drawing he approved has an unsafe error. He should first | tell the client and stop the affected work | wait to see if it fails | change the file without telling anyone | blame the contractor | Codes of ethics put the safety of the public above all other duties. | C P 1
+In project planning, a chart that shows tasks as bars against time is a | Gantt chart | pie chart | Mollier chart | Pareto chart | The critical path is the longest chain of dependent tasks. | P A 1
+The longest chain of dependent tasks in a project network is the | critical path | shortest path | free float | work breakdown | A delay on this path delays the whole project. | L P 2
+Making a product from waste material that has been processed again is | recycling | reusing | reducing | landfilling | Reusing keeps the item in its present form. | C E 1
+A lathe is used mainly to produce | cylindrical shapes | flat sheets | gear teeth only | welded joints | The work rotates against a fixed cutting tool. | P P 1
+Steel is an alloy made mainly of iron and | carbon | copper | tin | zinc | Bronze is copper and tin, and brass is copper and zinc. | C E 1
+@engineering/mechanics-of-solids *
+Hooke's law states that, within the limit of proportionality, stress is proportional to | strain | area | load rate | temperature | The constant of proportionality in tension is Young's modulus. | L E 1
+The gradient of the straight part of a stress-strain graph is | Young's modulus | Poisson's ratio | yield stress | toughness | The area under the whole curve is a measure of toughness. | L A 1
+The property of a metal that lets it be drawn into wire is | ductility | hardness | brittleness | stiffness | Malleability is the ability to be beaten into sheets. | L E 1
+Poisson's ratio is | lateral strain divided by longitudinal strain | longitudinal strain divided by lateral strain | stress divided by strain | shear stress divided by shear strain | It has no unit. For steel it is about 0.3. | L E 1
+A simply supported beam with a central point load has its greatest bending moment at the | centre | supports | quarter points | ends of the load arrows | The moment is zero at simple supports and WL/4 at the centre. | L A 1
+At a point where the shear force changes sign, the bending moment is | a maximum or minimum | always zero | always negative | equal to the reaction | Shear force is the rate of change of bending moment along the beam. | L A 2
+When a beam bends, the stress at the neutral axis is | zero | the greatest tension | the greatest compression | equal to the yield stress | Bending stress rises in proportion to the distance from the neutral axis. | L A 1
+A slender column under an axial load is most likely to fail by | buckling | shearing | crushing | tearing | Euler's load falls with the square of the effective length. | L E 2
+@engineering/thermodynamics *
+The zeroth law of thermodynamics is the basis of | temperature measurement | energy conservation | entropy | heat engine efficiency | Two bodies in thermal equilibrium with a third are in equilibrium with each other. | C E 2
+The first law of thermodynamics is a statement of the conservation of | energy | momentum | entropy | temperature | Heat supplied equals the rise in internal energy plus work done by the system. | C E 1
+A process with no heat transfer is | adiabatic | isothermal | isobaric | isochoric | Isothermal is constant temperature, isobaric constant pressure and isochoric constant volume. | C E 1
+In a constant-volume process the work done by a gas is | zero | equal to the heat supplied | a maximum | negative | Boundary work is the integral of p dV, and dV is zero. | L M 1
+Which of these is an intensive property? | Temperature | Volume | Mass | Internal energy | An intensive property does not depend on the amount of matter. | L E 2
+For a cycle, the change in internal energy of the system is | zero | equal to the heat supplied | equal to the work done | always positive | Internal energy is a property, so it returns to its first value. | L E 2
+The entropy of an isolated system | never decreases | never increases | is always zero | always falls to a minimum | It stays constant in a reversible process and rises in an irreversible one. | L E 2
+Work done by a gas is shown on a p-V diagram by the | area under the curve | slope of the curve | length of the curve | height of the curve | For a closed cycle the net work is the area enclosed. | L A 1
+The two constant-pressure processes of the Brayton cycle take place in the | combustor and heat rejection stage | compressor and turbine | turbine and combustor | compressor and nozzle | Compression and expansion are ideally adiabatic. | L P 3
+@engineering/engineering-mathematics-ii *
+A square matrix has an inverse only if its determinant is | not zero | zero | equal to 1 | positive | A matrix with zero determinant is singular. | L M 1
+The order of the differential equation y″ + 3(y′)⁴ + y = 0 is | 2 | 4 | 1 | 3 | The order is that of the highest derivative. The power 4 does not change it. | M M 2
+The Laplace transform of 1 is | 1/s | s | 1 | 1/s² | The transform of t is 1/s². | M M 1
+The general solution of y″ + ω²y = 0 is | A cos ωt + B sin ωt | A e^(ωt) + B e^(−ωt) | (A + Bt) e^(ωt) | A + B ln t | The auxiliary equation m² + ω² = 0 has imaginary roots, so the solution oscillates. | M M 2
+Two vectors are perpendicular when their | dot product is zero | cross product is zero | magnitudes are equal | sum is zero | The cross product is zero when they are parallel. | L M 1

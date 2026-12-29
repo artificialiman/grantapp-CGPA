@@ -11,6 +11,8 @@
     {"slug": "khairun", "name": "Khairun University"},
     {"slug": "caleb", "name": "Caleb University"},
     {"slug": "dominion", "name": "Dominion University"},
-    {"slug": "fumhsf", "name": "Federal University of Medical and Health Sciences, Funtua"}
+    {"slug": "fumhsf", "name": "Federal University of Medical and Health Sciences, Funtua"},
+    {"slug": "aaua", "name": "Adekunle Ajasin University, Akungba-Akoko"},
+    {"slug": "noun", "name": "National Open University of Nigeria"}
   ]
 }
