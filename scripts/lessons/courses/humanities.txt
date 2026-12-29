@@ -1,0 +1,517 @@
+# Use of English|Sentences that say one thing clearly|communication, writing|general
+S Find the subject. Find the verb. Make them agree.
+## Agreement
+l "The list of names **is** long." The subject is *list*.
+l *Each, everyone, neither* take a singular verb. With *either ... or*, the verb agrees with the nearer noun.
+## Common errors in Nigeria
+t Wrong|Right
+r I am having a car|I have a car
+r He requested for help|He requested help
+r Discuss about it|Discuss it
+r Equipments, informations|Equipment, information
+## Paragraph
+l Topic sentence, support, example, link.
+## Reading
+l **Skim** for gist, **scan** for a fact.
+## Questions
+q "Neither the teacher nor the students (was/were) ready."
+a Were. The nearer noun is plural.
+q Correct: "The data collected from the farmers shows..."
+a "Show" in formal scientific writing, where *data* is plural.
+E 15|Discuss the qualities of a good paragraph, and write one on noise in student hostels.
++ 2|Definition|A paragraph is a group of sentences that develops one main idea.
++ 3|Unity|Every sentence supports the topic sentence, and unrelated points are removed.
++ 3|Coherence|Ideas follow a clear order, joined by words such as "however", "as a result" and by repeated key words.
++ 2|Completeness|Enough facts, reasons or examples are given to satisfy the reader.
++ 5|Example|Noise is the main obstacle to study in our hostels. Generators run from dusk, and loudspeakers in neighbouring rooms continue past midnight. As a result, students sleep late and miss early lectures. A rule of silence after ten, enforced by elected floor leaders, would cost nothing and would give each student two more hours of rest.
+# Basic ICT and Computer Appreciation|Using a computer well and safely|computer science|general
+S Know the parts, organise your files, protect your data.
+## Hardware and software
+l **Input:** keyboard, mouse, scanner. **Output:** screen, printer. **Storage:** SSD, flash, cloud.
+## Units
+l 1 byte = 8 bits. 1 KB = 1024 bytes in memory. Speed is in **bits**, size in **bytes**.
+## Spreadsheet
+t Formula|Result
+r =SUM(A1:A5)|total
+r =AVERAGE(B1:B9)|mean
+r =IF(C1>=50,"Pass","Fail")|decision
+r $A$1|does not move when copied
+## Safety
+l Strong different passwords, second step at login, updates, backup in two places. Do not open unexpected links.
+## Questions
+q A 60 MB file on a line of 8 megabits a second. How long?
+a 60 × 8 ÷ 8 = 60 seconds.
+q A message says that your bank account will close unless you click. What is it?
+a Phishing.
+E 15|Discuss the uses, benefits and dangers of ICT in Nigerian education.
++ 2|Meaning|ICT is the technology used to collect, store, process and share information.
++ 4|Uses|Online registration, computer-based tests, e-libraries, learning platforms, video classes, research and records depend on it.
++ 3|Benefits|Learning continues anywhere, results come quickly, costs of travel and paper fall, and students with disability gain access.
++ 4|Dangers and problems|Poor power and data cost widen the gap, and cheating, fraud, distraction, false information and loss of privacy occur.
++ 2|Way forward|Solar power, campus networks, offline material, digital literacy and data protection rules are needed.
+# History and Philosophy of Science|How science knows, and how it changes|philosophy, science|general
+S Science is a method of being corrected.
+## Method
+l Observe, question, hypothesis, test, revise.
+## Philosophers
+t Name|Idea
+r Bacon|induction from observation
+r Popper|a scientific claim can be **falsified**
+r Kuhn|normal science, crisis, new **paradigm**
+r Feyerabend|no single method
+## Changes
+l Earth-centred to sun-centred. Creation of life from mud to Pasteur. Newton to Einstein.
+## African contributions
+l Egyptian medicine and geometry, Nok and Lejja iron, Igbo-Ukwu bronze, variolation, Yoruba base-20 counting.
+## Questions
+q "Whatever happens, the spirits wished it." Is this scientific, by Popper?
+a No. No result could show it false.
+q Were scientists wrong to accept Newton before Einstein?
+a No. It fitted the evidence and still works at ordinary speed.
+E 15|Compare the views of Popper and Kuhn on the growth of science.
++ 2|Introduction|Both rejected the idea that science grows only by adding facts.
++ 4|Popper|No number of cases proves a law, but one contrary case can disprove it. Science advances by bold conjecture and severe test. Theories that cannot be tested are not science.
++ 4|Kuhn|In normal science workers solve puzzles inside a paradigm. Anomalies build up to a crisis, and a revolution brings a new paradigm, partly not comparable with the old.
++ 3|Comparison|Popper describes how scientists should behave and Kuhn how they have behaved. Popper stresses criticism, and Kuhn the community.
++ 2|Assessment|Real practice shows both. Change from miasma to germ theory needed tests and also a change of outlook.
+# Logic, Philosophy and Human Existence|Arguments, valid and sound|law, science|general
+S Two separate questions: does the conclusion follow, and are the premises true?
+## Terms
+l **Valid:** if premises are true, the conclusion must be. **Sound:** valid with true premises.
+## Forms
+t Form|Pattern|Valid?
+r Modus ponens|P → Q, P, so Q|yes
+r Modus tollens|P → Q, not Q, so not P|yes
+r Affirming the consequent|P → Q, Q, so P|no
+r Denying the antecedent|P → Q, not P, so not Q|no
+## Fallacies
+l **Ad hominem, straw man, false cause, begging the question, appeal to pity, hasty generalisation.**
+## Branches of philosophy
+l Metaphysics, epistemology, ethics, logic, aesthetics.
+## Questions
+q "If it rains the road is wet. The road is wet. So it rained." Valid?
+a No. A tanker may have wet it.
+q "Do not hear his budget plan; he failed mathematics." Which fallacy?
+a Ad hominem.
+E 15|Explain informal fallacies, with six examples from everyday Nigerian life.
++ 2|Definition|A fallacy is an error in reasoning that may appear convincing. Informal fallacies lie in content or language, not form.
++ 2|Against the person|"His view on fuel price is useless; he has no car" attacks the man and not the argument.
++ 2|Appeal to authority|"A pastor said that this herb cures diabetes, so it does" uses someone who is not an expert in the field.
++ 2|False cause|"I wore this shirt and passed, so the shirt brought success" takes order in time for cause.
++ 2|Hasty generalisation|"Two traders from that town cheated me, so all are cheats" rests on few cases.
++ 2|Begging the question|"He is honest because he says so himself" assumes what is to be proved.
++ 2|Appeal to pity|"Pass me, sir; my father is poor" gives no evidence of merit.
++ 1|Value|Recognising fallacies protects a citizen from fraud and propaganda.
+# Use of English and Communication Skills I|Study skills and reading for meaning|writing, research|general
+S Read with a question. Note the answer. Close the book and recall it.
+## SQ3R
+l **Survey, question, read, recite, review.**
+## Notes
+l Headings, key words, abbreviations. In outline form, points are ranked by number and indent.
+## Word building
+t Part|Meaning
+r anti-|against
+r hyper-|above
+r -itis|inflammation
+r -logy|study
+## Library
+l Catalogue, call number, index, abstract. Dewey 500 science, 600 technology.
+## Summary
+l One sentence for each main idea, in your own words, without examples.
+## Questions
+q What is the difference between "affect" and "effect"?
+a Affect is usually the verb; effect is usually the noun.
+q You read a page and remember nothing. Which step of SQ3R was missed?
+a Question and recite.
+E 15|Discuss effective methods of listening and note-taking in lectures.
++ 2|Importance|Lecturers often examine what they stress in class, and notes are the first tool of revision.
++ 3|Before|The student reads the topic, sits where he can see and hear, and brings materials.
++ 4|Listening|Signals such as "there are three reasons" and "most importantly" are noted. Attention is kept on ideas, not accent or style.
++ 4|Notes|Outline, Cornell or mapping methods are used, with abbreviations, space for later addition and marks for unclear points.
++ 2|After|Notes are reviewed within 24 hours, gaps are filled from classmates and books, and questions are formed.
+# Use of English and Communication Skills II|Essays, reports and letters|study skills, research|general
+S Purpose, reader, structure, words. In that order.
+## Essay
+l **Introduction** with thesis, **body** with one idea in each paragraph, **conclusion** that answers the question.
+## Types
+t Type|Aim
+r Narrative|tell
+r Descriptive|show
+r Expository|explain
+r Argumentative|persuade with evidence
+## Report
+l Title, terms of reference, procedure, findings, conclusion, recommendations.
+## Formal letter
+l Two addresses, date, salutation, title, body, **Yours faithfully** (Dear Sir) or **Yours sincerely** (Dear Mr Ojo).
+## Citing
+l APA: (Okafor, 2021). List every source used.
+## Questions
+q "Dear Dr Bello" ends with which phrase?
+a Yours sincerely.
+q Is "The government is wicked" a good thesis?
+a No. "Fuel subsidy removal raised transport cost for students more than for civil servants" can be argued.
+E 15|Write a report to the Dean on poor lighting in the reading room, and show its format.
++ 2|Heading|REPORT ON LIGHTING IN THE FACULTY READING ROOM, with name, office and date.
++ 2|Terms of reference|On 5 May the Dean asked the class representatives to examine lighting and make proposals.
++ 2|Procedure|The room was inspected on three evenings, forty students were interviewed and the electrician was consulted.
++ 4|Findings|Eleven of twenty-four lamps did not work. Two sockets were exposed. Thirty-one of the forty students had stopped reading there after six.
++ 2|Conclusion|Lighting is not adequate after dark, and the exposed sockets are dangerous.
++ 3|Recommendations|Lamps should be replaced with LED, sockets covered within a week, a solar supply studied, and one officer made responsible for monthly checks. The report ends with signature, name and post.
+# Entrepreneurship and Innovation|Seeing a problem as a business|economics, management|general
+S A business is a problem solved for people who will pay, at a cost below the price.
+## Opportunity
+l Look for complaint, waste, delay, high price.
+## Kinds of innovation
+t Kind|Example
+r Product|new food pack
+r Process|faster drying
+r Business model|pay as you go solar
+r Disruptive|mobile money
+## Schumpeter
+l **Creative destruction:** the new replaces the old.
+## Thinking tools
+l Brainstorm, five whys, prototype, test with users.
+## Protection
+l **Patent** 20 years, **trade mark** renewable, **copyright** life plus 70 years.
+## Questions
+q A student sells phone cases bought at ₦800 for ₦1500, spending ₦200 on delivery. Find profit on each.
+a ₦500.
+q Copyright, patent or trade mark: a business logo?
+a Trade mark, and also copyright in the drawing.
+E 15|Discuss the characteristics of successful entrepreneurs, using a Nigerian example.
++ 2|Definition|An entrepreneur identifies an opportunity, gathers resources and bears risk to create value.
++ 5|Characteristics|Initiative, calculated risk, persistence, creativity, discipline with money, ability to lead and willingness to learn are common.
++ 3|Example|Aliko Dangote began by trading in commodities with a loan from his uncle and moved to manufacturing sugar, flour and cement, choosing goods in wide demand.
++ 3|Lessons|He reinvested profit, built scale and controlled supply. Policy and access to finance also helped, so success is not due to character alone.
++ 2|Made or born|Most skills can be learned by practice, mentors and training.
+# Philosophy, Logic and Human Existence|Knowledge, right action and meaning|logic, religion|general
+S Philosophy asks what we assume when we act.
+## How do we know?
+l **Rationalism:** Descartes, reason. **Empiricism:** Locke, Hume, senses. **Kant:** both.
+## What is right?
+t Theory|Test
+r Utilitarian, Mill|most happiness
+r Duty, Kant|could all do it?
+r Virtue, Aristotle|what would a good person do?
+r Ubuntu|does it build community?
+## Existence
+l Sartre: existence comes before essence. We are free, and responsible.
+## Mind and body
+l Dualism: two things. Physicalism: one.
+## Questions
+q A doctor lies to spare a patient pain. Judge by Kant.
+a Wrong. If all lied, trust would end.
+q "I think, therefore I am." Whose words and what use?
+a Descartes. One thing that doubt cannot remove.
+E 15|Compare utilitarianism and Kantian ethics, and apply both to examination malpractice.
++ 3|Utilitarianism|Bentham and Mill judge an act by its results: the right act gives the greatest happiness for the greatest number.
++ 3|Kant|An act is right if done from duty by a rule that all could follow, and if it treats persons as ends and never only as means.
++ 4|Application|A utilitarian counts short gain for the cheat against loss of trust, unskilled graduates and injustice to others, and will normally condemn it. Kant condemns it at once, since if all cheated, examination would lose meaning, and it deceives others.
++ 3|Criticism|Results are hard to predict and may sacrifice a minority. Duty may be rigid and duties may conflict.
++ 2|Conclusion|Both reject malpractice for different reasons, and African communal ethics adds shame and duty to family and community.
+# Venture Creation and Entrepreneurship I|From idea to first sale|marketing, finance|general
+S Test the idea cheaply before you spend on it.
+## Forms of business
+t Form|Liability
+r Sole trader|unlimited
+r Partnership|usually unlimited
+r Limited company|limited to shares
+l Register with the **CAC**; tax number from the tax authority.
+## Business plan
+l Summary, company, market, product, operations, team, finance, risk.
+## Market size
+l Total, reachable, then what you can win in year one.
+## Break-even
+f Q=\frac{F}{p-v}
+## Questions
+q Rent and pay ₦150 000 a month; price ₦500; cost ₦300. Break-even?
+a 750 units a month.
+q 60 people say that they like the idea; 2 pay. Which number matters?
+a 2.
+E 15|Prepare the outline of a business plan for a snail farm near a university.
++ 2|Summary|The business will supply 500 kg of live snails a month to restaurants and families, with stated capital and profit.
++ 3|Market|Customers, prices, seasons and competitors are studied by visiting markets. Demand is highest in the dry season.
++ 3|Production|Species such as Archachatina marginata, moist loam, pens, feed, calcium and a growth period of about 12 months or more are described.
++ 2|Marketing|Direct supply to restaurants, smoked packs, and online orders are used.
++ 3|Finance|Start-up cost, monthly cost, sales, break-even and cash flow for three years are shown, with own savings and cooperative loan.
++ 2|Risk|Heat, soldier ants, theft and slow growth are met by shade, water barriers, security and staggered stocking.
+# Entrepreneurship Studies II (Venture Creation)|Money, marketing and growth|accounting, marketing|general
+S Profit is an opinion. Cash is a fact. Watch both.
+## Three statements
+l **Income:** profit. **Balance sheet:** what you own and owe. **Cash flow:** money in and out.
+f \text{assets}=\text{liabilities}+\text{equity}
+## Pricing
+f \text{margin}=\frac{p-c}{p}\qquad \text{markup}=\frac{p-c}{c}
+## Marketing: four Ps
+l **Product, price, place, promotion.**
+## Sources of money
+t Source|Cost
+r Savings, family|low, relationship risk
+r Cooperative, bank|interest
+r Grant|competition, reports
+r Investor|share of ownership
+## Questions
+q Cost ₦800, price ₦1000. Find margin and markup.
+a 20 percent and 25 percent.
+q A firm shows profit but cannot pay staff. Why?
+a Customers owe it, or money is tied in stock.
+E 15|Discuss sources of finance for a small business in Nigeria, and how to choose between them.
++ 2|Need|Money is needed for start-up, working capital and growth, and wrong finance may destroy a good business.
++ 3|Own and family|Savings, friends, family and esusu are quick and cheap, but small and may harm relations.
++ 4|Debt|Cooperatives, microfinance, commercial banks, the Bank of Industry and trade credit require repayment with interest and often security. Interest may be high.
++ 3|Equity and grants|Angels and venture capital bring advice but take a share. Grants such as those of foundations need no repayment but are few.
++ 3|Choice|Amount, time, cost, control, security and stage are considered. Long assets are matched with long finance, and records and a registered name improve chances.
+# Peace and Conflict Resolution|From positions to interests|sociology, law|general
+S People argue about positions. Peace is made on interests.
+## Galtung
+l **Negative peace:** no violence. **Positive peace:** justice as well.
+## Causes
+l Resources, identity, power, bad governance, false information.
+## Stages
+l Latent, emergence, escalation, stalemate, settlement, rebuilding.
+## Methods
+t Method|Who decides
+r Negotiation|parties
+r Mediation|parties, with helper
+r Arbitration|arbitrator, binding
+r Litigation|court
+## Local methods
+l Council of elders, age grades, oath, joking relations.
+## Questions
+q Two people want one orange: one the juice, the other the peel. What does this teach?
+a Ask about interests; both can win.
+q Does a mediator give judgment?
+a No. The parties decide.
+E 15|Discuss farmer-herder conflict in Nigeria: causes, effects and resolution.
++ 4|Causes|Drought and loss of grazing land push herds south, farms cover old cattle routes, crops are damaged and cattle stolen, small arms spread, and ethnic and religious feeling and weak justice deepen disputes.
++ 3|Effects|Lives and homes are lost, food prices rise, schools close, people are displaced, and trust between communities breaks.
++ 3|Immediate measures|Early warning, fair policing, arrest of offenders on every side, relief and compensation reduce revenge.
++ 3|Long-term measures|Ranching and fodder production, mapped routes agreed with communities, water points, land records and livestock tracing are proposed.
++ 2|Peacebuilding|Local committees with farmers, herders, women and youth meet regularly, and media avoid blame of whole groups.
+# Venture Creation|Validating and launching|entrepreneurship, law|general
+S Build the smallest thing that can prove you wrong.
+## Lean cycle
+l **Build, measure, learn.** MVP: least product that a customer will use and pay for.
+## Canvas: nine blocks
+l Customers, value, channels, relations, income, resources, activities, partners, costs.
+## Numbers to know
+f LTV=\text{margin per month}\times\text{months kept}
+f \text{runway}=\frac{\text{cash}}{\text{monthly loss}}
+l Aim for LTV at least 3 times the cost to win a customer.
+## Legal
+l Register, tax, NAFDAC or SON if needed, contracts, agreement between founders.
+## Questions
+q Cash ₦1.2m, monthly loss ₦200 000. How long is the runway?
+a 6 months.
+q Margin ₦500 a month, kept 12 months, cost to win ₦3000. LTV to cost?
+a 6000 ÷ 3000 = 2. Improve it.
+E 15|Explain how a student should test and launch a new service on campus, using laundry pick-up as an example.
++ 2|Problem|Students are interviewed about time, cost and lost clothes, without first describing the idea.
++ 3|Test|A simple offer is made to one hostel through a WhatsApp list, with payment before collection. The number who pay twice is the main measure.
++ 3|Learn|Price, pick-up time and tagging are changed after complaints, and the test is repeated.
++ 3|Numbers|Cost of soap, water, power, labour and transport is found for each bag, with margin and break-even.
++ 2|Set-up|A name is registered, founders sign shares and duties, and terms for lost items are written.
++ 2|Growth|Other hostels are added through paid agents only when quality is steady.
+# Intermediate Business Accounting|From trial balance to decisions|economics, finance|general
+S Every entry has two sides. If they differ, look for the error before the profit.
+## Accruals
+l Expense belongs to the period that uses it: add owing, subtract prepaid.
+## Depreciation
+f SL=\frac{C-S}{n}\qquad RB=\text{book value}\times r
+## Ratios
+t Ratio|Formula
+r Current|current assets ÷ current liabilities
+r Acid test|(current assets − stock) ÷ current liabilities
+r Gross margin|gross profit ÷ sales
+r ROCE|operating profit ÷ capital employed
+## Stock, IAS 2
+l Lower of **cost and net realisable value**. LIFO is not allowed.
+## Partnership
+l Interest on capital, salaries, then share of profit.
+## Questions
+q Rent paid ₦130 000, of which ₦10 000 is for next year. Expense?
+a ₦120 000.
+q Current assets 600, stock 250, current liabilities 250. Find both ratios.
+a 2.4 and 1.4.
+E 15|Discuss the use of ratios in judging a business, and their limits.
++ 2|Purpose|Ratios relate figures so that firms of different size and years can be compared.
++ 3|Profitability|Gross margin, net margin and return on capital show success of trading and use of funds.
++ 3|Liquidity|Current and acid test ratios show ability to pay short-term debt. Too high a value may show idle money.
++ 3|Efficiency and gearing|Stock, debtor and creditor days show control, and gearing shows dependence on debt and risk.
++ 4|Limits|Accounts are historical, inflation and policies differ, year-end figures may be arranged, and ratios ignore staff quality and market change. They should be read with trends, industry averages and cash flow.
+# Introduction to Environmental Economics|Pricing what the market ignores|economics, policy|general
+S Pollution is a cost that someone else pays.
+## Externality
+f MSC=MPC+MEC
+l The market makes too much where MSC is above price.
+## Solutions
+t Tool|How
+r Pigou tax|tax equals damage at the best level
+r Tradable permits|fixed total, market price
+r Standards|limit by law
+r Coase|bargain, if rights are clear and cost is low
+## Valuing nature
+l Travel cost, hedonic price, contingent valuation, replacement cost.
+## Discounting
+f PV=\frac{B}{(1+r)^t}
+## Questions
+q MPC = 20 + Q, MEC = 10, price 60. Find market and best output.
+a 40 and 30.
+q Benefit of ₦1m in 50 years at 5 percent. Present value?
+a About ₦87 000. High rates give little weight to the future.
+E 15|Discuss externalities and the policies used to correct them, with gas flaring as an example.
++ 2|Definition|An externality is a cost or benefit to a third party that is not in the price.
++ 3|Analysis|With pollution, marginal social cost exceeds private cost, so output is above the efficient level and there is a welfare loss.
++ 4|Policies|Taxes, permits, standards, subsidies for clean methods, and bargaining under Coase are used. Taxes and permits reach a target at least cost, while standards are simple to enforce.
++ 4|Gas flaring|Flaring harms health and climate and wastes fuel. When the penalty was a few naira for each thousand cubic feet, firms preferred to flare. The higher dollar charge of 2018 and sale of flare gas change this choice.
++ 2|Conclusion|A charge works only with good metering, prompt collection and use of money for affected people.
+# Introduction to Health Economics|Scarcity in health care|economics, public health|general
+S Every naira spent on one treatment is not spent on another.
+## Why health differs
+l Uncertain need, unequal information, externalities (vaccines), insurance.
+## Insurance problems
+l **Moral hazard:** insured people use more. **Adverse selection:** the sick join, the healthy stay out.
+## Evaluation
+t Method|Outcome in
+r Cost-minimisation|equal effect
+r Cost-effectiveness|natural units
+r Cost-utility|QALY
+r Cost-benefit|money
+f ICER=\frac{C_1-C_0}{E_1-E_0}
+## Elasticity
+f E_d=\frac{\%\Delta Q}{\%\Delta P}
+## Questions
+q New drug costs ₦500 000 more and gives 0.5 QALY more. Find ICER.
+a ₦1 000 000 for each QALY.
+q User fee rises 20 percent and visits fall 10. Elasticity?
+a −0.5: inelastic, yet the poor may be those who stop.
+E 15|Discuss market failure in health care and the case for government action in Nigeria.
++ 2|Introduction|Markets give efficient results only with good information, competition and no external effects. Health care lacks these.
++ 3|Information|Patients depend on doctors, who may advise too much treatment. Licensing and guidelines reduce harm.
++ 3|Externalities and public goods|Vaccination protects others, and mosquito control serves all, so private supply is too small.
++ 4|Insurance|Illness is uncertain. Adverse selection and moral hazard weaken private cover, so a compulsory pool with subsidy is argued, as in the 2022 Act.
++ 3|Equity and government failure|Need is greatest among the poor. But public service also suffers waste, corruption and absence, so funding with accountability and private partners is suggested.
+# Labour Economics|Wages, jobs and skills|economics, sociology|general
+S Labour is hired for what it helps to sell.
+## Demand
+f W=MRP_L=MP_L\times MR
+## Supply
+l Higher wage: **substitution** effect, work more; **income** effect, rest more. The curve may bend back.
+## Unemployment
+f u=\frac{\text{unemployed}}{\text{labour force}}\times100
+l **Frictional, structural, cyclical, seasonal.**
+## Human capital
+l Becker: education is investment. Spence: it is also a **signal**.
+## Minimum wage
+l In a competitive market it may cut jobs. With one powerful employer it may raise both pay and jobs.
+## Questions
+q Labour force 60m, employed 54m. Unemployment rate?
+a 10 percent.
+q A graduate cannot find work because firms need other skills. Which type?
+a Structural.
+E 15|Discuss the causes of graduate unemployment in Nigeria and policies to reduce it.
++ 2|Meaning|An unemployed person is without work, available and seeking it. Many graduates are also underemployed.
++ 4|Demand side|Slow growth, high cost of power and credit, imports and low investment limit jobs, and growth has come from sectors that employ few.
++ 4|Supply side|Population and graduate numbers rise quickly, courses do not match need, practical training is weak and many wait for government jobs.
++ 3|Policies|Reliable power, credit to small firms, agro-processing, apprenticeships, curriculum reform with employers and digital work are proposed.
++ 2|Assessment|Training alone fails without demand. Data and evaluation of schemes such as N-Power are needed.
+# Theories of Human Resources|Why people work well|management, psychology|general
+S Pay prevents complaint. Meaning produces effort. Fairness holds both.
+## Motivation
+t Theorist|Idea
+r Taylor|pay by output
+r Mayo|attention, group
+r Maslow|ladder of needs
+r Herzberg|hygiene and motivators
+r Vroom|expectancy × instrumentality × valence
+r Adams|equity with others
+## McGregor
+l **Theory X:** people avoid work. **Theory Y:** people seek responsibility.
+## HR functions
+l Plan, recruit, select, train, appraise, reward, relate, separate.
+## Questions
+q A bonus is offered, but staff believe that the boss gives it to relatives. Which part of Vroom's theory is zero?
+a Instrumentality.
+q Salary is raised and complaints stop, but effort does not rise. Whose theory explains it?
+a Herzberg.
+E 15|Compare the motivation theories of Maslow and Herzberg and apply them to public servants in Nigeria.
++ 3|Maslow|Needs form an order: physiological, safety, social, esteem and self-actualisation. A satisfied need no longer motivates.
++ 3|Herzberg|Hygiene factors such as pay, policy and conditions cause dissatisfaction when poor. Motivators such as achievement, recognition and growth create satisfaction.
++ 3|Comparison|Maslow's lower needs match hygiene factors, and upper needs match motivators. Herzberg speaks of jobs and Maslow of life in general.
++ 4|Application|Late pay and poor offices leave lower needs unmet, so awards alone do little. After regular pay, clear promotion, training and responsibility should follow.
++ 2|Criticism|Evidence for a fixed order is weak, Herzberg studied engineers and accountants, and culture and family duties shape needs.
+# Urban and Regional Economics|Why cities exist and where things locate|geography, economics|general
+S Distance costs money. Closeness saves it, until crowding costs more.
+## Agglomeration
+l **Localisation:** same industry together, as in computer village. **Urbanisation:** many industries.
+## Theories
+t Name|Idea
+r Von Thünen|rent falls with distance; rings
+r Weber|least transport, labour cost
+r Christaller|central places in hexagons
+r Alonso|bid rent
+## Rank and gravity
+f P_r=\frac{P_1}{r}\qquad T_{ij}=k\frac{P_iP_j}{d_{ij}^2}
+## Growth
+f LQ=\frac{e_i/e}{E_i/E}
+l LQ above 1: the region exports it.
+## Questions
+q Region: 20 percent of jobs in oil; nation 2 percent. Find LQ.
+a 10.
+q Largest city 12m. By rank-size, how large is the third?
+a 4m.
+E 15|Discuss the causes and consequences of rapid urban growth in Nigeria, and policies for it.
++ 2|Meaning|Urbanisation is the rise in the share of people living in towns. About half of Nigerians now do.
++ 4|Causes|Natural increase and migration drive it. People leave because of low farm income, poor services and insecurity, and come for jobs, schools and freedom.
++ 4|Consequences|Productivity and ideas grow, but slums, traffic, floods, unemployment, crime and weak services also grow. Lagos dominates others.
++ 3|Policies|Planning of land before settlement, mass transit, affordable housing, secondary cities, rural roads and power, and local taxes are needed.
++ 2|Assessment|Forced clearance moves poverty and does not end it. Upgrading with tenure and services works better.
+# The Public and Private Sector|Who should provide what?|economics, government|general
+S Ask three things: can people be excluded, does one use reduce another, who bears the risk?
+## Goods
+t |Excludable|Not excludable
+r Rival|private: bread|common: fish
+r Not rival|club: toll road|public: defence
+## Aims
+l **Private:** profit. **Public:** welfare, equity, control.
+## Mixed forms
+l **PPP:** BOT, concession, lease. **Privatisation:** sale. **Commercialisation:** public, run for profit.
+l ICRC regulates federal PPPs; BPE handles privatisation.
+## Insurance example
+l NAICOM regulates; private firms insure; NDIC protects depositors of banks.
+## Questions
+q A lighthouse helps every ship. Why will few pay?
+a Free riding: no one can be excluded.
+q In a BOT, who owns the road in the end?
+a Government, after transfer.
+E 15|Discuss the case for and against privatisation, with Nigerian examples.
++ 2|Meaning|Privatisation is the transfer of ownership or control of public enterprise to private hands.
++ 3|For|It may reduce waste, political control and subsidy, attract capital, and widen share ownership.
++ 3|Against|Jobs may be lost, prices rise, public monopoly may become private, and assets may be sold too cheaply to the well-connected.
++ 4|Examples|Telecommunications opened to private firms after 2001 grew very quickly through competition. Power distribution companies sold in 2013 still show heavy losses, and Ajaokuta Steel was handed over and taken back.
++ 3|Conclusion|Results depend less on ownership than on competition, honest sale and strong regulation. Essential services for the poor need subsidy whatever the owner.
+# Communication in English|Speaking, writing and being understood|study skills, research|general
+S Communication has succeeded only when the listener understands what you meant.
+## The process
+l **Sender, message, channel, receiver, feedback**, with **noise** at any point.
+## Sounds
+t Pair|Difference
+r ship, sheep|short, long vowel
+r three, tree|th, t
+r RE-cord, re-CORD|noun, verb by stress
+## Parts of speech
+l Noun, pronoun, verb, adjective, adverb, preposition, conjunction, interjection.
+## Writing in stages
+l **Plan, draft, revise, edit, proofread.** Revise ideas before you correct commas.
+## Questions
+q "Having eaten the food, the plates were washed." What is wrong?
+a A dangling phrase: the plates did not eat. "Having eaten, we washed the plates."
+q A lecturer speaks clearly but a generator drowns the voice. What is this called?
+a Noise, in the channel.
+E 15|Discuss barriers to effective communication and how they can be overcome.
++ 2|Meaning|Communication is the exchange of meaning between a sender and a receiver. A barrier is anything that changes or blocks the message.
++ 3|Physical barriers|Noise, distance, poor network and bad light are reduced by a quiet place, suitable equipment and written support.
++ 3|Language barriers|Difficult words, accent and unclear sentences are met by plain words, definition of terms and examples.
++ 3|Psychological and cultural barriers|Fear, anger, prejudice, and different meaning of gesture or eye contact call for respect, patience and knowledge of the audience.
++ 2|Organisational barriers|Long chains and too much information are met by direct channels and short messages.
++ 2|Feedback|Questions, summary and observation show whether the message was understood, and allow correction.

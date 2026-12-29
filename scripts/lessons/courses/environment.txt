@@ -1,0 +1,401 @@
+# Animal Diversity|Sorting animals by body plan|ecology, evolution|general
+S Backbone or none, then symmetry, cavity and skin cover.
+## Vertebrate classes
+t Class|Skin|Heart|Body heat
+r Fish|scales|2 chambers|outside
+r Amphibian|moist, bare|3|outside
+r Reptile|dry scales|3, crocodile 4|outside
+r Bird|feathers|4|own
+r Mammal|hair|4|own
+## Chordate marks
+l **Notochord, hollow nerve cord, gill slits, tail behind the anus**, at some stage.
+## Adaptation
+l Beak shape shows food. Limb shape shows movement.
+## Nigerian wildlife at risk
+l Cross River gorilla, elephant, pangolin, sea turtles.
+## Questions
+q A bat flies and a whale swims. Why are both mammals?
+a They have hair and feed young on milk.
+q A bird has a hooked beak and claws. What does it eat?
+a Flesh.
+E 15|Discuss the adaptations of birds to flight.
++ 2|Introduction|Birds are warm-blooded vertebrates with feathers, and most features serve lightness and power.
++ 3|Shape and feathers|The body is streamlined. Contour feathers shape the wing and tail feathers steer. The curved wing gives lift.
++ 3|Skeleton|Bones are hollow and many are joined. The keel gives a large surface for flight muscles.
++ 3|Breathing and heart|Air sacs give one-way flow through the lungs, and a four-chambered heart supplies oxygen quickly.
++ 2|Digestion and excretion|There are no teeth, food passes quickly, and uric acid removes the need for a bladder.
++ 2|Senses|Eyesight and balance are well developed. Ostriches and penguins show loss of flight with change of these features.
+# General Chemistry for Environmental Science|Chemistry of air, water and soil|environmental chemistry|general
+S Concentration, pH and oxygen describe most environmental samples.
+## Units
+l **ppm** = mg/L in water. **ppb** = µg/L. In air: µg/m³.
+f \text{ppm (gas)}=\frac{\text{mg/m}^3\times24.45}{M}\quad\text{at 25 °C}
+## Water
+l **Dissolved oxygen:** Winkler. **Hardness:** EDTA. **Alkalinity:** acid titration.
+## Acid rain
+f SO_2\rightarrow SO_3\rightarrow H_2SO_4
+l Normal rain has pH about 5.6, from carbon dioxide.
+## Redox in soil
+l No oxygen: nitrate, then iron, then sulphate are reduced.
+## Questions
+q 2.5 mg of lead in 500 mL. Express in ppm.
+a 5 ppm.
+q Rain has pH 4.6. How many times more acid than normal rain?
+a 10 times.
+E 10|Explain the causes and effects of acid rain and how it can be controlled.
++ 2|Formation|Sulphur dioxide and nitrogen oxides from burning fuel and gas flares form sulphuric and nitric acids in moist air.
++ 2|Water and soil|Lakes become acid, aluminium dissolves and harms fish, and nutrients are washed from soil.
++ 2|Plants and buildings|Leaves are damaged, limestone dissolves and metal roofs corrode, as reported in parts of the Niger Delta.
++ 2|Health|Fine sulphate particles worsen asthma and bronchitis.
++ 2|Control|Low-sulphur fuel, scrubbers with lime, catalytic converters, end of flaring and clean energy reduce it. Lime treats affected lakes.
+# Introduction to Environmental Science|Systems, resources and people|ecology, policy|general
+S Four parts in one system: air, water, land, life. A change in one moves to the others.
+## Resources
+l **Renewable:** sun, forest if used slowly. **Non-renewable:** oil, coal, minerals.
+## Impact
+f I=P\times A\times T
+l Population, affluence, technology.
+## Sustainable development
+l Brundtland, 1987: meet present needs without harming the ability of **future generations** to meet theirs.
+## Nigerian problems
+t Zone|Problem
+r Sahel|desertification
+r South-east|gully erosion
+r Niger Delta|oil spills, flaring
+r Coast|flooding
+## Questions
+q Fishing removes 500 t a year and stock grows 400 t. Is it sustainable?
+a No. The stock falls by 100 t a year.
+q Everyone grazes cattle on free land until it fails. Name the idea.
+a The tragedy of the commons.
+E 15|Discuss the causes, effects and control of desertification in northern Nigeria.
++ 2|Definition|Desertification is the degradation of land in dry areas through climate and human activity.
++ 4|Causes|Low and changing rainfall, felling for firewood, overgrazing, continuous cropping and bush burning remove cover.
++ 4|Effects|Soil is lost, yields fall, dunes bury farms, Lake Chad has shrunk, herders move south and conflict with farmers, and food becomes scarce.
++ 4|Control|Shelterbelts, tree planting, the Great Green Wall, improved stoves and gas for cooking, controlled grazing, contour farming and water harvesting are used.
++ 1|Conclusion|Projects succeed when local people own the trees and gain income from them.
+# Introductory Botany|Plant structure and function|biology, ecology|general
+S Root takes, stem carries, leaf makes, flower multiplies.
+## Tissues
+t Tissue|Work
+r Xylem|water up
+r Phloem|sugar both ways
+r Parenchyma|storage
+r Sclerenchyma|support, dead
+## Monocot and dicot
+l Monocot: parallel veins, scattered bundles, fibrous root. Dicot: net veins, ring of bundles, tap root.
+## Photosynthesis
+f 6CO_2+6H_2O\rightarrow C_6H_{12}O_6+6O_2
+l Light reactions in thylakoid; Calvin cycle in stroma. **C4** plants, such as maize, waste less in heat.
+## Water movement
+l Transpiration pull, cohesion, adhesion.
+## Questions
+q A ring of bark is removed. Leaves stay green for weeks, then roots die. Why?
+a Phloem is cut, so sugar cannot reach the roots. Xylem is intact.
+q Why does maize do better than rice in hot dry sun?
+a It is a C4 plant and avoids photorespiration.
+E 15|Describe the process of photosynthesis and the factors that affect it.
++ 2|Definition|Photosynthesis is the change of light energy to chemical energy in green plants, using carbon dioxide and water.
++ 4|Light reactions|In thylakoids chlorophyll absorbs light, water is split to oxygen, electrons pass through photosystems II and I, and ATP and NADPH are formed.
++ 4|Calvin cycle|In the stroma Rubisco joins CO₂ to ribulose bisphosphate. ATP and NADPH reduce the product to triose phosphate, and the acceptor is formed again.
++ 3|Factors|Light, carbon dioxide and temperature limit the rate, and the one in shortest supply controls it. Water and minerals also matter.
++ 2|Adaptation|C4 plants concentrate CO₂ in bundle sheath cells, and CAM plants open stomata at night.
+# Principles of Ecology|From organism to ecosystem|environmental science|general
+S Ask what limits the organism, who eats it, and what follows it.
+## Levels
+l Organism, population, community, ecosystem, biome, biosphere.
+## Limits
+l **Liebig:** the scarcest need limits growth. **Shelford:** too much also limits.
+## Niche
+l Habitat is the address; niche is the occupation. Two species cannot keep the same niche: **competitive exclusion**.
+## Succession
+l **Primary:** bare rock. **Secondary:** old farm. Ends in climax.
+## Diversity
+f H'=-\sum p_i\ln p_i
+## Questions
+q Two equal species. Find H'.
+a ln 2 = 0.69.
+q Lichen, moss, grass, shrub, tree on lava. Name the process.
+a Primary succession.
+E 15|Describe ecological succession on abandoned farmland in the rain forest zone.
++ 2|Definition|Succession is orderly change of community over time until a fairly stable climax. On old farmland it is secondary because soil and seeds remain.
++ 3|First years|Annual weeds and grasses such as Tridax and Panicum come quickly, with small seeds and fast growth.
++ 3|Shrub stage|Chromolaena and other shrubs shade out grasses, and leaf litter improves soil.
++ 3|Trees|Fast-growing Musanga and Macaranga form a canopy, and slow shade-bearing trees such as mahogany follow.
++ 2|Trends|Biomass, diversity and nutrient storage rise, and food webs become complex.
++ 2|Interruption|Burning, grazing and short fallow hold the land at grass stage, which is why soil fertility falls.
+# The Mammalian Body|Organ systems and what harms them|physiology, toxicology|general
+S Each system is a target. Know how it works and you know how a poison acts.
+## Systems and pollutants
+t System|Pollutant
+r Blood|carbon monoxide, lead
+r Lung|dust, SO₂
+r Liver|aflatoxin, solvents
+r Kidney|cadmium, mercury
+r Nerve|lead, organophosphate
+## Breathing
+l Tidal volume about 500 mL; 12 to 16 breaths a minute.
+## Excretion
+l Kidney: filter, reabsorb, secrete. Liver changes fat-soluble poison to a water-soluble form.
+## Control
+l Nerves fast, hormones slow.
+## Questions
+q Why is a child harmed more than an adult by lead dust?
+a Absorbs more, plays on the ground, and the brain is still growing.
+q Particles of 2.5 µm are worse than those of 10 µm. Why?
+a They reach the alveoli.
+E 15|Describe the mammalian respiratory system and the effects of air pollution on it.
++ 3|Structure|Air passes nose, pharynx, larynx, trachea, bronchi and bronchioles to alveoli, which have thin moist walls and many capillaries.
++ 3|Mechanism|The diaphragm and rib muscles contract, chest volume rises and air enters. Relaxation pushes it out.
++ 3|Defence|Hairs, mucus, cilia, cough and macrophages remove particles.
++ 4|Pollution|Soot and fine dust cause chronic bronchitis and cancer, sulphur dioxide and ozone narrow airways, and carbon monoxide takes the place of oxygen on haemoglobin.
++ 2|Nigeria|Generator fumes, cooking with wood, flares and traffic are important sources. Ventilation and clean fuel reduce harm.
+# Environmental Chemistry|Pollutants: source, path, fate|chemistry, toxicology|general
+S Follow the molecule: released, moved, changed, stored.
+## Atmosphere
+l Photochemical smog: NOₓ + hydrocarbons + sun give ozone.
+l Ozone layer: Cl from CFCs destroys O₃ again and again.
+## Water
+f BOD_t=L_0(1-e^{-kt})
+l Nitrate and phosphate cause **eutrophication**.
+## Partition
+f K_{ow}=\frac{C_{octanol}}{C_{water}}
+l High Kow: stored in fat, rises up the food chain.
+## Metals
+l Bacteria change mercury to **methylmercury**, which collects in fish.
+## Questions
+q DDT has log Kow about 6. What do you expect in fish-eating birds?
+a High levels: biomagnification.
+q Lake: green water, dead fish at dawn. Why at dawn?
+a Algae use oxygen all night, so it is lowest then.
+E 15|Discuss eutrophication: causes, stages, effects and control.
++ 2|Definition|Eutrophication is enrichment of water with nutrients, mainly phosphate and nitrate, with excess growth of algae and plants.
++ 3|Sources|Fertiliser, sewage, detergents, animal waste and food industries supply nutrients.
++ 4|Stages|Algae bloom and block light, plants below die, bacteria decompose them and use oxygen, and fish die.
++ 3|Effects|Biodiversity, fishing and tourism suffer, water smells, and some cyanobacteria release toxins. Water hyacinth blocks Lagos creeks.
++ 3|Control|Sewage is treated to remove phosphate, fertiliser is timed, buffer strips and wetlands trap runoff, and weeds are harvested for compost or gas.
+# Principles of Toxicology|The dose makes the poison|pharmacology, environment|general
+S Dose, route, time, species. State all four or the word "toxic" means little.
+## Dose and response
+l **LD₅₀:** kills half. **NOAEL:** highest dose with no harm seen.
+f RfD=\frac{NOAEL}{UF}\quad UF=10\times10\text{ or more}
+## Path
+l Absorb, distribute, **biotransform**, excrete. Sometimes the liver makes it worse: paracetamol to NAPQI.
+## Mixtures
+l **Additive, synergistic, antagonistic, potentiation.**
+## Selected poisons
+t Poison and action|Antidote
+r Cyanide, stops cytochrome oxidase|hydroxocobalamin
+r Carbon monoxide, binds Hb|oxygen
+r Lead, blocks haem enzymes|chelation
+r Organophosphate, blocks AChE|atropine, pralidoxime
+## Questions
+q NOAEL is 5 mg/kg a day, UF 100. Find the reference dose.
+a 0.05 mg/kg a day.
+q A has LD₅₀ 5 and B 500 mg/kg. Which is more toxic?
+a A, by 100 times.
+E 15|Discuss the factors that affect the toxicity of a chemical.
++ 2|Introduction|Paracelsus taught that the dose makes the poison. Response depends on the chemical, exposure and person.
++ 3|Chemical|Structure, solubility, particle size, purity and form matter. Methylmercury is absorbed far better than metallic mercury when swallowed.
++ 3|Exposure|Dose, route, duration and frequency matter. Inhaled and injected poisons act quickly, and repeated small doses may accumulate.
++ 4|Biological|Species, age, sex, genes, nutrition and disease alter response. Infants absorb more lead, and slow acetylators suffer more from some drugs.
++ 3|Interaction and environment|Smoking with asbestos greatly raises the risk of lung cancer. Heat and work rate increase uptake.
+# Ecotoxicology|Poisons in living communities|ecology, toxicology|general
+S A safe level for one animal may destroy the food of another.
+## Movement in food chains
+l **Bioaccumulation:** in one organism over time. **Biomagnification:** up the chain.
+f BCF=\frac{C_{organism}}{C_{water}}
+## Tests
+t Test|Measures
+r LC₅₀, 96 h, fish|death
+r EC₅₀, 48 h, Daphnia|loss of movement
+r Algal growth, 72 h|growth
+## Risk
+f RQ=\frac{PEC}{PNEC}
+l Above 1: act.
+## Biomarkers
+l Low AChE: organophosphates. Metallothionein: metals.
+## Questions
+q PEC is 6 and PNEC 2 µg/L. Find the risk quotient.
+a 3. There is concern.
+q Fish hold 20 mg/kg and water 0.01 mg/L. Find BCF.
+a 2000.
+E 15|Discuss the effects of crude oil spills on mangrove ecosystems and methods of assessment.
++ 2|Setting|Mangroves of the Niger Delta protect the coast and are nursery to fish, crabs and birds.
++ 4|Immediate effects|Oil coats breathing roots, so trees die, smothers crabs and periwinkles, and removes insulation of birds. Light fractions are the most poisonous.
++ 3|Long-term effects|Heavy fractions remain in mud without oxygen for decades, reduce growth and reproduction, taint fish and may raise cancer risk through PAHs.
++ 4|Assessment|Hydrocarbons in water, mud and tissue are measured, species are counted at polluted and control sites, and LC₅₀ and biomarkers are tested.
++ 2|Recovery|Oil is contained, removed and degraded, and mangroves are replanted. UNEP's 2011 Ogoniland report proposed long clean-up.
+# Environmental Impact Assessment|Predict before you build|law, planning|general
+S Ask before the project what will change, for whom, and what will be done about it.
+## Steps
+l **Screening, scoping, baseline, prediction, mitigation, report, review, decision, monitoring.**
+## Law
+l EIA Act of 1992 (now Cap E12). Federal Ministry of Environment. Public display, usually 21 days.
+## Methods
+t Method|Shows
+r Checklist|items
+r Leopold matrix|action against effect
+r Network|indirect effects
+r Overlay, GIS|place
+## Mitigation order
+l **Avoid, reduce, restore, compensate.**
+## Questions
+q A road is already built and then the EIA is written. What is wrong?
+a It cannot guide the decision, and breaks the Act.
+q Moving a pipeline away from a wetland is which step of mitigation?
+a Avoidance.
+E 15|Describe the EIA process in Nigeria, using a proposed cement factory as an example.
++ 2|Meaning|EIA is a study of likely effects of a proposed activity on environment and people, before approval.
++ 3|Screening and scoping|The proposal is registered, the category decided, terms of reference agreed, and communities and agencies consulted.
++ 3|Baseline|Air, noise, water, soil, plants, animals, health, land use and culture are recorded in wet and dry seasons.
++ 4|Effects and mitigation|Dust, blasting, loss of farmland, water use, traffic and carbon dioxide are predicted. Filters, wet drilling, buffer zones, fair compensation and quarry restoration are proposed.
++ 3|Review and after|The draft is displayed and reviewed by a panel, a statement and certificate are issued, and an environmental management plan is monitored.
+# Environmental Pollution and Control|Air, water, land, noise|chemistry, engineering|general
+S Control at source costs least. Clean-up costs most.
+## Air
+t Device|Removes
+r Cyclone|coarse dust
+r Bag filter|fine dust
+r Electrostatic precipitator|very fine dust
+r Scrubber|gas, dust
+## Water treatment
+l Screen, settle, biological treatment, settle again, disinfect.
+## Noise
+f L=10\log\frac{I}{I_0}
+l Doubling sources adds **3 dB**. Eight hours: usual limit 85 to 90 dB(A).
+## Oil spill
+l Boom, skim, absorb, bioremediate. NOSDRA is told within 24 hours.
+## Questions
+q One generator gives 80 dB. Two equal ones together?
+a 83 dB.
+q Dust loading in is 10 g/m³ and out 0.1. Find efficiency.
+a 99 percent.
+E 15|Discuss the sources, effects and control of air pollution in Nigerian cities.
++ 3|Sources|Old vehicles, generators, burning of refuse, industries, dust from roads and Harmattan, wood and kerosene stoves, and illegal refining are main sources.
++ 3|Pollutants|Particles, carbon monoxide, nitrogen oxides, sulphur dioxide, hydrocarbons and ozone are released. Black soot has been a problem in Port Harcourt.
++ 3|Effects|Asthma, heart disease, cancer and early death increase, visibility falls, buildings are soiled and climate warms.
++ 4|Control|Cleaner fuel, vehicle inspection, mass transit, gas for cooking, steady power, refuse collection, filters and monitoring stations are needed.
++ 2|Institutions|NESREA and state agencies set and enforce standards, but need equipment, staff and public data.
+# Environmental Law and Policy|Rules, agencies and principles|law, politics|general
+S A rule works when someone has a duty, someone checks, and breaking it costs more than obeying.
+## Principles
+l **Polluter pays, precaution, prevention, public participation, equity between generations.**
+## Nigerian framework
+t Law or body|Concern
+r Constitution s. 20|protects environment, Chapter II
+r NESREA Act 2007|standards, not oil and gas
+r NOSDRA Act 2006|oil spills
+r Harmful Waste Act 1988|after Koko
+r Climate Change Act 2021|net zero target
+## Treaties
+l Montreal 1987 ozone; Basel 1989 waste; Paris 2015 climate.
+## Questions
+q Can NESREA enforce rules in the oil and gas sector?
+a No. The Act excludes it.
+q Science is uncertain but harm may be serious. Which principle applies?
+a Precaution.
+E 15|Discuss the development of environmental law in Nigeria since the Koko incident.
++ 3|Before 1988|Laws were scattered in public health, forestry and oil statutes, with little enforcement.
++ 3|Koko|In 1988 toxic waste from Italy was found at Koko, now in Delta State. The Harmful Waste Act and the Federal Environmental Protection Agency followed.
++ 4|Growth|The EIA Act came in 1992, the Ministry in 1999, NOSDRA in 2006, NESREA in 2007 and the Climate Change Act in 2021.
++ 3|Courts|In Gbemre v Shell (2005) the Federal High Court linked flaring to the right to life. In COPW v NNPC (2018) the Supreme Court widened standing for public interest groups.
++ 2|Assessment|Laws are many, but overlap, low fines and weak funds reduce effect.
+# Industrial Toxicology|Poisons at work|occupational health, chemistry|general
+S Find the exposure, measure it, compare it with the limit, control it.
+## Limits
+f TWA=\frac{\sum C_iT_i}{8}
+l **TWA:** 8 hours. **STEL:** 15 minutes. **Ceiling:** never exceed.
+f \sum\frac{C_i}{TLV_i}\le1\quad\text{for mixtures}
+## Metals and solvents
+t Agent|Work|Harm
+r Lead|batteries|anaemia, nerves
+r Mercury|gold mining|tremor, kidney
+r Benzene|petrol, solvents|marrow, leukaemia
+r Asbestos|roofing, brakes|mesothelioma
+r Silica|quarry|silicosis
+## Biological monitoring
+l Blood lead, urine phenol or muconic acid, blood cholinesterase.
+## Questions
+q 4 h at 100 ppm and 4 h at 40 ppm. Find TWA.
+a 70 ppm.
+q Two solvents at half their limits, with the same target organ. Acceptable?
+a Just at the limit: sum is 1.
+E 15|Discuss lead poisoning, with reference to Zamfara.
++ 2|Source|Lead occurs in ore, batteries, old paint and some cookware. In Zamfara in 2010 gold ore rich in lead was ground in homes.
++ 3|Absorption|Children swallow dust and absorb up to half, while adults absorb about a tenth. It is stored in bone for decades.
++ 4|Effects|It blocks ALA dehydratase and ferrochelatase, causing anaemia. It damages brain and nerves, with fits in children, wrist drop in adults, kidney disease and high pressure. Hundreds of children died in Zamfara.
++ 3|Diagnosis and treatment|Blood lead is measured. Exposure is stopped first, and chelation with succimer or calcium EDTA is given for high levels.
++ 3|Prevention|Ore is processed away from homes with water, soil is removed, workers wash and change clothes, and safer work and income are supported.
+# Waste Management|Reduce, reuse, recycle, then dispose|public health, engineering|general
+S The best waste is the waste not made.
+## Order
+l **Prevent, reuse, recycle, recover energy, landfill.**
+## Quantities
+f \text{waste per day}=\text{population}\times\text{rate}
+l Nigerian cities: about 0.5 to 0.8 kg a person a day; over half is organic.
+## Landfill
+l Liner, daily cover, **leachate** collection, gas pipes. A dump has none of these.
+## Hospital waste colours
+t Colour|Waste
+r Yellow|infectious
+r Red|highly infectious (varies)
+r Brown|drugs, chemicals
+r Black|general
+l Sharps: rigid box.
+## Questions
+q 2 million people at 0.6 kg. How many tonnes a day?
+a 1200.
+q Trucks hold 8 t and make 3 trips. How many are needed?
+a 50.
+E 15|Discuss the problems of solid waste management in a Nigerian city and suggest an integrated plan.
++ 3|Problems|Waste is dumped in drains and roads, collection is irregular, trucks are few, dumps burn, and money and planning are lacking.
++ 3|Effects|Floods, malaria, cholera, Lassa fever through rats, smoke and polluted groundwater result.
++ 5|Plan|Homes separate wet and dry waste, private firms collect by schedule, transfer stations reduce cost, organic waste is composted or digested, plastic and metal are recycled through waste pickers' cooperatives, and the rest goes to a sanitary landfill.
++ 2|Finance and law|Fair user fees, producer responsibility, and sanitation courts support the service.
++ 2|People|Schools, markets and religious bodies teach, and data on quantity and cost are published.
+# Environmental Risk Assessment|How likely, how bad, what to do|toxicology, statistics|general
+S Risk needs both a hazard and an exposure. Remove either and risk is gone.
+## Four steps
+l **Hazard identification, dose-response, exposure assessment, risk characterisation.**
+## Exposure
+f ADD=\frac{C\times IR\times EF\times ED}{BW\times AT}
+## Judging
+f HQ=\frac{ADD}{RfD}\qquad \text{cancer risk}=LADD\times SF
+l HQ above 1: concern. Cancer: 1 in a million to 1 in 10 000 is the usual range for decisions.
+## Communicating
+l Plain numbers, what is not known, what to do.
+## Questions
+q Water has 0.02 mg/L arsenic; a 60 kg adult drinks 2 L a day. Find the dose.
+a 0.00067 mg/kg a day.
+q RfD is 0.0003. Find HQ.
+a 2.2: concern.
+E 15|Describe the steps in assessing the health risk of a borehole polluted with benzene.
++ 2|Hazard|Benzene is a proven human carcinogen that causes leukaemia and lowers blood cells.
++ 3|Dose-response|A reference dose is used for non-cancer effects and a slope factor for cancer, with uncertainty factors.
++ 4|Exposure|Concentration is measured several times. Drinking, breathing vapour in washing, and skin contact are added, for adults and children, using intake, years and body weight.
++ 3|Characterisation|Hazard quotient and extra lifetime cancer risk are calculated and compared with accepted levels, with uncertainty stated.
++ 3|Management|Use is stopped, clean water is supplied, the source, such as a leaking petrol tank, is removed, treatment by air stripping or carbon is done, and the community is told honestly.
+# Occupational Health and Toxicology|Protecting people at work|industrial toxicology, law|general
+S Anticipate, recognise, evaluate, control.
+## Hazards
+l **Physical, chemical, biological, ergonomic, psychosocial.**
+## Controls, best first
+l **Eliminate, substitute, engineer, administer, PPE.**
+## Heat
+f WBGT=0.7T_{nwb}+0.2T_g+0.1T_{db}\quad\text{outdoors}
+## Law
+l Factories Act; Employee's Compensation Act 2010; ILO conventions.
+## Rates
+f LTIFR=\frac{\text{lost-time injuries}\times10^6}{\text{hours worked}}
+## Questions
+q T_nwb = 28, T_g = 40, T_db = 34 °C. Find WBGT.
+a 19.6 + 8 + 3.4 = 31 °C.
+q 3 injuries in 600 000 hours. Find LTIFR.
+a 5.
+E 15|Discuss the health hazards of petrol station attendants and a programme to protect them.
++ 2|Work|Attendants stand for long hours near fuel, vehicles and cash, often without protection.
++ 4|Hazards|They breathe benzene and exhaust, have skin contact with petrol, and face fire, noise, heat, standing, robbery and stress.
++ 3|Effects|Headache, dizziness, anaemia, low white cells, raised leukaemia risk, dermatitis and back pain may result.
++ 4|Control|Vapour recovery nozzles, automatic cut-off, no manual siphoning, rotation, shade, seats, gloves, extinguishers and training are used. Masks for dust do not stop vapour.
++ 2|Surveillance|Blood counts before work and yearly, records, and compensation under the 2010 Act complete the programme.

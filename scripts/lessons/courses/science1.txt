@@ -1,0 +1,451 @@
+# Elementary Mathematics I|Algebra, series and proof|physics, statistics|general
+S Most first-year algebra is one skill: change the form without changing the value.
+## Quadratics
+f \alpha+\beta=-\frac ba\qquad \alpha\beta=\frac ca
+l Real roots need b² − 4ac ≥ 0.
+## Series
+f S_n=\frac n2[2a+(n-1)d]\qquad S_n=\frac{a(1-r^n)}{1-r}\qquad S_\infty=\frac a{1-r},\ |r|<1
+## Binomial
+f (1+x)^n=1+nx+\frac{n(n-1)}{2!}x^2+\cdots
+l For negative or fractional n the series needs |x| < 1.
+## Induction
+l Show n = 1. Assume n = k. Prove n = k + 1.
+## Questions
+q The roots of 2x² − 6x + 3 = 0 are α and β. Find α² + β².
+a 3² − 2 × 1.5 = 6.
+q Find the sum to infinity of 8 + 4 + 2 + ...
+a 8 ÷ (1 − 0.5) = 16.
+E 10|Prove by induction that 1² + 2² + ... + n² = n(n + 1)(2n + 1)/6, and use it to find the sum from 11² to 20².
++ 2|First case|For n = 1 the left side is 1 and the right side is 1 × 2 × 3 ÷ 6 = 1, so the statement is true.
++ 2|Assumption|Assume that it is true for n = k: the sum is k(k + 1)(2k + 1)/6.
++ 3|Next case|Adding (k + 1)² gives (k + 1)[k(2k + 1) + 6(k + 1)]/6 = (k + 1)(k + 2)(2k + 3)/6, which is the formula for n = k + 1. So it is true for all positive n.
++ 3|Use|The sum to 20 is 20 × 21 × 41 ÷ 6 = 2870. The sum to 10 is 385. The answer is 2485.
+# Elementary Mathematics II (Calculus)|Limits, gradients and areas|physics, economics|general
+S The derivative is a limit of gradients. The integral is a limit of sums.
+## Limit
+f f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}{h}\qquad \lim_{x\to0}\frac{\sin x}{x}=1
+## Three rules
+f (uv)'=u'v+uv'\qquad \left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\qquad \frac{dy}{dx}=\frac{dy}{du}\frac{du}{dx}
+## Using them
+l Gradient zero: turning point. Second derivative decides which kind.
+f \text{area}=\int_a^by\,dx\qquad V=\pi\int_a^by^2dx
+## Questions
+q Differentiate x² sin x.
+a 2x sin x + x² cos x.
+q Find the area between y = x² and y = x.
+a ∫₀¹(x − x²)dx = 1/2 − 1/3 = 1/6.
+E 10|Differentiate x³ from first principles, and find and classify the turning points of y = x³ − 3x² − 9x + 5.
++ 2|Set-up|The gradient is the limit of [(x + h)³ − x³]/h as h tends to 0.
++ 2|Limit|This is 3x² + 3xh + h², which tends to 3x².
++ 2|Stationary points|dy/dx = 3x² − 6x − 9 = 3(x − 3)(x + 1) = 0, so x = 3 or x = −1.
++ 2|Values|At x = 3, y = −22. At x = −1, y = 10.
++ 2|Nature|The second derivative is 6x − 6. It is 12 at x = 3, a minimum, and −12 at x = −1, a maximum.
+# General Biology I|The cell and heredity|chemistry, biochemistry|general
+S The cell is the unit of life. DNA is its instruction, and division passes it on.
+## Two plans
+t Feature|Prokaryote|Eukaryote
+r Nucleus|none|present
+r Ribosomes|70S|80S
+r Organelles|none with membranes|many
+## Organelles
+l **Mitochondrion:** respiration. **Rough ER:** protein. **Golgi:** packing. **Lysosome:** digestion.
+## Division
+l **Mitosis:** two cells, same number. **Meiosis:** four cells, half the number, with crossing over.
+## Heredity
+l Monohybrid F2: **3 : 1**. Dihybrid F2: **9 : 3 : 3 : 1**.
+## Questions
+q A cell has 46 chromosomes. How many has each cell after meiosis?
+a 23.
+q Two AS parents. Find the chance of an SS child.
+a One in four, at every pregnancy.
+E 15|Compare mitosis with meiosis and state the importance of each.
++ 2|Definitions|Mitosis is a division that gives two identical nuclei. Meiosis is two divisions that give four nuclei with half the chromosome number.
++ 3|Mitosis|In prophase chromosomes shorten, in metaphase they line up, in anaphase chromatids separate, and in telophase two nuclei form.
++ 4|Meiosis|In the first division homologous chromosomes pair, exchange parts by crossing over and separate. In the second, chromatids separate as in mitosis.
++ 3|Differences|Mitosis occurs in body cells, has no pairing and gives no variation. Meiosis occurs in reproductive tissue and gives variation by crossing over and independent assortment.
++ 3|Importance|Mitosis allows growth, repair and asexual reproduction. Meiosis keeps the chromosome number constant between generations and supplies variation for selection.
+# General Biology Practical I|Microscope, drawing and food tests|biology, biochemistry|general
+S Observe, draw what you see, label it, and state the size.
+## Microscope
+f \text{total magnification}=\text{eyepiece}\times\text{objective}
+f \text{drawing magnification}=\frac{\text{size of drawing}}{\text{size of specimen}}
+l Start with the lowest objective. Oil is used only with ×100.
+## Food tests
+t Food|Reagent|Positive
+r Starch|iodine|blue-black
+r Reducing sugar|Benedict's, heat|brick red
+r Protein|biuret|violet
+r Fat|Sudan III|red layer
+## Drawing
+l Sharp pencil, single lines, no shading, label lines that do not cross, title and magnification.
+## Questions
+q A leaf 40 mm long is drawn 120 mm long. Find the magnification.
+a × 3.
+q Why does cane sugar fail Benedict's test until it is boiled with acid?
+a It is not a reducing sugar. Acid breaks it to glucose and fructose.
+E 10|Describe how to prepare and examine a temporary slide of onion epidermis.
++ 2|Specimen|A thin layer is peeled from the inner side of an onion scale and laid flat in a drop of water on a slide.
++ 2|Staining|A drop of iodine is added to show the nucleus and cell walls.
++ 2|Cover slip|It is lowered at an angle with a needle to avoid air bubbles, and extra liquid is removed with filter paper.
++ 2|Viewing|The low objective is used first, then the high one with the fine adjustment only.
++ 2|Record|A few cells are drawn with cell wall, cytoplasm, nucleus and vacuole labelled, and the magnification is written.
+# General Biology Practical II|Specimens: animals, plants and dissection|biology, zoology|general
+S Every identification rests on visible features, listed before the name.
+## Arthropod classes
+t Class|Legs|Body
+r Insecta|3 pairs|head, thorax, abdomen
+r Arachnida|4 pairs|two parts
+r Crustacea|5 or more|two parts, hard shell
+r Myriapoda|many|long, segmented
+## Flowers
+f \oplus\ K_{(5)}\,C_5\,A_\infty\,\underline{G}
+l K calyx, C corolla, A stamens, G ovary. Brackets mean joined. A line below G means a superior ovary.
+## Dissection
+l Pin the animal on its back, cut the skin along the midline, keep the blade upward, wash, then identify.
+## Questions
+q A specimen has 4 pairs of legs and no antennae. Name its class.
+a Arachnida.
+q Monocot or dicot: parallel veins and flower parts in threes?
+a Monocotyledon.
+E 10|Describe the dissection of a toad to show the digestive system, and list the organs in order.
++ 2|Preparation|The animal is killed humanely, laid on its back in a dish, and pinned through the limbs.
++ 2|Opening|The skin is cut along the midline and pinned back. The muscle wall is lifted and cut slightly to one side to avoid the vein.
++ 2|Display|The liver lobes are turned aside, connective tissue is cut and the gut is spread without breaking it.
++ 2|Order|Mouth, oesophagus, stomach, duodenum, ileum, rectum and cloaca follow in that order, with liver, gallbladder and pancreas beside them.
++ 2|Record and safety|A labelled drawing with title and scale is made, gloves are worn, and remains are disposed of properly.
+# General Chemistry I|Atoms, bonds and moles|physics, biochemistry|general
+S Electrons decide the bond. Moles decide the amount.
+## Electron arrangement
+l Fill lowest energy first; no two electrons share all four quantum numbers; single before pairs.
+l Exceptions: Cr is 3d⁵4s¹ and Cu is 3d¹⁰4s¹.
+## Shape by electron pairs
+t Bonds, lone pairs|Shape|Example
+r 4, 0|tetrahedral, 109.5°|CH₄
+r 3, 1|pyramidal, 107°|NH₃
+r 2, 2|bent, 104.5°|H₂O
+r 3, 0|flat triangle, 120°|BF₃
+## Amount
+f n=\frac mM=CV=\frac{pV}{RT}
+## Equilibrium
+l A change is opposed: **Le Chatelier**. Only temperature changes K.
+## Questions
+q How many moles are in 10.6 g of Na₂CO₃?
+a 10.6 ÷ 106 = 0.1.
+q Why does water boil far above H₂S?
+a Hydrogen bonding between water molecules.
+E 15|Discuss the periodic trends in atomic radius, ionisation energy and electronegativity, with explanations and exceptions.
++ 2|Basis|Trends follow nuclear charge, distance of outer electrons and shielding by inner electrons.
++ 3|Atomic radius|It falls across a period, because nuclear charge rises while shielding is nearly constant. It rises down a group as shells are added.
++ 4|Ionisation energy|It rises across a period and falls down a group. It drops from Be to B, because a 2p electron is higher in energy, and from N to O, because paired electrons repel.
++ 3|Electronegativity|It rises across and falls down. Fluorine has the highest value, about 4.0, and noble gases are usually left out.
++ 3|Consequences|Metals lie to the left with basic oxides, non-metals to the right with acidic oxides, and large differences in electronegativity give ionic bonds.
+# General Physics I (Mechanics)|Motion, force, energy|mathematics, engineering|general
+S Draw the forces first. Then choose Newton, energy or momentum.
+## Equations of motion
+f v=u+at\qquad s=ut+\tfrac12at^2\qquad v^2=u^2+2as
+## Newton and momentum
+f F=ma=\frac{dp}{dt}\qquad Ft=mv-mu
+## Energy
+f W=Fs\cos\theta\qquad \tfrac12mv^2+mgh=\text{constant, without friction}
+## Rotation
+f F=\frac{mv^2}{r}\qquad \tau=I\alpha
+## Questions
+q A ball is thrown at 20 m/s, 30° above level ground, g = 10. Find the range.
+a u² sin 60° ÷ g = 400 × 0.866 ÷ 10 = 34.6 m.
+q A 2 kg mass at 3 m/s sticks to a 1 kg mass at rest. Find their speed.
+a 6 ÷ 3 = 2 m/s.
+E 15|State the law of conservation of linear momentum, derive it from Newton's laws, and distinguish elastic from inelastic collisions.
++ 2|Statement|The total momentum of a system is constant if no external force acts on it.
++ 4|Derivation|During contact, body A exerts force F on B and B exerts −F on A for the same time t. By the second law m₂v₂ − m₂u₂ = Ft and m₁v₁ − m₁u₁ = −Ft. Adding gives m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂.
++ 3|Elastic|Both momentum and kinetic energy are conserved. The relative speed of separation equals that of approach. Collisions of gas molecules are nearly elastic.
++ 3|Inelastic|Momentum is conserved but some kinetic energy becomes heat, sound or deformation. If the bodies stick, the loss is greatest.
++ 3|Applications|Rocket motion, recoil of a gun and crash investigation use the law. The coefficient of restitution is 1 for elastic and 0 for sticking bodies.
+# General Practical Biology I|Diffusion, osmosis and enzymes in the laboratory|physiology, statistics|general
+S Change one thing, measure one thing, keep the rest constant.
+## Osmosis with yam
+l Weigh equal cylinders, place in sugar solutions, dry, weigh again.
+f \%\text{ change}=\frac{\text{final}-\text{first}}{\text{first}}\times100
+l Where the line crosses zero, the solution equals the tissue in water potential.
+## Enzyme
+l Amylase and starch: test drops with iodine every 30 seconds. The time of no blue colour marks the end.
+f \text{rate}\propto\frac1{\text{time}}
+## Counting
+f \text{cells per mL}=\frac{\text{mean count}\times\text{dilution}}{\text{volume counted in mL}}
+## Questions
+q A cylinder falls from 5.0 g to 4.4 g. Find the percentage change.
+a −12 percent. The solution was stronger than the tissue.
+q Why are boiled enzymes used beside fresh ones?
+a They are the control. They show that the enzyme causes the change.
+E 10|Describe an experiment to show the effect of temperature on the activity of salivary amylase.
++ 2|Materials|Diluted saliva, one percent starch, iodine, water baths at 10, 25, 37, 50 and 70 °C, a timer and a spotting tile are used.
++ 2|Procedure|Starch and enzyme are brought to each temperature separately, mixed, and a drop is tested with iodine every 30 seconds.
++ 2|Control|Boiled saliva is used, and volume, concentration and pH are kept constant.
++ 2|Result|Time to lose the blue colour is shortest near 37 °C and very long at 10 and 70 °C. Rate as 1/time is plotted against temperature.
++ 2|Explanation|Collisions increase with temperature up to the optimum. Above it the enzyme is denatured, while at 10 °C it is only slow.
+# General Practical Biology II|Field methods and variation|ecology, statistics|general
+S You cannot count everything. Sample fairly and multiply.
+## Quadrats and transects
+f \text{density}=\frac{\text{number counted}}{\text{quadrats}\times\text{area of each}}
+l **Quadrat:** what is there. **Transect:** how it changes along a line.
+## Mark and recapture
+f N=\frac{M\times C}{R}
+l M marked first, C caught later, R of those already marked.
+## Variation
+l **Continuous:** height; a bell curve. **Discontinuous:** blood group; separate bars.
+f \chi^2=\sum\frac{(O-E)^2}{E}
+## Questions
+q 40 fish are marked. Later 50 are caught and 10 have marks. Estimate the population.
+a 200.
+q 100 seedlings: 70 tall and 30 short. Does this fit 3 : 1?
+a χ² = 25/75 + 25/25 = 1.33, below 3.84. Yes.
+E 10|Describe how to compare plant cover in a shaded and an open area of your campus.
++ 2|Aim and sites|The aim is stated, and two areas of equal size with similar soil are chosen, one shaded and one open.
++ 2|Sampling|A quadrat of 1 m² is placed at least ten times in each area at positions taken from random numbers.
++ 2|Records|Species, number and percentage cover are recorded, with light, temperature and soil moisture.
++ 2|Analysis|Density, frequency and mean cover are calculated, shown in a table and bar chart, and compared with a t-test.
++ 2|Discussion|Differences are related to light and moisture. Limits, such as edge effect and few samples, are stated.
+# General Practical Chemistry I|Titration and volumetric analysis|moles, equilibrium|general
+S A titration compares moles. The equation gives the ratio.
+## Calculation
+f \frac{C_AV_A}{C_BV_B}=\frac{n_A}{n_B}
+## Indicator
+t Titration|Indicator
+r Strong acid, strong base|either
+r Strong acid, weak base|methyl orange
+r Weak acid, strong base|phenolphthalein
+## Technique
+l Rinse the burette with its solution, remove the funnel, read at the bottom of the curve, repeat until two agree within **0.10 cm³**.
+l Never rinse the flask with the solution to be measured.
+## Questions
+q 25.0 cm³ of 0.10 M Na₂CO₃ needs 20.0 cm³ of HCl. Find the acid concentration.
+a 2 × 0.0025 ÷ 0.0200 = 0.25 M.
+q Readings: 24.10, 23.50, 23.40. Find the average titre.
+a 23.45 cm³. The first is a trial.
+E 10|Describe how to prepare a standard solution of sodium carbonate and use it to standardise hydrochloric acid.
++ 2|Weighing|Pure dry sodium carbonate, a primary standard, is weighed accurately: 2.65 g gives 250 cm³ of 0.10 M.
++ 2|Making up|It is dissolved in distilled water in a beaker, passed with washings into a 250 cm³ flask, made to the mark and mixed.
++ 2|Titration|A 25 cm³ portion is taken by pipette, methyl orange is added, and acid runs from the burette until the colour changes from yellow to orange.
++ 2|Calculation|One mole of carbonate needs two moles of acid, so acid moles are twice carbonate moles, divided by the average volume.
++ 2|Errors|Air in the tip, reading above eye level, wet vessels and passing the end point are avoided.
+# General Practical Chemistry II|Identifying ions and organic groups|inorganic, organic chemistry|general
+S Colour, gas, precipitate, excess. Record each before you conclude.
+## Cations with sodium hydroxide
+t Ion|Precipitate|In excess
+r Cu²⁺|blue|insoluble
+r Fe²⁺|dirty green|insoluble
+r Fe³⁺|red-brown|insoluble
+r Al³⁺|white|dissolves
+r Zn²⁺|white|dissolves
+l Ammonia in excess separates them: zinc dissolves, aluminium does not.
+## Anions
+l **Chloride:** silver nitrate, white, soluble in ammonia. **Sulphate:** barium chloride, white, insoluble in acid. **Nitrate:** brown ring.
+## Organic groups
+t Group|Test
+r C=C|bromine water loses colour
+r Aldehyde|Tollens' silver mirror
+r Carboxylic acid|gas with NaHCO₃
+r Phenol|violet with FeCl₃
+## Questions
+q White precipitate with NaOH, soluble in excess of NaOH and of ammonia. Name the ion.
+a Zn²⁺.
+q A liquid gives orange with 2,4-DNPH but no silver mirror. What is it?
+a A ketone.
+E 10|Describe a scheme to identify an unknown salt, using copper(II) sulphate as an example.
++ 2|First look|Colour, form and solubility are recorded. Blue crystals suggest copper(II), and heating gives water and a white solid.
++ 2|Test for cation|Sodium hydroxide gives a blue precipitate, insoluble in excess. Ammonia gives a blue precipitate that dissolves to deep blue.
++ 2|Confirm|A flame test gives green-blue.
++ 2|Test for anion|Barium chloride with dilute hydrochloric acid gives a white precipitate, so sulphate is present.
++ 2|Report|Test, observation and inference are written in three columns, and the conclusion follows only from them.
+# General Practical Physics I|Mechanics and heat experiments|physics, statistics|general
+S Plan the graph before the experiment. The slope is the answer.
+## Instruments
+t Instrument|Reads to
+r Metre rule|1 mm
+r Vernier caliper|0.1 mm
+r Micrometer|0.01 mm
+## Three standard experiments
+t Experiment|Plot|Slope
+r Spiral spring|extension against load|1/k
+r Loaded spring|T² against m|4π²/k
+r Moments|1/x or x against load|weight of rule
+## Heat
+f m_1c_1(\theta_1-\theta)=m_2c_2(\theta-\theta_2)
+l Stir, insulate, correct for cooling.
+## Questions
+q T² against m has slope 1.58 s²/kg. Find k.
+a 39.5 ÷ 1.58 = 25 N/m.
+q A vernier with zero error +0.02 cm reads 2.46 cm. Find the true value.
+a 2.44 cm.
+E 10|Describe an experiment to find the force constant of a spring by two methods and compare them.
++ 2|Static method|Known masses are hung on the spring, and extension is read with a pointer and rule during loading and unloading.
++ 2|Static result|Load is plotted against extension within the elastic limit. The slope is the force constant.
++ 2|Dynamic method|A mass is set to oscillate vertically with small amplitude and 20 oscillations are timed for several masses.
++ 2|Dynamic result|T² is plotted against mass. The force constant is 4π² divided by the slope, and the intercept shows the effective mass of the spring.
++ 2|Comparison|The two values should agree within error. Timing error is reduced by many swings, and parallax by reading at eye level.
+# General Practical Physics II|Electricity and optics experiments|physics, mathematics|general
+S Connect with the switch open. Check polarity. Take readings quickly.
+## Circuit work
+l **Ammeter in series, voltmeter in parallel.**
+f R=\frac VI\qquad \rho=\frac{RA}{L}
+## Metre bridge and potentiometer
+f \frac XR=\frac{l}{100-l}\qquad \frac{E_1}{E_2}=\frac{l_1}{l_2}
+## Optics
+f n=\frac{\sin i}{\sin r}\qquad \frac1f=\frac1u+\frac1v
+l Plot sin i against sin r: the slope is n.
+## Questions
+q A bridge balances at 40 cm with R = 6 Ω in the other gap. Find X.
+a 6 × 40 ÷ 60 = 4 Ω.
+q Object at 30 cm, real image at 60 cm. Find f.
+a 20 cm.
+E 10|Describe how to find the e.m.f. and internal resistance of a cell.
++ 2|Circuit|The cell is joined in series with a key, ammeter and variable resistor, with a voltmeter across the cell.
++ 2|Readings|The resistor is changed and at least six pairs of V and I are taken, with the key closed only while reading.
++ 2|Theory|V = E − Ir.
++ 2|Graph|V is plotted against I. The intercept on the V axis is E and the slope is −r.
++ 2|Precautions|Contacts are clean, zero errors are corrected and current is kept small so that the cell does not run down or heat.
+# Inorganic Chemistry I|Main group trends and coordination|general chemistry, analysis|general
+S Position in the table predicts oxide, bond and oxidation state.
+## Down a group
+l The **lower oxidation state** becomes more stable: Pb²⁺, Tl⁺. This is the inert pair effect.
+## First members differ
+l Li, Be, B, N, O and F are small, have no d orbitals and form strong bonds. **Diagonal pairs:** Li and Mg, Be and Al.
+## Crystal field
+l Octahedral: d splits into lower t₂g and upper e_g.
+f CFSE=(-0.4\,n_{t_{2g}}+0.6\,n_{e_g})\Delta_o
+l Strong ligands such as CN⁻ give **low spin**; weak ones such as F⁻ give high spin.
+f \mu=\sqrt{n(n+2)}\ \text{BM}
+## Questions
+q [Fe(CN)₆]⁴⁻ is d⁶. How many unpaired electrons?
+a None. It is low spin.
+q Find the spin-only moment for 5 unpaired electrons.
+a √35 = 5.92 BM.
+E 15|Discuss crystal field theory for octahedral complexes and use it to explain colour and magnetism.
++ 3|Basis|Ligands are treated as point charges. In a free ion five d orbitals have equal energy; in an octahedral field those that point at ligands rise and the others fall.
++ 3|Splitting|The gap Δo separates t₂g, lowered by 0.4Δo, from e_g, raised by 0.6Δo. It depends on ligand, metal charge and period.
++ 3|High and low spin|If Δo is less than the pairing energy, electrons spread out. If greater, they pair in t₂g. The choice arises for d⁴ to d⁷.
++ 3|Colour|An electron absorbs visible light to cross the gap, and the complementary colour is seen. d⁰ and d¹⁰ ions are colourless.
++ 3|Magnetism and limits|Unpaired electrons give moments near √(n(n + 2)). The theory ignores covalent bonding, which ligand field theory includes.
+# Organic Chemistry I|Mechanism before memory|general chemistry, biochemistry|general
+S Electron-rich attacks electron-poor. Draw the arrow from the electrons.
+## Four mechanisms
+t Type|Favoured by
+r S_N1|tertiary, polar solvent; racemic product
+r S_N2|primary, strong nucleophile; inversion
+r E1|tertiary, heat, weak base
+r E2|strong base, heat
+## Carbocations
+l Stability: **tertiary > secondary > primary**. They may rearrange.
+## Markovnikov
+l H goes to the carbon with more H, because the more stable cation forms. Peroxide with HBr reverses this.
+## Isomers
+l A carbon with four different groups is chiral. n centres: at most 2ⁿ isomers.
+## Questions
+q Propene and HBr: name the product.
+a 2-Bromopropane.
+q Which reacts faster by S_N2: CH₃Br or (CH₃)₃CBr?
+a CH₃Br. Bulk blocks the back of the tertiary one.
+E 15|Compare the SN1 and SN2 mechanisms.
++ 2|Definition|Both are nucleophilic substitutions, in which a nucleophile replaces a leaving group on saturated carbon.
++ 3|SN2|The nucleophile attacks from the back as the group leaves, in one step. Rate depends on both substances.
++ 3|SN1|The leaving group departs first, in the slow step, to give a carbocation, which the nucleophile then attacks. Rate depends on the substrate only.
++ 3|Stereochemistry|SN2 inverts the centre. SN1 gives both forms, because the flat cation is attacked from either side.
++ 4|Factors|Primary substrates, strong nucleophiles and polar aprotic solvents favour SN2. Tertiary substrates and polar protic solvents favour SN1. A good leaving group such as iodide helps both, and heat with strong base leads to elimination.
+# Physical Chemistry I|Energy, rate and equilibrium|mathematics, physics|general
+S Thermodynamics says whether. Kinetics says how fast.
+## Will it go?
+f \Delta G=\Delta H-T\Delta S\qquad \Delta G^\circ=-RT\ln K
+## Heat
+l **Hess:** the enthalpy change is the same by any route.
+## Rate
+f \ln\frac{[A]_0}{[A]}=kt\qquad t_{1/2}=\frac{0.693}{k}\quad\text{(first order)}
+f \ln\frac{k_2}{k_1}=\frac{E_a}{R}\left(\frac1{T_1}-\frac1{T_2}\right)
+## Cells
+f E=E^\circ-\frac{0.0592}{n}\log Q
+## Questions
+q ΔH = +60 kJ, ΔS = +200 J/K. Above what temperature is it spontaneous?
+a 60 000 ÷ 200 = 300 K.
+q A first-order reaction has half-life 20 minutes. What remains after 1 hour?
+a One eighth.
+E 15|Discuss the effect of temperature, concentration and catalyst on rate and on equilibrium.
++ 2|Two questions|Rate concerns speed and equilibrium concerns final composition. A factor may change one without the other.
++ 4|Temperature|Rate rises because more molecules exceed the activation energy, by the Arrhenius equation. K rises with temperature for endothermic reactions and falls for exothermic ones.
++ 3|Concentration and pressure|Rate rises in line with the rate law. Equilibrium shifts to oppose the change, but K is constant.
++ 3|Catalyst|It gives a path of lower activation energy and speeds both directions equally, so K and yield are unchanged.
++ 3|Example|In the Haber process low temperature favours ammonia but is too slow, so about 450 °C, 200 atmospheres and iron are used as a compromise.
+# Environmental Microbiology|Microbes in water, waste and soil|public health, ecology|general
+S Microbes both spread disease through the environment and clean it.
+## Is the water safe?
+l **E. coli** shows recent faecal contamination. Drinking water: **none in 100 mL**.
+l Test order: **presumptive, confirmed, completed.**
+## Sewage
+t Stage|Does
+r Primary|settles solids
+r Secondary|microbes oxidise organic matter
+r Tertiary|removes nutrients and pathogens
+f BOD_5=\frac{D_1-D_2}{P}
+l D₁ and D₂: oxygen before and after 5 days. P: fraction of sample.
+## Bioremediation
+l **Biostimulation:** add nutrients. **Bioaugmentation:** add microbes.
+## Questions
+q Oxygen falls from 8.0 to 3.0 mg/L with 2 percent sample. Find BOD.
+a 5.0 ÷ 0.02 = 250 mg/L.
+q Why test for E. coli and not for typhoid directly?
+a It is always present in faeces in large number and is easy to detect; pathogens are few and irregular.
+E 15|Discuss bioremediation of oil-polluted soil in the Niger Delta.
++ 2|Definition|Bioremediation is the use of microorganisms or plants to break down pollutants to less harmful substances.
++ 3|Organisms|Pseudomonas, Rhodococcus, Alcanivorax and fungi such as Aspergillus use hydrocarbons as carbon and energy source.
++ 4|Factors|Oxygen, moisture, temperature, pH near 7, and nitrogen and phosphorus control the rate. A C:N:P ratio near 100:10:1 is often used. Straight chains break down faster than large aromatic rings.
++ 3|Methods|Landfarming, biopiles, bioventing and composting are used. Nutrients or selected organisms are added, and soil is turned.
++ 3|Merits and limits|It is cheap and causes little damage, but is slow, may leave tar, and depends on site. In Ogoniland, monitoring and community involvement are essential.
+# Pharmaceutical Microbiology|Keeping medicines sterile and effective|pharmacy, industry|general
+S A medicine must be free of harmful microbes, and an antibiotic must be proved active.
+## Sterilisation
+t Method|Condition|For
+r Autoclave|121 °C, 15 min|water-based, dressings
+r Hot air|160 °C, 2 h|glass, oils
+r Filter|0.22 µm|heat-sensitive liquids
+r Gamma|25 kGy|plastic syringes
+f F_0=\Delta t\sum10^{(T-121)/10}
+## Tests on products
+l **Sterility test, pyrogen (LAL) test, preservative efficacy, microbial limit.**
+## Activity of antimicrobials
+l **MIC:** least that stops growth. **MBC:** least that kills. MBC/MIC of 4 or less: bactericidal.
+## Questions
+q MIC is 2 and MBC is 64 µg/mL. Cidal or static?
+a Static. The ratio is 32.
+q A solution is sterile but causes fever when injected. Why?
+a Endotoxin. It survives autoclaving and passes filters.
+E 15|Discuss methods of sterilisation used in the pharmaceutical industry and how each is monitored.
++ 2|Definition|Sterilisation is the destruction or removal of all living organisms, including spores. A sterility assurance level of one in a million is required.
++ 3|Moist heat|Steam at 121 °C for 15 minutes coagulates protein. It is the first choice for aqueous products and dressings. Geobacillus stearothermophilus is the indicator.
++ 3|Dry heat|160 °C for two hours oxidises cells and suits glass, oils and powders. 250 °C for 30 minutes destroys pyrogens. Bacillus atrophaeus is the indicator.
++ 4|Cold methods|Gamma radiation at 25 kGy and ethylene oxide suit plastics. Filtration through 0.22 µm suits heat-sensitive solutions but does not remove endotoxin.
++ 3|Monitoring|Physical records, chemical indicators and biological indicators are combined, and filters are tested by bubble point. Batches are released only when all agree.
+# Final Year Project|From topic to defence|research methods, communication|general
+S One clear question, a method that can answer it, and honest results.
+## Choosing
+l Narrow, useful, possible with the time, money and data that you have.
+s Weak: "Malaria in Nigeria". Better: "Use of bed nets by pregnant women attending one clinic in Akure".
+## Chapters
+t Chapter|Answers
+r 1 Introduction|What is the problem?
+r 2 Literature|What is known, and what is missing?
+r 3 Method|What did you do?
+r 4 Results|What did you find?
+r 5 Discussion|What does it mean?
+## Sample size
+f n=\frac{Z^2pq}{d^2}
+## Defence
+l Ten slides, ten minutes. Know why you chose each method, and what you would change.
+## Questions
+q p = 0.5, d = 0.05, Z = 1.96. Find n.
+a 3.84 × 0.25 ÷ 0.0025 = 384.
+q You copied two sentences and changed four words. Is it plagiarism?
+a Yes. Write it in your own words and cite the source.
+E 15|Discuss how to write a sound research proposal in your field.
++ 2|Purpose|A proposal shows that a question is worth asking and that the plan can answer it.
++ 3|Problem and objectives|The background leads to a gap, and general and specific objectives are stated so that each can be measured.
++ 2|Literature|Recent studies are compared and grouped by theme, not listed one after another.
++ 4|Method|Design, place, population, sample size, sampling, instruments, validity, procedure and analysis are described so that another person could repeat the work.
++ 2|Ethics|Consent, confidentiality, safety and approval are covered.
++ 2|Plan and references|A timetable and budget are given, and one referencing style is used throughout.

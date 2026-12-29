@@ -1,0 +1,636 @@
+# Bacteriology|Identifying and understanding pathogens|medicine, immunology|general
+S Stain, shape, oxygen, enzyme, toxin. This order identifies most pathogens.
+## Gram-positive rods
+t Organism|Disease|Clue
+r Bacillus anthracis|anthrax|spore, capsule
+r Clostridium tetani|tetanus|drumstick spore
+r Clostridium botulinum|paralysis|canned food
+r Corynebacterium diphtheriae|diphtheria|grey throat membrane
+## Enteric rods
+l Lactose used: E. coli, Klebsiella. Not used: Salmonella, Shigella, Proteus.
+l Shigella does not move. Proteus swarms and splits urea.
+## Toxins
+t |Exotoxin|Endotoxin
+r Made of|protein|lipid A
+r Heat|destroyed|stable
+r Vaccine|toxoid|none
+## Questions
+q Non-lactose fermenter, moves, makes H₂S, from a patient with long fever. Name it.
+a Salmonella Typhi.
+q Which toxin causes flaccid and which causes spastic paralysis?
+a Botulinum flaccid; tetanus spastic.
+E 15|Discuss bacterial virulence factors with examples.
++ 2|Definition|Virulence factors are products or structures that help a bacterium cause disease.
++ 3|Attachment and entry|Pili of gonococci and adhesins of E. coli bind cells. Invasins let Shigella enter.
++ 3|Avoiding defence|Capsules of pneumococcus prevent phagocytosis, protein A of S. aureus binds antibody the wrong way, and IgA protease cuts antibody.
++ 3|Enzymes|Coagulase, hyaluronidase, streptokinase and urease help survival and spread.
++ 4|Toxins|Exotoxins are proteins with specific action, such as cholera toxin, which raises cyclic AMP. Endotoxin is lipid A of Gram-negative cells and causes fever and shock.
+# Food Microbiology|Spoilage, poisoning and fermentation|public health, industry|general
+S What grows depends on the food and on the store: water, pH, temperature, air.
+## Danger zone
+l **5 to 60 °C.** Keep hot food hot and cold food cold.
+## Poisoning by time
+t Organism|Starts after|Food
+r S. aureus|1 to 6 h|cream, meat pie
+r B. cereus|1 to 6 h, vomiting|reheated rice
+r C. perfringens|8 to 16 h|large pots of meat
+r Salmonella|12 to 72 h|egg, chicken
+## Nigerian fermentation
+t Food|From|Main organism
+r Ogi|maize|Lactobacillus, yeast
+r Garri|cassava|lactic acid bacteria
+r Iru|locust bean|Bacillus subtilis
+r Palm wine|palm sap|Saccharomyces, Zymomonas
+## Questions
+q Guests vomit 3 hours after eating meat pie that stood all day. Name the likely organism.
+a Staphylococcus aureus. Its toxin is already in the food.
+q Why does reheating not make it safe?
+a The toxin resists heat.
+E 15|Discuss the intrinsic and extrinsic factors that affect the growth of microorganisms in food.
++ 2|Introduction|Intrinsic factors belong to the food and extrinsic factors to the place of storage.
++ 5|Intrinsic|These are water activity, pH, nutrients, oxidation-reduction potential, natural inhibitors such as lysozyme, and physical barriers such as peel. Bacteria need water activity above about 0.9 and moulds about 0.7.
++ 4|Extrinsic|These are temperature, relative humidity and gas. Psychrotrophs grow in a refrigerator, and carbon dioxide slows moulds.
++ 2|Interaction|Lactic acid bacteria lower pH and stop others, as in ogi and yoghurt.
++ 2|Application|Hurdle technology combines mild salt, acid, heat and chilling, so that quality is kept while growth stops.
+# Microbial Ecology|Communities, cycles and biofilms|ecology, environment|general
+S In nature microbes live together. One's waste is another's food.
+## Cycles
+t Step|Organism
+r Nitrogen fixing|Rhizobium, Azotobacter
+r Nitrification|Nitrosomonas, then Nitrobacter
+r Denitrification|Pseudomonas
+r Sulphate reducing|Desulfovibrio
+r Methane making|archaea
+## Biofilm
+l **Attach, multiply, mature, disperse.** Cells inside resist antibiotics up to 1000 times more.
+l **Quorum sensing:** genes switch on when numbers are high.
+## Extremes
+l Hot: thermophiles, source of Taq. Salt: halophiles. Acid: acidophiles.
+## The uncultured
+l Under **1 percent** of environmental microbes grow on plates. 16S rRNA sequencing shows the rest.
+## Questions
+q Plate count is 10⁶ and microscope count 10⁸ per gram. Why?
+a Most cells do not grow on that medium, or are dead.
+q A catheter infection returns after antibiotics. Why?
+a Biofilm. The catheter must be removed.
+E 15|Discuss the interactions between microorganisms, and between microorganisms and plants.
++ 2|Introduction|Interactions may help, harm or not affect the partners, and they decide the make-up of communities.
++ 4|Positive|In mutualism both gain, as in lichens. In syntrophy one uses the hydrogen of another. In commensalism one gains, as when facultative cells use up oxygen for anaerobes.
++ 4|Negative|Competition, antibiosis as by Streptomyces, parasitism as by phage and Bdellovibrio, and predation by protozoa reduce numbers.
++ 3|With plants|Rhizobium in legume nodules exchanges fixed nitrogen for sugar. Mycorrhizal fungi supply phosphate.
++ 2|Use|These are applied in biofertiliser, biological control and probiotics.
+# Microbial Genetics and Molecular Biology|Control of genes and mutation|genetics, biochemistry|general
+S A bacterium makes a protein only when it pays.
+## Lac operon
+t Glucose|Lactose|Lac genes
+r high|absent|off
+r high|present|low
+r low|present|**high**
+r low|absent|off
+## Trp operon
+l On by default. Tryptophan switches it off.
+## Mutation
+l UV: thymine dimers. Base analogues: transitions. Acridines: frameshift.
+l **Ames test:** back mutation of Salmonella his⁻ shows a mutagen.
+## Repair
+l Photoreactivation, excision, mismatch, SOS (makes errors).
+## Questions
+q The lac repressor gene is deleted. What happens without lactose?
+a The enzymes are made anyway, if glucose is low.
+q Mutants appeared before contact with phage. Which experiment showed this?
+a The fluctuation test of Luria and Delbrück.
+E 15|Describe the lac operon as a model of gene regulation.
++ 2|Operon|It is a group of genes under one promoter and operator. Jacob and Monod described it in 1961.
++ 3|Parts|lacZ codes for beta-galactosidase, lacY for permease and lacA for transacetylase. lacI codes for the repressor.
++ 3|Negative control|Without lactose the repressor binds the operator and blocks polymerase. Allolactose binds the repressor and releases it.
++ 4|Positive control|When glucose is low, cyclic AMP rises and binds CAP, which helps polymerase to bind. So strong expression needs lactose present and glucose absent.
++ 3|Mutants and use|lacI⁻ and operator mutants are always on, and super-repressor mutants always off. Lac promoters with IPTG are used to make recombinant proteins.
+# Mycology|Fungi that feed, heal and harm|medicine, agriculture|general
+S Classify by sexual spore. Treat by the difference in membrane: ergosterol.
+## Groups
+t Group|Sexual spore|Example
+r Mucoromycota|zygospore|Rhizopus
+r Ascomycota|ascospore in ascus|yeast, Penicillium
+r Basidiomycota|basidiospore|mushroom, Cryptococcus
+## Infections
+t Depth|Example
+r Surface|ringworm
+r Under the skin|sporotrichosis
+r Deep|histoplasmosis
+r Opportunist|Candida, Aspergillus
+## Drugs
+l **Azoles** block ergosterol synthesis. **Amphotericin B** binds it. **Echinocandins** block glucan.
+## Mycotoxin
+l **Aflatoxin B₁** from *Aspergillus flavus* on damp groundnut and maize: liver cancer.
+## Questions
+q An HIV patient has meningitis; India ink shows capsules. Name the fungus.
+a Cryptococcus neoformans.
+q Why are antifungals more toxic than antibacterials?
+a Fungi are eukaryotes, like us, so there are fewer different targets.
+E 15|Discuss the economic importance of fungi.
++ 2|Introduction|Fungi are eukaryotes with chitin walls that feed by absorption.
++ 4|Useful|They give bread, beer, cheese, mushrooms, penicillin, ciclosporin, citric acid and enzymes. They decompose litter, and mycorrhizae feed plants.
++ 4|Harm to crops and food|Black pod of cocoa, usually grouped with fungi although caused by the oomycete Phytophthora, rust, smut and yam rot reduce yield. Moulds spoil bread and grain.
++ 3|Harm to health|Ringworm and candidiasis are common, Cryptococcus and Aspergillus kill weak patients, and aflatoxin causes liver cancer.
++ 2|Control|Drying of grain, resistant varieties, fungicides, sorting of nuts and early treatment are used.
+# Parasitology I|Life cycles decide control|zoology, medicine|general
+S Find the stage that infects, and break the cycle there.
+## Protozoa
+t Parasite|Infects by|Disease
+r Plasmodium|sporozoite, mosquito|malaria
+r Entamoeba|cyst, food|dysentery
+r Trypanosoma brucei|tsetse fly|sleeping sickness
+r Giardia|cyst, water|diarrhoea
+## Worms
+t Parasite|Infects by
+r Ascaris|eggs swallowed
+r Hookworm|larva through skin
+r Schistosoma|cercaria in water
+r Onchocerca|blackfly
+r Taenia|undercooked meat
+## Diagnosis
+l Malaria: thick film finds, thin film names. *S. haematobium*: egg with **end spine** in urine near noon.
+## Questions
+q A boy who swims in a dam passes blood in urine. What do you look for?
+a Schistosoma haematobium eggs.
+q Which malaria parasites relapse, and why?
+a P. vivax and P. ovale. Hypnozoites stay in the liver.
+E 15|Describe the life cycle of Plasmodium falciparum and relate it to the disease and its control.
++ 4|In humans|An infected female Anopheles injects sporozoites, which enter liver cells within an hour and form merozoites in about a week. These invade red cells and develop through ring, trophozoite and schizont, and burst the cell about every 48 hours.
++ 2|Gametocytes|Some merozoites form male and female gametocytes, which a mosquito takes up.
++ 3|In the mosquito|Gametes fuse to a zygote, which becomes an ookinete and then an oocyst. Sporozoites reach the salivary glands in about 10 to 14 days.
++ 3|Disease|Rupture of red cells causes fever and anaemia. Infected cells stick to small vessels, which leads to cerebral malaria.
++ 3|Control|Nets and spraying stop the mosquito, artemisinin combinations kill blood stages, primaquine kills gametocytes, and vaccines act on sporozoites.
+# Soil Microbiology|The living part of soil|agriculture, ecology|general
+S A fertile soil is a working community, not only a store of minerals.
+## Numbers
+l One gram may hold 10⁸ to 10⁹ bacteria. Most live in the **rhizosphere**, the zone at the root.
+## Organic matter
+l Wide **C:N** (over 30): microbes take nitrogen from soil. Narrow (under 20): nitrogen is released.
+## Fixing nitrogen
+f N_2+8H^++8e^-+16ATP\rightarrow2NH_3+H_2+16ADP
+l Nitrogenase is destroyed by oxygen. **Leghaemoglobin** protects it.
+## Phosphate
+l Mycorrhizae and *Bacillus* make it available.
+## Questions
+q Sawdust, C:N 400, is dug in and maize turns yellow. Why?
+a Microbes used the soil nitrogen. Add fertiliser or compost first.
+q A cut nodule is pink. What does it show?
+a Active leghaemoglobin, so nitrogen is being fixed.
+E 15|Discuss biological nitrogen fixation and its importance to Nigerian agriculture.
++ 2|Definition|It is the change of atmospheric N₂ to ammonia by prokaryotes with the enzyme nitrogenase.
++ 3|Types|Symbiotic fixers are Rhizobium with legumes, Frankia with some trees, and Anabaena with Azolla. Free-living ones are Azotobacter and Clostridium.
++ 4|Nodule formation|Roots release flavonoids, rhizobia answer with Nod factors, the root hair curls, an infection thread forms, and bacteroids fix nitrogen in the nodule in exchange for carbon.
++ 2|Biochemistry|Each N₂ needs 16 ATP. Leghaemoglobin keeps oxygen low.
++ 4|Importance|Cowpea, groundnut and soybean may add tens of kilograms of nitrogen per hectare, which lowers fertiliser cost. Rotation, intercropping and inoculants raise yield, but acid soil and low phosphorus limit it.
+# Immunology and Immunochemistry|Recognise, respond, remember|medicine, biochemistry|general
+S Innate is fast and general. Adaptive is slower, specific and remembers.
+## Antibodies
+t Class|Role
+r IgG|crosses placenta; most in blood
+r IgM|first; five units
+r IgA|secretions, breast milk
+r IgE|allergy, worms
+## T cells
+l **CD4** helps, sees MHC II. **CD8** kills, sees MHC I.
+## Hypersensitivity
+t Type|Example
+r I, IgE|anaphylaxis
+r II, antibody on cell|transfusion reaction
+r III, complexes|serum sickness
+r IV, T cells|Mantoux
+## Tests
+l **ELISA:** enzyme and colour. **Agglutination:** clumping of particles. **Flow cytometry:** counts CD4.
+## Questions
+q A newborn has IgM against rubella. What does it show?
+a Infection before birth. Maternal IgM does not cross.
+q Mantoux swells at 48 hours and not at once. Why?
+a T cells must collect: type IV.
+E 15|Compare primary and secondary immune responses and explain how vaccines use the difference.
++ 3|Primary|On first contact there is a lag of about 5 to 10 days. IgM appears first, then IgG at low level and low affinity.
++ 3|Secondary|On second contact memory cells respond in 1 to 3 days with much more IgG of high affinity, for longer.
++ 3|Basis|Clonal selection chooses the matching cells, and class switching and affinity maturation in germinal centres improve antibody.
++ 3|Vaccines|A harmless form of antigen produces memory. Types are live attenuated, killed, subunit, toxoid, conjugate, vector and mRNA.
++ 3|Practice|Boosters raise memory, adjuvants strengthen response, and high coverage gives herd protection. Live vaccines are avoided in severe immune deficiency and pregnancy.
+# Industrial Microbiology|Growing microbes for profit|chemical engineering, biochemistry|general
+S Strain, medium, fermenter, recovery. Cost is often greatest in recovery.
+## Products
+t Product|Organism
+r Penicillin|Penicillium chrysogenum
+r Citric acid|Aspergillus niger
+r Ethanol|Saccharomyces cerevisiae
+r Glutamate|Corynebacterium glutamicum
+## Culture type
+l **Batch:** closed. **Fed-batch:** feed added; used for penicillin. **Continuous:** steady, D equals growth rate.
+f D=\frac FV\qquad \mu=\frac{\mu_{max}S}{K_s+S}
+## Metabolites
+l **Primary:** during growth. **Secondary:** after growth slows.
+## Questions
+q F = 20 L/h and V = 100 L. Find D and say what happens if µ_max = 0.15 per hour.
+a D = 0.2 per hour. Cells wash out.
+q Why is penicillin made by fed-batch?
+a Much glucose at once stops its synthesis.
+E 15|Describe the industrial production of penicillin.
++ 2|Strain|High-yield mutants of Penicillium chrysogenum are kept freeze-dried and grown from spores through stages of increasing volume.
++ 3|Medium|Corn steep liquor, slowly fed glucose or lactose, salts and phenylacetic acid as side-chain precursor are used.
++ 4|Fermentation|An aerated stirred tank runs at about 25 °C and pH 6.5 for about a week. Growth comes first and penicillin, a secondary metabolite, follows. Foam and sterility are controlled.
++ 4|Recovery|Mycelium is filtered off, the broth is cooled and acidified, penicillin is extracted into solvent, passed back to alkaline buffer, and crystallised as a salt.
++ 2|Use|Penicillin G is changed to 6-APA, from which ampicillin and amoxicillin are made. Quality and sterility are tested.
+# Microbial Physiology and Metabolism|How cells get energy and grow|biochemistry, industry|general
+S Energy comes from electrons moving to an acceptor. The acceptor names the metabolism.
+## Three ways
+t Way|Final acceptor|ATP
+r Aerobic respiration|O₂|most
+r Anaerobic respiration|NO₃⁻, SO₄²⁻|less
+r Fermentation|organic molecule|2 per glucose
+## Pathways
+l **EMP**, **pentose phosphate**, **Entner-Doudoroff** (Pseudomonas, 1 ATP).
+## Fermentation products
+l Yeast: ethanol. Lactobacillus: lactate. E. coli: mixed acids. Enterobacter: butanediol.
+## Transport
+l **Group translocation:** sugar gains phosphate as it enters.
+## Questions
+q Yeast grown with air uses less sugar than without air. Why?
+a Respiration gives more ATP for each glucose: the Pasteur effect.
+q E. coli is methyl red positive and VP negative. Why?
+a It makes stable mixed acids, not butanediol.
+E 15|Compare aerobic respiration, anaerobic respiration and fermentation in bacteria.
++ 2|Common start|All begin with oxidation of a substrate, often by glycolysis, and must regenerate NAD⁺.
++ 4|Aerobic respiration|Pyruvate enters the citric acid cycle, and electrons pass through a chain to oxygen. The proton gradient drives ATP synthase, with up to about 38 ATP for each glucose in bacteria.
++ 4|Anaerobic respiration|The chain ends in nitrate, sulphate or carbon dioxide. Less energy is released, and denitrification and sulphide formation result.
++ 3|Fermentation|There is no chain. An organic molecule such as pyruvate takes the electrons and only two ATP are made at substrate level.
++ 2|Importance|Products are used in food, fuel and identification, and the processes drive the nitrogen and sulphur cycles.
+# Pathogenic Microbiology|From entry to disease|medicine, immunology|general
+S Reservoir, exit, transfer, entry, host. Break one link and infection stops.
+## Dose and virulence
+l **ID₅₀:** infects half. **LD₅₀:** kills half. Shigella needs 10 to 100 cells; cholera about 10⁸ if stomach acid is normal.
+## Course
+l **Incubation, prodrome, illness, decline, recovery.**
+## Nigerian priorities
+t Disease|Agent|Spread
+r Lassa fever|arenavirus|Mastomys rat, body fluids
+r Cholera|V. cholerae|water
+r Meningitis|N. meningitidis|droplets, dry season
+r Typhoid|S. Typhi|food, carriers
+## Specimens
+l Before antibiotics, sterile container, labelled, to the laboratory quickly.
+## Questions
+q Blood culture for typhoid is best in which week? Stool?
+a Blood in the first; stool in the second and third.
+q A cook without symptoms spreads typhoid. What is he?
+a A carrier, usually with bacteria in the gallbladder.
+E 15|Discuss Lassa fever: cause, transmission, features, diagnosis, treatment and control.
++ 2|Cause|Lassa virus is an arenavirus with RNA in two segments, first found in Lassa town, Borno State, in 1969.
++ 3|Transmission|The rat Mastomys natalensis sheds it in urine. People are infected by food, dust or handling, and by body fluids in hospital. Cases rise in the dry season.
++ 3|Features|After 6 to 21 days there is fever, sore throat, chest pain and vomiting. Severe cases bleed and go into shock. Deafness may remain.
++ 2|Diagnosis|RT-PCR and antigen or IgM ELISA are done in a high-containment laboratory.
++ 2|Treatment|Early ribavirin is commonly used, though evidence is limited, with fluid and organ support.
++ 3|Control|Food is covered, rats are kept out, standard and barrier nursing are used, contacts are followed for 21 days, and NCDC is notified.
+# Principles of Epidemiology and Public Health|Study design and cause|statistics, medicine|general
+S An association is not yet a cause. Exclude chance, bias and confounding first.
+## Designs, weak to strong
+l Case report, cross-sectional, case-control, cohort, **randomised trial**, systematic review.
+## Outbreak curve
+t Shape|Source
+r One sharp peak|common point
+r Several rising peaks|person to person
+f \text{attack rate}=\frac{\text{ill}}{\text{exposed}}\times100
+## Herd protection
+f H=1-\frac1{R_0}
+## Bradford Hill
+l Strength, consistency, **time order**, dose-response, plausibility.
+## Questions
+q R₀ of measles is 15. What coverage of immunity is needed?
+a 93 percent.
+q Coffee drinkers have more lung cancer. Name the likely confounder.
+a Smoking.
+E 15|Compare case-control and cohort studies, with an example of each.
++ 2|Direction|A case-control study starts with disease and looks back at exposure. A cohort starts with exposure and follows to disease.
++ 3|Case-control|It suits rare disease and long latency, is quick and cheap, and gives an odds ratio. Recall and selection bias are the main dangers.
++ 3|Cohort|It suits rare exposure, shows time order, gives incidence and relative risk, but is long, costly and loses people.
++ 4|Examples|Comparing past use of herbal mixture in patients with kidney failure and in controls is a case-control study. Following smokers and non-smokers for twenty years is a cohort, as Doll and Hill did.
++ 3|Choice|The question, frequency of disease, time, money and ethics decide. A nested case-control study joins the merits of both.
+# Fundamentals of Nuclear Physics|Decay, binding and reactions|physics, medicine|general
+S Nuclei change to reach lower energy. The mass lost is the energy given.
+## Decay
+f N=N_0e^{-\lambda t}\qquad T_{1/2}=\frac{0.693}{\lambda}\qquad A=\lambda N
+t Type|Z|A
+r Alpha|−2|−4
+r Beta minus|+1|0
+r Beta plus, capture|−1|0
+r Gamma|0|0
+## Energy
+f E=\Delta m\,c^2,\quad 1\text{ u}=931.5\text{ MeV}
+l Binding per nucleon is greatest near **iron**, about 8.8 MeV.
+## Equilibrium
+l Parent lives longer than daughter: activity becomes equal or nearly so. This is how a **Tc-99m generator** works.
+## Questions
+q Tc-99m, half-life 6 h, 800 MBq at 8 am. Activity at 8 pm?
+a 200 MBq.
+q Mass defect is 0.0304 u in helium-4. Find binding energy per nucleon.
+a 28.3 MeV ÷ 4 = 7.1 MeV.
+E 15|Discuss nuclear fission and fusion, using the binding energy curve.
++ 3|Curve|Binding energy per nucleon rises steeply from light nuclei, reaches about 8.8 MeV near iron and falls slowly to 7.6 at uranium. Reactions that move towards iron release energy.
++ 4|Fission|A heavy nucleus such as uranium-235 absorbs a slow neutron and splits to two fragments with two or three neutrons and about 200 MeV. A chain reaction is controlled by moderator and control rods.
++ 4|Fusion|Light nuclei such as deuterium and tritium join to helium and release 17.6 MeV. Very high temperature is needed to overcome repulsion, as in stars.
++ 2|Comparison|Fusion gives more energy for each unit of mass and less long-lived waste, but control is still being developed.
++ 2|Uses|Fission gives power and medical isotopes such as molybdenum-99.
+# Medical Instrumentation|From body signal to display|electronics, physiology|general
+S Sense, amplify, filter, convert, show. Safety comes before all.
+## Signals
+t Signal|Size|Frequency
+r ECG|1 mV|0.05 to 150 Hz
+r EEG|10 to 100 µV|0.5 to 40 Hz
+r EMG|0.1 to 5 mV|10 to 500 Hz
+## Amplifier
+f CMRR=20\log\frac{A_d}{A_{cm}}
+l Mains hum appears on both leads. High CMRR removes it.
+## Ultrasound
+f d=\frac{ct}{2}\qquad \Delta f=\frac{2fv\cos\theta}{c}
+## Pulse oximeter
+l Red **660 nm** and infrared **940 nm**.
+## Electrical safety
+l About 50 µA directly to the heart can cause fibrillation.
+## Questions
+q An echo returns after 52 µs, c = 1540 m/s. Find the depth.
+a 4.0 cm.
+q Why may an oximeter read 98 percent in carbon monoxide poisoning?
+a It cannot tell carboxyhaemoglobin from oxyhaemoglobin.
+E 15|Describe the electrocardiograph: electrodes, amplifier, recording and sources of interference.
++ 2|Signal|The ECG is the body surface potential of the heart, about 1 mV.
++ 3|Electrodes and leads|Silver-silver chloride electrodes with gel change ionic to electronic current. Ten electrodes give twelve leads: three limb, three augmented and six chest.
++ 4|Amplifier|An instrumentation amplifier has high input impedance and a CMRR above 80 to 100 dB. A driven right leg reduces common voltage, and isolation protects the patient.
++ 3|Processing|Filters pass 0.05 to 150 Hz for diagnosis, the signal is sampled at 500 Hz or more, and recorded at 25 mm/s and 10 mm/mV.
++ 3|Interference|Mains hum, muscle tremor, poor contact and movement disturb the trace. Clean skin, relaxed patient, proper earthing and filters reduce them.
+# Non-Ionizing Radiation|Ultrasound, MRI, laser, light|medical physics, safety|general
+S No ions, but heat and other effects. Dose still matters.
+## MRI
+f f=\gamma B,\quad \gamma=42.58\text{ MHz/T for hydrogen}
+l **T1:** return along the field; fat bright. **T2:** loss of phase; water bright.
+l Dangers: iron objects, pacemakers, heating (SAR), noise.
+## Ultrasound
+f Z=\rho c\qquad R=\left(\frac{Z_2-Z_1}{Z_2+Z_1}\right)^2
+l Attenuation about 0.5 to 1 dB per cm per MHz. High frequency: better detail, less depth.
+## Laser
+t Laser|Use
+r CO₂|cutting, absorbed by water
+r Nd:YAG|deep coagulation
+r Excimer|cornea
+## Questions
+q Find the hydrogen frequency at 1.5 T.
+a 63.9 MHz.
+q Why is gel needed in ultrasound?
+a Air reflects nearly all sound, as its impedance is very different from skin.
+E 15|Explain the physical principles of magnetic resonance imaging and its safety.
++ 3|Alignment|Hydrogen nuclei have spin. In a strong field slightly more align with it, giving a net magnetisation, and they precess at the Larmor frequency.
++ 3|Excitation|A radio pulse at this frequency tips the magnetisation, and a signal is induced in a coil as it returns.
++ 3|Relaxation|T1 is recovery along the field and T2 the loss of phase across it. Tissues differ, so choice of TR and TE gives contrast.
++ 3|Position|Gradient fields make frequency and phase depend on place, and Fourier transform forms the image.
++ 3|Safety|There is no ionising radiation, but iron objects become missiles, implants may fail or heat, noise is high and gadolinium is used with care in kidney disease. Patients and staff are screened.
+# Nuclear Application in Medicine, Industry and Research|Choosing the right isotope|nuclear physics, safety|general
+S Match half-life, radiation and chemistry to the job.
+## Medicine
+t Isotope|Use|Half-life
+r Tc-99m|imaging|6 h
+r F-18|PET|110 min
+r I-131|thyroid treatment|8 days
+r Co-60|teletherapy, sterilising|5.27 y
+f \frac1{T_{eff}}=\frac1{T_{phys}}+\frac1{T_{biol}}
+## Industry
+l Gauging thickness: beta or gamma. Weld radiography: Ir-192. Leak tracing. Well logging.
+## Research
+l Carbon-14 dating, half-life 5730 years. Neutron activation. Labelled molecules.
+## Questions
+q T_phys = 8 days, T_biol = 24 days. Find the effective half-life.
+a 6 days.
+q Why is Tc-99m good for imaging?
+a 140 keV gamma, no beta, short life, and it joins many compounds.
+E 15|Discuss the peaceful uses of nuclear techniques in Nigeria.
++ 2|Introduction|Radioisotopes and radiation are used in health, industry, farming, water and research, under the Nigerian Nuclear Regulatory Authority.
++ 4|Medicine|Technetium scans show bone, heart and kidney. Iodine-131 treats thyroid disease. Linear accelerators and cobalt units treat cancer in a small number of centres.
++ 4|Industry|Gamma radiography tests welds of pipelines, gauges control level and thickness, and sources are used in well logging.
++ 3|Agriculture and water|Irradiation gives new crop varieties and controls insects by sterile males, and food is preserved. Isotopes trace groundwater.
++ 2|Problems|Few trained staff, cost of machines, power supply, security of sources and waste need attention.
+# Physics of Diagnostic Radiology|Making and controlling the X-ray image|physics, anatomy|general
+S kVp sets penetration and contrast. mAs sets quantity.
+## Production
+l Bremsstrahlung (continuous) and characteristic lines. About **99 percent becomes heat**.
+f E_{max}=\text{kVp in keV}\qquad I\propto kVp^2\times mAs
+## Interaction
+l **Photoelectric:** Z³/E³, gives contrast. **Compton:** gives scatter.
+f I=I_0e^{-\mu x}\qquad HVL=\frac{0.693}\mu
+## Distance
+f I_2=I_1\left(\frac{d_1}{d_2}\right)^2
+## CT number
+f HU=1000\times\frac{\mu-\mu_w}{\mu_w}
+l Air −1000, water 0, bone above about 400.
+## Questions
+q HVL is 3 mm Al. What passes through 9 mm?
+a One eighth.
+q Dose rate is 4 mGy/h at 1 m. At 2 m?
+a 1 mGy/h.
+E 15|Discuss the factors that affect image quality and patient dose in radiography.
++ 3|Contrast|It depends on differences in thickness, density and atomic number. Lower kVp raises photoelectric absorption and contrast but also dose.
++ 3|Scatter|It lowers contrast. Collimation, compression, grids and air gaps reduce it, but a grid needs more mAs.
++ 3|Sharpness|Focal spot size, object to detector distance and movement cause blur. Short exposure and close contact improve it.
++ 3|Noise|Few photons give a grainy image. More mAs reduces noise and increases dose.
++ 3|Optimising|High kVp for the chest, filtration, correct positioning, automatic exposure and diagnostic reference levels keep dose as low as reasonably achievable.
+# Physics of Therapeutic Radiology|Dose to the tumour, not to the patient|radiobiology, dosimetry|general
+S Aim from many directions. The dose adds only where beams cross.
+## Machine
+l Linear accelerator: electrons, target, flattening, collimator. Photons of 6 to 18 MV.
+## Depth dose
+f PDD=\frac{D_d}{D_{max}}\times100
+l Depth of maximum: Co-60 0.5 cm, 6 MV 1.5 cm, 18 MV about 3 cm. This spares skin.
+## Volumes
+l **GTV** seen, **CTV** adds spread, **PTV** adds movement and set-up.
+## Fractions
+f BED=nd\left(1+\frac{d}{\alpha/\beta}\right)
+## Brachytherapy
+l Source inside or near the tumour. Ir-192 for cervix. Dose falls quickly with distance.
+## Questions
+q 25 fractions of 2 Gy, α/β = 10. Find BED.
+a 50 × 1.2 = 60 Gy.
+q PDD at 10 cm is 67 percent. To give 2 Gy there, what is D_max?
+a 2.99 Gy.
+E 15|Describe the stages of treating a patient with external beam radiotherapy and the role of the medical physicist.
++ 3|Preparation|After diagnosis and staging, the patient is fixed in a repeatable position with masks or supports, and marked.
++ 3|Imaging and contouring|A CT scan is taken, joined with MRI or PET if needed, and the oncologist draws target volumes and organs at risk.
++ 4|Planning|Beam energy, angle, weight, wedges or multileaf shapes are chosen. IMRT and VMAT shape dose. The plan is judged by dose-volume histograms.
++ 3|Checking and delivery|Monitor units are checked independently, position is verified with images, and treatment is given in daily fractions.
++ 2|Physicist|The physicist calibrates beams, runs quality assurance, checks plans, and ensures radiation protection.
+# Physiology and Anatomy for Medical Physics|The body as a physicist meets it|radiology, therapy|general
+S Know which organs are sensitive, where they lie and how they move.
+## Densities
+t Tissue|Density g/cm³
+r Lung|0.26
+r Fat|0.92
+r Muscle, soft tissue|1.04 to 1.06
+r Cortical bone|1.85
+## Movement
+l Diaphragm moves 1 to 2 cm in quiet breathing. Lung and liver targets move with it.
+## Function used in imaging
+l **Thyroid** takes iodine. **Bone** takes phosphate. **Kidney** filters DTPA. **Tumour and brain** take glucose (FDG).
+## Sensitive organs
+l Marrow, bowel, gonads, lens. Nerve and muscle resist more.
+## Questions
+q Why does the heart appear hot on FDG-PET in some patients?
+a Heart muscle uses glucose after a meal. Fasting reduces it.
+q Why does lung need special dose calculation?
+a Low density lets more radiation pass and scatters less.
+E 10|Discuss the anatomy and physiology needed to plan radiotherapy of the lung.
++ 2|Anatomy|The right lung has three lobes and the left two. Lymph drains to the hilum and mediastinum.
++ 2|Organs at risk|The heart, spinal cord, oesophagus and healthy lung lie near.
++ 2|Movement|Tumours near the diaphragm move most. 4D CT, breath hold or gating reduce error.
++ 2|Density|Low density changes absorption and build-up, so algorithms with correction are used.
++ 2|Effects|Pneumonitis is related to the volume that receives 20 Gy, and the cord limit is about 45 to 50 Gy in normal fractions.
+# Radiation Detection and Dosimetry|Counting and measuring dose|electronics, nuclear physics|general
+S First ask what you need: count, energy or dose. Then choose the detector.
+## Detectors
+t Detector|Best for
+r Ion chamber|dose, calibration
+r Geiger tube|finding contamination
+r NaI(Tl)|gamma counting, camera
+r HPGe|fine energy detail
+r TLD, OSL|personal dose
+## Dose
+f D=\frac{E}{m}\ \text{(Gy)}\qquad H=\sum w_RD\ \text{(Sv)}\qquad E=\sum w_TH_T
+l w_R: photons and electrons 1, protons 2, alpha 20.
+## Counting
+f \sigma=\sqrt N\qquad n=\frac{m}{1-m\tau}
+## Questions
+q How many counts give a 1 percent error?
+a 10 000.
+q Lung receives 2 mGy from alpha particles. Find the equivalent dose.
+a 40 mSv.
+E 15|Describe the regions of the voltage curve of a gas-filled detector and the instruments that use them.
++ 2|Construction|A gas chamber has a central anode and a cathode wall. Radiation forms ion pairs that move to the electrodes.
++ 3|Recombination and ionisation|At low voltage ions recombine. In the ionisation region all primary ions are collected, current is steady, and dose is measured accurately.
++ 3|Proportional|Multiplication occurs but the pulse stays in proportion to energy, so alpha and beta can be told apart.
++ 4|Geiger region|Each event starts a full avalanche, so pulses are large and equal. It is sensitive but gives no energy and has long dead time, about 100 µs, with quench gas to stop repeats.
++ 3|Choice|Ion chambers calibrate beams, proportional counters measure low activity and neutrons, and Geiger counters search for contamination.
+# Radiation Protection|Justify, optimise, limit|law, radiobiology|general
+S Time, distance, shielding. And a reason for every exposure.
+## Three principles
+l **Justification, optimisation (ALARA), dose limits.**
+## Limits, ICRP
+t Person|Effective dose
+r Worker|20 mSv a year, mean of 5 years
+r Public|1 mSv a year
+r Fetus of worker|1 mSv for the rest of pregnancy
+l Lens of the eye, workers: 20 mSv a year. **Patients have no limit**, but have reference levels.
+## Shielding
+f B=\left(\tfrac12\right)^{x/HVL}
+## Areas
+l **Controlled:** rules and monitoring. **Supervised:** checked.
+## Questions
+q 8 mSv/h must become 1 mSv/h. How many half-value layers?
+a 3.
+q A worker at 1 m receives 40 µSv/h. He moves to 2 m and works half the time. By what factor does dose fall?
+a 8.
+E 15|Discuss the design of radiation protection for a hospital X-ray department in Nigeria.
++ 2|Legal basis|The Nigerian Nuclear Regulatory Authority licenses the site, and a radiation safety officer is appointed.
++ 4|Room|Size, workload, use and occupancy factors decide shielding. Primary walls commonly need about 2 mm lead equivalent, doors and windows match the walls, and the control panel is shielded.
++ 3|Equipment|Tube leakage is below 1 mGy/h at 1 m, with filtration, collimation, warning lights and yearly quality tests.
++ 3|Staff|Dosemeters are worn, lead aprons and distance are used, holding of patients is avoided and pregnant staff are reassigned.
++ 3|Patients and public|Each request is justified, pregnancy is asked about, repeats are reduced, children receive adapted settings, and signs in local languages are displayed.
+# Radiobiology|What dose does to cells|biology, radiotherapy|general
+S Damage is to DNA. Outcome depends on dose, time, oxygen and the cell.
+## Action
+l **Direct:** hits DNA; alpha. **Indirect:** through OH radicals; about two thirds of X-ray damage.
+## Survival
+f S=e^{-(\alpha D+\beta D^2)}
+l α/β: tumour and early tissue about 10; late tissue about 3 Gy.
+## The Rs
+l **Repair, redistribution, repopulation, reoxygenation, radiosensitivity.**
+## Effects
+t Kind|Threshold|Example
+r Tissue reaction|yes|burn, cataract
+r Stochastic|none assumed|cancer
+f OER=\frac{D_{hypoxic}}{D_{oxic}}\approx3
+## Questions
+q α = 0.3, β = 0.03, D = 2 Gy. Find survival.
+a e^{−0.72} = 0.49.
+q Why does fractionation spare late tissue?
+a It repairs more between small doses, as its α/β is low.
+E 15|Discuss the biological basis of fractionated radiotherapy.
++ 2|Definition|Fractionation is division of the total dose into many small doses, commonly 2 Gy a day, five days a week.
++ 3|Repair|Normal cells repair sublethal damage between fractions better than many tumours. Late tissue gains most, because its α/β is low.
++ 3|Redistribution and reoxygenation|Surviving cells move into sensitive phases, G₂ and M. Hypoxic tumour cells gain oxygen as the tumour shrinks.
++ 3|Repopulation|Normal tissue replaces cells, but tumours also grow, faster after about four weeks, so gaps in treatment are avoided.
++ 4|Schemes|Hyperfractionation spares late tissue, accelerated treatment opposes repopulation, and hypofractionation suits breast and prostate, whose α/β may be low, and saves visits.
+# Biostatistics|Summarise, compare, conclude|epidemiology, research|general
+S Type of data and number of groups decide the test.
+## Describe
+f s=\sqrt{\frac{\sum(x-\bar x)^2}{n-1}}\qquad SE=\frac{s}{\sqrt n}
+l Skewed data: use the **median**.
+## Which test?
+t Question|Test
+r Two means|t-test
+r Three or more means|ANOVA
+r Two proportions, counts|chi-square
+r Two measurements related|correlation
+## Confidence
+f 95\%\ CI=\bar x\pm1.96\,SE
+## Errors
+l **Type I:** false alarm (α). **Type II:** missed effect (β). Power = 1 − β.
+## Questions
+q Mean 120, s = 15, n = 100. Find the 95 percent interval.
+a 120 ± 2.94: 117.1 to 122.9.
+q A trial interval for relative risk is 0.8 to 1.3. Is the effect significant?
+a No. It includes 1.
+E 15|Explain hypothesis testing with a worked example from health research.
++ 3|Hypotheses|The null hypothesis states no difference, and the alternative states a difference. The level of significance, usually 0.05, is set before the study.
++ 3|Choice of test|Type of data, number of groups, pairing and distribution decide it.
++ 4|Example|Mean haemoglobin is 11.0 g/dL in 50 women given iron and 10.4 in 50 not given, with s = 1.2 in each. SE = 1.2√(2/50) = 0.24, so t = 0.6/0.24 = 2.5.
++ 2|Decision|With 98 degrees of freedom the critical value is about 1.98. As 2.5 is greater, p is below 0.05 and the null hypothesis is rejected.
++ 3|Interpretation|A significant result may be small in practice, so effect size and confidence interval are reported. Errors of both types and bias are considered.
+# Introductory Physiology and Blood|Blood as tissue and test|haematology, medicine|general
+S Three numbers describe most anaemias: Hb, MCV, reticulocytes.
+## Red cell indices
+f MCV=\frac{PCV\times10}{RBC}\qquad MCHC=\frac{Hb\times100}{PCV}
+t MCV|Think of
+r Low|iron lack, thalassaemia
+r Normal|blood loss, sickle cell, chronic disease
+r High|B12 or folate lack
+## Stopping bleeding
+l **Vessel contracts, platelet plug, fibrin.**
+l PT: extrinsic. APTT: intrinsic; long in haemophilia.
+## Blood groups
+l Antigen on the cell, antibody in plasma. Cross-match before transfusion.
+## Questions
+q PCV 30 percent, RBC 4.0 × 10¹²/L. Find MCV.
+a 75 fL: low.
+q Group B blood is needed. Which donors are possible for red cells?
+a B and O.
+E 15|Discuss haemostasis and the laboratory tests used to investigate a bleeding patient.
++ 2|Definition|Haemostasis is the arrest of bleeding while blood stays fluid in vessels.
++ 3|Primary|The vessel constricts. Platelets adhere to collagen through von Willebrand factor, release ADP and thromboxane, and form a plug.
++ 4|Coagulation|Tissue factor and VIIa start the process and activate X. Thrombin then activates V, VIII and XI, and changes fibrinogen to fibrin, which XIII cross-links.
++ 2|Control|Antithrombin, protein C and plasmin limit the clot.
++ 4|Tests|Platelet count and film, PT for the extrinsic path, APTT for the intrinsic path, fibrinogen and D-dimer are used. Long APTT that corrects on mixing suggests factor deficiency such as haemophilia.
+# Research Methodology|Design, sample, ethics|statistics, project|general
+S A good conclusion cannot come from a poor design.
+## Variables
+l **Independent:** you change it. **Dependent:** you measure it. **Confounder:** affects both.
+## Sampling
+t Method|How
+r Simple random|equal chance
+r Stratified|random within groups
+r Cluster|whole groups
+r Convenience|whoever is there: weak
+## Quality
+l Control, blinding, randomising, repeat.
+## Ethics
+l Helsinki: consent, benefit, confidentiality, review committee.
+## Questions
+q Laboratory staff know which samples are from patients. What bias, and what cure?
+a Observer bias. Blind them.
+q Population 4000: 60 percent women. Sample 200, stratified. How many women?
+a 120.
+E 15|Discuss sampling methods, their merits and their limits.
++ 2|Meaning|Sampling is choosing part of a population so that results may apply to the whole.
++ 5|Probability methods|Simple random gives equal chance but needs a full list. Systematic takes every kth item. Stratified ensures that each group is represented. Cluster and multistage reduce travel but raise error.
++ 3|Non-probability methods|Convenience, purposive, quota and snowball are quick and suit qualitative work or hidden groups, but cannot support general statements.
++ 3|Sample size|It depends on expected proportion or variation, precision, confidence and power, with allowance for refusal.
++ 2|Errors|Sampling error falls with size. Selection bias and non-response do not.
