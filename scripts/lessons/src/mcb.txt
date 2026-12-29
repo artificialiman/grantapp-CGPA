@@ -1,0 +1,143 @@
+@MCB102|1|Laboratory layout and storage|Laboratory-Layout-and-Storage|chemical reactivity, microbiology, first aid
+spine Keep spills in, keep unauthorised people out, and keep incompatible chemicals apart. || Three aims explain every rule. Keep spills in. Keep unauthorised people out. Keep incompatible chemicals apart.
+## The room
+t Part|Rule|Reason|| Learn each rule with its reason.
+r Walls|fully enclosed; washable paint|contain spills; easy to clean || Walls enclose the laboratory, and are painted so that they can be washed.
+r Doors|self-closing; lockable|keep people and insects out || Doors close by themselves.
+r Windows|insect screens, if they open|insects carry disease || Windows that open have insect screens.
+r Floor|one piece, sealed, curved up the wall|no gaps for liquid || The floor is one piece, and curves up at the wall.
+l Tiles and wood are poor floors. Liquid enters the joints and the grain. || Tiles and wood are unsuitable, because liquid enters the joints.
+## Sinks and benches
+t Part|Rule|| 
+r Hand-wash sink|near the exit; wash hands before leaving || The hand-wash sink is near the exit.
+r Sink edge|a raised lip, so that spills do not enter the drain || A raised lip keeps spills out of the drain.
+r Bench top|seamless, resists chemicals; not wood || Bench tops are seamless, and resist chemicals.
+r Shelves|a front lip; never above a sink || Shelves have a lip, and are never placed above a sink.
+## Exits and space
+t Space|Least width|| Numbers are easy marks.
+r Ordinary aisle|24 inches (61 cm) || An ordinary aisle, twenty-four inches.
+r Main exit aisle; space at the door|36 inches (91 cm) || A main exit aisle, thirty-six inches.
+r Between benches|5 feet; 6 feet for teaching || Between benches, five feet. In a teaching laboratory, six.
+l Doors in high-hazard rooms open **outward**, in the direction of escape. || In hazardous rooms, doors open in the direction of escape.
+n Widths are given in inches and feet, with rules on earthquakes.|These come from a United States building code. Local rules may differ. Learn the figures as the notes give them. || An annotation. These widths come from a United States code. Local rules may differ. Learn the figures as the notes give them.
+## Floor plans
+t Plan|Main point|| Three plans are named.
+r Straight|uses walls well; free movement || The straight plan uses the walls well.
+r Diagonal|supervisor can see all students || The diagonal plan makes supervision easy.
+r Angular|curved fittings; often in research laboratories || The angular plan uses curved fittings.
+## Storing chemicals
+l **Label** every container: name, hazard, date received, expiry date. || Label every container with its name, hazard and dates.
+l **Below eye level**, especially corrosives. Not on the floor. || Store chemicals below eye level, but not on the floor.
+l **Old stock in front**, so that it is used first. || Place older stock in front, so that it is used first.
+l Away from sunlight and heat. || Keep it away from sunlight and heat.
+l **Secondary container:** holds at least **110%** of the largest bottle. || A secondary container should hold at least one hundred and ten per cent of the bottle's volume.
+## Group by hazard, not by alphabet
+t Group|Store|Keep away from|| Store by hazard class, never in alphabetical order.
+r Flammable|flammables cabinet|oxidisers, heat || Flammables in a flammables cabinet.
+r Mineral acids|corrosives cabinet|bases, metals, cyanides || Mineral acids in a corrosives cabinet.
+r Oxidisers|dry and separate|organic matter || Oxidisers away from organic matter.
+r Highly toxic|locked cabinet|acids, for cyanides || Highly toxic substances in a locked cabinet.
+l **Exception:** ethanoic acid is an acid that also burns. Keep it with flammables, away from nitric acid. || Ethanoic acid is an exception. It is an acid, but it burns, so it is kept with flammables.
+## Two dangerous pairs
+e NaCN + HCl -> HCN + NaCl || Cyanide with acid releases hydrogen cyanide, a deadly gas.
+e NaClO + 2HCl -> Cl_2 + NaCl + H_2O || Bleach with acid releases chlorine.
+l So cyanides and bleach are never stored beside acids. || So neither is stored beside acids.
+## Refrigerators and fume hoods
+l Never keep flammables in an ordinary refrigerator. A spark from its switch can light the vapour. || Never keep flammables in an ordinary refrigerator. A spark can light the vapour.
+l Never keep food in a chemical refrigerator. Label the outside. || Never keep food with chemicals.
+l A fume hood is for work, not storage. Bottles block the air flow. || A fume hood is not a store. Bottles block the air flow.
+## Moving chemicals
+l Use a rubber or plastic carrier, or a trolley with raised edges. || Carry bottles in a bucket carrier, or on a trolley with raised edges.
+l Strap gas cylinders upright on a cylinder trolley, **cap on**. Never roll or drag them. || Strap gas cylinders upright on a trolley, with the cap on. Never roll them.
+## Questions
+q A bottle holds 2.5 L. What is the least volume of its secondary container? || A bottle holds two point five litres. What is the least volume of its secondary container?
+f 2.5 \times 1.10 = 2.75\ \text{L} || Multiply by one point one. Two point seven five litres.
+q A store keeps chemicals in alphabetical order. Give one danger. || A store keeps its chemicals in alphabetical order. Give one danger.
+a Acetic acid may stand beside ammonium nitrate, an oxidiser. Incompatible chemicals end up together. || Incompatible chemicals may stand side by side, such as acetic acid and ammonium nitrate.
+## Working backwards
+q Vapour in a refrigerator exploded overnight. State what was stored and which rule was broken. || In reverse. Vapour in a refrigerator exploded overnight. What was stored, and which rule was broken?
+a A flammable liquid, such as ether, in a refrigerator not made for flammables. || A flammable liquid, in a refrigerator not made for flammables.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Aisle; exit aisle|24 in; 36 in || 
+r Secondary container|110% || 
+r Order of storage|hazard class || 
+r Old stock|in front || 
+r Cyanide + acid|hydrogen cyanide || 
+r Gas cylinder|strapped, upright, capped || 
+
+@MCB102|2|Laboratory documents and records|Laboratory-Documents-and-Records|quality control, scientific method, computing
+spine A document tells you what to do. A record shows what was done. || A document tells you what to do. A record shows what was done.
+## Document or record
+t |Document|Record|| Set them side by side.
+r Purpose|gives instructions|gives evidence || A document gives instructions. A record gives evidence.
+r Time|before the work|during or after the work || 
+r Can it change?|yes, by a new version|no; it is permanent || A document is revised. A record is not changed.
+r Examples|SOP, quality manual|calibration check, sample log || 
+## Three levels of document
+t Level|Answers|| Three levels, from general to exact.
+r Policy|what do we intend? || A policy says what the laboratory intends.
+r Process|how does it happen? || A process shows how it happens, often as a flow chart.
+r Procedure|how do I do this step? || A procedure gives each step.
+## The SOP
+l **Standard operating procedure:** step-by-step written instructions for one task. || A standard operating procedure gives written steps for one task.
+l **Purpose:** the task is done the same way, whoever does it. || Its purpose is that the task is done the same way by everyone.
+t An SOP should show|| 
+r title, number and version || It shows a title, a number and a version.
+r purpose and scope || 
+r materials and safety || 
+r the steps, in order || 
+r author, approval signature, date || And it carries an approval signature and a date.
+## Quality manual and personnel files
+t Document|Holds|| 
+r Quality manual|the whole quality system, for staff and auditors || The quality manual describes the whole quality system.
+r Personnel file|qualifications and training of each person || A personnel file holds training and qualifications.
+## Records to keep
+t Record|Shows|| Five records are common.
+r Equipment log|cleaning, maintenance, faults || 
+r Calibration check|that a balance or pipette reads correctly || A calibration check shows that an instrument reads correctly.
+r Sample log|what came in, when, from whom || 
+r Control test|that the method worked that day || A control test shows that the method worked that day.
+r Test record|method, result, signature || 
+## How to correct a record
+l Draw **one line** through the error, so that it can still be read. || Draw one line through the error, so that it can still be read.
+l Write the correct value, then sign and date it. || Write the correct value. Sign and date it.
+l **Never** erase, overwrite or use correction fluid. || Never erase it, and never use correction fluid.
+## Document control
+e Write -> Review -> Approve -> Issue -> Revise -> Withdraw || Document control follows a document from writing to withdrawal.
+l Only the **current version** stays in use. Old copies are removed or marked. || Only the current version stays in use.
+## Why control matters
+t Benefit|In practice|| Four benefits.
+r Efficiency|documents are found quickly || 
+r Compliance|records are ready for an audit || 
+r Security|only the right people see private data || 
+r Quality|results can be traced and trusted || Results can be traced and trusted.
+## Paper or electronic
+t |Paper|Electronic|| 
+r Cost to start|low|higher || Paper is cheap to start.
+r Finding a file|slow|fast || Electronic files are found quickly.
+r Risk|fire, loss, misfiling|power loss, data theft; needs back-up || Both carry risk. Electronic systems need back-up.
+## Standards
+t Standard|For|| Match each standard to its purpose.
+r ISO 9001|quality management in any organisation || I S O nine thousand and one, quality management anywhere.
+r ISO/IEC 17025|testing and calibration laboratories || One seven zero two five, testing and calibration laboratories.
+r ISO 15189|medical laboratories || One five one eight nine, medical laboratories.
+r ISO/IEC 17043|proficiency testing providers || One seven zero four three, proficiency testing.
+r GLP|non-clinical safety studies || Good laboratory practice, non-clinical safety studies.
+n ISO 17043:2010 is given as the standard for proficiency testing.|A 2023 edition has replaced it. || An annotation. The notes cite the twenty ten edition of one seven zero four three. A twenty twenty-three edition has replaced it.
+## Questions
+q Sort these: SOP, calibration check, quality manual, sample log. || Sort these into documents and records. S O P, calibration check, quality manual, sample log.
+a Documents: SOP, quality manual. Records: calibration check, sample log. || Documents, the S O P and the quality manual. Records, the calibration check and the sample log.
+q A blank form for recording temperature is filled in. What has changed? || A blank temperature form is filled in. What has changed?
+a The blank form is a document. Once filled in, it is a record. || The blank form is a document. Once filled in, it is a record.
+## Working backwards
+q Two technicians get different results from one sample because they used different versions of an SOP. Which control failed? || In reverse. Two technicians used different versions of an S O P, and got different results. Which control failed?
+a Withdrawal of the old version. || Withdrawal of the old version.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Document|instruction; can be revised || 
+r Record|evidence; permanent || 
+r Policy, process, procedure|what, how it happens, how to do it || 
+r Error in a record|one line, sign, date || 
+r ISO/IEC 17025|testing and calibration || 
+r ISO 15189|medical laboratories || 

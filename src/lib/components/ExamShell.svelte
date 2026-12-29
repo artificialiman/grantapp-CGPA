@@ -291,7 +291,7 @@
 
 	.exam-progress-label {
 		font-family: var(--font-mono);
-		font-size: 0.78rem;
+		font-size: 0.875rem;
 		color: var(--muted);
 	}
 
@@ -369,7 +369,7 @@
 	}
 
 	.confidence-label {
-		font-size: 0.78rem;
+		font-size: 0.875rem;
 		color: var(--muted);
 		margin-right: 0.4rem;
 	}
@@ -382,19 +382,19 @@
 		border: 1px solid var(--border-2);
 		color: var(--muted);
 		font-family: var(--font-mono);
-		font-size: 0.75rem;
+		font-size: 0.875rem;
 		cursor: pointer;
 	}
 
 	.confidence-dot.active {
 		background: var(--accent);
 		border-color: var(--accent);
-		color: #000;
+		color: var(--accent-contrast);
 		font-weight: 700;
 	}
 
 	.explanation {
-		font-size: 0.85rem;
+		font-size: 0.95rem;
 		line-height: 1.5;
 		color: var(--muted);
 		background: var(--surface-2);

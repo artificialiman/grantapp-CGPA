@@ -100,7 +100,7 @@
 		padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
 		background: var(--surface);
 		border-top: 1px solid var(--border-2);
-		font-size: 0.88rem;
+		font-size: 0.95rem;
 	}
 	.actions {
 		display: flex;

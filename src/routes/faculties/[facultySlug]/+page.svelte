@@ -34,11 +34,11 @@
 	.wrap {
 		max-width: 760px;
 		margin: 0 auto;
-		padding: 2rem;
+		padding: 1.5rem clamp(1rem, 4vw, 2rem) 4rem;
 	}
 
 	.breadcrumb {
-		font-size: 0.8rem;
+		font-size: 0.95rem;
 		color: var(--muted);
 		margin-bottom: 1rem;
 	}
@@ -57,7 +57,6 @@
 
 	.page-title {
 		font-size: clamp(1.75rem, 4vw, 2.5rem);
-		letter-spacing: -0.03em;
 		margin-bottom: 2rem;
 		border-left: 4px solid var(--accent);
 		padding-left: 0.85rem;
@@ -98,7 +97,7 @@
 
 	.dept-meta {
 		font-family: var(--font-mono);
-		font-size: 0.72rem;
+		font-size: 0.875rem;
 		color: var(--muted);
 		white-space: nowrap;
 		flex-shrink: 0;

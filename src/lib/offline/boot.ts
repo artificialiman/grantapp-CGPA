@@ -5,7 +5,7 @@
 //      comes back online.
 // Weekly updates are NOT done here: they need the student's yes first (E5).
 import { packsStore } from './db';
-import { installStarter, syncAttempts } from './sync';
+import { applyPlan, fetchManifest, installStarter, syncAttempts } from './sync';
 
 export function bootOffline(): () => void {
 	let stopped = false;
@@ -31,4 +31,62 @@ export function bootOffline(): () => void {
 		stopped = true;
 		window.removeEventListener('online', flush);
 	};
+}
+
+let working = false;
+/**
+ * First visit to the dashboard: put this department's question banks and lessons on the phone, so every test and
+ * lesson in it opens with no network. Only what is missing is fetched. A newer version of a bank already saved is an
+ * update, and updates ask first (UpdatePrompt).
+ */
+export async function saveForDepartment(p: { courses: { packKey: string | null }[]; lessons: { slug: string }[] }): Promise<void> {
+	if (working || !navigator.onLine) return;
+	working = true;
+	try {
+		const want = new Set(p.courses.map((c) => c.packKey).filter(Boolean));
+		const held = new Set((await packsStore.getAll()).map((x) => x.key));
+		if (Array.from(want).some((k) => !held.has(k as string))) {
+			const manifest = await fetchManifest();
+			const download = manifest.packs.filter((m) => want.has(m.key) && !held.has(m.key));
+			await applyPlan(manifest, { download, remove: [], bytes: 0, exceedsCeiling: false, upToDate: false });
+		}
+		await saveLessons(p.lessons);
+	} catch {
+		// Weak line or blocked storage. What was saved stays, and the next visit goes on from there.
+	} finally {
+		working = false;
+	}
+}
+
+// Shared with src/service-worker.ts, which answers from this cache.
+export const LESSON_CACHE = 'lessons-v1';
+const PLAYER = ['/lesson-player/index.html', '/lesson-player/katex.css', '/brand/cap-cream.webp', ...['eb-garamond-latin', 'source-sans-3-latin', 'source-sans-3-latin-ext', 'source-sans-3-greek', 'source-sans-3-extra'].map((f) => `/lesson-player/fonts/${f}-wght-normal.woff2`), ...['Main-Regular', 'Main-Bold', 'Math-Italic', 'Size1-Regular', 'Size2-Regular', 'Size3-Regular', 'Size4-Regular', 'AMS-Regular'].map((f) => `/lesson-player/fonts/KaTeX_${f}.woff2`)];
+const dataUrl = (slug: string) => `/lesson-player/data/${slug}.json`;
+
+/** True when every one of these lessons, and the page that draws them, is on the phone. */
+export async function saveLessons(lessons: { slug: string }[]): Promise<boolean> {
+	if (!lessons.length || !('caches' in window)) return !lessons.length;
+	try {
+		const cache = await caches.open(LESSON_CACHE);
+		let ok = true;
+		for (const url of [...PLAYER, ...lessons.map((l) => dataUrl(l.slug))]) {
+			if (await cache.match(url)) continue;
+			const res = await fetch(url).catch(() => null);
+			if (res?.status === 200) await cache.put(url, res);
+			else ok = false;
+		}
+		return ok;
+	} catch {
+		return false;
+	}
+}
+export async function lessonsSaved(lessons: { slug: string }[]): Promise<number> {
+	if (!('caches' in window)) return 0;
+	try {
+		const cache = await caches.open(LESSON_CACHE);
+		const hits = await Promise.all(lessons.map((l) => cache.match(dataUrl(l.slug))));
+		return hits.filter(Boolean).length;
+	} catch {
+		return 0;
+	}
 }

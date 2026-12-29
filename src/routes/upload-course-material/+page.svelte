@@ -49,7 +49,7 @@
 </script>
 
 <div class="wrap">
-	<h1 class="page-title">Upload Course Material</h1>
+	<h1 class="page-title">Upload course material</h1>
 	<p class="page-intro">
 		Send your own institution's notes or past questions and we'll turn them into a study set for
 		you.
@@ -122,12 +122,11 @@
 	.wrap {
 		max-width: 600px;
 		margin: 0 auto;
-		padding: 2rem;
+		padding: 1.5rem clamp(1rem, 4vw, 2rem) 4rem;
 	}
 
 	.page-title {
 		font-size: clamp(1.75rem, 4vw, 2.25rem);
-		letter-spacing: -0.03em;
 		margin-bottom: 0.4rem;
 	}
 
@@ -148,7 +147,7 @@
 	}
 
 	.notice-card p {
-		font-size: 0.85rem;
+		font-size: 0.95rem;
 		color: var(--muted);
 		line-height: 1.5;
 	}
@@ -166,10 +165,8 @@
 
 	.form-group label {
 		font-family: var(--font-mono);
-		text-transform: uppercase;
-		letter-spacing: 0.05em;
 		color: var(--muted);
-		font-size: 0.68rem;
+		font-size: 0.875rem;
 	}
 
 	.form-group textarea {
@@ -179,7 +176,7 @@
 	}
 
 	.form-hint {
-		font-size: 0.72rem;
+		font-size: 0.875rem;
 		color: var(--muted);
 	}
 
@@ -194,7 +191,7 @@
 		display: block;
 		text-align: center;
 		margin-top: 1.25rem;
-		font-size: 0.85rem;
+		font-size: 0.95rem;
 		color: var(--muted);
 	}
 </style>

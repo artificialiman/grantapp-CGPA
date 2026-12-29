@@ -3,6 +3,7 @@
 
 Input : content/{faculty}/{course}.json   (validated by scripts/check-content.py)
 Output: static/packs/manifest.json
+        src/lib/content/packIndex.json  the same list cut to what the screens need, bundled with the app
         static/packs/{faculty}/{course}.{hash8}.json   one pack per course
 
 Decisions this implements (DECISIONS 2026-10-30, INVARIANTS #23-#24):
@@ -34,6 +35,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 OUT = ROOT / "static" / "packs"
+INDEX = ROOT / "src" / "lib" / "content" / "packIndex.json"
 FORMAT = 1
 STARTER_TARGET = 500        # questions in the first install, spread across all faculties
 PACK_MAX_BYTES = 1_500_000  # one course pack; about 10,000 questions with answers is the design ceiling
@@ -218,6 +220,10 @@ def main():
     }
     files["manifest.json"] = (json.dumps(manifest, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode("utf-8")
 
+    index = "[\n" + ",\n".join(
+        json.dumps({k: p[k] for k in ("key", "faculty", "course", "departments", "count")}, ensure_ascii=False) for p in packs
+    ) + "\n]\n"
+
     on_disk = {str(p.relative_to(OUT)) for p in OUT.rglob("*") if p.is_file()} if OUT.exists() else set()
     wanted = set(k.replace("packs/", "", 1) if k.startswith("packs/") else k for k in files)
     stale = on_disk - wanted
@@ -233,6 +239,9 @@ def main():
         elif target.read_bytes() != fresh:
             drift.append(k)
 
+    if not INDEX.exists() or INDEX.read_text(encoding="utf-8") != index:
+        drift.append(str(INDEX.relative_to(ROOT)))
+
     if args.check:
         if stale or drift:
             print("packs are out of date:", sorted(stale | set(drift)))
@@ -247,6 +256,7 @@ def main():
         target = OUT / rel
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(data)
+    INDEX.write_text(index, encoding="utf-8")
     t = manifest["totals"]
     print(f'{t["packs"]} packs, {t["questions"]} questions; starter: {t["starter_packs"]} packs, '
           f'{t["starter_questions"]} questions, {t["starter_gz_bytes"]/1024:.1f} KB compressed')

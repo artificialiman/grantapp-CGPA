@@ -67,12 +67,11 @@
 	.wrap {
 		max-width: 700px;
 		margin: 0 auto;
-		padding: 2rem;
+		padding: 1.5rem clamp(1rem, 4vw, 2rem) 4rem;
 	}
 
 	.page-title {
 		font-size: clamp(1.75rem, 4vw, 2.25rem);
-		letter-spacing: -0.03em;
 		margin-bottom: 0.4rem;
 	}
 
@@ -101,7 +100,7 @@
 	}
 
 	.submission-date {
-		font-size: 0.75rem;
+		font-size: 0.875rem;
 		color: var(--muted);
 	}
 
@@ -112,7 +111,7 @@
 	}
 
 	.submission-notes {
-		font-size: 0.85rem;
+		font-size: 0.95rem;
 		color: var(--muted);
 		white-space: pre-wrap;
 	}
@@ -126,12 +125,12 @@
 	}
 
 	.detected-label {
-		font-size: 0.7rem;
+		font-size: 0.875rem;
 		color: var(--muted);
 	}
 
 	.detected-tag {
-		font-size: 0.72rem;
+		font-size: 0.875rem;
 		background: var(--accent-dim);
 		color: var(--accent);
 		padding: 0.15rem 0.5rem;
