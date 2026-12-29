@@ -1,7 +1,8 @@
 # Grant App Explore
 
 A separate app: 3D models that a student turns, cuts, takes apart and is tested on. It has its own `package.json` and its
-own Vercel project (root directory `explore`), so nothing here adds weight to the CGPA app.
+own Vercel project (root directory `explore`). The CGPA app also serves a copy at `/explore`, made by
+`scripts/build-explore.mjs`. It is downloaded only when a student opens it.
 
     npm install && npm run dev        npm test        npm run build
 

@@ -6,7 +6,7 @@
 	import { saveForDepartment } from '$lib/offline/boot';
 	import YearDeck from '$lib/components/home/YearDeck.svelte';
 	import Icon from '$lib/components/shell/Icon.svelte';
-	import { exploreFor, exploreHref } from '$lib/content/explore';
+	import { EXPLORE_URL, exploreFor, exploreHref } from '$lib/content/explore';
 
 	export let data: PageData;
 	let name = '';
@@ -36,7 +36,7 @@
 	{#if models.length}
 		<nav class="models" aria-label="3D models">
 			<span class="mt"><b>Take it apart</b> 3D models to turn, cut and be tested on</span>
-			<span class="ml">{#each models as m (m.slug)}<a href={exploreHref(m.slug)}>{m.title}</a>{/each}</span>
+			<span class="ml">{#each models as m (m.slug)}<a href={exploreHref(m.slug)} data-sveltekit-reload>{m.title}</a>{/each}<a href={EXPLORE_URL} data-sveltekit-reload>All models</a></span>
 		</nav>
 	{/if}
 	<YearDeck programme={data.programme} />

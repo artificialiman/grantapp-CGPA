@@ -5,6 +5,7 @@
 	import { page } from '$app/stores';
 	import { AUTH_FROZEN } from '$lib/auth/freeze';
 	import { WHATSAPP_URL } from '$lib/content/contact';
+	import { EXPLORE_URL } from '$lib/content/explore';
 	import { currentProgramme } from '$lib/home/programme';
 	import { places, reply } from '$lib/home/navigator';
 	import { chatOpen, thread } from '$lib/stores/chat';
@@ -29,7 +30,8 @@
 		thread.update((t) => [...t.slice(-19), { me: q, text: r.text, cards: r.cards }]);
 		if (r.go) {
 			chatOpen.set(false);
-			await goto(r.go);
+			if (r.go.startsWith(EXPLORE_URL)) location.href = r.go; // its own page, not a screen of this one
+			else await goto(r.go);
 			return;
 		}
 		chatOpen.set(true);

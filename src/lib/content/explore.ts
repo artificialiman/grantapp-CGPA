@@ -1,5 +1,5 @@
-// The 3D models of Grant App Explore (folder explore/, its own site) that suit each department.
-export const EXPLORE_URL = 'https://grantapp-explore.vercel.app/';
+// The 3D models of Grant App Explore (folder explore/, built into static/explore) that suit each department.
+export const EXPLORE_URL = '/explore/index.html';
 type Model = { slug: string; title: string; words: string };
 const M: Record<string, Model> = Object.fromEntries(
 	(
