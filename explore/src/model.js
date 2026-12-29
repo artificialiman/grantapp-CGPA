@@ -1,13 +1,14 @@
 import { Viewer } from './viewer.js';
 import { loadFile } from './load.js';
 import { MODELS, files } from './content/models.js';
+import { size } from './size.js';
 import { CONTENT } from './content/all.js';
 import { base, matches } from './content/parse.js';
 import { paletteFor } from './content/palette.js';
 import { has, mark } from './save.js';
 import { WA, el, esc, ib, icon } from './ui.js';
 
-export function openModel(app, slug, want) {
+export function openModel(app, slug, want, leave) {
 	const m = MODELS.find((x) => x.slug === slug), C = CONTENT[slug], S = C.systems, all = S.flatMap((s) => s.items), body = slug === 'body';
 	const root = el(`<div class="m"><header class="top">${ib('back', 'back', 'All models')}<h1>${m.title}</h1><span class="sp"></span><span class="pg" id="pg"></span></header>
 		<section class="view" aria-label="3D model. Drag to turn, pinch or scroll to zoom, tap a part to name it."><svg class="lines"></svg><div class="say"></div><p class="load"></p>
@@ -24,7 +25,7 @@ export function openModel(app, slug, want) {
 	async function need(id) {
 		if (loaded.has(id)) return loaded.get(id);
 		const job = (async () => {
-			load.textContent = 'Loading ' + (S.find((s) => s.id === id)?.name || 'the outline').toLowerCase() + '…';
+			load.textContent = 'Loading ' + (S.find((s) => s.id === id)?.name || 'the outline').toLowerCase() + ', ' + size(files(m, id)) + '…';
 			const ps = []; for (const f of files(m, id)) for (const p of await loadFile(f)) ps.push({ key: p.name, name: p.name, sys: id, geo: p.geo.clone(), color: tint(colour(id, p.name.toLowerCase()), base(p.name), id), mat: 'plain' });
 			if (dead) return; own(ps); v.add(ps); load.textContent = '';
 		})();
@@ -50,7 +51,7 @@ export function openModel(app, slug, want) {
 	/** Shows one system (or all of them) and fits it to the screen. */
 	async function focus(id, quick) {
 		sys = id; item = null; only = false; quizOff(); bar(); draw();
-		if (id && m.data) await need(id); if (body) { if (id !== 'skeletal') await need('skeletal'); need('integumentary').then(paint, () => {}); }
+		if (id && m.data) await need(id); if (body) { need('integumentary').then(paint, () => {}); }
 		if (dead || sys !== id) return; v.explode && apart(0); paint(); const on = v.parts.filter((p) => p.state === 'on'), near = m.near && !id ? on.filter((p) => p.sys === m.near) : [], ps = near.length ? near : on; v.look(ps, m.view, quick, near.length ? 1.25 : 1.06); const c = m.cuts ? m.cuts[id] : v.cut; if (c) cutOn(c); else if (v.cut) { v.setCut(null); press('cut', false); slider(''); } bar(); draw();
 	}
 	function paint() {
@@ -126,7 +127,7 @@ export function openModel(app, slug, want) {
 		s.querySelector('input').oninput = (e) => v.setCut({ ...v.cut, at: +e.target.value }); s.querySelectorAll('[data-x]').forEach((b) => (b.onclick = () => cutOn({ axis: b.dataset.x, at: 0.5 })));
 	}
 	function apart(k) { if (v.cut) { v.setCut(null); press('cut', false); } press('apart', k > 0); if (!k) { v.setExplode(0); slider(''); return; } const s = slider(`<div class="sl"><span>Apart</span><input type="range" min="0" max="1" step=".01" value="${k}" aria-label="How far apart"></div>`); v.setExplode(k); s.querySelector('input').oninput = (e) => v.setExplode(+e.target.value); if (!body) v.look(v.parts.filter((p) => p.state !== 'off'), null, false, 1.05); }
-	$('#back').onclick = () => (location.hash = ''); $('#reset').onclick = () => { if (v.explode) apart(0); if (v.cut && !m.cut) { v.setCut(null); press('cut', false); slider(''); } v.look(v.parts.filter((p) => p.state !== 'faint' && p.state !== 'off' && (!m.near || sys || p.sys === m.near)), m.view); };
+	$('#back').onclick = leave; $('#reset').onclick = () => { if (v.explode) apart(0); if (v.cut && !m.cut) { v.setCut(null); press('cut', false); slider(''); } v.look(v.parts.filter((p) => p.state !== 'faint' && p.state !== 'off' && (!m.near || sys || p.sys === m.near)), m.view); };
 	$('#cut').onclick = () => { if (v.cut) { v.setCut(null); press('cut', false); slider(''); } else cutOn({ axis: 'z', at: 0.5 }); };
 	$('#apart').onclick = () => apart(v.explode ? 0 : 0.6); $('#names').onclick = () => { names = !names; press('names', names); v.wake(); drawn(); };
 	$('#ghost').onclick = () => { ghost = !ghost; press('ghost', ghost); paint(); }; if (C.solo) $('#ghost').hidden = true;

@@ -269,10 +269,11 @@ is edited.
 ## 2026-12-29: Grant App Explore, a separate app of 3D models
 
 - **Founder:** students of the body, engines, materials and landforms should be able to move through a whole system by hand, as learn-arduino-red.vercel.app does for a board. This one may use any library; the rest of the app stays light. A small CAD section. A separate app.
-- **Where:** folder `explore/`, its own build and its own Vercel project `grantapp-explore` (https://grantapp-explore.vercel.app). CGPA only links to it: a card on the dashboard for the departments it suits, and the chat bar.
+- **Where (founder):** one folder, `explore/`, served twice. CGPA has its own copy at `/explore` (`scripts/build-explore.mjs` runs before every build); https://grantapp-explore.vercel.app stays up as a site of its own. Nothing of it is downloaded until a student opens it. Ways in: a card on the dashboard for the departments it suits, and the chat bar.
 - **13 models and a CAD bench.** Human body (13 systems), heart, brain, female pelvis, kidney, knee; petrol engine, jet, induction motor, distillation column, concrete frame, crystals, landforms. Each part has what it is, facts and use, and is mastered by finding or naming it in a test.
 - **Anatomy is real scan data** under CC BY 4.0 (BodyParts3D; Human Reference Atlas female set). The credit must stay on the home screen and in `ATTRIBUTION.txt`.
 - **Must not fail:** without WebGL the same parts are drawn by plain arithmetic; a model opens with no network once it has been opened before; a failed download says so and offers another try.
 - **Not in the scans:** limb nerves, lymph nodes and vessels, thyroid, lung tissue, liver tissue. The screens say so.
 - **Not checked** by a clinician, engineer or geologist. Not tried on a real phone.
-- Progress is on the phone only and is not in Results.
+- Progress is on the phone only and is not in Results. The two addresses keep separate progress.
+- **Data:** each tile shows its size before it is opened. Directions of surfaces are worked out on the phone, not sent.

@@ -29,21 +29,19 @@ function system(p) {
 function mesh(a, p, ratio, err) {
 	const b = a.buf(p.chunk), v = p.vertexCount;
 	const pos = new Float32Array(b.buffer.slice(b.byteOffset + p.positions, b.byteOffset + p.positions + v * 12));
-	const nrm = new Int16Array(b.buffer.slice(b.byteOffset + p.normals, b.byteOffset + p.normals + v * 6));
 	let idx = new Uint32Array(b.buffer.slice(b.byteOffset + p.indices, b.byteOffset + p.indices + p.indexCount * 4));
 	// join points that share a place, so that a surface can be simplified across its seams
-	const same = new Map(), sum = new Float64Array(v * 3), to = new Uint32Array(v);
-	for (let k = 0; k < v; k++) { const key = [0, 1, 2].map((c) => Math.round(pos[k * 3 + c] * 2e5)).join(); if (!same.has(key)) same.set(key, k); const t = (to[k] = same.get(key)); for (let c = 0; c < 3; c++) sum[t * 3 + c] += nrm[k * 3 + c]; }
-	for (let k = 0; k < v; k++) { const l = Math.hypot(sum[k * 3], sum[k * 3 + 1], sum[k * 3 + 2]) || 1; for (let c = 0; c < 3; c++) nrm[k * 3 + c] = (sum[k * 3 + c] / l) * 32767; }
+	const same = new Map(), to = new Uint32Array(v);
+	for (let k = 0; k < v; k++) { const key = [0, 1, 2].map((c) => Math.round(pos[k * 3 + c] * 2e5)).join(); if (!same.has(key)) same.set(key, k); to[k] = same.get(key); }
 	idx = Uint32Array.from([...Array(idx.length / 3).keys()].flatMap((t) => { const q = [to[idx[t * 3]], to[idx[t * 3 + 1]], to[idx[t * 3 + 2]]]; return q[0] === q[1] || q[1] === q[2] || q[0] === q[2] ? [] : q; }));
 	if (ratio < 1 && idx.length > 240) idx = S.simplify(idx, pos, 3, Math.max(120, Math.floor((idx.length / 3) * ratio) * 3), err)[0];
-	const map = new Map(), P = [], N = [], I = new Uint32Array(idx.length);
+	const map = new Map(), P = [], I = new Uint32Array(idx.length);
 	idx.forEach((k, i) => {
 		let m = map.get(k);
-		if (m === undefined) { m = map.size; map.set(k, m); P.push(pos[k * 3], pos[k * 3 + 1], pos[k * 3 + 2]); N.push(nrm[k * 3], nrm[k * 3 + 1], nrm[k * 3 + 2]); }
+		if (m === undefined) { m = map.size; map.set(k, m); P.push(pos[k * 3], pos[k * 3 + 1], pos[k * 3 + 2]); }
 		I[i] = m;
 	});
-	return { P, N, I };
+	return { P, I };
 }
 /** File: length of the header, the header (JSON), packed vertices, packed indices. Units are metres, y is up. */
 function write(file, a, parts, ratio = 1, err = 0.003) {
@@ -52,18 +50,18 @@ function write(file, a, parts, ratio = 1, err = 0.003) {
 	for (const m of ms) m.P.forEach((x, i) => { lo[i % 3] = Math.min(lo[i % 3], x); hi[i % 3] = Math.max(hi[i % 3], x); });
 	const step = Math.max(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]) / 65535;
 	const nv = ms.reduce((s, m) => s + m.P.length / 3, 0), ni = ms.reduce((s, m) => s + m.I.length, 0);
-	const vb = new Uint8Array(nv * 12), u = new Uint16Array(vb.buffer), s8 = new Int8Array(vb.buffer), ib = new Uint32Array(ni);
+	const vb = new Uint8Array(nv * 8), u = new Uint16Array(vb.buffer), ib = new Uint32Array(ni);
 	let v = 0, i = 0; const head = [];
 	for (const m of ms) {
 		const [remap, n] = E.reorderMesh(m.I, true, true), v0 = v;
 		for (let k = 0; k < m.P.length / 3; k++) {
 			const o = v0 + remap[k];
-			for (let c = 0; c < 3; c++) { u[o * 6 + c] = Math.round((m.P[k * 3 + c] - lo[c]) / step); s8[o * 12 + 8 + c] = Math.round((m.N[k * 3 + c] / 32767) * 127); }
+			for (let c = 0; c < 3; c++) u[o * 4 + c] = Math.round((m.P[k * 3 + c] - lo[c]) / step);
 		}
 		for (const k of m.I) ib[i++] = v0 + k;
 		v += n; head.push([m.p.name, n, m.I.length]);
 	}
-	const V = E.encodeGltfBuffer(vb, nv, 12, 'ATTRIBUTES'), I = E.encodeGltfBuffer(new Uint8Array(ib.buffer), ni, 4, 'TRIANGLES');
+	const V = E.encodeGltfBuffer(vb, nv, 8, 'ATTRIBUTES'), I = E.encodeGltfBuffer(new Uint8Array(ib.buffer), ni, 4, 'TRIANGLES');
 	let h = JSON.stringify({ lo, step, nv: v, ni, V: V.length, I: I.length, parts: head });
 	h += ' '.repeat((4 - (Buffer.byteLength(h) % 4)) % 4);
 	const len = Buffer.alloc(4); len.writeUInt32LE(Buffer.byteLength(h));

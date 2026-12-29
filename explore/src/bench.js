@@ -7,7 +7,7 @@ import { el, esc, ib } from './ui.js';
 import { drawing } from './drawing.js';
 import { TASKS } from './content/tasks.js';
 
-export function openBench(app, id) {
+export function openBench(app, id, leave) {
 	const task = TASKS.find((t) => t.id === id) || TASKS[0], free = !task.make, target = free ? null : build(task.make), first = () => [{ op: 'add', kind: 'block', size: [40, 20, 30], at: [0, 0, 0], axis: 'y' }];
 	let F = first(), open = 0, tab = free ? 1 : 0, ghost = false, me = null, res = null, raf = 0;
 	const root = el(`<div class="m cad"><header class="top">${ib('back', 'back', 'All models')}<h1>CAD practice</h1><span class="sp"></span><span class="pg"></span></header><section class="view" aria-label="Your part. Drag to turn, pinch to zoom."><div class="say"></div><p class="load"></p><div class="tools">${ib('reset', 'reset', 'Reset the view')}${ib('ghost', 'ghost', 'Show the finished part faintly', false)}</div><img class="mark" src="./cap.webp" alt=""></section><nav class="strip" aria-label="Parts to make"></nav><section class="sheet"></section></div>`);
@@ -37,6 +37,6 @@ export function openBench(app, id) {
 		on('#stl', save); sheet.querySelectorAll('[data-k]').forEach((x) => (x.oninput = () => { const f = F[+x.closest('.ft').dataset.f], [a, i] = x.dataset.k, n = Math.max(+x.min, Math.min(+x.max, Math.round(+x.value))); if (!Number.isFinite(n) || x.value === '') return; (a === 's' ? f.size : f.at)[+i] = n; x.closest('label').querySelectorAll('input').forEach((o) => o !== x && (o.value = n)); x.closest('.ft').querySelector('em').textContent = sizes(f); res = null; later(); }));
 	}
 	async function save() { if (!me) return; const { STLExporter } = await import('three/examples/jsm/exporters/STLExporter.js'), m = new THREE.Mesh(me.geometry.clone().rotateX(Math.PI / 2)), a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([new STLExporter().parse(m, { binary: true })], { type: 'model/stl' })); a.download = `${task.id}.stl`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); }
-	$('#back').onclick = () => (location.hash = ''); $('#reset').onclick = () => show(true); $('#ghost').onclick = () => { ghost = !ghost; $('#ghost').setAttribute('aria-pressed', ghost); show(); };
+	$('#back').onclick = leave; $('#reset').onclick = () => show(true); $('#ghost').onclick = () => { ghost = !ghost; $('#ghost').setAttribute('aria-pressed', ghost); show(); };
 	strip(); show(true); draw(); return () => { cancelAnimationFrame(v.raf); cancelAnimationFrame(raf); v.ro.disconnect(); v.ctl.dispose(); v.clear(); if (!v.soft) { v.r.dispose(); v.r.forceContextLoss(); } };
 }
