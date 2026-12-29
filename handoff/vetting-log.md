@@ -70,4 +70,4 @@ Total: 301 questions in 15 files.
 
 ## 2026-12-29: lessons and essay guides without a second reader
 
-All 107 course blocks in `scripts/lessons/courses`. Read these first, because students may act on them: Pharmacology for Nurses, Critical Care Nursing, Midwifery, Paediatric Nursing, Obstetrics and Gynaecology I and II, Paediatrics I and II, Internal Medicine III, Surgery III, Psychiatry, Chemotherapy, Drilling Engineering, Reinforced Concrete Design.
+Every course block in `scripts/lessons/courses`. Read these first, because students may act on them: Pharmacology for Nurses, Critical Care Nursing, Midwifery, Paediatric Nursing, Obstetrics and Gynaecology I and II, Paediatrics I and II, Internal Medicine III, Surgery III, Psychiatry, Chemotherapy, Drilling Engineering, Reinforced Concrete Design, all of Pharmacy, and Law (section numbers and case names were written from general knowledge and must be checked against the statutes and reports).

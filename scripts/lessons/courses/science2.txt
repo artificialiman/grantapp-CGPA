@@ -1,0 +1,620 @@
+# Calculus I|Continuity, the mean value theorem and sums|physics, computing|general
+S A function is well behaved when small changes in give small changes out.
+## Continuity
+l Three tests at x = a: f(a) exists, the limit exists, and they are equal.
+l **Differentiable means continuous.** The reverse fails: |x| at 0.
+## Mean value theorem
+f f'(c)=\frac{f(b)-f(a)}{b-a}
+## L'Hôpital, for 0/0 or ∞/∞
+f \lim\frac{f}{g}=\lim\frac{f'}{g'}
+## Fundamental theorem
+f \frac{d}{dx}\int_a^xf(t)\,dt=f(x)
+## Questions
+q Find the limit of (1 − cos x)/x² as x tends to 0.
+a Twice L'Hôpital: cos x ÷ 2 = 1/2.
+q Find c for f = x² on [1, 5].
+a 2c = 24 ÷ 4 = 6, so c = 3.
+E 10|State the mean value theorem, and use it to show that a function with zero derivative on an interval is constant.
++ 3|Statement|If f is continuous on [a, b] and differentiable on (a, b), there is a c between a and b with f′(c) = (f(b) − f(a))/(b − a).
++ 2|Meaning|At some point the tangent is parallel to the chord. A car averaging 60 km/h must at some moment travel at exactly 60.
++ 3|Proof|Take any two points x₁ < x₂ in the interval. By the theorem f(x₂) − f(x₁) = f′(c)(x₂ − x₁) = 0.
++ 2|Conclusion|So f(x₁) = f(x₂) for every pair, and f is constant. Two functions with the same derivative therefore differ by a constant.
+# Elementary Mathematics III (Vectors, Geometry and Dynamics)|Vectors as a tool for geometry and motion|physics, engineering|general
+S Dot product for angles. Cross product for areas and turning.
+## Products
+f \mathbf a\cdot\mathbf b=ab\cos\theta\qquad |\mathbf a\times\mathbf b|=ab\sin\theta
+## Lines and circles
+f \mathbf r=\mathbf a+t\mathbf d\qquad (x-h)^2+(y-k)^2=r^2
+f \text{distance}=\frac{|ax_1+by_1+c|}{\sqrt{a^2+b^2}}
+## Conics
+t Curve|Eccentricity
+r Ellipse|below 1
+r Parabola|1
+r Hyperbola|above 1
+## Motion
+f \mathbf v=\frac{d\mathbf r}{dt}\qquad \mathbf F=m\mathbf a
+## Questions
+q Find the angle between (1, 2, 2) and (2, −1, 2).
+a cos θ = 4/9, so 63.6°.
+q r = (3t², 4t). Find the speed at t = 1.
+a √(36 + 16) = 7.21.
+E 10|Find the area of the triangle with vertices A(1, 0, 0), B(0, 2, 0) and C(0, 0, 3), and the equation of its plane.
++ 2|Sides|AB = (−1, 2, 0) and AC = (−1, 0, 3).
++ 3|Cross product|AB × AC = (6, 3, 2).
++ 2|Area|Its magnitude is √(36 + 9 + 4) = 7, so the area is 3.5 square units.
++ 3|Plane|The normal is (6, 3, 2), so 6x + 3y + 2z = 6. All three points satisfy it, which is the check.
+# Introduction to Computer Science|Data, hardware and algorithms|mathematics, logic|general
+S A computer does four things: takes in, stores, processes, gives out.
+## Number bases
+l Binary to decimal: add powers of two. 1011₂ = 8 + 2 + 1 = 11.
+l Hexadecimal: group bits in fours.
+## Parts
+l **CPU:** control unit, ALU, registers. **Cycle:** fetch, decode, execute.
+l **RAM** loses its content without power. **ROM** and disk do not.
+## Algorithm
+l Finite, clear, ordered steps that end with a result.
+s Sequence, selection, repetition: enough for any program.
+## Software
+l **System:** operating system, compiler. **Application:** word processor, browser.
+## Questions
+q Convert 45 to binary.
+a 101101.
+q How many values can 8 bits hold?
+a 256, from 0 to 255.
+E 15|Discuss the generations of computers and the characteristics of each.
++ 2|Introduction|Computers are grouped by the technology used for switching, with later generations smaller, faster, cheaper and more reliable.
++ 3|First and second|From about 1940 vacuum tubes were used, with heat, great size and machine language. From about 1956 transistors came, with assembly and early high-level languages.
++ 3|Third|From about 1964 integrated circuits allowed keyboards, operating systems and several programs at once.
++ 3|Fourth|From about 1971 the microprocessor put the CPU on one chip and led to personal computers, networks and phones.
++ 2|Fifth|Artificial intelligence, parallel processing and natural language define present development.
++ 2|Conclusion|Size and cost fell as speed and storage rose, which moved computers from a few institutions into almost every pocket.
+E 10|Compare a compiler with an interpreter.
++ 2|Function|Both translate high-level code to a form the machine can run.
++ 2|Compiler|It translates the whole program first and gives an executable file.
++ 2|Interpreter|It translates and runs statement by statement.
++ 2|Speed and errors|Compiled programs run faster. Interpreters find errors at the line reached, which helps learning and testing.
++ 2|Examples|C and Rust are compiled. Python uses byte code and an interpreter, and Java uses a virtual machine with compilation during running.
+# Introduction to Sociology|Society, groups and institutions|psychology, politics|general
+S What seems personal often has a social pattern. Sociology looks for the pattern.
+## Founders
+t Thinker|Main idea
+r Comte|named sociology; positivism
+r Durkheim|social facts hold society together
+r Marx|class conflict drives change
+r Weber|meaning and authority
+## Three views
+l **Functionalism:** each part serves the whole. **Conflict:** groups compete. **Interaction:** people act on meanings.
+## Key terms
+l **Status:** a position. **Role:** what is expected of it. **Norm:** a rule. **Value:** what is held good.
+## Questions
+q A nurse is told to work on her child's graduation day. Name the strain.
+a Role conflict, between nurse and mother.
+q Which thinker asked what holds a society together, and answered with shared beliefs?
+a Durkheim.
+E 15|Discuss the agents of socialisation and their role in Nigerian society.
++ 2|Definition|Socialisation is the lifelong process by which a person learns the culture and norms of society and develops a self.
++ 3|Family|It is the first agent and teaches language, respect, gender roles and religion. The extended family shares this in Nigeria.
++ 3|School and peers|School teaches skills, discipline and national identity. Peers teach independence and may support or oppose family values.
++ 3|Religion and media|Churches and mosques teach morals and offer support. Radio, film and social media spread new styles, speech and ambition.
++ 2|Work and state|Work teaches professional conduct, and the National Youth Service brings together people from different regions.
++ 2|Conflict and change|Agents may disagree, as when media and elders teach different values, which produces both tension and change.
+# Data Structures and Algorithms|Choosing a structure by its cost|mathematics, programming|general
+S Ask which operation is most frequent. Choose the structure that makes it cheap.
+## Costs
+t Structure|Find|Insert
+r Array, by index|O(1)|O(n)
+r Linked list|O(n)|O(1) at head
+r Balanced tree|O(log n)|O(log n)
+r Hash table|O(1) average|O(1) average
+l **Stack:** last in, first out. **Queue:** first in, first out.
+## Sorting
+t Method|Average|Note
+r Insertion|O(n²)|good for small or nearly sorted
+r Merge|O(n log n)|needs extra space
+r Quick|O(n log n)|worst O(n²)
+## Graphs
+l **BFS:** queue, fewest edges. **DFS:** stack. **Dijkstra:** least cost, no negative weights.
+## Questions
+q How many comparisons at most to find an item among 1000 sorted items by binary search?
+a 10, since 2¹⁰ = 1024.
+q Which structure checks matching brackets?
+a A stack.
+E 15|Describe the quicksort algorithm, trace it on 7, 2, 9, 4, 3, and analyse its cost.
++ 3|Method|Choose a pivot, place smaller items on its left and larger on its right, and repeat on each part until parts have one item.
++ 4|Trace|With pivot 7: left 2, 4, 3; right 9. In the left part with pivot 2: left empty, right 4, 3. With pivot 4: left 3. Joined, the result is 2, 3, 4, 7, 9.
++ 3|Best and average|If parts are nearly equal there are log₂n levels with n work each, so cost is O(n log n).
++ 3|Worst|If the pivot is always least or greatest, as in a sorted list with first item as pivot, cost is O(n²). A random or median-of-three pivot makes this unlikely.
++ 2|Space and stability|It sorts in place with O(log n) stack on average, and is not stable. Merge sort is stable but needs O(n) space.
+# Digital Logic Design|Gates, simplification and memory|electronics, mathematics|general
+S Write the truth table. Simplify. Then draw.
+## Laws
+f \overline{A+B}=\bar A\,\bar B\qquad \overline{AB}=\bar A+\bar B
+f A+AB=A\qquad A+\bar AB=A+B
+## Karnaugh map
+l Group ones in 1, 2, 4 or 8, as large as possible. Edges join.
+## Combinational
+l **Half adder:** S = A ⊕ B, C = AB. **Multiplexer:** many inputs, one output.
+## Sequential
+l Has memory. **D** stores, **JK** toggles when J = K = 1, **T** divides frequency by 2.
+## Questions
+q Simplify AB + AB̄ + ĀB.
+a A + B.
+q How many flip-flops does a mod-10 counter need?
+a 4, since 2³ is less than 10.
+E 10|Design a full adder: truth table, expressions and circuit.
++ 2|Purpose|It adds two bits and a carry in, and gives a sum and a carry out.
++ 3|Truth table|There are eight rows. The sum is 1 when an odd number of inputs is 1. The carry is 1 when two or more inputs are 1.
++ 2|Sum|S = A ⊕ B ⊕ C.
++ 2|Carry|From a Karnaugh map, carry out = AB + BC + AC, or AB + C(A ⊕ B).
++ 1|Circuit|Two half adders and one OR gate make it. Joined in a chain they add longer numbers, with ripple delay.
+# Discrete Mathematics|Logic, counting and graphs|computing, probability|general
+S Count without listing. Prove without examples.
+## Logic
+l p → q is false only when p is true and q is false. It equals its **contrapositive** ¬q → ¬p.
+## Counting
+f P(n,r)=\frac{n!}{(n-r)!}\qquad C(n,r)=\frac{n!}{r!(n-r)!}
+l **Pigeonhole:** n + 1 things in n boxes: some box has two.
+## Relations
+l **Equivalence:** reflexive, symmetric, transitive. **Partial order:** reflexive, antisymmetric, transitive.
+## Graphs
+f \sum\deg=2E\qquad V-E+F=2\ \text{(planar)}
+l Euler circuit: connected, all degrees even.
+## Questions
+q In how many ways can 3 students be chosen from 10?
+a 120.
+q Can 5 people each shake hands with exactly 3 others?
+a No. 15 is odd, and the degree sum must be even.
+E 10|Prove that the square root of 2 is irrational, and name the method.
++ 2|Method|The proof is by contradiction: assume the opposite and reach an impossibility.
++ 2|Assumption|Suppose √2 = a/b, with a and b whole numbers without common factor.
++ 2|First result|Then a² = 2b², so a² is even and a is even: a = 2c.
++ 2|Second result|So 4c² = 2b², b² = 2c², and b is even also.
++ 2|Conclusion|Both have the factor 2, against the assumption. So √2 is irrational.
+# Elementary Differential Equations|Recognise the type, then solve|physics, biology|general
+S The type decides the method. Name it first.
+## First order
+t Type|Method
+r Separable|collect variables, integrate
+r Linear, y′ + Py = Q|multiply by e^{∫P dx}
+r Exact|∂M/∂y = ∂N/∂x
+r Homogeneous|put y = vx
+## Second order
+l y = complementary function + particular integral.
+l If the trial term is already in the complementary function, multiply it by x.
+## Models
+f \frac{dP}{dt}=rP\left(1-\frac PK\right)\qquad \frac{dT}{dt}=-k(T-T_s)
+## Questions
+q Solve y′ + y = eˣ.
+a (y eˣ)′ = e^{2x}, so y = eˣ/2 + Ce^{−x}.
+q Which trial for y″ − y = eˣ?
+a Axeˣ, since eˣ solves the homogeneous part.
+E 10|A body cools from 90 °C to 60 °C in 10 minutes in a room at 30 °C. Find its temperature after 20 minutes, and derive the formula used.
++ 2|Model|Newton's law gives dT/dt = −k(T − 30).
++ 3|Solution|Separating and integrating gives T − 30 = Ae^(−kt), and T(0) = 90 gives A = 60.
++ 2|Constant|At t = 10, 30 = 60e^(−10k), so e^(−10k) = 1/2 and k = 0.0693 per minute.
++ 2|Result|At t = 20, T − 30 = 60 × 1/4 = 15, so T = 45 °C.
++ 1|Comment|The body approaches 30 °C but never falls below it. The excess halves every 10 minutes.
+# Introduction to Numerical Analysis|Approximate answers with known error|calculus, computing|general
+S Every numerical answer has an error. State it, and make it small.
+## Roots
+f x_{n+1}=x_n-\frac{f(x_n)}{f'(x_n)}
+l **Bisection:** slow, always works. **Newton:** digits about double, but needs a good start.
+## Integration
+f \int\approx\frac h2[y_0+2(y_1+\cdots)+y_n]\qquad \int\approx\frac h3[y_0+4y_1+2y_2+\cdots+y_n]
+l Errors: trapezium h², Simpson h⁴. Simpson needs an even number of strips.
+## Differential equations
+f y_{n+1}=y_n+hf(x_n,y_n)\ \text{(Euler)}
+## Questions
+q Use bisection on [1, 2] to an error below 0.01. How many steps?
+a 7, since 1/2⁷ = 0.0078.
+q Simpson for 1/x from 1 to 2 with h = 0.5.
+a (0.5/3)(1 + 4 × 0.6667 + 0.5) = 0.6944. True: 0.6931.
+E 10|Derive the Newton-Raphson formula, use it to find √5 to four decimal places, and discuss when it fails.
++ 3|Derivation|The tangent at x₀ meets the axis at x₁, where f′(x₀) = f(x₀)/(x₀ − x₁). So x₁ = x₀ − f(x₀)/f′(x₀).
++ 2|Formula for root 5|With f = x² − 5, the formula becomes x₁ = (x₀ + 5/x₀)/2.
++ 3|Calculation|From 2: 2.25, then 2.23611, then 2.23607. So √5 = 2.2361.
++ 2|Failure|It fails if the derivative is near zero, if the start is far from the root, or if it cycles. Convergence is slow at a repeated root.
+# General Biochemistry I|Carbohydrates, proteins, lipids and water|chemistry, biology|general
+S Structure gives shape. Shape gives function.
+## Buffers
+f pH=pK_a+\log\frac{[A^-]}{[HA]}
+## Carbohydrates
+l **Reducing sugar:** free anomeric carbon. Maltose and lactose yes; sucrose no.
+l Starch α-1,4 is digested. Cellulose β-1,4 is not, by humans.
+## Proteins
+l Four levels: **sequence, helix and sheet, fold, assembly.** Haemoglobin has the fourth.
+## Lipids
+l Unsaturated tails bend, so the fat is liquid. Phospholipids have a head that likes water and tails that do not: they form membranes.
+## Questions
+q Acetate buffer, pKₐ 4.76, equal acid and salt. Find the pH.
+a 4.76.
+q Why does an egg turn solid on boiling, and not return?
+a The protein denatures and tangles. Its sequence is intact, but the fold is lost.
+E 15|Describe the four levels of protein structure and the forces that maintain each.
++ 2|Primary|This is the order of amino acids joined by peptide bonds, which are covalent and planar. It decides all higher levels.
++ 3|Secondary|Alpha helices and beta sheets are held by hydrogen bonds between backbone C=O and N–H groups. Proline breaks helices.
++ 4|Tertiary|The whole chain folds by hydrophobic interaction, hydrogen bonds, ionic bonds, van der Waals forces and disulphide bridges. The active site forms at this level.
++ 3|Quaternary|Two or more chains join, as in haemoglobin with two alpha and two beta chains, which allows cooperative binding of oxygen.
++ 3|Denaturation and disease|Heat, acid and urea destroy levels two to four but not the sequence. One changed residue causes sickle cell disease, and misfolding is linked with prion and Alzheimer's disease.
+# Genetics I|Inheritance, linkage and populations|statistics, evolution|general
+S Ratios are predictions. Deviations are information.
+## Beyond Mendel
+t Ratio|Cause
+r 1 : 2 : 1|incomplete dominance
+r 9 : 7|complementary genes
+r 12 : 3 : 1|dominant epistasis
+r 9 : 3 : 4|recessive epistasis
+## Linkage
+f \%\text{ recombination}=\frac{\text{recombinants}}{\text{total}}\times100=\text{map units}
+## Sex linkage
+l Affected father, normal non-carrier mother: all daughters carriers, no son affected.
+## Hardy-Weinberg
+f p+q=1\qquad p^2+2pq+q^2=1
+## Questions
+q 4 percent of a population is SS. Find the carrier frequency.
+a q = 0.2, p = 0.8, 2pq = 32 percent.
+q 1000 offspring include 120 recombinants. How far apart are the genes?
+a 12 map units.
+E 15|State the Hardy-Weinberg law, its conditions, and explain with sickle cell why real populations depart from it.
++ 2|Law|In a large randomly mating population, allele and genotype frequencies stay constant from generation to generation if no force acts on them.
++ 2|Equation|For two alleles, p² + 2pq + q² = 1.
++ 3|Conditions|There must be no mutation, migration or selection, a large population and random mating.
++ 4|Sickle cell|SS persons often die early, which should remove the allele. Yet AS carriers resist severe malaria, so S is kept at about 10 to 15 percent in much of West Africa. This is balanced polymorphism.
++ 4|Use|Carrier frequency is estimated from disease frequency. A difference between observed and expected numbers, tested by chi-square, points to selection, inbreeding or migration.
+# Organic Chemistry II|Aromatic and carbonyl chemistry|organic chemistry, pharmacy|general
+S Benzene substitutes, carbonyl adds. Each protects or uses its pi electrons.
+## Aromatic
+l **Hückel:** 4n + 2 pi electrons, flat, ring, conjugated.
+t Group on ring|Effect|Directs
+r –OH, –NH₂, –CH₃|activates|ortho, para
+r –Cl, –Br|deactivates|ortho, para
+r –NO₂, –COOH, –CN|deactivates|meta
+## Carbonyl
+l Nucleophile attacks carbon. Aldehydes react faster than ketones.
+l Reactivity of acid derivatives: **chloride > anhydride > ester > amide.**
+## Grignard
+f RMgX+R'CHO\rightarrow RCH(OH)R'
+## Questions
+q Make m-bromonitrobenzene. Which step is first?
+a Nitration. The nitro group then directs bromine to meta.
+q Does ethanal give the iodoform test? Does methanal?
+a Ethanal yes, since it has CH₃CO. Methanal no.
+E 15|Discuss electrophilic aromatic substitution: mechanism, examples and the effect of substituents.
++ 2|Why substitution|Benzene has six delocalised electrons. Addition would destroy this stability, so substitution is preferred.
++ 4|Mechanism|An electrophile is formed, attacks the ring to give a resonance-stabilised arenium ion in the slow step, and loss of a proton restores the ring.
++ 4|Examples|Nitration uses nitric and sulphuric acids to form NO₂⁺. Halogenation uses FeBr₃. Sulphonation uses SO₃. Friedel-Crafts reactions use AlCl₃ to add alkyl or acyl groups.
++ 3|Substituents|Electron donors speed the reaction and direct to ortho and para, because the intermediate is more stable. Withdrawing groups slow it and direct to meta.
++ 2|Halogens|They withdraw by induction and so deactivate, but donate by resonance and so direct ortho and para.
+# Number Theory|Remainders and secrets|algebra, cryptography|general
+S Work with remainders, and large numbers become small.
+## Euclid
+f \gcd(a,b)=\gcd(b,\ a\bmod b)
+l Backwards it gives x, y with ax + by = gcd(a, b).
+## Congruence
+f a\equiv b\pmod n\iff n\mid(a-b)
+## Fermat and Euler
+f a^{p-1}\equiv1\pmod p\qquad a^{\varphi(n)}\equiv1\pmod n
+f \varphi(pq)=(p-1)(q-1)
+## RSA
+l n = pq, choose e, find d with **ed ≡ 1 (mod φ(n))**. Encrypt mᵉ, decrypt cᵈ.
+## Questions
+q Find 2¹⁰⁰ mod 13.
+a 2¹² ≡ 1, and 100 = 96 + 4, so 2⁴ = 16 ≡ 3.
+q p = 3, q = 11, e = 3. Find d.
+a φ = 20; 3 × 7 = 21, so d = 7.
+E 10|Explain the RSA method with a worked example, and state why it is secure.
++ 2|Keys|Choose primes p = 3 and q = 11, so n = 33 and φ = 20. Take e = 3, which has no common factor with 20, and d = 7, since 21 ≡ 1 mod 20.
++ 2|Encryption|For message m = 4, c = 4³ = 64 ≡ 31 mod 33.
++ 2|Decryption|31⁷ ≡ (−2)⁷ = −128 ≡ 4 mod 33, the message.
++ 2|Why it works|By Euler's theorem m to the power ed ≡ m mod n.
++ 2|Security|Finding d needs φ(n), and so the factors of n. For numbers of 2048 bits no known ordinary computer can do this in useful time, but a large quantum computer could.
+# Introduction to Microbiology|The microbes and the people who found them|biology, medicine|general
+S Too small to see, in every place, and most do no harm.
+## Main groups
+t Group|Cell|Example
+r Bacteria|prokaryote|E. coli
+r Fungi|eukaryote, chitin wall|yeast
+r Protozoa|eukaryote|Plasmodium
+r Algae|eukaryote, photosynthetic|Chlorella
+r Viruses|no cell|influenza
+## People
+l **Leeuwenhoek** saw them. **Pasteur** ended spontaneous generation. **Koch** proved cause. **Fleming** found penicillin.
+## Koch's postulates
+l Found in the sick, grown pure, causes disease again, recovered again.
+## Questions
+q Leprosy bacteria do not grow on artificial medium. Which postulate fails?
+a The second: growth in pure culture.
+q Why did broth in Pasteur's swan-neck flask stay clear?
+a Air entered, but dust with microbes was trapped in the bend.
+E 15|Discuss the importance of microorganisms to human life.
++ 2|Introduction|Microorganisms are living things too small to see without a microscope. Only a small part of them cause disease.
++ 3|Food and industry|Yeasts make bread and beer, lactic acid bacteria make yoghurt, ogi and garri, and Aspergillus makes citric acid.
++ 3|Medicine|Penicillium and Streptomyces give antibiotics, and engineered bacteria make insulin and vaccines.
++ 3|Agriculture and environment|Rhizobium fixes nitrogen, decomposers recycle nutrients, and microbes treat sewage and oil spills.
++ 4|Harm|They cause disease such as tuberculosis and cholera, spoil food, damage crops, and corrode materials. Hygiene, vaccination and proper antibiotic use control them.
+# Biological Techniques|Separating and seeing biological material|biochemistry, microbiology|general
+S Each method separates by one property: size, charge, density or affinity.
+## Methods
+t Method|Separates by
+r Centrifuge|density and size
+r Gel electrophoresis|charge and size
+r Ion exchange|charge
+r Gel filtration|size: large come out first
+r Affinity|specific binding
+## Light absorbed
+f A=\varepsilon cl
+## Centrifugal force
+f RCF=1.118\times10^{-5}\,r\,N^2\quad(r\text{ in cm})
+## Microscopes
+l Light: 0.2 µm limit. **SEM:** surface. **TEM:** inside, about 0.1 nm.
+## Questions
+q A = 0.42, ε = 6000, l = 1 cm. Find c.
+a 7.0 × 10⁻⁵ M.
+q DNA moves towards which electrode?
+a The positive one. Its phosphates are negative.
+E 15|Describe the principle, procedure and uses of gel electrophoresis.
++ 3|Principle|Charged molecules move in an electric field through a gel. The gel acts as a sieve, so small ones move faster.
++ 4|DNA|Agarose is melted in buffer and poured with a comb. Samples with loading dye and a size ladder are placed in wells at the negative end, about 100 V is applied, and bands are stained and viewed.
++ 3|Protein|In SDS-PAGE detergent gives all proteins the same charge to mass ratio, so they separate by mass alone. Bands are stained with Coomassie blue.
++ 3|Uses|It checks PCR products, identifies haemoglobin type, compares DNA in forensic work and tests protein purity.
++ 2|Precautions|Gloves and shields protect from stain and ultraviolet light, voltage is not too high, and wells are not overloaded.
+# Experimental Physical and Inorganic Chemistry|Measuring K, rate and composition|physical chemistry|general
+S Calibrate, measure, plot a straight line, read the constant.
+## Straight lines
+t Wanted|Plot|Slope
+r First-order k|ln[A] against t|−k
+r Activation energy|ln k against 1/T|−Eₐ/R
+r ε|A against c|εl
+## Solubility product
+f K_{sp}=[M^{n+}][X^-]^n
+## Gravimetric
+l Precipitate, digest, filter, wash, dry, weigh to constant mass.
+## Redox titration
+l Permanganate is its own indicator. Use **sulphuric acid**; HCl would be oxidised.
+## Questions
+q ln k against 1/T has slope −6000 K. Find Eₐ.
+a 6000 × 8.314 = 49.9 kJ/mol.
+q Solubility of AgCl is 1.3 × 10⁻⁵ M. Find Ksp.
+a 1.7 × 10⁻¹⁰.
+E 10|Describe an experiment to find the order and rate constant of the reaction of crystal violet with sodium hydroxide.
++ 2|Principle|The violet dye becomes colourless, so its concentration is followed by absorbance near 590 nm.
++ 2|Calibration|Known dye solutions are measured, and a straight line shows that Beer's law holds.
++ 2|Procedure|Dye is mixed with a large excess of alkali at fixed temperature, and absorbance is read every 30 seconds.
++ 2|Order in dye|A straight plot of ln A against time shows first order, with slope −k′.
++ 2|Order in alkali|The run is repeated with other alkali concentrations. If k′ is proportional to [OH⁻], the order is one, and k = k′/[OH⁻].
+# Experimental Physical and Organic Chemistry|Prepare, purify, prove|organic chemistry|general
+S A product is accepted by yield, melting point and spectrum.
+## Purify
+t Method|For
+r Recrystallisation|solids
+r Simple distillation|boiling points far apart
+r Fractional distillation|close boiling points
+r Steam distillation|oils that decompose
+r Extraction|by solubility or acid-base
+## Extraction
+l Several small portions remove more than one large portion.
+## Thin layer
+f R_f=\frac{\text{distance of spot}}{\text{distance of solvent}}
+## Yield
+f \%=\frac{\text{actual}}{\text{theoretical}}\times100
+## Questions
+q 2.0 g salicylic acid (138) gives 2.1 g aspirin (180). Find the yield.
+a Theoretical 2.61 g; yield 80 percent.
+q The product melts at 128 to 133 °C and pure aspirin at 135 °C. Conclusion?
+a Impure. Impurity lowers and widens the range.
+E 10|Describe the preparation and purification of aspirin.
++ 2|Reaction|Salicylic acid reacts with excess acetic anhydride, with a few drops of concentrated acid as catalyst, to give aspirin and acetic acid.
++ 2|Procedure|The mixture is warmed at 50 to 60 °C for about 15 minutes, cooled, and water is added to destroy the anhydride and precipitate the product.
++ 2|Purification|Crystals are filtered by suction, washed with cold water and recrystallised from ethanol and water.
++ 2|Tests|Iron(III) chloride gives violet if salicylic acid remains. Melting point is near 135 °C.
++ 2|Yield and safety|Percentage yield is calculated. Acetic anhydride harms eyes and lungs, so a fume cupboard, gloves and goggles are used.
+# General Ecology|Energy, nutrients and populations|botany, zoology|general
+S Energy flows once. Nutrients go round.
+## Energy
+l About **10 percent** passes to the next level. So food chains are short.
+f NPP=GPP-R
+## Population growth
+f \frac{dN}{dt}=rN\ \text{(no limit)}\qquad \frac{dN}{dt}=rN\left(1-\frac NK\right)
+## Relations
+t Relation|Effect
+r Mutualism|+ +
+r Commensalism|+ 0
+r Parasitism, predation|+ −
+r Competition|− −
+## Nigerian biomes, south to north
+l Mangrove, rain forest, Guinea savanna, Sudan savanna, Sahel.
+## Questions
+q Producers fix 20 000 kJ. How much reaches the third consumers?
+a About 20 kJ.
+q At what size does a logistic population grow fastest?
+a K/2.
+E 15|Describe the nitrogen cycle and the effect of human activity on it.
++ 2|Importance|Nitrogen is needed for amino acids and nucleic acids. Air holds 78 percent, but most organisms cannot use N₂.
++ 3|Fixation|Rhizobium in root nodules, Azotobacter, cyanobacteria, lightning and factories change N₂ to ammonia or nitrate.
++ 4|Changes in soil|Decomposers release ammonium. Nitrosomonas changes it to nitrite and Nitrobacter to nitrate. Plants absorb nitrate and ammonium, and animals eat plants.
++ 2|Return to air|Pseudomonas and others in wet soil change nitrate to N₂.
++ 4|Human effect|Fertiliser washes into water and causes algal growth and loss of oxygen. Burning fuel adds nitrogen oxides, which form acid rain. Legumes in rotation, correct timing of fertiliser and treatment of sewage reduce harm.
+# General Microbiology I|Culture, count and control|biology, chemistry|general
+S Grow it pure. Then identify it.
+## Media
+t Medium|Purpose
+r Nutrient agar|general
+r MacConkey|selects Gram-negative; shows lactose use
+r Blood agar|enriched; shows haemolysis
+r Mannitol salt|selects staphylococci
+## Pure culture
+l **Streak plate.** Flame the loop between sectors.
+## Viable count
+f \text{CFU/mL}=\frac{\text{colonies}}{\text{dilution}\times\text{volume plated}}
+l Use plates with **30 to 300** colonies.
+## Growth
+f N=N_0\,2^{n}\qquad g=\frac tn
+## Questions
+q 150 colonies from 0.1 mL of a 10⁻⁵ dilution. Find CFU/mL.
+a 1.5 × 10⁸.
+q 10³ cells become 10⁶ in 200 minutes. Find the generation time.
+a About 10 generations, so 20 minutes.
+E 15|Describe the Gram stain: procedure, theory, importance and errors.
++ 2|Introduction|Christian Gram devised it in 1884. It divides most bacteria into two groups by their cell wall.
++ 4|Procedure|A smear is dried and heat-fixed, covered with crystal violet for one minute, then iodine for one minute, decolourised with alcohol for a few seconds, and counterstained with safranin.
++ 4|Theory|Violet and iodine form a large complex. Thick peptidoglycan shrinks in alcohol and traps it, so the cell stays purple. In Gram-negative cells alcohol dissolves the outer membrane, the thin wall lets the complex out, and safranin colours them pink.
++ 3|Importance|It is the first step in identification and guides early treatment.
++ 2|Errors and exceptions|Too much alcohol, old cultures and thick smears mislead. Mycobacteria need acid-fast stain and Mycoplasma has no wall.
+# General Microbiology II|Metabolism and transfer of genes|biochemistry, genetics|general
+S Classify by what they eat and what they breathe.
+## Nutrition
+t Type|Energy|Carbon
+r Photoautotroph|light|CO₂
+r Chemoautotroph|inorganic|CO₂
+r Chemoheterotroph|organic|organic
+## Oxygen
+l **Aerobe, anaerobe, facultative, microaerophile.** Strict anaerobes lack catalase and superoxide dismutase.
+## Gene transfer
+t Method|By
+r Transformation|free DNA
+r Transduction|a bacteriophage
+r Conjugation|contact, F plasmid
+## Lac operon
+l On when **lactose is present and glucose is low**.
+## Questions
+q DNase stops the transfer. Which method was it?
+a Transformation. Only free DNA is exposed.
+q A tube of broth has growth only at the bottom. What is the organism?
+a An obligate anaerobe.
+E 15|Compare transformation, transduction and conjugation, and discuss their importance.
++ 2|Introduction|Bacteria divide without sex, but gain new genes by horizontal transfer.
++ 3|Transformation|A competent cell takes up naked DNA. Griffith showed it in 1928 with pneumococcus, and Avery's group identified DNA as the agent.
++ 3|Transduction|A phage carries bacterial DNA. Generalised transfer moves any gene, and specialised transfer moves genes beside the site of a temperate phage.
++ 3|Conjugation|An F⁺ cell joins an F⁻ cell by a pilus and passes a plasmid. Hfr cells pass chromosomal genes in order, which allowed mapping.
++ 4|Importance|They spread antibiotic resistance and toxins, allow evolution, and are used in genetic engineering to make insulin and vaccines.
+# General Physiology|How animals keep balance|zoology, medicine|general
+S Compare animals: same problem, different answers.
+## Problems and answers
+t Problem|Answer
+r Oxygen in water|gills, counter-current
+r Oxygen in insects|tracheae
+r Waste in fish|ammonia
+r Waste in birds, reptiles|uric acid, saves water
+r Waste in mammals|urea
+## Heart chambers
+l Fish 2, amphibian 3, bird and mammal 4.
+## Heat
+l **Endotherm:** makes heat. **Ectotherm:** gains it from outside.
+## Nerve and hormone
+l Nerve: fast, short, exact. Hormone: slow, long, wide.
+## Questions
+q Why does a small mammal eat more for its weight than a large one?
+a Its surface is large for its volume, so it loses heat faster.
+q Why does a desert rat have long loops of Henle?
+a To make very concentrated urine.
+E 15|Discuss osmoregulation in freshwater fish, marine bony fish and terrestrial mammals.
++ 2|Definition|Osmoregulation is the control of water and salt in the body.
++ 4|Freshwater fish|Body fluid is more concentrated than water, so water enters and salt is lost. The fish does not drink, passes much dilute urine and takes salt in through the gills.
++ 4|Marine bony fish|Body fluid is less concentrated than sea water, so water is lost. The fish drinks sea water, secretes salt through the gills and passes little urine.
++ 3|Mammals|Kidneys control water by antidiuretic hormone and the counter-current system. Skin and lungs lose water, and thirst replaces it.
++ 2|Special case|Sharks keep urea in blood to match sea water. Marine birds remove salt by nasal glands.
+# Introduction to Biotechnology|Using cells to make things|genetics, industry|general
+S Cut, join, insert, select, grow.
+## Tools
+l **Restriction enzyme** cuts at a set sequence. **Ligase** joins. **Vector** carries. **Marker** shows which cells took it.
+## Steps to make insulin
+l Human gene, plasmid, E. coli, select with antibiotic, grow in a fermenter, purify.
+## Other fields
+t Colour|Field
+r Red|medicine
+r Green|farming
+r White|industry
+r Blue|sea
+## Gene editing
+l **CRISPR-Cas9:** a guide RNA leads the enzyme to one sequence.
+## Questions
+q EcoRI cuts a circular plasmid at 3 sites. How many pieces?
+a 3. A linear molecule would give 4.
+q Why must a human gene for bacteria be made from mRNA?
+a Bacteria cannot remove introns. cDNA has none.
+E 15|Discuss the applications of biotechnology in Nigeria, with benefits and concerns.
++ 2|Definition|Biotechnology is the use of living organisms or their parts to make products or solve problems.
++ 3|Agriculture|Bt cowpea resists the pod borer and was released to farmers in Nigeria. Tissue culture gives clean cassava, yam and banana.
++ 3|Medicine|Recombinant insulin and vaccines, PCR diagnosis and gene therapy for sickle cell are examples.
++ 3|Industry and environment|Enzymes, biogas, ethanol from cassava and cleaning of oil spills are produced or supported by microbes.
++ 4|Concerns and control|Gene flow, cost of seed, ethics, safety and dependence on companies are debated. The National Biosafety Management Agency assesses products, and clear labels and local research build trust.
+# Introductory Genetics and Cell Biology|From chromosome to character|biology, biochemistry|general
+S Gene, chromosome, cell cycle. An error in any one shows in the body.
+## Cell cycle
+l **G₁, S, G₂, M.** DNA doubles in S. Checkpoints stop damaged cells.
+## Chromosome errors
+t Condition|Chromosomes
+r Down|trisomy 21
+r Turner|45, X
+r Klinefelter|47, XXY
+## Gene mutations
+t Type|Result
+r Silent|same amino acid
+r Missense|another amino acid
+r Nonsense|early stop
+r Frameshift|all changed after it
+## Code
+l 64 codons: 61 for amino acids, **3 stops** (UAA, UAG, UGA). AUG starts.
+## Questions
+q A cell in G₁ has 6 pg of DNA. How much in G₂?
+a 12 pg.
+q One base is lost near the start of a gene. Which mutation?
+a Frameshift, usually with loss of function.
+E 15|Describe the synthesis of protein in a eukaryotic cell.
++ 2|Overview|Information passes from DNA to mRNA by transcription and from mRNA to protein by translation.
++ 4|Transcription|RNA polymerase II binds at the promoter and copies the template strand 5′ to 3′. The transcript receives a cap and a poly-A tail, and introns are removed.
++ 2|Export and code|mRNA leaves by nuclear pores. Three bases form a codon, and the code is degenerate and nearly universal.
++ 5|Translation|The small ribosomal unit finds AUG, and initiator tRNA brings methionine. Each tRNA enters at the A site, a peptide bond forms, and the ribosome moves so that tRNA passes to P and E. A stop codon brings a release factor.
++ 2|After translation|The chain folds, may be cut or gain sugar or phosphate, and is sent to its place.
+# Introductory Virology|Genes in a coat|microbiology, medicine|general
+S A virus has genes and a coat, and must borrow a cell for the rest.
+## Structure
+l **Genome:** DNA or RNA, never both as genome. **Capsid.** Some have an **envelope**.
+l Enveloped viruses are destroyed by soap and alcohol. Naked ones last longer.
+## Steps
+l **Attach, enter, uncoat, copy, assemble, leave.**
+## Lytic or lysogenic
+l Lytic: bursts the cell. Lysogenic: joins the genome and waits.
+## Baltimore groups
+t Virus|Genome
+r Herpes|dsDNA
+r Rotavirus|dsRNA
+r Polio, SARS-CoV-2|+ssRNA
+r Influenza, Lassa, measles|−ssRNA
+r HIV|ssRNA, reverse transcriptase
+## Questions
+q Why do antibiotics fail against influenza?
+a Viruses have no wall, ribosome or metabolism of their own to attack.
+q Why is a new influenza vaccine needed often?
+a Antigenic drift: small changes in surface proteins.
+E 15|Describe the replication of HIV and the points at which drugs act.
++ 2|Structure|HIV is an enveloped retrovirus with two copies of RNA, reverse transcriptase, integrase and protease.
++ 4|Entry and copying|gp120 binds CD4 and a co-receptor, CCR5 or CXCR4. gp41 fuses the membranes. RNA is copied to DNA by reverse transcriptase.
++ 3|Integration and expression|Integrase inserts the DNA into the host genome, where it may stay silent. Host enzymes make viral RNA and proteins.
++ 2|Assembly|Particles bud from the cell, and protease cuts proteins to give infectious virus.
++ 4|Drugs|Tenofovir and lamivudine block reverse transcriptase, dolutegravir blocks integrase, and protease and entry inhibitors act at other steps. Three drugs prevent resistance, but hidden provirus prevents cure.
+# Invertebrate Zoology|Body plans from sponge to starfish|biology, parasitology|general
+S Symmetry, layers, cavity, segments. Four features sort the phyla.
+## Phyla
+t Phylum|Mark|Example
+r Porifera|pores, no tissue|sponge
+r Cnidaria|two layers, stinging cells|Hydra
+r Platyhelminthes|flat, no cavity|tapeworm
+r Nematoda|round, false cavity|Ascaris
+r Annelida|segments, true cavity|earthworm
+r Mollusca|foot, mantle|snail
+r Arthropoda|jointed legs, exoskeleton|insect
+r Echinodermata|tube feet, five parts|starfish
+## Insect life
+l **Complete:** egg, larva, pupa, adult. **Incomplete:** egg, nymph, adult.
+## Questions
+q An animal is flat, has no anus and has suckers. Which phylum?
+a Platyhelminthes.
+q Why must an arthropod moult?
+a Its exoskeleton cannot grow.
+E 15|Discuss the features that make arthropods the most successful animal phylum.
++ 2|Introduction|Arthropods form more than three quarters of known animal species and live in almost every habitat.
++ 4|Exoskeleton|Chitin gives support, protection and attachment for muscle, and wax prevents water loss on land.
++ 3|Jointed limbs and segments|Limbs are modified for walking, swimming, feeding and sensing, and segments join into head, thorax and abdomen.
++ 3|Flight, senses and gas exchange|Insects fly, see with compound eyes and carry air by tracheae directly to cells.
++ 3|Reproduction and life history|They lay many eggs and develop fast. In complete metamorphosis, larva and adult use different food and do not compete.

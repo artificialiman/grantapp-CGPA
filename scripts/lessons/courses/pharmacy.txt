@@ -1,0 +1,457 @@
+# General Biology|Cells, tissues and heredity for pharmacy|physiology, microbiology|general
+S Drugs act on cells. Know the cell and you know the target.
+## Cell parts as targets
+t Part|Drug example
+r Bacterial wall|penicillin
+r Ribosome 30S, 50S|tetracycline, erythromycin
+r Microtubule|vincristine
+r Membrane pump|digoxin
+## Movement across membranes
+l **Diffusion, facilitated diffusion, active transport, endocytosis.**
+l Small, fat-soluble, uncharged molecules cross best.
+## Tissues
+l Epithelial, connective, muscle, nervous.
+## Heredity and drugs
+l **G6PD deficiency:** sex-linked; haemolysis with primaquine.
+## Questions
+q Why can a weak acid drug be absorbed in the stomach?
+a In acid it is mostly uncharged, so it passes the membrane.
+q A carrier mother of G6PD deficiency and a normal father: chance that a son is affected?
+a One in two.
+E 15|Describe the structure of the cell membrane and the ways by which drugs cross it.
++ 4|Structure|The fluid mosaic model describes a phospholipid bilayer with proteins, cholesterol and sugars. It is selective and moves constantly.
++ 3|Passive diffusion|Most drugs move down the gradient. The rate depends on fat solubility, size, charge, area and thickness, by Fick's law.
++ 3|Ionisation|Weak acids and bases exist in charged and uncharged forms. The Henderson-Hasselbalch equation gives the share at each pH.
++ 3|Carriers|Facilitated diffusion needs no energy, while active transport, as for levodopa, uses energy and can be saturated.
++ 2|Other ways|Large molecules enter by endocytosis. P-glycoprotein pumps some drugs out and causes resistance.
+# General Chemistry|Chemistry behind a medicine|pharmaceutics, organic chemistry|general
+S pH, solubility and moles decide most of pharmacy's chemistry.
+## Concentration
+t Unit|Meaning
+r % w/v|g in 100 mL
+r Molar|mol in 1 L
+r mmol/L|used for electrolytes
+r 1 in 1000|1 g in 1000 mL
+## Buffers
+f pH=pK_a+\log\frac{[\text{salt}]}{[\text{acid}]}
+## Dilution
+f C_1V_1=C_2V_2
+## Isotonic
+l 0.9 percent sodium chloride and 5 percent dextrose match plasma.
+## Questions
+q Make 500 mL of 0.9 percent saline. How much salt?
+a 4.5 g.
+q How many mmol of sodium are in 1 L of 0.9 percent saline?
+a 9000 ÷ 58.5 = 154.
+E 10|Explain buffers and their importance in pharmacy, with a calculation.
++ 2|Definition|A buffer resists change of pH on addition of small amounts of acid or alkali. It contains a weak acid and its salt, or a weak base and its salt.
++ 2|Action|The salt takes up added hydrogen ions and the acid neutralises added hydroxide.
++ 2|Capacity|It is greatest when pH equals pKa, and useful within one unit on either side.
++ 2|Calculation|For acetic acid, pKa 4.76, with 0.2 M salt and 0.1 M acid, pH = 4.76 + log 2 = 5.06.
++ 2|Uses|Buffers keep eye drops comfortable, injections stable and enzymes active, and blood uses bicarbonate.
+# General Chemistry Practical I|Weighing, titrating and reporting|pharmaceutical analysis|general
+S A pharmacist's error reaches a patient. Weigh twice.
+## Assay of aspirin
+l Add excess standard NaOH, warm, then titrate what remains with acid: **back titration**.
+f \text{mass}=(V_b-V_s)\times M\times\frac{180.2}{2}\div1000
+## Accuracy
+l Analytical balance reads 0.0001 g. Handle with paper or tongs, close the doors, tare the container.
+## Reporting
+l Percentage of label claim. A usual limit is **95 to 105 percent**; the monograph decides.
+## Questions
+q A tablet labelled 300 mg is found to contain 291 mg. What percentage?
+a 97 percent. Within 95 to 105.
+q Why is direct titration of aspirin with hot alkali unsuitable?
+a Hydrolysis is slow, so the end point drifts.
+E 10|Describe the assay of aspirin tablets by back titration.
++ 2|Sample|Twenty tablets are weighed and powdered, and powder equal to about 0.5 g aspirin is weighed.
++ 2|Hydrolysis|It is boiled gently with 30 mL of 0.5 M sodium hydroxide for ten minutes and cooled.
++ 2|Titration|Excess alkali is titrated with 0.5 M hydrochloric acid to phenol red. A blank is done.
++ 2|Calculation|One mole of aspirin uses two moles of alkali, so each mL of 0.5 M NaOH equals 45.04 mg aspirin.
++ 2|Result|The content is stated as percentage of label and compared with the pharmacopoeia. Salicylic acid is tested as impurity.
+# General Chemistry Practical II|Identity and limit tests|pharmaceutical analysis|general
+S First ask what it is. Then ask how much impurity it holds.
+## Identity
+t Substance|Test
+r Aspirin, after hydrolysis|violet with FeCl₃
+r Paracetamol|violet-blue with FeCl₃
+r Chloride|white with AgNO₃
+r Ascorbic acid|decolourises iodine
+## Limit tests
+l The sample is compared with a standard. **It must not be darker or cloudier.**
+l Chloride: silver nitrate. Sulphate: barium chloride. Iron: thioglycolic acid. Arsenic: Gutzeit.
+## Melting point
+l Pure solids melt over 1 to 2 °C.
+## Questions
+q In a limit test the sample is less cloudy than the standard. Pass or fail?
+a Pass.
+q An aspirin sample gives violet with FeCl₃ before hydrolysis. What does it mean?
+a It has free salicylic acid: it has decomposed.
+E 10|Explain limit tests and describe the limit test for chloride.
++ 2|Meaning|A limit test controls small amounts of impurity by comparison with a standard, without measuring the exact amount.
++ 2|Reason|Impurities come from raw material, process, vessels and storage, and may be toxic or show poor manufacture.
++ 2|Principle|Chloride with silver nitrate in dilute nitric acid gives a cloud of silver chloride.
++ 2|Procedure|Sample and standard are treated in the same way in matched Nessler cylinders, and viewed after five minutes against a dark background.
++ 2|Result|The sample passes if its cloudiness is not greater. Nitric acid prevents precipitation of carbonate and phosphate.
+# General Physics|Physics in dosage and the body|pharmaceutics, physiology|general
+S Flow, pressure and light explain infusions, sprays and assays.
+## Flow in a tube
+f Q=\frac{\pi\Delta p\,r^4}{8\eta L}
+l Half the radius gives one sixteenth of the flow. Choose a **short, wide** cannula.
+## Surface tension
+f \Delta p=\frac{2\gamma}{r}
+l Wetting agents lower it; surfactant opens the lung.
+## Light
+f A=\log\frac{I_0}{I}=\varepsilon cl
+## Radioactivity
+f A=A_0\left(\tfrac12\right)^{t/T}
+## Questions
+q The radius of a cannula doubles. How does flow change?
+a 16 times as much.
+q Absorbance is 1. What part of the light passes?
+a 10 percent.
+E 10|Discuss viscosity and its importance in pharmacy.
++ 2|Definition|Viscosity is resistance of a fluid to flow, the ratio of shear stress to rate of shear, in pascal seconds.
++ 2|Types of flow|Newtonian fluids such as water have constant viscosity. Others thin or thicken with stirring, and thixotropic gels recover on standing.
++ 2|Temperature|Viscosity of liquids falls as temperature rises.
++ 2|In products|Suspensions need enough viscosity to slow settling, by Stokes' law, yet must pour. Creams must spread.
++ 2|In the body|Blood viscosity rises with cell volume, and thick injections need wider needles.
+# General Physics Practical I|Measurement for pharmacy students|physics, pharmaceutics|general
+S Measure, repeat, plot, state the error.
+## Density bottle
+f \text{RD}=\frac{m_3-m_1}{m_2-m_1}
+l m₁ empty, m₂ with water, m₃ with liquid.
+## Viscosity by falling ball
+f \eta=\frac{2r^2g(\rho_s-\rho_l)}{9v}
+## Surface tension by capillary rise
+f \gamma=\frac{hr\rho g}{2}
+## Error
+l Percentage error in r counts **twice** where r² appears.
+## Questions
+q Bottle: 20.0 g empty, 70.0 g with water, 60.0 g with liquid. Find relative density.
+a 40 ÷ 50 = 0.80.
+q Water rises 3.0 cm in a tube of radius 0.5 mm. Find γ.
+a 0.03 × 0.0005 × 1000 × 9.81 ÷ 2 = 0.074 N/m.
+E 10|Describe an experiment to find the viscosity of glycerine by a falling ball.
++ 2|Apparatus|A tall wide cylinder of glycerine, small steel balls, a micrometer, stopwatch, rule and thermometer are used.
++ 2|Procedure|The ball is released at the centre, and is timed between two marks placed well below the surface, where velocity is constant.
++ 2|Theory|At terminal velocity weight equals upthrust plus viscous drag 6πηrv.
++ 2|Calculation|Velocity is plotted against r², and the slope gives viscosity.
++ 2|Precautions|Temperature is constant, balls are clean and dry, air bubbles are avoided, and a correction is made for the walls.
+# General Physics Practical II|Circuits, lenses and counting|physics, instruments|general
+S The instruments of a pharmacy laboratory are circuits and lenses.
+## Colorimeter
+l Lamp, filter of the **complementary colour**, cell, detector. Set zero with a blank.
+## Lens
+f \frac1f=\frac1u+\frac1v
+## Polarimeter
+f [\alpha]=\frac{\alpha}{lc}\quad(l\text{ in dm},\ c\text{ in g/mL})
+## Ohm's law
+f V=IR
+## Questions
+q A blue solution is measured. Which filter?
+a Orange-red.
+q Rotation is +6.65° in 1 dm at 0.10 g/mL. Find the specific rotation.
+a +66.5°: sucrose.
+E 10|Describe how to use a colorimeter to find the concentration of a coloured solution.
++ 2|Principle|Absorbance is proportional to concentration at fixed path and wavelength, by the Beer-Lambert law.
++ 2|Setting up|The lamp is warmed, a filter of complementary colour is chosen, and the meter is set to zero with a blank.
++ 2|Standards|At least five known concentrations are measured in the same clean cell.
++ 2|Graph|Absorbance is plotted against concentration to give a straight line through the origin.
++ 2|Unknown|Its absorbance is read and concentration taken from the line. Fingerprints, bubbles and values above the linear range are avoided.
+# Human Anatomy and Physiology|Systems a pharmacist must explain|pharmacology, medicine|general
+S For each organ ask: what enters, what leaves, what controls it?
+## Digestion
+l **Stomach:** pH 1 to 3. **Small intestine:** pH 6 to 7.5; most drugs absorbed here. **Liver:** first pass.
+## Kidney
+l **Filter, reabsorb, secrete.** Drug clearance follows these.
+## Nerves
+t System|Transmitter
+r Parasympathetic|acetylcholine
+r Sympathetic, at organ|noradrenaline
+r Muscle|acetylcholine
+## Hormones
+l Insulin lowers glucose. Glucagon, cortisol, adrenaline raise it.
+## Questions
+q Why do enteric-coated tablets not dissolve in the stomach?
+a The coat dissolves only above about pH 5.5.
+q A drug is filtered and also secreted. Can its clearance exceed the GFR?
+a Yes. Penicillin is an example.
+E 15|Describe the structure and functions of the liver and their importance to drug therapy.
++ 3|Structure|The liver lies in the right upper abdomen. Lobules have plates of hepatocytes between a central vein and portal triads of artery, portal vein and bile duct.
++ 4|Functions|It stores glycogen, makes albumin, clotting factors and bile, changes ammonia to urea, stores vitamins and iron, and breaks down hormones.
++ 4|Drug metabolism|Phase I reactions by cytochrome P450 oxidise, reduce or hydrolyse. Phase II joins glucuronic acid, sulphate or acetate, and makes drugs easier to excrete.
++ 2|First pass|Drugs from the gut pass through the liver first, so some, such as glyceryl trinitrate, are given under the tongue.
++ 2|Disease|Cirrhosis raises levels of many drugs, lowers albumin and clotting factors, and calls for lower doses.
+# Introductory and Blood Physiology|Fluids, blood and defence|haematology, pharmacology|general
+S Water is about 60 percent of a man. Where it lies decides which fluid to give.
+## Fluid spaces, 70 kg man
+t Space|Volume
+r Total|42 L
+r Inside cells|28 L
+r Between cells|10.5 L
+r Plasma|3.5 L
+## Measuring a space
+f V=\frac{\text{amount of marker}}{\text{concentration}}
+## Blood
+l Red cells: oxygen. White cells: defence. Platelets: plug. Plasma: proteins, transport.
+## Iron
+l Absorbed in the duodenum as Fe²⁺, carried by transferrin, stored as ferritin.
+## Questions
+q 1 L of 5 percent dextrose is infused. How much stays in plasma after the sugar is used?
+a About 1/12, some 80 mL. It spreads as water.
+q And of 1 L of saline?
+a About a quarter, 250 mL.
+E 10|Describe the formation, function and breakdown of red blood cells.
++ 2|Formation|Stem cells in marrow become erythroblasts, reticulocytes and red cells in about seven days, under erythropoietin.
++ 2|Needs|Iron, vitamin B12, folate and protein are required.
++ 2|Function|Biconcave cells without nucleus carry oxygen on haemoglobin, and carbon dioxide mainly as bicarbonate.
++ 2|Breakdown|After about 120 days macrophages of the spleen remove them. Iron and globin are used again.
++ 2|Bilirubin|Haem becomes bilirubin, which the liver joins to glucuronic acid and excretes in bile. Excess causes jaundice.
+# Organic Chemistry|Functional groups in drugs|medicinal chemistry|general
+S Read the structure: which groups ionise, hydrolyse, oxidise?
+## Groups and problems
+t Group|Example|Weakness
+r Ester|aspirin|hydrolysis
+r Amide|paracetamol|slower hydrolysis
+r Phenol|adrenaline|oxidation
+r Beta-lactam|penicillin|ring opens
+## Salts
+l Amine + acid gives a soluble salt: morphine hydrochloride.
+## Stereochemistry
+l One mirror form may act and the other harm: **thalidomide**.
+## Questions
+q Why is ampicillin supplied as dry powder?
+a The beta-lactam ring hydrolyses in water.
+q Why is adrenaline injection kept in amber glass?
+a Light speeds oxidation of the phenol groups.
+E 15|Discuss stereochemistry and its importance in drug action.
++ 3|Meaning|Stereoisomers have the same bonds but different arrangement in space. Enantiomers are mirror images that cannot be placed on each other.
++ 3|Naming|R and S are given by priority of groups around the chiral centre. Rotation of light is shown by plus and minus and is not linked to R or S.
++ 3|Reason for effect|Receptors and enzymes are chiral, so each form fits differently.
++ 4|Examples|S-ibuprofen is the active form, levodopa is active while the D-form is toxic, and one form of thalidomide was linked to birth defects, although the forms interchange in the body.
++ 2|Industry|Single isomers such as esomeprazole are made by chiral synthesis or separation, and regulators require study of each form.
+# Pharmaceutics I|Dosage forms and calculations|physical pharmacy, mathematics|general
+S The right drug fails in the wrong form.
+## Forms
+t Form|Advantage|Problem
+r Tablet|exact dose, stable|slow start
+r Syrup|easy to swallow|bulky, sugar
+r Suspension|for insoluble drug|settles
+r Suppository|vomiting patient|variable
+## Tablet additives
+l **Diluent, binder, disintegrant, lubricant, glidant.**
+## Alligation
+l Mix 70 and 20 percent to get 40: parts are 20 of the 70, and 30 of the 20: **2 : 3**.
+## Child dose
+f \text{by surface}=\frac{BSA}{1.73}\times\text{adult dose}
+## Questions
+q How much 90 percent alcohol makes 300 mL of 60 percent?
+a 200 mL, then water to 300 mL.
+q Why must a suspension carry the label "shake the bottle"?
+a The drug settles, so early doses would be weak and late doses strong.
+E 15|Discuss the formulation of tablets and methods of manufacture.
++ 2|Definition|Tablets are solid dosage forms made by compression of powder or granules, with or without coating.
++ 4|Additives|Lactose is a diluent, starch paste or PVP a binder, starch or crospovidone a disintegrant, magnesium stearate a lubricant and colloidal silica a glidant.
++ 4|Methods|Wet granulation mixes, wets, sieves, dries, lubricates and compresses. Dry granulation suits drugs sensitive to water and heat. Direct compression is quickest but needs free-flowing powder.
++ 3|Tests|Uniformity of weight and content, hardness, friability below one percent, disintegration and dissolution are tested.
++ 2|Faults|Capping, sticking, mottling and weight variation arise from trapped air, damp granules and poor flow.
+# Pharmacognosy I|Medicines from plants|organic chemistry, botany|general
+S Name the plant, the part, the constituent, the use and the test.
+## Classes and tests
+t Class|Test|Example
+r Alkaloid|Dragendorff, orange|quinine
+r Tannin|FeCl₃, blue or green|tea
+r Saponin|froth|quillaia
+r Anthraquinone|Borntrager, pink|senna
+r Cardiac glycoside|Keller-Kiliani|digitalis
+r Flavonoid|Shinoda, red|citrus
+## From plant to drug
+l Collect, identify, dry, powder, extract, separate, prove structure.
+## Quality
+l Look, smell, microscope, ash value, moisture, extractive value.
+## Plants
+l *Artemisia annua*: artemisinin. *Catharanthus roseus*: vincristine. *Cinchona*: quinine.
+## Questions
+q Powdered senna has high acid-insoluble ash. What is suspected?
+a Sand or soil.
+q Why is artemisinin extracted cold or with little heat?
+a Heat may destroy its peroxide bridge.
+E 15|Discuss the evaluation of crude drugs.
++ 2|Meaning|Evaluation confirms identity, quality and purity and detects adulteration.
++ 3|By senses|Colour, odour, taste, size, shape and fracture are examined.
++ 3|Microscopic|Stomata, hairs, starch, crystals and vessels are studied, and values such as stomatal index are measured.
++ 3|Physical|Moisture, ash values, extractive values, optical rotation and refractive index are found.
++ 2|Chemical and biological|Colour tests, chromatography and assay of active constituent are done. Bioassay is used where chemistry is not enough.
++ 2|Problems in Nigeria|Wrong identification, poor drying, contamination and lack of standards affect herbal products. NAFDAC listing and the Nigerian Herbal Pharmacopoeia support control.
+# Pharmacology I|Receptors and the autonomic system|physiology, medicine|general
+S Which receptor, where, and what follows when it is turned on or off?
+## Receptor families
+t Family|Speed|Example
+r Ion channel|milliseconds|nicotinic, GABA-A
+r G-protein|seconds|beta, muscarinic
+r Enzyme-linked|minutes|insulin
+r Nuclear|hours|steroids
+## Autonomic drugs
+l Pilocarpine: muscarinic agonist, glaucoma. Atropine: antagonist. Neostigmine: blocks breakdown. Salbutamol: beta-2. Prazosin: blocks alpha-1.
+## Local mediators
+l Histamine H₁ allergy, H₂ acid. Prostaglandins. Serotonin.
+## Questions
+q Why does promethazine cause sleep and dry mouth?
+a It enters the brain and also blocks muscarinic receptors.
+q Atropine shifts the acetylcholine curve right without lowering its top. What kind of antagonist is it?
+a Competitive, reversible.
+E 15|Discuss the types of drug receptor and how each produces its effect.
++ 2|Definition|A receptor is a macromolecule to which a drug or natural messenger binds to start a response.
++ 3|Ion channels|Binding opens a channel at once. Acetylcholine at the nicotinic receptor lets sodium in, and benzodiazepines increase chloride flow by GABA.
++ 4|G-protein coupled|Gs raises cyclic AMP, Gi lowers it and Gq forms IP₃ and DAG, which raise calcium. Beta-agonists, opioids and alpha-1 drugs act in these ways.
++ 3|Enzyme-linked|Insulin activates tyrosine kinase, and phosphorylated proteins change metabolism and growth.
++ 3|Nuclear|Steroids and thyroid hormone enter cells and change transcription, so effect is delayed but lasting. Continued use may reduce or increase receptor number.
+# Clinical Pharmacy I|Finding and solving drug problems|pharmacology, communication|general
+S For every drug ask: needed, right, effective, safe, taken?
+## Medication review
+l Indication, dose, interactions, side effects, adherence, cost.
+## Notes: SOAP
+l **Subjective, objective, assessment, plan.**
+## Dose in kidney disease
+f CrCl=\frac{(140-\text{age})\times\text{weight}}{72\times S_{cr}}\ (\times0.85\text{ in women})
+l S_cr in mg/dL.
+## Counselling
+l Name, purpose, how, when, how long, side effects, storage, missed dose. Ask the patient to repeat.
+## Questions
+q Man of 60, 72 kg, creatinine 2 mg/dL. Find CrCl.
+a 80 × 72 ÷ 144 = 40 mL/min.
+q A patient on warfarin starts metronidazole. What do you do?
+a Tell the prescriber: bleeding risk rises. Check INR and reduce or change.
+E 15|Discuss pharmaceutical care and the role of the pharmacist on the ward.
++ 2|Definition|Hepler and Strand defined it as responsible provision of drug therapy to achieve definite outcomes that improve a patient's quality of life.
++ 4|Process|The pharmacist collects information, identifies drug therapy problems, sets goals, makes a plan with the patient and team, and follows up.
++ 3|Problems|These are untreated condition, unnecessary drug, wrong drug, low or high dose, adverse reaction and poor adherence.
++ 4|Ward duties|Drug history, attendance at rounds, checking of charts, therapeutic drug monitoring, antibiotic stewardship, reporting of reactions to NAFDAC, and discharge counselling are included.
++ 2|Barriers|Shortage of staff, space and records, and attitudes of other professionals, limit the service in Nigeria.
+# Pharmaceutics II|Physical pharmacy and stability|chemistry, mathematics|general
+S A medicine must be stable, soluble and released at the right rate.
+## Dissolution
+f \frac{dm}{dt}=\frac{DA(C_s-C)}{h}
+l Smaller particles give larger area and faster release.
+## Shelf life
+f t_{90}=\frac{0.105}{k}\ \text{(first order)}\qquad t_{90}=\frac{0.1C_0}{k}\ \text{(zero order)}
+## Emulsions
+l **HLB** 3 to 6: water in oil. 8 to 18: oil in water. Faults: creaming, cracking, inversion.
+## Settling
+f v=\frac{2r^2(\rho_1-\rho_2)g}{9\eta}
+## Questions
+q k = 0.005 per month. Find the shelf life.
+a 21 months.
+q A cream separates but mixes on shaking. Is it creaming or cracking?
+a Creaming, which is reversible.
+E 15|Discuss factors that affect the stability of drugs, and how shelf life is estimated.
++ 3|Chemical|Hydrolysis affects esters and beta-lactams, and oxidation affects phenols and vitamins. pH, metals and light speed them.
++ 2|Physical and microbial|Change of crystal, loss of water, caking and growth of microbes also spoil products.
++ 4|Temperature|Rate rises by the Arrhenius equation. Accelerated tests at 40 °C and 75 percent humidity predict life at 25 °C, confirmed by real-time study. Nigeria falls in climatic zone IVb: 30 °C and 75 percent.
++ 3|Calculation|Shelf life is the time to fall to 90 percent of label. For first order it is 0.105/k.
++ 3|Protection|Buffers, antioxidants, chelating agents, amber glass, dry powder for mixing, nitrogen filling, good packaging and cold chain are used.
+# Pharmacology II|Heart, brain and hormone drugs|pharmacology I, medicine|general
+S Learn a class by its first member. Then learn how the others differ.
+## Heart
+t Class|Acts on
+r Digoxin|Na⁺/K⁺ pump
+r Nitrate|NO, veins relax
+r Statin|HMG-CoA reductase
+r Amiodarone|mainly K⁺ channels
+## Brain
+t Class|Acts on
+r Benzodiazepine|GABA-A
+r SSRI|serotonin uptake
+r Phenytoin|Na⁺ channel
+r Haloperidol|D₂ receptor
+## Hormone
+l Steroid: never stop suddenly after long use. Carbimazole: watch for low white cells and sore throat.
+## Questions
+q A patient takes a nitrate and buys sildenafil. What is the danger?
+a Severe fall in blood pressure.
+q Why does phenytoin level rise sharply after a small increase of dose?
+a Its metabolism is saturated: zero-order kinetics.
+E 15|Discuss the pharmacology of antiepileptic drugs.
++ 2|Aim|Drugs prevent fits by reducing excessive firing of neurons. One drug is preferred, started low and raised slowly.
++ 5|Mechanisms|Phenytoin and carbamazepine block sodium channels, ethosuximide blocks T-type calcium channels, benzodiazepines and phenobarbital increase GABA, valproate has several actions, and levetiracetam binds SV2A.
++ 3|Choice|Valproate, lamotrigine or levetiracetam suit generalised fits, carbamazepine suits focal fits, and ethosuximide suits absence.
++ 3|Adverse effects|Phenytoin causes gum growth and unsteadiness, carbamazepine low sodium and rash, valproate liver damage and birth defects, and phenobarbital sleepiness.
++ 2|Monitoring|Levels are measured, enzyme induction weakens contraceptives, folic acid is given to women, and drugs are never stopped suddenly.
+# Clinical Pharmacy II|Therapeutics in chronic disease|clinical pharmacy I, medicine|general
+S Treat to a target. Measure. Adjust. Repeat.
+## Targets
+t Disease|Usual target
+r Hypertension|below 140/90, lower if tolerated
+r Diabetes|HbA1c about 7 percent
+r HIV|undetectable virus
+r Warfarin, atrial fibrillation|INR 2 to 3
+## Drug level monitoring
+l Phenytoin, digoxin, gentamicin, vancomycin, lithium, theophylline.
+## Adherence
+l Fewer doses, fixed combinations, reminders, cost, teach-back.
+## Evidence
+f NNT=\frac{1}{ARR}
+## Questions
+q Risk falls from 10 to 6 percent. Find NNT.
+a 1 ÷ 0.04 = 25.
+q Trough gentamicin is high. What is adjusted first?
+a The interval is lengthened, and kidney function is checked.
+E 15|Prepare a pharmaceutical care plan for a 55-year-old woman with hypertension, type 2 diabetes and poor adherence.
++ 2|Assessment|History, current drugs, herbal products, blood pressure, glucose, HbA1c, kidney function, weight and beliefs about treatment are recorded.
++ 3|Problems|Uncontrolled pressure and glucose, missed doses through cost or side effects, and possible use of NSAIDs or herbs are listed.
++ 3|Goals|Pressure below 140/90 mmHg or lower if tolerated, HbA1c near 7 percent and no hypoglycaemia in three months are agreed.
++ 4|Plan|Metformin is continued if kidney function allows, a fixed combination of ACE inhibitor or receptor blocker with amlodipine is recommended to the doctor, a statin is considered, and doses are linked to meals.
++ 3|Follow up|Diet, exercise and foot care are taught, potassium and creatinine are checked after starting, and refill and blood pressure are reviewed monthly.
+# Industrial Pharmacy|Good manufacturing practice at scale|pharmaceutics, management|general
+S Quality is built in, not tested in.
+## GMP, five Ps
+l **People, premises, processes, products, procedures.**
+## Clean rooms, particles 0.5 µm per m³ at rest
+t Grade|Limit|Use
+r A|3520|filling
+r B|3520|around A
+r C|352 000|preparing solutions
+r D|3 520 000|washing
+## Unit operations
+l Size reduction, mixing, granulating, drying, compressing, coating, filling.
+## Validation
+l **IQ, OQ, PQ**, then process validation on usually three batches.
+## Quality assurance and control
+l QA is the whole system. QC is testing.
+## Questions
+q A batch passes all tests but its record has a missing signature. Release it?
+a No. Investigate first. Undocumented means not done.
+q Which dryer suits a heat-sensitive antibiotic solution?
+a A freeze dryer.
+E 15|Discuss good manufacturing practice and its application in a Nigerian tablet factory.
++ 2|Definition|GMP is the part of quality assurance that ensures products are consistently made and controlled to standards for their use.
++ 3|Premises and equipment|Layout prevents mix-up and cross-contamination, air is filtered, surfaces are smooth, and equipment is cleaned and calibrated.
++ 3|People|Staff are trained, clean and healthy, and production and quality control have separate heads.
++ 4|Process and records|Approved suppliers, quarantine of materials, master formulas, batch records, in-process checks and line clearance are used.
++ 3|Quality|Testing, stability study, complaints, recall and self-inspection complete the system. NAFDAC inspects and licenses.
+# Pharmacy Practice and Law|The law on medicines in Nigeria|ethics, management|general
+S Who may sell what, to whom, on whose authority, with what record?
+## Bodies
+t Body|Role
+r PCN|registers pharmacists and premises
+r NAFDAC|registers and controls products
+r NDLEA|illicit drugs
+l The Pharmacy Council of Nigeria (Establishment) Act 2022 replaced the older Act.
+## Classes
+l **OTC**, **pharmacist-supervised**, **prescription only**, **controlled** with register.
+## A valid prescription
+l Date, patient, drug, dose, quantity, prescriber's name, number and signature.
+## Patent medicine vendors
+l May sell simple medicines in original packs, not antibiotics or injections.
+## Questions
+q A customer asks for tramadol without prescription. What do you do?
+a Refuse, explain, and refer.
+q A drug has no NAFDAC number. May it be sold?
+a No.
+E 15|Discuss the problem of fake and substandard medicines in Nigeria and the measures against it.
++ 2|Definitions|Falsified medicines deliberately misrepresent identity or source. Substandard ones fail quality through poor manufacture or storage.
++ 3|Causes|Open drug markets, weak borders, high price, poor enforcement and high profit support the trade.
++ 3|Effects|Treatment fails, people die, resistance grows and trust in health care falls. In 1990 contaminated paracetamol syrup killed many children in Nigeria, and in 2008 teething syrup did so.
++ 4|Measures|NAFDAC registers products, inspects, uses mobile authentication and hand-held scanners, and destroys seized goods. The national distribution guidelines aim to replace open markets with coordinated centres.
++ 3|Role of the pharmacist|The pharmacist buys from approved sources, checks packs, stores correctly, reports suspected products and teaches the public.

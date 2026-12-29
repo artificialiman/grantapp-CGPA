@@ -91,11 +91,13 @@ def parse_courses(fn):
         elif k == '+':
             m, name, text = rest.split('|')
             q[-1]['points'].append([int(m), name, text])
+        elif k == 'f':  # one formula to a line: a row of them is too small to read on a phone
+            v['scenes'][-1]['steps'] += [('f', x.strip().rstrip(','), '') for x in rest.split(r'\qquad')]
         else:
             assert k in ('l', 's', 't', 'r', 'f', 'q', 'a', 'n', 'd'), f'{fn.name}:{no} {ln}'
             v['scenes'][-1]['steps'].append((k, rest, ''))
     for v, q in out:
-        assert v['scenes'] and q, v['code']
+        assert q, v['code']  # a course whose lessons are in src/ has essay questions only
         for x in q:
             assert sum(p[0] for p in x['points']) == x['marks'], f"marks do not add up: {v['code']}: {x['prompt']}"
     return out

@@ -1,0 +1,53 @@
+# General Biology II|-|-|general
+E 15|Give an account of the bacterial cell and explain the difference between Gram-positive and Gram-negative bacteria.
++ 2|General features|A bacterium is a prokaryote: it has no membrane-bound nucleus or organelles, and its ribosomes are 70S.
++ 4|Structures|The cell wall gives shape, the membrane controls passage, the nucleoid holds circular DNA, plasmids carry extra genes, flagella move the cell, pili attach it and a capsule protects it.
++ 3|Gram-positive|The wall is thick peptidoglycan with teichoic acid. It keeps crystal violet and appears purple, as in Staphylococcus.
++ 3|Gram-negative|The wall is thin with an outer membrane that contains lipopolysaccharide. Alcohol removes the violet and safranin colours it pink, as in Escherichia coli.
++ 3|Importance|The difference guides treatment. Penicillin acts more easily on Gram-positive cells, and endotoxin of Gram-negative cells may cause shock.
+E 10|Compare bryophytes, pteridophytes and seed plants.
++ 2|Bryophytes|They have no true vascular tissue, are small and live in damp places. The gametophyte is the main plant.
++ 2|Pteridophytes|They have xylem and phloem, true roots and leaves, and the sporophyte is the main plant.
++ 2|Need for water|Both groups need water for the sperm to swim to the egg.
++ 2|Seed plants|Pollen carries the male gamete, so water is not needed, and the embryo is protected in a seed.
++ 2|Trend|From mosses to flowering plants the gametophyte becomes smaller and the sporophyte larger, which suits life on land.
+# General Chemistry II|-|-|general
+E 15|Discuss the preparation, reactions and test of alkenes, with equations.
++ 3|Preparation|Alkenes are made by removing water from alcohols with concentrated sulphuric acid at about 170 °C, or HX from alkyl halides with alcoholic KOH. Zaitsev's rule gives the more substituted alkene as main product.
++ 2|Structure and reactivity|The C=C has one sigma and one pi bond. The pi electrons are exposed and are attacked by electrophiles.
++ 5|Addition reactions|Hydrogen with nickel gives an alkane. Bromine gives a dibromide. HBr adds by Markovnikov's rule, so propene gives 2-bromopropane. Steam with acid gives an alcohol.
++ 3|Oxidation and polymerisation|Cold dilute permanganate gives a diol. Ozone splits the double bond to aldehydes or ketones. Many ethene molecules join to polythene.
++ 2|Test|Bromine water loses its brown colour, and purple permanganate is decolourised. Alkanes do not do this in the dark.
+E 10|Discuss the factors that affect the rate of a chemical reaction.
++ 2|Collision theory|Molecules must collide with enough energy and correct direction.
++ 2|Concentration|More particles in a volume collide more often, as given by the rate law.
++ 2|Temperature|More molecules exceed the activation energy. Many rates about double for each 10 °C rise.
++ 2|Surface area|Small pieces expose more surface, so powder reacts faster than lumps.
++ 2|Catalyst|It provides a path of lower activation energy and is not used up.
+# General Physics II (Electricity and Magnetism)|-|-|general
+E 15|State Coulomb's law and Gauss's law, and use Gauss's law to find the field of a charged sphere outside and inside.
++ 2|Coulomb|The force between two point charges is proportional to their product and inversely proportional to the square of their distance, along the line joining them.
++ 2|Gauss|The total electric flux through a closed surface equals the enclosed charge divided by ε₀.
++ 4|Outside|For a spherical surface of radius r greater than R, E × 4πr² = Q/ε₀, so E = Q/(4πε₀r²), as if all charge were at the centre.
++ 4|Inside|For a conductor or shell no charge is enclosed, so E = 0. For a uniformly charged solid sphere E = Qr/(4πε₀R³), which rises in proportion to r.
++ 3|Meaning|The field is greatest at the surface. Zero field inside a conductor explains electric shielding, as in a car during lightning.
+E 10|Explain electromagnetic induction and Lenz's law, with two applications.
++ 2|Faraday's law|The induced e.m.f. equals the rate of change of magnetic flux linkage: E = −N dΦ/dt.
++ 2|Lenz's law|The induced current flows in the direction that opposes the change that produces it.
++ 2|Reason|If it helped the change, energy would appear from nothing.
++ 2|Generator|A coil rotating in a field has changing flux and gives an alternating e.m.f.
++ 2|Transformer|Alternating current in one coil gives changing flux that induces e.m.f. in another, in the ratio of turns.
+# Nigerian Peoples and Culture|-|-|general
+E 15|Discuss the causes and consequences of the Nigerian civil war.
++ 2|Background|Independence in 1960 joined regions with different histories and unequal population and education, and politics followed regional lines.
++ 4|Causes|The disputed census and elections of 1962 to 1965, the coups of January and July 1966, killings of Igbo people in the North, creation of twelve states and failure of the Aburi agreement led to the declaration of Biafra on 30 May 1967.
++ 3|Course|Fighting began on 6 July 1967. A blockade caused severe hunger in the East, and the war ended with surrender on 15 January 1970.
++ 4|Consequences|Very many people died, mostly from hunger. Property was lost, the federal centre and military became stronger, and mistrust remained.
++ 2|Rebuilding|The policy of "no victor, no vanquished", the three Rs, the National Youth Service in 1973 and federal character aimed at unity, with mixed success.
+E 15|Discuss the culture of any one Nigerian people under social organisation, marriage, religion and economy.
++ 2|Introduction|The people chosen are named, with their location, language and neighbours. The Yoruba of the south-west are used here.
++ 3|Social organisation|Life is centred on towns and the lineage compound. An Oba rules with chiefs, and in Oyo the Oyomesi could check the Alaafin. Respect for age is shown in greeting.
++ 3|Marriage|It joins two families. Introduction, engagement with gifts, and wedding follow inquiry into both families, and naming is held on the eighth day.
++ 3|Religion|Olodumare is supreme, with orisa such as Ogun, Sango and Osun. Ifa divination gives guidance. Islam and Christianity are now widespread.
++ 2|Economy|Farming, trade by women, weaving of aso-oke, dyeing, carving and metalwork are traditional, with cocoa added later.
++ 2|Change|Schooling, towns and new religions have changed practice, while language, festivals and dress maintain identity.

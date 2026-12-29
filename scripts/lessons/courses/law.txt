@@ -1,0 +1,468 @@
+# Constitutional Law I|Supremacy, separation, federalism|legal system, politics|general
+S Every power has a source and a limit. Find the section, then ask whether it was exceeded.
+## Supremacy
+l Section **1(1)** and **1(3)**, 1999 Constitution: any other law that is inconsistent is void to that extent.
+## Separation of powers
+t Power|Section
+r Legislative|4
+r Executive|5
+r Judicial|6
+## Federalism
+l **Exclusive list:** National Assembly only. **Concurrent:** both; federal law prevails (s. 4(5)). **Residual:** states.
+## Key cases
+l *Marbury v Madison*: judicial review. *A-G Lagos v A-G Federation* (2003): planning is residual.
+## Questions
+q A state makes a law on railways. Is it valid?
+a No. Railways are on the exclusive list.
+q Which section allows the Supreme Court to hear a dispute between a state and the Federation first?
+a Section 232.
+E 20|"The Constitution is supreme and its provisions have binding force." Discuss with reference to statute and cases.
++ 3|Meaning|Supremacy means that every authority and person takes power from the Constitution and is bound by it.
++ 4|Provisions|Section 1(1) declares supremacy, section 1(2) forbids government except under the Constitution, and section 1(3) makes inconsistent law void to the extent of inconsistency.
++ 5|Judicial review|Section 4(8) subjects legislation to the courts and section 6 vests judicial power. The principle follows Marbury v Madison, and Nigerian courts have struck down laws, as in A-G Ondo v A-G Federation, where parts of the 2000 Act were void.
++ 4|Military period|Decrees suspended and modified the Constitution and ousted the courts. In Lakanmi (1970) the court resisted, and Decree 28 of 1970 reversed it.
++ 4|Limits and conclusion|Immunity under section 308, political questions, standing and disobedience of orders weaken supremacy in practice. It depends on an independent court and obedient executive.
+E 15|Problem: The National Assembly passes an Act that requires every state governor to obtain its approval before appointing a commissioner. State X objects. Advise State X.
++ 3|Issue|The issue is whether the National Assembly may regulate the appointment of state commissioners.
++ 4|Law|Section 192 provides that the Governor appoints commissioners subject to confirmation by the House of Assembly. Section 4 divides legislative power, and the matter is not on the exclusive or concurrent list.
++ 4|Application|The Act adds a condition that the Constitution does not contain and invades state autonomy, a basic feature of federalism.
++ 4|Advice|State X may sue at the Supreme Court under section 232 for a declaration that the Act is void under section 1(3). It is likely to succeed.
+# Law of Contract I|Offer, acceptance, consideration, intention|legal system, commercial law|general
+S Four questions in order: was there an offer, was it accepted, was it paid for, was it meant to bind?
+## Offer or invitation
+l Goods on display and most advertisements are **invitations to treat**: *Fisher v Bell*, *Boots*.
+l An advert to the whole world may be an offer: *Carlill v Carbolic Smoke Ball*.
+## Acceptance
+l Must match the offer. A counter-offer kills it: *Hyde v Wrench*.
+l Post: complete on posting, *Adams v Lindsell*. Instant messages: on receipt, *Entores*.
+## Consideration
+l Must be sufficient, not adequate. Past consideration is no consideration: *Roscorla v Thomas*.
+## Intention
+l Family: presumed absent, *Balfour*. Business: presumed present.
+## Questions
+q A offers a car for ₦3m. B says "₦2.5m". A refuses. B says "I accept ₦3m." Is there a contract?
+a No. The counter-offer ended the offer.
+q C finds a lost dog, then hears of the reward. Can C claim?
+a Generally no. One cannot accept an unknown offer.
+E 20|Discuss the doctrine of consideration in Nigerian law and its exceptions.
++ 3|Definition|In Currie v Misa it is a right, interest, profit or benefit to one party, or a loss or responsibility taken by the other. Dunlop v Selfridge calls it the price of the promise.
++ 6|Rules|It must move from the promisee, may be executed or executory but not past, must have some value though not equal value, and must be lawful. Chappell v Nestlé shows that wrappers may suffice.
++ 5|Existing duty|Performance of a duty already owed is not enough, as in Stilk v Myrick, but extra work or practical benefit may be, as in Hartley v Ponsonby and Williams v Roffey. Part payment of a debt is no satisfaction: Pinnel's Case and Foakes v Beer.
++ 3|Exceptions|A deed needs none. Promissory estoppel from the High Trees case stops a person from going back on a promise relied on, and is a shield and not a sword.
++ 3|Assessment|The doctrine separates bargains from gifts, but critics call it technical. Nigerian courts apply it with estoppel to soften hardship.
+E 15|Problem: On Monday Ada offers by letter to sell goods to Bola, "reply by post". Bola posts acceptance on Wednesday. Ada posts a withdrawal on Tuesday, which arrives on Thursday. Bola's letter never arrives. Advise.
++ 3|Issues|The issues are when acceptance was complete and whether withdrawal was in time.
++ 4|Acceptance|Where post is contemplated, acceptance is complete on posting, even if lost: Adams v Lindsell and Household Fire Insurance v Grant.
++ 4|Withdrawal|Revocation works only when it reaches the offeree: Byrne v Van Tienhoven.
++ 4|Conclusion|Acceptance was complete on Wednesday and withdrawal arrived on Thursday, so there is a contract. Bola must prove posting, and Ada could have avoided the result by requiring receipt.
+# Nigerian Legal System|Where Nigerian law comes from|history, constitution|general
+S Rank the source, then apply it: Constitution, statute, case, custom, received law.
+## Sources
+l Constitution; legislation; **case law**; **customary law**, including Islamic law; **received English law**; treaties once enacted (s. 12).
+## Received law
+l Common law, equity, and statutes of general application in force on **1 January 1900**.
+## Validity of custom
+l Not repugnant to **natural justice, equity and good conscience**, not contrary to public policy or statute.
+l *Mojekwu v Mojekwu*, *Ukeje v Ukeje* (2014): custom that excludes daughters from inheritance.
+## Courts
+l Supreme Court, Court of Appeal, Federal and State High Courts, National Industrial, Sharia and Customary Courts of Appeal, then lower courts.
+## Precedent
+l **Ratio** binds. **Obiter** persuades.
+## Questions
+q A treaty is signed but not enacted. Can a person sue on it?
+a Generally no: section 12 and *Abacha v Fawehinmi*.
+q The Court of Appeal has two conflicting decisions. What may a High Court do?
+a Choose one, commonly the later, with reasons.
+E 20|Discuss customary law as a source of Nigerian law and the tests for its validity.
++ 3|Meaning|It is a body of customs accepted by members of a community as binding. In Oyewumi v Ogunesan it was called the organic or living law of the people.
++ 3|Features|It is largely unwritten, flexible, varies between communities, and is accepted as obligation. Islamic law is written and more rigid.
++ 4|Proof|It is a fact to be proved by witnesses, books or assessors unless judicially noticed under the Evidence Act 2011.
++ 6|Validity tests|It must not be repugnant to natural justice, equity and good conscience, as in Edet v Essien and Mariyama v Sadiku Ejo, nor be incompatible with written law, nor contrary to public policy. Section 42 of the Constitution forbids discrimination, as applied in Ukeje v Ukeje.
++ 4|Assessment|The tests removed cruel practices but judged custom by foreign standards at first. Reform and restatement can preserve its value.
+# Administrative Law I|Control of power|constitutional law, public service|general
+S Was the power given? Was it used fairly? Was it used for its purpose?
+## Delegated legislation
+l Needed for speed and detail. Controlled by legislature, courts and publication.
+## Ultra vires
+l **Substantive:** beyond the power. **Procedural:** required steps missed.
+## Fair hearing, s. 36
+l ***Audi alteram partem:*** hear the other side. ***Nemo judex:*** no judge in his own cause.
+l *Garba v University of Maiduguri* (1986): students expelled without fair hearing.
+## Questions
+q A minister may make rules "after consulting traders" and does not. What is the defect?
+a Procedural ultra vires.
+q The chair of a panel is a relative of the complainant. What is the ground?
+a Real likelihood of bias.
+E 20|Discuss the principles of natural justice and their application to disciplinary proceedings in Nigerian universities.
++ 3|Meaning|Natural justice is fairness in decision making and is entrenched in section 36 of the 1999 Constitution as fair hearing.
++ 5|Hear the other side|The person must have notice of the charge, time to prepare, the evidence, and a chance to answer and call witnesses. An oral hearing is not always required.
++ 4|Rule against bias|No one may judge a cause in which he has an interest. The test is real likelihood of bias.
++ 5|University cases|In Garba v University of Maiduguri expulsion for crimes by a panel chaired by a victim was set aside, since guilt of crime is for courts. In Esiaga v University of Calabar the court respected suspension during inquiry. Internal remedies should usually be used first.
++ 3|Effect and assessment|A decision in breach is void, however right it may appear. The rules are flexible and balance discipline with fairness.
+# Administrative Law II|Remedies against government|constitution, procedure|general
+S A right needs a remedy. Choose by what you want: undo, stop, compel or declare.
+## Judicial review
+t Order|Does
+r Certiorari|quashes a decision
+r Prohibition|stops one before it is made
+r Mandamus|compels a public duty
+r Habeas corpus|frees from unlawful detention
+l Also declaration, injunction, damages. Usual time limit: **3 months**.
+## Limits
+l Pre-action notice, Public Officers Protection Act, standing, ouster clauses.
+## Outside court
+l Public Complaints Commission, Code of Conduct Bureau, FOI Act 2011.
+## Questions
+q An agency refuses to consider a complete licence application. Which order?
+a Mandamus. It compels a decision, not a particular answer.
+q Why must a request under the FOI Act be answered in 7 days?
+a Section 4 sets this time.
+E 20|Discuss the prerogative orders and their value in controlling government in Nigeria.
++ 3|Introduction|These are public law remedies by which High Courts supervise inferior bodies. Leave is first sought, then a motion on notice is heard.
++ 4|Certiorari|It quashes decisions for want of jurisdiction, error of law on the record or breach of fair hearing.
++ 3|Prohibition|It prevents a body from acting beyond power, before the decision is made.
++ 4|Mandamus|It compels a public duty where there is demand and refusal and no other adequate remedy. In Fawehinmi v Akilu standing was widened for private prosecution.
++ 3|Other remedies|Declaration and injunction are flexible, and fundamental rights rules of 2009 allow public interest actions.
++ 3|Assessment|Delay, technical rules, short time limits and disobedience of orders reduce their value.
+# Criminology I|Why crime happens|sociology, criminal law|general
+S Every theory points to a policy. If you accept the cause, you have chosen the cure.
+## Schools
+t School|Cause|Policy
+r Classical, Beccaria|free choice|certain, proportionate punishment
+r Positivist, Lombroso|biology|treat, isolate
+r Strain, Merton|goals without means|opportunity
+r Differential association, Sutherland|learned from others|change groups
+r Labelling, Becker|society's reaction|divert, avoid records
+r Control, Hirschi|weak bonds|strengthen family, school
+## Measuring
+l Police figures miss the **dark figure**. Victim surveys show part of it.
+## Questions
+q A graduate without work turns to online fraud to look successful. Which theory fits best?
+a Strain: innovation.
+q Reports of rape rise after a campaign. Did the crime rise?
+a Not necessarily. More victims may be reporting.
+E 20|Compare the classical and positivist schools of criminology.
++ 2|Introduction|The schools differ on whether crime is chosen or caused, and so on how to respond.
++ 5|Classical|Beccaria and Bentham held that people are rational and weigh pleasure and pain. Law should be clear, and punishment certain, prompt and in proportion.
++ 5|Positivist|Lombroso, Ferri and Garofalo used observation to look for biological, psychological and social causes. The offender, not the act, is the focus, and treatment should fit the person.
++ 4|Criticism|The classical view ignores poverty, age and mental illness. Lombroso's body types were not supported by later comparison, and positivism may justify detention without limit.
++ 4|Influence in Nigeria|Fixed sentences and codes reflect classical thought. Juvenile courts, probation, parole and the Administration of Criminal Justice Act 2015 reflect positivist and restorative ideas.
+# Criminology II|Punishment, police and prevention|criminal law, sociology|general
+S Ask what punishment is for before asking how much.
+## Aims
+l **Retribution, deterrence, incapacitation, rehabilitation, restoration.**
+## Nigerian system
+l Police, prosecution, courts, **Correctional Service** (Act of 2019). ACJA 2015: plea bargain, community service, limits on remand.
+## Victims
+l Restorative justice: offender, victim and community repair harm.
+## Prevention
+l **Situational:** light, locks, cameras. **Social:** schools, jobs, families.
+## Questions
+q Most inmates in Nigerian custody are of which kind?
+a Awaiting trial.
+q Does a longer sentence or a more certain arrest deter better?
+a Certainty of arrest, according to most research.
+E 20|Discuss the problems of the Nigerian correctional system and suggest reforms.
++ 2|Introduction|The Nigerian Correctional Service Act 2019 replaced the Prisons Act and added non-custodial measures.
++ 6|Problems|Awaiting-trial inmates form the majority, buildings are old and crowded, health care and food are poor, staff are few, and training rarely leads to work. Jail breaks have occurred.
++ 4|Causes|Slow investigation and trial, misuse of remand, poverty that prevents bail, and weak funding explain them.
++ 6|Reforms|Courts should apply ACJA time limits, use community service, probation and parole, provide legal aid, separate young and first offenders, and link training to certificates and jobs.
++ 2|Conclusion|Custody should be the last choice, and society gains when those released do not offend again.
+# Family Law|Marriage, its end, and children|customary law, property|general
+S First ask which system the marriage follows. Rights depend on it.
+## Three systems
+t Type|Law
+r Statutory|Marriage Act; one wife
+r Customary|consent, bride price, handing over
+r Islamic|up to four wives
+## Dissolution, statutory
+l Matrimonial Causes Act: marriage has **broken down irretrievably**, shown by a fact in **s. 15(2)**. Not usually within two years (s. 30).
+## Children
+l **Best interest of the child** is first: Child's Rights Act 2003, and s. 71 MCA.
+## Double marriage
+l One who marries under the Act and then by custom commits an offence, and the second marriage is void.
+## Questions
+q After statutory marriage a man pays bride price on another woman. Is she a wife?
+a No. The second marriage is void.
+q Parents have lived apart for three years. Is consent to divorce needed?
+a No. After two years with no objection, or three years without more, the fact is proved.
+E 20|Discuss the ground and facts for dissolution of a statutory marriage in Nigeria.
++ 3|Ground|Under section 15(1) of the Matrimonial Causes Act the only ground is that the marriage has broken down irretrievably.
++ 7|Facts|Section 15(2) lists wilful refusal to consummate, adultery that the petitioner finds intolerable, unreasonable behaviour, desertion for one year, living apart for two years without objection, living apart for three years, failure to obey a decree of restitution, and absence that suggests death.
++ 4|Proof|One fact must be proved to the reasonable satisfaction of the court. Unreasonable behaviour is judged by whether a reasonable spouse could be expected to live with it.
++ 3|Bars|Condonation, connivance and collusion are considered, and leave is needed within two years of marriage.
++ 3|Orders|Decree nisi becomes absolute after three months. Custody, maintenance and settlement of property are ordered, with welfare of children first.
+# Law of Contract II|Defects, breach and remedies|contract I, commercial law|general
+S The contract exists. Is it spoiled, broken, or ended? Then what is the remedy?
+## Vitiating factors
+t Factor|Effect
+r Common mistake|void
+r Misrepresentation|voidable
+r Duress, undue influence|voidable
+r Illegality|void, unenforceable
+## Discharge
+l Performance, agreement, breach, **frustration** (*Taylor v Caldwell*).
+## Remedies
+l **Damages**, *Hadley v Baxendale*: loss arising naturally, or in contemplation of both.
+l Specific performance: unique goods and land, not personal service. Injunction.
+## Questions
+q A hall burns down before a concert, by no one's fault. What happens?
+a Frustration. Both are excused.
+q A seller fails to deliver ordinary rice. Is specific performance likely?
+a No. The buyer can buy elsewhere, so damages are adequate.
+E 20|Discuss the principles that govern the award of damages for breach of contract.
++ 3|Aim|Damages place the injured party, as far as money can, in the position as if the contract had been performed: Robinson v Harman.
++ 5|Remoteness|Under Hadley v Baxendale loss is recoverable if it arises naturally from the breach or was in the reasonable contemplation of both parties. Victoria Laundry v Newman applied this to special profits.
++ 4|Measure|Expectation loss is usual. Reliance loss may be claimed where profit cannot be proved. For goods it is often the difference between contract and market price.
++ 4|Mitigation and clauses|The claimant must take reasonable steps to reduce loss. A genuine estimate in advance is enforced, but a penalty is not.
++ 4|Nigerian position|General and special damages are pleaded, and special damages are strictly proved. Courts generally do not award general damages in addition where loss is fully compensated, to avoid double compensation.
+# Law of Torts|Duty, breach, damage|contract, criminal law|general
+S Negligence needs three proofs. Miss one and the claim fails.
+## Negligence
+l **Duty:** *Donoghue v Stevenson*, neighbour. **Breach:** reasonable man. **Damage:** caused and not too remote, *Wagon Mound*.
+## Trespass to the person
+l **Assault:** fear of force. **Battery:** contact. **False imprisonment:** total restraint. No proof of damage is needed.
+## Strict liability
+l *Rylands v Fletcher*: thing likely to do mischief escapes from non-natural use of land.
+## Defamation
+l **Libel:** permanent form. **Slander:** speech. Defences: truth, fair comment, privilege.
+## Questions
+q A lecturer locks a class in for an hour. They know no other exit. Which tort?
+a False imprisonment.
+q A post on social media calls a trader a thief, falsely. Libel or slander?
+a Libel.
+E 20|"The categories of negligence are never closed." Discuss the elements of negligence.
++ 4|Duty|Lord Atkin's neighbour principle in Donoghue v Stevenson requires care towards those closely affected. Caparo adds proximity, and that it be fair, just and reasonable.
++ 4|Breach|Conduct is compared with a reasonable person, considering likelihood and gravity of harm, cost of prevention and usefulness. Professionals are judged by the Bolam test.
++ 4|Damage|The breach must cause harm by the "but for" test, and the kind of harm must be foreseeable.
++ 3|Res ipsa loquitur|Where the thing was under the defendant's control and such an accident does not happen without negligence, the facts speak for themselves.
++ 3|Defences|Contributory negligence, consent and act of a stranger are considered.
++ 2|Conclusion|New duties, such as for careless statements in Hedley Byrne, show growth of the tort, with caution about economic loss.
+E 15|Problem: Emeka buys a sealed bottle of drink from Musa's shop. His friend Tunde drinks it, finds a dead insect and falls ill. Advise Tunde.
++ 3|Issue|Tunde has no contract with Musa or the manufacturer, so the issue is negligence.
++ 4|Law|A manufacturer who sends out goods to reach the consumer without examination owes a duty of care: Donoghue v Stevenson. The FCCPA 2018 also gives consumers rights against producers.
++ 5|Application|The bottle was sealed. In Nigeria courts require proof of illness, link with the drink and fault, as failure of proof defeated claims against bottlers. Tunde should keep the bottle, medical report and laboratory result.
++ 3|Advice|He may sue the manufacturer and complain to the FCCPC and NAFDAC. Musa is liable only if he was careless or as a supplier under statute.
+# Criminal Law|Act, mind, defence|constitution, evidence|general
+S Prove the act, prove the mind, then test the defence. All beyond reasonable doubt.
+## Two codes
+l **Criminal Code:** south. **Penal Code:** north, with Sharia codes in some states. Lagos has its own law (2011/2015).
+## Elements
+l *Actus reus* and *mens rea*. In the Criminal Code see **section 24**: act not independent of will; accident.
+## Homicide
+t Offence|Mark
+r Murder|s. 316 CC: intent to kill or do grievous harm, and others
+r Manslaughter|unlawful killing without these
+## Defences
+l Self-defence, provocation (reduces murder), insanity s. 28, mistake s. 25, accident s. 24.
+## Questions
+q A slaps B, who has a hidden weak skull and dies. What offences?
+a Assault and probably manslaughter; the eggshell rule may apply to cause. Murder is hard to prove.
+q Can someone be punished for an act not written as an offence?
+a No: section 36(12) of the Constitution.
+E 20|Distinguish murder from manslaughter, and discuss provocation as a defence.
++ 4|Unlawful killing|Any killing is unlawful unless authorised, justified or excused by law. The prosecution must prove death, that the accused caused it, and the required intention.
++ 5|Murder|Under section 316 of the Criminal Code it includes intention to kill or do grievous harm, and death by an act likely to endanger life done for an unlawful purpose. The penalty is death.
++ 3|Manslaughter|Under section 317 other unlawful killing is manslaughter, either voluntary, as by provocation, or involuntary, as by gross negligence. The highest penalty is life imprisonment.
++ 5|Provocation|Section 318 requires death caused in the heat of passion by sudden provocation before time to cool. The act must be such as to deprive an ordinary person of the accused's station of self-control, and the reply must be in proportion.
++ 3|Conclusion|Provocation does not excuse; it reduces murder to manslaughter. Planning, delay and excessive force defeat it.
+# Land Law|Who holds what, and how it passes|customary law, equity|general
+S Since 1978 the question is not who owns the land but who holds the right.
+## Land Use Act 1978
+l **Section 1:** land in a state vests in the Governor, in trust.
+t Right|Granted by
+r Statutory, s. 5, s. 34|Governor, or deemed
+r Customary, s. 6, s. 36|Local government, or deemed
+l **Sections 21, 22:** no transfer without consent. *Savannah Bank v Ajilo*.
+l **Section 28:** revocation only for overriding public interest, with notice and compensation.
+## Five ways to prove title
+l *Idundun v Okumagba*: traditional history, documents, acts of ownership, long possession, possession of adjoining land.
+## Family property
+l Sale by a member who is not head: **void**. By the head without principal members: **voidable**.
+## Questions
+q A Governor revokes A's right to give the land to B for a private shop. Valid?
+a No. It is not public interest.
+q Two people hold documents to the same land. Whose title is better?
+a Generally the earlier in time, if valid and registered.
+E 20|Discuss the impact of the Land Use Act 1978 on land ownership in Nigeria.
++ 3|Before the Act|Family and community ownership existed in the south, and land in the north was under state control by the Land Tenure Law of 1962.
++ 5|Main provisions|Section 1 vests land in the Governor. Sections 5 and 6 allow grants, sections 34 and 36 preserve existing holders as deemed holders, and section 28 allows revocation.
++ 5|Consent|Sections 21, 22 and 26 require consent for transfer. In Savannah Bank v Ajilo a mortgage without consent was void. Awojugbagbe v Chinukwe allowed parties to agree first and seek consent later.
++ 4|Criticism|Consent is slow and costly, compensation covers improvements and not land value, and power is open to abuse. The Act is entrenched by section 315(5) and is hard to change.
++ 3|Conclusion|It gave easier access for public projects, but individuals still buy and sell in practice. Reform of consent, registration and compensation is needed.
+# Law of Evidence|What may be proved, and how|procedure, criminal law|general
+S Relevant? Admissible? Weight? Ask in this order. Evidence Act 2011.
+## Hearsay
+l A statement made outside court and offered to prove its truth. Generally inadmissible, **s. 38**, with exceptions such as **dying declaration, s. 40**.
+## Confession
+l Voluntary: **ss. 28, 29**. Oppression makes it inadmissible. Trial within trial decides.
+## Burden and standard
+t Case|Standard
+r Criminal|beyond reasonable doubt, s. 135
+r Civil|balance of probability, s. 134
+## Electronic evidence
+l **Section 84:** four conditions and a certificate. *Kubor v Dickson*.
+## Questions
+q A witness says "Ali told me that Bala stabbed him", offered to prove Bala did it. Hearsay?
+a Yes, unless an exception such as dying declaration applies.
+q A printout has no certificate. What is the risk?
+a It may be rejected under section 84.
+E 20|Discuss the admissibility of confessional statements in Nigeria.
++ 3|Definition|Section 28 of the Evidence Act 2011 defines it as an admission at any time by a person charged with crime, stating or suggesting that he committed it.
++ 5|Voluntariness|Under section 29 a confession obtained by oppression, or by words or conduct likely to make it unreliable, is excluded. The prosecution must prove beyond reasonable doubt that it was not so obtained.
++ 4|Procedure|If challenged as involuntary, trial within trial is held. If the accused says that he never made it, it is admitted and weight is decided later. ACJA 2015 requires recording on video or in the presence of a lawyer or other named person.
++ 5|Weight|A free, direct and positive confession may ground conviction alone, but courts look for support by the six tests in R v Sykes, such as whether it is corroborated and possible.
++ 3|Assessment|The rules protect against torture and false confession, and courts increasingly enforce the ACJA safeguards.
+# Commercial Law|Agency, sale and hire purchase|contract, company law|general
+S When does property pass, and who bears the loss if goods perish?
+## Sale of goods
+l **Implied terms:** right to sell s. 12, description s. 13, quality and fitness s. 14, sample s. 15.
+l **Property passes** when parties intend. Specific goods, unconditional: at contract. Risk follows property.
+l **Nemo dat:** no one gives what he has not, with exceptions such as estoppel and mercantile agents.
+## Agency
+l Authority: **actual, apparent, by ratification, of necessity**.
+l The agent must obey, use care, avoid conflict, account.
+## Hire purchase
+l Not an owner until the last payment. After **three-fifths** is paid, no recovery without court order; vehicles have a special rule.
+## Questions
+q A thief sells a phone to an honest buyer. Who owns it?
+a The original owner.
+q A sacked agent buys on credit from a supplier who was not told. Is the principal bound?
+a Yes, by apparent authority.
+E 20|Discuss the implied terms in a contract for the sale of goods.
++ 2|Introduction|The Sale of Goods Act 1893 and state laws imply terms for the protection of buyers, unless properly excluded.
++ 3|Title|Section 12 implies a condition that the seller has the right to sell. In Rowland v Divall the buyer recovered the full price after months of use.
++ 4|Description|Under section 13 goods must match their description, even if the buyer saw them: Beale v Taylor.
++ 5|Quality and fitness|Section 14 starts from buyer beware. Goods bought by description from a dealer must be of merchantable quality, and fit for a purpose made known, where the buyer relies on the seller's skill: Grant v Australian Knitting Mills.
++ 3|Sample|Under section 15 the bulk must match the sample, with chance to compare and no hidden defect.
++ 3|Remedies and exclusion|Breach allows rejection or damages. Exclusion clauses are read strictly, and the FCCPA 2018 gives rights that cannot be signed away.
+# Company Law|The company as a separate person|commercial law, equity|general
+S The company is not its members. Start there in every problem.
+## Personality
+l *Salomon v Salomon*. CAMA 2020, s. 42: a body corporate from incorporation.
+l One person may form a **private** company: s. 18(2).
+## Lifting the veil
+l Fraud, sham, agency, tax, and statute.
+## Directors
+l Fiduciary duty, s. 305; care and skill, s. 308. No secret profit.
+## Majority rule
+l *Foss v Harbottle*, s. 341: the company sues. Exceptions, s. 343, and relief from unfair prejudice, ss. 353 to 355.
+## Winding up
+l Voluntary or by court. Inability to pay debts.
+## Questions
+q The sole owner insures company timber in his own name. It burns. Can he claim?
+a No: *Macaura v Northern Assurance*. The company owned it.
+q A director takes for himself a contract offered to the company. What duty is broken?
+a The duty to avoid conflict. He must account for profit.
+E 20|"A company is a legal person distinct from its members." Discuss, with the circumstances in which the veil may be lifted.
++ 4|Principle|In Salomon v Salomon the House of Lords held that a properly formed company is a separate person, even when one man controls it. CAMA 2020 confirms this.
++ 4|Consequences|The company owns property, sues and is sued, has perpetual succession, and members' liability is limited.
++ 5|Lifting by courts|Courts look behind the veil for fraud or sham, as in Gilford Motor v Horne and Jones v Lipman, where the company is an agent, and in Nigeria in cases such as Adeyemi v Lan and Baker.
++ 4|Lifting by statute|CAMA makes persons liable for fraudulent trading, for acts with membership below the legal minimum where this applies, and in group accounts.
++ 3|Conclusion|Separate personality supports investment by limiting risk. The exceptions prevent abuse but should stay narrow and predictable.
+# Law of Equity and Trusts|Conscience, and property held for another|land law, contract|general
+S The trustee has the title. The beneficiary has the benefit.
+## Maxims
+l He who comes to equity must come with **clean hands**. Equity acts **in personam**. Delay defeats equity.
+## Three certainties
+l *Knight v Knight*: **intention, subject, objects.**
+## Kinds
+t Trust|Arises
+r Express|by words
+r Resulting|money paid, gift fails
+r Constructive|by law, conscience
+r Charitable|poverty, education, religion, public benefit
+## Trustees
+l Must not profit or let duty and interest conflict: *Keech v Sandford*. Must act together and keep accounts.
+## Remedies
+l Injunction, specific performance, rescission, tracing.
+## Questions
+q "I leave my money to my wife, hoping that she will help my sister." Is there a trust?
+a No. Words of hope do not show intention.
+q A gives half the price of land bought in B's name. What does A have?
+a A share by resulting trust, unless a gift is shown.
+E 20|Discuss the three certainties needed to create an express private trust.
++ 2|Introduction|Lord Langdale in Knight v Knight stated that words must be certain in intention, subject and objects.
++ 5|Intention|The settlor must intend a legal duty and not a wish. "In full confidence" did not create a trust in Re Adams and Kensington Vestry. Conduct may suffice, as in Paul v Constance.
++ 5|Subject|The property and shares must be clear. In Palmer v Simmonds "the bulk" was too vague. A fraction of identical shares was accepted in Hunter v Moss.
++ 5|Objects|For fixed trusts a complete list is needed. For discretionary trusts the test is whether it can be said that any given person is or is not in the class: McPhail v Doulton.
++ 3|Effect of failure|Without intention the holder takes free. Without certain property nothing is held. Without certain objects there is a resulting trust.
+# Human Rights Law|Rights, limits and enforcement|constitutional law, international law|general
+S Name the right, find the section, test the limit, choose the remedy.
+## Chapter IV, 1999 Constitution
+t Section|Right
+r 33|life
+r 34|dignity
+r 35|liberty
+r 36|fair hearing
+r 37|privacy
+r 38, 39|thought, expression
+r 40, 41|assembly, movement
+r 42|no discrimination
+## Limits
+l Section **45**: law reasonably justifiable in a democratic society.
+## Chapter II
+l Social and economic goals: not directly enforceable, **s. 6(6)(c)**. The African Charter Act helps.
+## Enforcement
+l Section 46 and the **2009 Rules**: High Court; no strict standing, no time limit.
+## Questions
+q Police hold a suspect for six days without court. Which right?
+a Liberty, section 35. One or two days is the limit.
+q Can a group sue for detained strangers?
+a Yes, under the 2009 Rules.
+E 20|Discuss the enforcement of socio-economic rights in Nigeria.
++ 3|Nature|These rights concern food, health, education, housing and work, and need state resources as well as restraint.
++ 4|Chapter II|They appear as Fundamental Objectives. Section 6(6)(c) bars courts from deciding whether an act conforms to them, as held in Archbishop Okogie v A-G Lagos.
++ 5|Ways round|In A-G Ondo v A-G Federation the National Assembly could enact laws to enforce Chapter II. The African Charter, enacted in Nigeria, contains health and education, and in Abacha v Fawehinmi it was held superior to ordinary statutes though below the Constitution.
++ 4|Courts elsewhere|The ECOWAS Court in SERAP v Nigeria held education enforceable, and India reads such rights into the right to life. South Africa makes them directly enforceable within available resources.
++ 4|Assessment|Lack of funds and separation of powers are given as reasons for restraint. Gradual enforcement of minimum duties, through statutes such as the UBE and Child's Rights Acts, is realistic.
+# International Law|States, treaties and force|constitutional law, human rights|general
+S There is no world government. Law comes from consent and practice.
+## Sources, Article 38 ICJ Statute
+l **Treaties, custom, general principles**; then judgments and writers.
+l Custom needs **practice** and ***opinio juris***.
+## State
+l Montevideo 1933: **people, territory, government, capacity for relations.**
+## Force
+l UN Charter Article **2(4)** forbids it. Exceptions: **self-defence, Art. 51**; Security Council, Chapter VII.
+## Sea
+t Zone|From baseline
+r Territorial sea|12 nautical miles
+r Contiguous|24
+r Exclusive economic|200
+## Nigeria
+l Section 12: a treaty needs an Act. *Bakassi case* (2002).
+## Questions
+q An embassy car is parked illegally. Can the ambassador be tried?
+a No. He is immune, but may be declared unwelcome.
+q A state objects to a custom from the start. Is it bound?
+a Generally not, as a persistent objector, except for jus cogens.
+E 20|Discuss the relationship between international law and Nigerian law.
++ 3|Theories|Monism sees one system in which international law applies directly. Dualism sees two systems and requires transformation.
++ 5|Treaties|Section 12 of the 1999 Constitution provides that no treaty has the force of law unless enacted by the National Assembly, which is dualist. For matters outside the exclusive list most State Houses must ratify.
++ 5|Cases|In Abacha v Fawehinmi the African Charter Act was enforceable and had greater strength than ordinary statutes, but below the Constitution. In MHWUN v Minister of Health unenacted ILO conventions were not enforced.
++ 4|Custom and new developments|Custom is generally applied as part of the received common law if not contrary to statute. Section 254C, added in 2010, allows the National Industrial Court to apply ratified labour conventions.
++ 3|Conclusion|Nigeria remains largely dualist. Delay in enacting treaties leaves duties abroad without rights at home.
+# Legal Drafting and Conveyancing|Clear words, valid transfer|land law, contract|general
+S Say it once, in plain words, in the right order.
+## Drafting rules
+l One term for one thing. Active voice. **"Shall"** for duty, **"may"** for power. Define only what needs it.
+## Deed
+l **Signed, sealed, delivered.** Commencement, date, parties, recitals, testatum, parcels, habendum, testimonium, execution, attestation.
+## Sale of land
+l Search, contract, draft deed, consent, stamp duty, registration.
+## Search
+l Land registry, court, probate, CAC if a company, and visit the land.
+## Mortgage
+l Legal or equitable. Remedies: sue, sell, receiver, possession, foreclosure.
+## Questions
+q "The tenant shall not sublet, assign, transfer, give, part with or otherwise dispose." Improve it.
+a "The tenant shall not assign or sublet the property or part with possession of it."
+q A deed is not registered. What is the effect in many states?
+a It may not be pleaded or given in evidence as an instrument of title, though it may show payment and equity.
+E 20|Describe the steps a solicitor should take for the purchaser of land in a Nigerian city.
++ 4|Investigation|The solicitor takes instructions, obtains copies of title, searches at the land registry, court and probate, checks survey with the Surveyor-General, and visits the land.
++ 4|Contract|A written contract states parties, property, price, deposit, completion and conditions, and satisfies the Statute of Frauds.
++ 4|Deed|A deed of assignment is drafted by the purchaser's solicitor, approved by the vendor's, engrossed and executed. If the vendor cannot read, an illiterate jurat is added.
++ 5|Perfection|Governor's consent is obtained under section 22 of the Land Use Act, stamp duty is paid, and the deed is registered, which gives notice and priority.
++ 3|Protection|Payment is made against documents, family land is signed by head and principal members, and possession is taken at once.
