@@ -27,6 +27,7 @@ export function places(whatsapp: string, all: boolean): Find[] {
 		p('Path to first class', 'The grades still needed', '/path-to-first-class', 'target cgpa second upper goal'),
 		p('Get a 1-on-1 tutorial', 'Opens the WhatsApp group', whatsapp, 'tutor teacher private lesson class help 1on1 one'),
 		p('WhatsApp group', 'Ask, share and get help', whatsapp, 'chat community support contact group help'),
+		p('Deadlines', 'Scholarships, fellowships and internships', '/deadlines', 'scholarship internship fellowship opportunities funding reminder dates apply'),
 		p('Upload course material', 'Send notes or past questions', '/upload-course-material', 'submit add file pdf send'),
 		p('My submissions', 'Material you have sent', '/my-submissions', 'uploads sent status')
 	];

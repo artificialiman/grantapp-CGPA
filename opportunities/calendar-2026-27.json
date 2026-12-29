@@ -1,0 +1,2243 @@
+{
+ "title": "Scholarship Calendar 2026-2027 (Nigeria edition)",
+ "checked": "2026-12-12",
+ "note": "Rows 1-91 come from the 2026-27 workbook curated by IG @natasyastrsyh / TikTok @tasyatravelogue; each now carries a Nigerian-access tag. Rows marked added are Nigeria- and Africa-specific.",
+ "entries": [
+  {
+   "name": "McCall MacBain Scholarships (McGill)",
+   "route": "McCall MacBain at McGill, 2027 admission",
+   "funding": "fdn",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International route; Nigerians apply directly.",
+   "status": "confirmed",
+   "opens": null,
+   "deadline": "2026-08-19",
+   "deadline_note": "",
+   "source": "https://mccallmacbainscholars.org/apply/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "mccall-macbain-scholarships-mcgill"
+  },
+  {
+   "name": "Beasiswa Unggulan",
+   "route": "Beasiswa Unggulan 2026",
+   "funding": "gov",
+   "levels": [
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "nigeria": "no",
+   "nigeria_note": "Indonesian citizens only.",
+   "status": "confirmed",
+   "opens": "2026-08-20",
+   "deadline": "2026-08-24",
+   "deadline_note": "",
+   "source": "https://beasiswaunggulan.kemendikdasmen.go.id/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "beasiswa-unggulan"
+  },
+  {
+   "name": "Schwarzman Scholars",
+   "route": "U.S. and global route",
+   "funding": "fdn",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Global route accepts non-Chinese passport holders.",
+   "status": "confirmed",
+   "opens": null,
+   "deadline": "2026-09-09",
+   "deadline_note": "",
+   "source": "https://www.schwarzmanscholars.org/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "schwarzman-scholars"
+  },
+  {
+   "name": "Chevening Scholarship (UK)",
+   "route": "Chevening 2027-28",
+   "funding": "gov",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Nigeria is a Chevening country.",
+   "status": "confirmed",
+   "opens": "2026-08-04",
+   "deadline": "2026-10-06",
+   "deadline_note": "",
+   "source": "https://www.chevening.org/scholarships/application-timeline/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "chevening-scholarship-uk"
+  },
+  {
+   "name": "Knight-Hennessy Scholars",
+   "route": "Knight-Hennessy 2027 cohort",
+   "funding": "uni",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Applicants worldwide.",
+   "status": "confirmed",
+   "opens": null,
+   "deadline": "2026-10-06",
+   "deadline_note": "",
+   "source": "https://knight-hennessy.stanford.edu/admission/preparing-your-applications/application-deadlines",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "knight-hennessy-scholars"
+  },
+  {
+   "name": "Gates Cambridge",
+   "route": "2027-28, international round",
+   "funding": "fdn",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Nigerians use the international round: 8 Dec 2026 or 6 Jan 2027 by course. The original row listed the U.S. round (14 Oct).",
+   "status": "confirmed",
+   "opens": "2026-09-11",
+   "deadline": "2027-01-06",
+   "deadline_note": "8 Dec 2026 or 6 Jan 2027, set by the course",
+   "source": "https://www.gatescambridge.org/apply/timeline/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "gates-cambridge"
+  },
+  {
+   "name": "Japan-IMF Scholarship for Asia (JISPA)",
+   "route": "JISPA 2027-28 master's track",
+   "funding": "fdn",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "no",
+   "nigeria_note": "Asia-Pacific government officials only.",
+   "status": "confirmed",
+   "opens": "2026-09-15",
+   "deadline": "2026-10-20",
+   "deadline_note": "",
+   "source": "https://www.imf.org/en/countries/resrep/oap-home/jispa-home/application",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "japan-imf-scholarship-for-asia-jispa"
+  },
+  {
+   "name": "INPEX Scholarship",
+   "route": "2027 Indonesia round",
+   "funding": "co",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "no",
+   "nigeria_note": "Indonesian citizens only.",
+   "status": "confirmed",
+   "opens": "2026-08-01",
+   "deadline": "2026-10-31",
+   "deadline_note": "",
+   "source": "https://inpex-s.com/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "inpex-scholarship"
+  },
+  {
+   "name": "Harkness Fellowship (Health Policy)",
+   "route": "Harkness 2027-28",
+   "funding": "fdn",
+   "levels": [
+    "fel"
+   ],
+   "nigeria": "no",
+   "nigeria_note": "Residents of listed countries only (Nigeria not listed).",
+   "status": "confirmed",
+   "opens": "2026-06-01",
+   "deadline": "2026-11-01",
+   "deadline_note": "",
+   "source": "https://www.commonwealthfund.org/apply-harkness-fellowship",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "harkness-fellowship-health-policy"
+  },
+  {
+   "name": "Open Doors (Russia)",
+   "route": "Open Doors 2026-27 registration",
+   "funding": "gov",
+   "levels": [
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Foreign citizens of any country.",
+   "status": "confirmed",
+   "opens": "2026-08-20",
+   "deadline": "2026-11-01",
+   "deadline_note": "",
+   "source": "https://od.globaluni.ru/rules",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "open-doors-russia"
+  },
+  {
+   "name": "Lester B. Pearson International Scholarship",
+   "route": "September 2027 entry",
+   "funding": "uni",
+   "levels": [
+    "ug"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International first-entry applicants nominated by their secondary school.",
+   "status": "confirmed",
+   "opens": null,
+   "deadline": "2026-11-06",
+   "deadline_note": "",
+   "source": "https://future.utoronto.ca/pearson-scholarships",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "lester-b-pearson-international-scholarship"
+  },
+  {
+   "name": "ETH Zurich Excellence Scholarship (ESOP)",
+   "route": "Autumn 2027",
+   "funding": "uni",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Open to all ETH master's applicants.",
+   "status": "confirmed",
+   "opens": "2026-11-01",
+   "deadline": "2026-11-30",
+   "deadline_note": "",
+   "source": "https://ethz.ch/en/studies/master/application/dates.html",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "eth-zurich-excellence-scholarship-esop"
+  },
+  {
+   "name": "Justus & Louise van Effen Excellence (TU Delft)",
+   "route": "2027 entry",
+   "funding": "uni",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International applicants.",
+   "status": "confirmed",
+   "opens": null,
+   "deadline": "2026-12-01",
+   "deadline_note": "",
+   "source": "https://www.tudelft.nl/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "justus-louise-van-effen-excellence-tu-delft"
+  },
+  {
+   "name": "EPFL Master Excellence Fellowships",
+   "route": "External route, 2027",
+   "funding": "uni",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Open to all EPFL master's applicants.",
+   "status": "confirmed",
+   "opens": null,
+   "deadline": "2026-12-15",
+   "deadline_note": "",
+   "source": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "epfl-master-excellence-fellowships"
+  },
+  {
+   "name": "MBZUAI Scholarships",
+   "route": "Most MSc and PhD programmes",
+   "funding": "uni",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International applicants.",
+   "status": "confirmed",
+   "opens": "2026-09-07",
+   "deadline": "2026-12-15",
+   "deadline_note": "",
+   "source": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "mbzuai-scholarships"
+  },
+  {
+   "name": "MBZUAI Scholarships (Dubai listing)",
+   "route": "Duplicate of the row above",
+   "funding": "uni",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Same award as the MBZUAI row.",
+   "status": "confirmed",
+   "opens": "2026-09-07",
+   "deadline": "2026-12-15",
+   "deadline_note": "",
+   "source": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "mbzuai-scholarships-dubai-listing",
+   "duplicate_of": "mbzuai-scholarships"
+  },
+  {
+   "name": "KAUST Fellowship",
+   "route": "Fall 2027, round 2",
+   "funding": "uni",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International applicants.",
+   "status": "confirmed",
+   "opens": "2026-09-28",
+   "deadline": "2027-01-03",
+   "deadline_note": "",
+   "source": "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "kaust-fellowship"
+  },
+  {
+   "name": "France Excellence Eiffel",
+   "route": "2027 campaign",
+   "funding": "gov",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Any foreign national nominated by a French institution.",
+   "status": "confirmed",
+   "opens": "2026-10-02",
+   "deadline": "2027-01-06",
+   "deadline_note": "Deadline for the French institution's nomination",
+   "source": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "france-excellence-eiffel"
+  },
+  {
+   "name": "NTHU International Student Scholarship",
+   "route": "Spring 2027, Type 1",
+   "funding": "uni",
+   "levels": [
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International students.",
+   "status": "confirmed",
+   "opens": null,
+   "deadline": "2027-01-12",
+   "deadline_note": "",
+   "source": "https://dos-scholarships.vm.nthu.edu.tw/en",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "nthu-international-student-scholarship"
+  },
+  {
+   "name": "Maastricht NL-High Potential",
+   "route": "2027-28",
+   "funding": "uni",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Non-EU/EEA applicants.",
+   "status": "confirmed",
+   "opens": "2026-10-01",
+   "deadline": "2027-02-01",
+   "deadline_note": "",
+   "source": "https://www.maastrichtuniversity.nl/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "maastricht-nl-high-potential"
+  },
+  {
+   "name": "KAIST International Student Scholarship",
+   "route": "Fall 2027 graduate",
+   "funding": "uni",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International applicants.",
+   "status": "confirmed",
+   "opens": "2027-01-07",
+   "deadline": "2027-02-05",
+   "deadline_note": "",
+   "source": "https://admission.kaist.ac.kr/intl-graduate/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "kaist-international-student-scholarship"
+  },
+  {
+   "name": "Chinese Government Scholarship (CSC)",
+   "route": "Listed route: China embassy in Indonesia",
+   "funding": "gov",
+   "levels": [
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "nigeria": "route",
+   "nigeria_note": "Nigerians apply through the Chinese Embassy in Abuja (Type A) or a Chinese university's own CSC call (Type B, many close Feb-Mar 2027).",
+   "status": "confirmed",
+   "opens": null,
+   "deadline": "2027-02-14",
+   "deadline_note": "Indonesia route date; check the Abuja embassy and university calls",
+   "source": "https://www.campuschina.org/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "chinese-government-scholarship-csc"
+  },
+  {
+   "name": "Joint Japan/World Bank Graduate Scholarship (JJ/WBGSP)",
+   "route": "Developing-country applicants, window 1",
+   "funding": "fdn",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Nigeria is an eligible developing country.",
+   "status": "confirmed",
+   "opens": "2027-01-18",
+   "deadline": "2027-02-26",
+   "deadline_note": "",
+   "source": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "joint-japan-world-bank-graduate-scholarship-jj-w"
+  },
+  {
+   "name": "Axel Adler Scholarship (Gothenburg)",
+   "route": "2027",
+   "funding": "uni",
+   "levels": [
+    "ug",
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Tuition-fee-paying students, any nationality.",
+   "status": "confirmed",
+   "opens": "2027-02-10",
+   "deadline": "2027-03-08",
+   "deadline_note": "",
+   "source": "https://www.gu.se/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "axel-adler-scholarship-gothenburg"
+  },
+  {
+   "name": "TaiwanICDF Higher Education Scholarship",
+   "route": "2027",
+   "funding": "gov",
+   "levels": [
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "nigeria": "check",
+   "nigeria_note": "Partner-country list decides; confirm Nigeria on the 2027 catalogue.",
+   "status": "confirmed",
+   "opens": "2026-12-01",
+   "deadline": "2027-03-15",
+   "deadline_note": "",
+   "source": "https://www.icdf.org.tw/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "taiwanicdf-higher-education-scholarship"
+  },
+  {
+   "name": "Australia Awards",
+   "route": "Listed route: Australia Awards Indonesia",
+   "funding": "gov",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "no",
+   "nigeria_note": "The listed intake is Indonesian. Australia Awards Africa runs its own country list.",
+   "status": "confirmed",
+   "opens": "2027-02-01",
+   "deadline": "2027-04-28",
+   "deadline_note": "",
+   "source": "https://www.australiaawardsindonesia.org/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "australia-awards"
+  },
+  {
+   "name": "Royal Holloway Prof. Mike Walker OBE Scholarship",
+   "route": "2027",
+   "funding": "uni",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "UK and international applicants with an offer.",
+   "status": "confirmed",
+   "opens": null,
+   "deadline": "2027-05-30",
+   "deadline_note": "",
+   "source": "https://www.royalholloway.ac.uk/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "royal-holloway-prof-mike-walker-obe-scholarship"
+  },
+  {
+   "name": "UNSW commencing international awards",
+   "route": "Term 3 2027",
+   "funding": "uni",
+   "levels": [
+    "ug",
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International students.",
+   "status": "confirmed",
+   "opens": "2027-04-01",
+   "deadline": "2027-06-18",
+   "deadline_note": "",
+   "source": "https://www.scholarships.unsw.edu.au/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "unsw-commencing-international-awards"
+  },
+  {
+   "name": "Fulbright",
+   "route": "Listed route: AMINEF (Indonesians)",
+   "funding": "gov",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "route",
+   "nigeria_note": "Nigerians use the Fulbright Foreign Student Program run by the U.S. Mission Nigeria.",
+   "status": "typical",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://ng.usembassy.gov/education-culture/",
+   "origin": "original",
+   "status_label": "Expected from pattern",
+   "checked": "2026-12-12",
+   "id": "fulbright"
+  },
+  {
+   "name": "Romanian Government Scholarship",
+   "route": "Romania MFA awards",
+   "funding": "gov",
+   "levels": [
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Non-EU citizens.",
+   "status": "typical",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://scholarships.studyinromania.gov.ro/scholarship-faq",
+   "origin": "original",
+   "status_label": "Expected from pattern",
+   "checked": "2026-12-12",
+   "id": "romanian-government-scholarship"
+  },
+  {
+   "name": "Stipendium Hungaricum",
+   "route": "2027-28",
+   "funding": "gov",
+   "levels": [
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "nigeria": "route",
+   "nigeria_note": "Nigeria is a sending partner; the Federal Ministry of Education's scholarship department must nominate you.",
+   "status": "typical",
+   "opens": null,
+   "deadline": "2027-01-15",
+   "deadline_note": "Expected; last close 15 Jan 2026, 14:00 CET",
+   "source": "https://stipendiumhungaricum.hu/",
+   "origin": "original",
+   "status_label": "Expected from pattern",
+   "checked": "2026-12-12",
+   "id": "stipendium-hungaricum"
+  },
+  {
+   "name": "Türkiye Scholarships (Türkiye Bursları)",
+   "route": "Full-time programmes",
+   "funding": "gov",
+   "levels": [
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Open to all nationalities.",
+   "status": "typical",
+   "opens": "2027-01-10",
+   "deadline": "2027-02-20",
+   "deadline_note": "Standing annual window 10 Jan-20 Feb",
+   "source": "https://www.turkiyeburslari.gov.tr/calendar",
+   "origin": "original",
+   "status_label": "Expected from pattern",
+   "checked": "2026-12-12",
+   "id": "t-rkiye-scholarships-t-rkiye-burslar"
+  },
+  {
+   "name": "UCL Global Master's Scholarship",
+   "route": "UCL",
+   "funding": "uni",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Low- and middle-income countries, Nigeria included.",
+   "status": "typical",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.ucl.ac.uk/scholarships/ucl-global-masters-scholarship/",
+   "origin": "original",
+   "status_label": "Expected from pattern",
+   "checked": "2026-12-12",
+   "id": "ucl-global-master-s-scholarship"
+  },
+  {
+   "name": "Paris-Saclay International Master's Scholarship",
+   "route": "Paris-Saclay",
+   "funding": "uni",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International applicants.",
+   "status": "typical",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.universite-paris-saclay.fr/en/",
+   "origin": "original",
+   "status_label": "Expected from pattern",
+   "checked": "2026-12-12",
+   "id": "paris-saclay-international-master-s-scholarship"
+  },
+  {
+   "name": "AAUW International Fellowships",
+   "route": "2027-28",
+   "funding": "fdn",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Non-U.S. women in U.S. STEM graduate study. 2027-28 closed 17 Sep 2026; next window Aug-Sep 2027.",
+   "status": "closed",
+   "opens": "2026-08-17",
+   "deadline": "2026-09-17",
+   "deadline_note": "",
+   "source": "https://www.aauw.org/resources/programs/international-fellowships/",
+   "origin": "original",
+   "status_label": "Closed this cycle",
+   "checked": "2026-12-12",
+   "id": "aauw-international-fellowships"
+  },
+  {
+   "name": "Ajinomoto Scholarship",
+   "route": "Ajinomoto Indonesia",
+   "funding": "co",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "no",
+   "nigeria_note": "Indonesian route only.",
+   "status": "none",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://ajinomoto.co.id/id/beasiswa",
+   "origin": "original",
+   "status_label": "No current date verified",
+   "checked": null,
+   "id": "ajinomoto-scholarship"
+  },
+  {
+   "name": "Brunei Darussalam Government Scholarship",
+   "route": "Foreign students",
+   "funding": "gov",
+   "levels": [
+    "ug",
+    "pg"
+   ],
+   "nigeria": "check",
+   "nigeria_note": "Offered to ASEAN, OIC and Commonwealth members; Nigeria is OIC and Commonwealth. Confirm the year's list.",
+   "status": "none",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.mfa.gov.bn/Pages/Scholarship.aspx",
+   "origin": "original",
+   "status_label": "No current date verified",
+   "checked": null,
+   "id": "brunei-darussalam-government-scholarship"
+  },
+  {
+   "name": "Commonwealth Distance Learning Scholarships",
+   "route": "Edinburgh online",
+   "funding": "gov",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "check",
+   "nigeria_note": "Low- and middle-income Commonwealth citizens; confirm the course list.",
+   "status": "none",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://registryservices.ed.ac.uk/student-funding/postgraduate/e-learning/common-distance-learning",
+   "origin": "original",
+   "status_label": "No current date verified",
+   "checked": null,
+   "id": "commonwealth-distance-learning-scholarships"
+  },
+  {
+   "name": "DeepMind Fellowships (UC San Diego)",
+   "route": "UCSD CSE",
+   "funding": "uni",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Admitted UCSD students, any nationality.",
+   "status": "none",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://cse.ucsd.edu/graduate/deepmind-fellowships",
+   "origin": "original",
+   "status_label": "No current date verified",
+   "checked": null,
+   "id": "deepmind-fellowships-uc-san-diego"
+  },
+  {
+   "name": "Latvian State Scholarships",
+   "route": "2027-28",
+   "funding": "gov",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "check",
+   "nigeria_note": "Mainly bilateral-agreement countries; confirm Nigeria.",
+   "status": "none",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.viaa.gov.lv/en/latvian-state-scholarships",
+   "origin": "original",
+   "status_label": "No current date verified",
+   "checked": null,
+   "id": "latvian-state-scholarships"
+  },
+  {
+   "name": "Manaaki New Zealand Scholarships",
+   "route": "Tertiary",
+   "funding": "gov",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "check",
+   "nigeria_note": "Eligible-country list changes yearly; confirm Nigeria.",
+   "status": "none",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.nzscholarships.govt.nz/international-tertiary-students/",
+   "origin": "original",
+   "status_label": "No current date verified",
+   "checked": null,
+   "id": "manaaki-new-zealand-scholarships"
+  },
+  {
+   "name": "MOFA Taiwan Fellowship",
+   "route": "Researchers on Taiwan/Asia",
+   "funding": "gov",
+   "levels": [
+    "fel"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Foreign scholars, any nationality.",
+   "status": "none",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.mofa.gov.tw/",
+   "origin": "original",
+   "status_label": "No current date verified",
+   "checked": null,
+   "id": "mofa-taiwan-fellowship"
+  },
+  {
+   "name": "POSCO Asia Fellowship",
+   "route": "POSCO TJ Park Foundation",
+   "funding": "fdn",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "no",
+   "nigeria_note": "Asian nationals only.",
+   "status": "none",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.postf.org/",
+   "origin": "original",
+   "status_label": "No current date verified",
+   "checked": null,
+   "id": "posco-asia-fellowship"
+  },
+  {
+   "name": "Sean MacKenzie Data Engineering Scholarship",
+   "route": "Edinburgh Napier",
+   "funding": "uni",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Check fee status on the page.",
+   "status": "none",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.napier.ac.uk/",
+   "origin": "original",
+   "status_label": "No current date verified",
+   "checked": null,
+   "id": "sean-mackenzie-data-engineering-scholarship"
+  },
+  {
+   "name": "SIIT Graduate Scholarship (Thailand)",
+   "route": "January 2027 intake",
+   "funding": "uni",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International applicants.",
+   "status": "none",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://graduateadmission.siit.tu.ac.th/",
+   "origin": "original",
+   "status_label": "No current date verified",
+   "checked": null,
+   "id": "siit-graduate-scholarship-thailand"
+  },
+  {
+   "name": "SI Scholarship for Global Professionals",
+   "route": "2027-28",
+   "funding": "gov",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Nigeria is one of the eligible countries. Apply for the master's by ~15 Jan 2027, then the scholarship 8-24 Feb 2027.",
+   "status": "confirmed",
+   "opens": "2027-02-08",
+   "deadline": "2027-02-24",
+   "deadline_note": "University admission deadline ~15 Jan 2027 comes first",
+   "source": "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
+   "origin": "original",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "si-scholarship-for-global-professionals"
+  },
+  {
+   "name": "StuNed",
+   "route": "Nuffic Neso Indonesia",
+   "funding": "gov",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "no",
+   "nigeria_note": "Indonesian citizens only.",
+   "status": "none",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.nuffic.nl/en/stuned",
+   "origin": "original",
+   "status_label": "No current date verified",
+   "checked": null,
+   "id": "stuned"
+  },
+  {
+   "name": "SI Pioneering Women in STEM",
+   "route": "2027-28",
+   "funding": "gov",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "check",
+   "nigeria_note": "Ten-country list; confirm Nigeria on si.se.",
+   "status": "none",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://si.se/en/apply/scholarships/",
+   "origin": "original",
+   "status_label": "No current date verified",
+   "checked": null,
+   "id": "si-pioneering-women-in-stem"
+  },
+  {
+   "name": "UHasselt Master Mind",
+   "route": "UHasselt",
+   "funding": "gov",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Non-EEA applicants.",
+   "status": "none",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.uhasselt.be/en/",
+   "origin": "original",
+   "status_label": "No current date verified",
+   "checked": null,
+   "id": "uhasselt-master-mind"
+  },
+  {
+   "name": "Yenching Academy (Peking University)",
+   "route": "Yenching",
+   "funding": "uni",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Any nationality.",
+   "status": "none",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://yenchingacademy.pku.edu.cn/",
+   "origin": "original",
+   "status_label": "No current date verified",
+   "checked": null,
+   "id": "yenching-academy-peking-university"
+  },
+  {
+   "name": "Zhejiang University of Technology Scholarship",
+   "route": "ZJUT",
+   "funding": "uni",
+   "levels": [
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International students.",
+   "status": "none",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.gjxy.zjut.edu.cn/",
+   "origin": "original",
+   "status_label": "No current date verified",
+   "checked": null,
+   "id": "zhejiang-university-of-technology-scholarship"
+  },
+  {
+   "name": "ADB-Japan Scholarship Program",
+   "route": "ADB-JSP",
+   "funding": "fdn",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "no",
+   "nigeria_note": "ADB borrowing member countries in Asia-Pacific.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "adb-japan-scholarship-program"
+  },
+  {
+   "name": "AIT ADB-JSP (Thailand)",
+   "route": "Asian Institute of Technology",
+   "funding": "fdn",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "no",
+   "nigeria_note": "ADB member countries only.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://ait.ac.th/",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "ait-adb-jsp-thailand"
+  },
+  {
+   "name": "Clarendon Fund (Oxford)",
+   "route": "Oxford graduate funding",
+   "funding": "uni",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "All nationalities; apply by the course's January deadline.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/funding/clarendon",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "clarendon-fund-oxford"
+  },
+  {
+   "name": "DAAD Scholarships",
+   "route": "Listed route: DAAD Indonesia",
+   "funding": "gov",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "route",
+   "nigeria_note": "Nigerians use DAAD's own Nigeria listings and the EPOS course list (deadlines per course).",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.daad.de/epos",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "daad-scholarships"
+  },
+  {
+   "name": "Danish Government Scholarships",
+   "route": "Study in Denmark",
+   "funding": "gov",
+   "levels": [
+    "ug",
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Non-EU/EEA students admitted to a Danish institution.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://studyindenmark.dk/study-options/scholarships",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "danish-government-scholarships"
+  },
+  {
+   "name": "Danish Government Scholarships (Aarhus)",
+   "route": "Aarhus University",
+   "funding": "gov",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Non-EU/EEA students.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://masters.au.dk/scholarships-and-grants",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "danish-government-scholarships-aarhus"
+  },
+  {
+   "name": "ELTE Scholarships",
+   "route": "ELTE funding directory",
+   "funding": "uni",
+   "levels": [
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International students.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.elte.hu/en/funding",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "elte-scholarships"
+  },
+  {
+   "name": "Erasmus Mundus Joint Masters",
+   "route": "Per programme",
+   "funding": "gov",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Any nationality. Most 2027 scholarship deadlines fall between 3 and 31 Jan 2027.",
+   "status": "varies",
+   "opens": null,
+   "deadline": "2027-01-31",
+   "deadline_note": "Each programme sets its own date; most fall 3-31 Jan 2027",
+   "source": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "erasmus-mundus-joint-masters"
+  },
+  {
+   "name": "Eric Bleumink Fund (Groningen)",
+   "route": "University of Groningen",
+   "funding": "uni",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "check",
+   "nigeria_note": "Developing-country applicants; confirm Nigeria on the fund's list.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.rug.nl/",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "eric-bleumink-fund-groningen"
+  },
+  {
+   "name": "Friedrich Ebert Foundation",
+   "route": "Listed route: FES Indonesia office",
+   "funding": "fdn",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "no",
+   "nigeria_note": "Listed route is Indonesian. FES Germany funds students already admitted in Germany.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.fes.de/",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "friedrich-ebert-foundation"
+  },
+  {
+   "name": "Google DeepMind partner scholarships",
+   "route": "McGill/Alberta/Toronto and others",
+   "funding": "uni",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Per partner university; many favour under-represented groups.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://deepmind.google/education/",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "google-deepmind-partner-scholarships"
+  },
+  {
+   "name": "Government of Belgium Scholarships",
+   "route": "Belgium directories",
+   "funding": "gov",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Per scheme.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.studyinflanders.be/scholarships",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "government-of-belgium-scholarships"
+  },
+  {
+   "name": "GREAT Scholarships",
+   "route": "2027, university-specific",
+   "funding": "gov",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "check",
+   "nigeria_note": "Country list changes yearly; confirm Nigeria for 2027.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://study-uk.britishcouncil.org/scholarships-funding/great-scholarships",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "great-scholarships"
+  },
+  {
+   "name": "HAN University Scholarship",
+   "route": "HAN NL Scholarship",
+   "funding": "uni",
+   "levels": [
+    "ug",
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Non-EEA students.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.hanuniversity.com/en/study-and-living/scholarships/",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "han-university-scholarship"
+  },
+  {
+   "name": "Hanze University Scholarships",
+   "route": "Hanze funding directory",
+   "funding": "uni",
+   "levels": [
+    "ug",
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Non-EEA students.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.hanze.nl/en/",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "hanze-university-scholarships"
+  },
+  {
+   "name": "HDR UK Health Data Science MSc",
+   "route": "HDR UK routes",
+   "funding": "uni",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "check",
+   "nigeria_note": "Some routes are home-fee only.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.hdruk.ac.uk/study-and-train/study/postgraduate/masters-programme/",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "hdr-uk-health-data-science-msc"
+  },
+  {
+   "name": "HEC Paris XTX Markets Data Science",
+   "route": "HEC Paris",
+   "funding": "fdn",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International applicants.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.hec.edu/en",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "hec-paris-xtx-markets-data-science"
+  },
+  {
+   "name": "Global Korea Scholarship (GKS)",
+   "route": "Graduate routes",
+   "funding": "gov",
+   "levels": [
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "University track is open to all; embassy track depends on the year's country quota.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.studyinkorea.go.kr/",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "global-korea-scholarship-gks"
+  },
+  {
+   "name": "Macquarie Vice-Chancellor's International Scholarship",
+   "route": "Macquarie",
+   "funding": "uni",
+   "levels": [
+    "ug",
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International students.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.mq.edu.au/",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "macquarie-vice-chancellor-s-international-schola"
+  },
+  {
+   "name": "Flemish Master Mind Scholarship",
+   "route": "Study in Flanders",
+   "funding": "gov",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Non-EEA students.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "flemish-master-mind-scholarship"
+  },
+  {
+   "name": "Mastercard Foundation TAGDev",
+   "route": "RUFORUM universities",
+   "funding": "fdn",
+   "levels": [
+    "ug",
+    "pg"
+   ],
+   "nigeria": "check",
+   "nigeria_note": "African students; confirm the year's host list.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://tagdev.ruforum.org/",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "mastercard-foundation-tagdev"
+  },
+  {
+   "name": "MEXT University Recommendation (APU)",
+   "route": "Ritsumeikan APU",
+   "funding": "gov",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International applicants via the university.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://admissions.apu.ac.jp/",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "mext-university-recommendation-apu"
+  },
+  {
+   "name": "POSTECH Graduate Funding",
+   "route": "POSTECH",
+   "funding": "uni",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International applicants.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://adm-g.postech.ac.kr/",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "postech-graduate-funding"
+  },
+  {
+   "name": "Rotary Foundation Global Grants",
+   "route": "Through a local Rotary district",
+   "funding": "fdn",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Sponsored by a Rotary club; Nigerian districts take part.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.rotary.org/en/get-involved/rotary-scholarships",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "rotary-foundation-global-grants"
+  },
+  {
+   "name": "Taiwan Scholarship",
+   "route": "Listed route: Indonesia office",
+   "funding": "gov",
+   "levels": [
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "nigeria": "route",
+   "nigeria_note": "Nigerians apply via the Taipei representative office covering Nigeria.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://taiwanscholarship.moe.gov.tw/",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "taiwan-scholarship"
+  },
+  {
+   "name": "University of Leeds Data Science Scholarships",
+   "route": "Leeds master's directory",
+   "funding": "uni",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International students.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.leeds.ac.uk/masters-scholarships-bursaries",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "university-of-leeds-data-science-scholarships"
+  },
+  {
+   "name": "Leeds International Excellence (Biological Sciences)",
+   "route": "Leeds directory",
+   "funding": "uni",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International students.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.leeds.ac.uk/masters-scholarships-bursaries",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "leeds-international-excellence-biological-scienc"
+  },
+  {
+   "name": "University of Michigan Graduate Funding",
+   "route": "Rackham",
+   "funding": "uni",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Per programme.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://rackham.umich.edu/funding/",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "university-of-michigan-graduate-funding"
+  },
+  {
+   "name": "University of Queensland International Scholarships",
+   "route": "UQ directory",
+   "funding": "uni",
+   "levels": [
+    "ug",
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International students.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://scholarships.uq.edu.au/",
+   "origin": "original",
+   "status_label": "Varies by route",
+   "checked": null,
+   "id": "university-of-queensland-international-scholarsh"
+  },
+  {
+   "name": "SLU or Dutch universities, data science awards",
+   "route": "Unspecified",
+   "funding": "tbd",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "check",
+   "nigeria_note": "Award not identified.",
+   "status": "unconfirmed",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "",
+   "origin": "original",
+   "status_label": "Award needs confirmation",
+   "checked": null,
+   "id": "slu-or-dutch-universities-data-science-awards"
+  },
+  {
+   "name": "Tongarewa Scholarship (Victoria Univ. of Wellington)",
+   "route": "VUW",
+   "funding": "uni",
+   "levels": [
+    "ug",
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International students.",
+   "status": "unconfirmed",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.wgtn.ac.nz/international/scholarships-fees/scholarships",
+   "origin": "original",
+   "status_label": "Award needs confirmation",
+   "checked": null,
+   "id": "tongarewa-scholarship-victoria-univ-of-wellingto"
+  },
+  {
+   "name": "UEL MSc AI & Data Science (OfS)",
+   "route": "University of East London",
+   "funding": "gov",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "check",
+   "nigeria_note": "OfS-funded places favour home students; confirm.",
+   "status": "unconfirmed",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.uel.ac.uk/postgraduate/courses/msc-ai-data-science",
+   "origin": "original",
+   "status_label": "Award needs confirmation",
+   "checked": null,
+   "id": "uel-msc-ai-data-science-ofs"
+  },
+  {
+   "name": "University of Sydney Scholarships",
+   "route": "Sydney directory",
+   "funding": "uni",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International students.",
+   "status": "unconfirmed",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.sydney.edu.au/scholarships/",
+   "origin": "original",
+   "status_label": "Award needs confirmation",
+   "checked": null,
+   "id": "university-of-sydney-scholarships"
+  },
+  {
+   "name": "UNSW Law & Justice International Award",
+   "route": "UNSW",
+   "funding": "uni",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International students.",
+   "status": "unconfirmed",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.scholarships.unsw.edu.au/",
+   "origin": "original",
+   "status_label": "Award needs confirmation",
+   "checked": null,
+   "id": "unsw-law-justice-international-award"
+  },
+  {
+   "name": "Zhejiang Provincial Government Scholarship (ZUST)",
+   "route": "Zhejiang Univ. of Science and Technology",
+   "funding": "gov",
+   "levels": [
+    "ug",
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "International students.",
+   "status": "unconfirmed",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.zust.edu.cn/",
+   "origin": "original",
+   "status_label": "Award needs confirmation",
+   "checked": null,
+   "id": "zhejiang-provincial-government-scholarship-zust"
+  },
+  {
+   "name": "LPDP Batch 1 2026",
+   "route": "LPDP stage 1",
+   "funding": "gov",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "no",
+   "nigeria_note": "Indonesian citizens only.",
+   "status": "past",
+   "opens": "2026-01-22",
+   "deadline": "2026-02-23",
+   "deadline_note": "",
+   "source": "https://lpdp.kemenkeu.go.id/",
+   "origin": "original",
+   "status_label": "Outside calendar period",
+   "checked": null,
+   "id": "lpdp-batch-1-2026"
+  },
+  {
+   "name": "MEXT Research Student",
+   "route": "Listed route: Japan embassy in Indonesia",
+   "funding": "gov",
+   "levels": [
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "nigeria": "route",
+   "nigeria_note": "Nigerians apply through the Embassy of Japan in Abuja; its 2027 call opened 7 May 2026, so the 2028 call is expected around April-May 2027.",
+   "status": "past",
+   "opens": "2026-04-01",
+   "deadline": "2026-04-22",
+   "deadline_note": "",
+   "source": "https://www.ng.emb-japan.go.jp/itpr_en/edu.html",
+   "origin": "original",
+   "status_label": "Outside calendar period",
+   "checked": null,
+   "id": "mext-research-student"
+  },
+  {
+   "name": "LPDP Batch 2 2026",
+   "route": "LPDP stage 2",
+   "funding": "gov",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "no",
+   "nigeria_note": "Indonesian citizens only.",
+   "status": "past",
+   "opens": "2026-06-30",
+   "deadline": "2026-07-31",
+   "deadline_note": "",
+   "source": "https://lpdp.kemenkeu.go.id/",
+   "origin": "original",
+   "status_label": "Outside calendar period",
+   "checked": null,
+   "id": "lpdp-batch-2-2026"
+  },
+  {
+   "name": "LPDP Batch 2 2026 (repeat listing)",
+   "route": "LPDP stage 2",
+   "funding": "gov",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "no",
+   "nigeria_note": "Indonesian citizens only.",
+   "status": "past",
+   "opens": "2026-06-30",
+   "deadline": "2026-07-31",
+   "deadline_note": "",
+   "source": "https://lpdp.kemenkeu.go.id/",
+   "origin": "original",
+   "status_label": "Outside calendar period",
+   "checked": null,
+   "id": "lpdp-batch-2-2026-repeat-listing",
+   "duplicate_of": "lpdp-batch-2-2026"
+  },
+  {
+   "name": "Government of Ireland Postgraduate Scholarship",
+   "route": "Research Ireland",
+   "funding": "uni",
+   "levels": [
+    "phd"
+   ],
+   "nigeria": "ended",
+   "nigeria_note": "Scheme closed.",
+   "status": "ended",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.researchireland.ie/",
+   "origin": "original",
+   "status_label": "Scheme closed",
+   "checked": null,
+   "id": "government-of-ireland-postgraduate-scholarship"
+  },
+  {
+   "name": "NLNG Undergraduate Scholarship Scheme (UGSS)",
+   "route": "2026-27, first-year students",
+   "funding": "co",
+   "levels": [
+    "ug"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Nigerian citizens in Nigeria, full-time 100 level at a federal or state university, aged 16-25. ₦300,000 a year.",
+   "status": "confirmed",
+   "opens": "2026-11-30",
+   "deadline": "2026-12-31",
+   "deadline_note": "Closes 11:59 pm WAT",
+   "source": "https://www.nigerialng.com/",
+   "origin": "added",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "nlng-undergraduate-scholarship-scheme-ugss"
+  },
+  {
+   "name": "NNPC/Chevron JV National University Scholarship",
+   "route": "2026 awards, 200 level",
+   "funding": "co",
+   "levels": [
+    "ug"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Full-time 200 level students; CBT. 2026 closed 30 Jun 2026; next call expected mid-2027.",
+   "status": "closed",
+   "opens": null,
+   "deadline": "2026-06-30",
+   "deadline_note": "",
+   "source": "https://candidate.scholastica.ng/",
+   "origin": "added",
+   "status_label": "Closed this cycle",
+   "checked": "2026-12-12",
+   "id": "nnpc-chevron-jv-national-university-scholarship"
+  },
+  {
+   "name": "Agbami Medical & Engineering Professionals Scholarship",
+   "route": "200 level medicine, dentistry, pharmacy, engineering",
+   "funding": "co",
+   "levels": [
+    "ug"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "2026 e-application closed 17 Jan 2026; watch for the 2027 call in January.",
+   "status": "typical",
+   "opens": null,
+   "deadline": "2027-01-17",
+   "deadline_note": "Expected from the last close (17 Jan 2026)",
+   "source": "https://www.chevron.com/worldwide/nigeria",
+   "origin": "added",
+   "status_label": "Expected from pattern",
+   "checked": "2026-12-12",
+   "id": "agbami-medical-engineering-professionals-scholar"
+  },
+  {
+   "name": "MTN Foundation Scholarships (STS, Blind Students, Medical)",
+   "route": "300 level STEM; 400 level medicine; blind students",
+   "funding": "co",
+   "levels": [
+    "ug"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Public universities, polytechnics, colleges of education. ₦300,000 a year. 2026 closed 31 May 2026.",
+   "status": "typical",
+   "opens": null,
+   "deadline": "2027-05-31",
+   "deadline_note": "Expected from the 2026 close (31 May)",
+   "source": "https://mtnonline.com/foundation/",
+   "origin": "added",
+   "status_label": "Expected from pattern",
+   "checked": "2026-12-12",
+   "id": "mtn-foundation-scholarships-sts-blind-students-m"
+  },
+  {
+   "name": "FAJIM Scholars Programme",
+   "route": "2026-27 applications and renewals",
+   "funding": "fdn",
+   "levels": [
+    "ug"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "2026-27 closed 11 Oct 2026.",
+   "status": "closed",
+   "opens": null,
+   "deadline": "2026-10-11",
+   "deadline_note": "",
+   "source": "https://fajimfoundation.org/",
+   "origin": "added",
+   "status_label": "Closed this cycle",
+   "checked": "2026-12-12",
+   "id": "fajim-scholars-programme"
+  },
+  {
+   "name": "Federal Government BEA Scholarship",
+   "route": "Bilateral Education Agreement",
+   "funding": "gov",
+   "levels": [
+    "ug",
+    "pg"
+   ],
+   "nigeria": "ended",
+   "nigeria_note": "Discontinued April 2025; the ministry says it has not been reinstated for new awards.",
+   "status": "ended",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://education.gov.ng/",
+   "origin": "added",
+   "status_label": "Scheme closed",
+   "checked": "2026-12-12",
+   "id": "federal-government-bea-scholarship"
+  },
+  {
+   "name": "Commonwealth Scholarships (CSFP via Federal Ministry of Education)",
+   "route": "Master's and PhD, 2027-28",
+   "funding": "gov",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Nominated by the Federal Ministry of Education. 2027-28 closed 20 Oct 2026.",
+   "status": "closed",
+   "opens": "2026-09-08",
+   "deadline": "2026-10-20",
+   "deadline_note": "",
+   "source": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+   "origin": "added",
+   "status_label": "Closed this cycle",
+   "checked": "2026-12-12",
+   "id": "commonwealth-scholarships-csfp-via-federal-minis"
+  },
+  {
+   "name": "Commonwealth Shared Scholarships",
+   "route": "UK master's, 2027-28",
+   "funding": "gov",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Nigeria is on the eligible list. Closed 8 Dec 2026.",
+   "status": "closed",
+   "opens": null,
+   "deadline": "2026-12-08",
+   "deadline_note": "",
+   "source": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships",
+   "origin": "added",
+   "status_label": "Closed this cycle",
+   "checked": "2026-12-12",
+   "id": "commonwealth-shared-scholarships"
+  },
+  {
+   "name": "Queen Elizabeth Commonwealth Scholarships (QECS)",
+   "route": "2027-28, cycle 1",
+   "funding": "fdn",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Commonwealth citizens; two-year master's in a low- or middle-income Commonwealth country (not your own).",
+   "status": "confirmed",
+   "opens": "2026-11-26",
+   "deadline": "2027-01-13",
+   "deadline_note": "15:00 UTC",
+   "source": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/",
+   "origin": "added",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "queen-elizabeth-commonwealth-scholarships-qecs"
+  },
+  {
+   "name": "PTDF Overseas Postgraduate Scholarship",
+   "route": "Master's and PhD, UK/Germany/France/Malaysia",
+   "funding": "gov",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Nigerian graduates in oil-and-gas-related fields. 2026 call closed 27 Feb 2026.",
+   "status": "typical",
+   "opens": "2027-01-15",
+   "deadline": "2027-02-27",
+   "deadline_note": "Expected from the 2026 close (27 Feb)",
+   "source": "https://scholarship.ptdf.gov.ng/",
+   "origin": "added",
+   "status_label": "Expected from pattern",
+   "checked": "2026-12-12",
+   "id": "ptdf-overseas-postgraduate-scholarship"
+  },
+  {
+   "name": "Mandela Rhodes Scholarship",
+   "route": "Class of 2028",
+   "funding": "fdn",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "African citizens; honours or master's at a South African university.",
+   "status": "confirmed",
+   "opens": "2027-03-09",
+   "deadline": "2027-04-14",
+   "deadline_note": "Opening date is official; closing date from one secondary source",
+   "source": "https://www.mandelarhodes.org/scholarship/apply/",
+   "origin": "added",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "mandela-rhodes-scholarship"
+  },
+  {
+   "name": "Rhodes Scholarship (West Africa)",
+   "route": "2028 cohort",
+   "funding": "fdn",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Nigeria sits in the West Africa constituency. 2027 cohort closed; the next window opens in June 2027.",
+   "status": "typical",
+   "opens": "2027-06-01",
+   "deadline": "2027-08-01",
+   "deadline_note": "Expected from the June-August pattern",
+   "source": "https://www.rhodeshouse.ox.ac.uk/scholarships/applications/",
+   "origin": "added",
+   "status_label": "Expected from pattern",
+   "checked": "2026-12-12",
+   "id": "rhodes-scholarship-west-africa"
+  },
+  {
+   "name": "Mastercard Foundation Scholars (Edinburgh)",
+   "route": "2027-28",
+   "funding": "fdn",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Africans 35 or under; climate-focused master's. 2027-28 closed October 2026.",
+   "status": "closed",
+   "opens": null,
+   "deadline": "2026-10-26",
+   "deadline_note": "",
+   "source": "https://registryservices.ed.ac.uk/student-funding/postgraduate/the-mastercard-foundation-scholars",
+   "origin": "added",
+   "status_label": "Closed this cycle",
+   "checked": "2026-12-12",
+   "id": "mastercard-foundation-scholars-edinburgh"
+  },
+  {
+   "name": "DAAD EPOS (development-related courses)",
+   "route": "2027-28 course list",
+   "funding": "gov",
+   "levels": [
+    "pg"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Nigeria is eligible; two years' work experience. Each course sets its own deadline.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.daad.de/epos",
+   "origin": "added",
+   "status_label": "Varies by route",
+   "checked": "2026-12-12",
+   "id": "daad-epos-development-related-courses"
+  },
+  {
+   "name": "Fulbright Foreign Student Program (Nigeria)",
+   "route": "Doctoral research in the U.S.",
+   "funding": "gov",
+   "levels": [
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Nigerian doctoral students at least two years into their programme. Call published by the U.S. Mission Nigeria.",
+   "status": "typical",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://ng.usembassy.gov/education-culture/",
+   "origin": "added",
+   "status_label": "Expected from pattern",
+   "checked": "2026-12-12",
+   "id": "fulbright-foreign-student-program-nigeria"
+  },
+  {
+   "name": "Fulbright Visiting Scholar Program (Nigeria)",
+   "route": "2027-28",
+   "funding": "gov",
+   "levels": [
+    "fel"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Nigerian academics. Closed 30 Jun 2026.",
+   "status": "closed",
+   "opens": null,
+   "deadline": "2026-06-30",
+   "deadline_note": "",
+   "source": "https://apply.iie.org/",
+   "origin": "added",
+   "status_label": "Closed this cycle",
+   "checked": "2026-12-12",
+   "id": "fulbright-visiting-scholar-program-nigeria"
+  },
+  {
+   "name": "Rotary Peace Fellowship",
+   "route": "2028-29",
+   "funding": "fdn",
+   "levels": [
+    "pg",
+    "fel"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "All nationalities. Application opens February 2027; last close was 15 May.",
+   "status": "typical",
+   "opens": "2027-02-01",
+   "deadline": "2027-05-15",
+   "deadline_note": "Expected from the 15 May pattern",
+   "source": "https://www.rotary.org/en/get-involved/our-programs/peace-fellowships",
+   "origin": "added",
+   "status_label": "Expected from pattern",
+   "checked": "2026-12-12",
+   "id": "rotary-peace-fellowship"
+  },
+  {
+   "name": "Chinese Government Scholarship, university Type B",
+   "route": "e.g. CUMT 1 Mar, CUGB 15 Mar 2027",
+   "funding": "gov",
+   "levels": [
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Nigerians apply directly to the Chinese university's CSC call.",
+   "status": "confirmed",
+   "opens": null,
+   "deadline": "2027-03-15",
+   "deadline_note": "Dates vary by university",
+   "source": "https://www.campuschina.org/",
+   "origin": "added",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "chinese-government-scholarship-university-type-b"
+  },
+  {
+   "name": "MEXT Scholarship (Embassy of Japan in Nigeria)",
+   "route": "2028 Research/Undergraduate",
+   "funding": "gov",
+   "levels": [
+    "ug",
+    "pg",
+    "phd"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Embassy recommendation route in Abuja.",
+   "status": "typical",
+   "opens": "2027-05-01",
+   "deadline": null,
+   "deadline_note": "Call expected around May 2027",
+   "source": "https://www.ng.emb-japan.go.jp/itpr_en/edu.html",
+   "origin": "added",
+   "status_label": "Expected from pattern",
+   "checked": "2026-12-12",
+   "id": "mext-scholarship-embassy-of-japan-in-nigeria"
+  },
+  {
+   "name": "Mandela Washington Fellowship (YALI)",
+   "route": "2028 fellowship",
+   "funding": "gov",
+   "levels": [
+    "fel"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Ages 25-35 (21-24 exceptional). 2027 closed 13 Oct 2026.",
+   "status": "closed",
+   "opens": "2026-09-22",
+   "deadline": "2026-10-13",
+   "deadline_note": "",
+   "source": "https://www.mandelawashingtonfellowship.org/apply",
+   "origin": "added",
+   "status_label": "Closed this cycle",
+   "checked": "2026-12-12",
+   "id": "mandela-washington-fellowship-yali"
+  },
+  {
+   "name": "African Development Bank Internship",
+   "route": "2027, session 1",
+   "funding": "dev",
+   "levels": [
+    "int"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "AfDB member nationals, 30 or under. Session 1 closed 12 Oct 2026; the bank runs two sessions a year.",
+   "status": "closed",
+   "opens": "2026-09-28",
+   "deadline": "2026-10-12",
+   "deadline_note": "",
+   "source": "https://www.afdb.org/en/about-us/careers/internships",
+   "origin": "added",
+   "status_label": "Closed this cycle",
+   "checked": "2026-12-12",
+   "id": "african-development-bank-internship"
+  },
+  {
+   "name": "Tony Elumelu Foundation Entrepreneurship Programme",
+   "route": "2027",
+   "funding": "fdn",
+   "levels": [
+    "ent"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Africans 18+, all 54 countries. US$5,000 seed capital. Opens 1 Jan 2027; the usual close is 1 Mar.",
+   "status": "confirmed",
+   "opens": "2027-01-01",
+   "deadline": "2027-03-01",
+   "deadline_note": "Close date expected from the usual 1 Mar",
+   "source": "https://www.tonyelumelufoundation.org/",
+   "origin": "added",
+   "status_label": "Confirmed in cycle",
+   "checked": "2026-12-12",
+   "id": "tony-elumelu-foundation-entrepreneurship-program"
+  },
+  {
+   "name": "Google student internships",
+   "route": "Engineering and technical, 2027",
+   "funding": "co",
+   "levels": [
+    "int"
+   ],
+   "nigeria": "open",
+   "nigeria_note": "Rolling; Lagos is among EMEA locations. STEP was not posted for 2027.",
+   "status": "varies",
+   "opens": null,
+   "deadline": null,
+   "deadline_note": "",
+   "source": "https://www.google.com/about/careers/applications/jobs/results/?employment_type=INTERN",
+   "origin": "added",
+   "status_label": "Varies by route",
+   "checked": "2026-12-12",
+   "id": "google-student-internships"
+  }
+ ]
+}

@@ -36,6 +36,8 @@
 			// Not remembered next time.
 		}
 	}
+	/** Courses with no fixed semester are mostly the department's own core courses, so they come first. */
+	const inOrder = (y: Programme['years'][number]) => [...y.semesters].sort((a, b) => (a.semester ?? 0) - (b.semester ?? 0));
 	const all = (y: Programme['years'][number]) => y.semesters.flatMap((s) => s.courses);
 	const about = (y: Programme['years'][number]) => `${all(y).length} courses, ${all(y).filter((c) => c.questions).length} with tests`;
 </script>
@@ -52,8 +54,8 @@
 		{/each}
 		<section class="front" aria-label="Year {open.year}">
 			<div class="top"><h2 class="yr">Year {open.year}</h2><span class="ab">{about(open)}</span></div>
-			{#each open.semesters as s}
-				<h3>{SEMESTER_LABEL[String(s.semester)]}</h3>
+			{#each inOrder(open) as s}
+				<h3>{s.semester ? SEMESTER_LABEL[String(s.semester)] : 'Semester differs by university'}</h3>
 				<ul>{#each s.courses as c (c.href)}<CourseBlock course={c} />{/each}</ul>
 			{/each}
 		</section>

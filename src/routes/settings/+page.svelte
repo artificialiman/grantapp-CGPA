@@ -109,6 +109,7 @@
 		<div class="pills">
 			<a class="pill" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">WhatsApp group</a>
 			<a class="pill" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Get 1-on-1 tutorial</a>
+			<a class="pill" href="/deadlines">Deadlines and reminders</a>
 			<a class="pill" href="/upload-course-material">Send course material</a>
 		</div>
 	</section>

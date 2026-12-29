@@ -11,7 +11,7 @@
 	import Icon from './Icon.svelte';
 	import Row from './Row.svelte';
 
-	const PILLS = [['Tests', 'Tests'], ['Lessons', 'Lessons'], ['Results', 'Results'], ['CGPA', 'CGPA'], ['1-on-1', '1-on-1 tutorial']];
+	const PILLS = [['Tests', 'Tests'], ['Lessons', 'Lessons'], ['Results', 'Results'], ['CGPA', 'CGPA'], ['Deadlines', 'Deadlines']];
 	let text = '';
 	let field: HTMLInputElement;
 	let list: HTMLDivElement | undefined;

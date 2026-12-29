@@ -1,0 +1,1334 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Grant CGPA//Opportunity deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Scholarship deadlines (Nigeria)
+BEGIN:VEVENT
+UID:mccall-macbain-scholarships-mcgill-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:Deadline: McCall MacBain Scholarships (McGill)
+DESCRIPTION:McCall MacBain at McGill\, 2027 admission. Open to Nigerians: 
+ International route\; Nigerians apply directly. Official source: https://
+ mccallmacbainscholars.org/apply/
+URL:https://mccallmacbainscholars.org/apply/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:McCall MacBain Scholarships (McGill) closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:McCall MacBain Scholarships (McGill) closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:schwarzman-scholars-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:Deadline: Schwarzman Scholars
+DESCRIPTION:U.S. and global route. Open to Nigerians: Global route accepts
+  non-Chinese passport holders. Official source: https://www.schwarzmansch
+ olars.org/
+URL:https://www.schwarzmanscholars.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Schwarzman Scholars closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Schwarzman Scholars closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chevening-scholarship-uk-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Deadline: Chevening Scholarship (UK)
+DESCRIPTION:Chevening 2027-28. Open to Nigerians: Nigeria is a Chevening c
+ ountry. Official source: https://www.chevening.org/scholarships/applicati
+ on-timeline/
+URL:https://www.chevening.org/scholarships/application-timeline/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Chevening Scholarship (UK) closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Chevening Scholarship (UK) closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chevening-scholarship-uk-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+SUMMARY:Opens: Chevening Scholarship (UK)
+DESCRIPTION:Chevening 2027-28. Open to Nigerians: Nigeria is a Chevening c
+ ountry. Official source: https://www.chevening.org/scholarships/applicati
+ on-timeline/
+URL:https://www.chevening.org/scholarships/application-timeline/
+END:VEVENT
+BEGIN:VEVENT
+UID:knight-hennessy-scholars-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+SUMMARY:Deadline: Knight-Hennessy Scholars
+DESCRIPTION:Knight-Hennessy 2027 cohort. Open to Nigerians: Applicants wor
+ ldwide. Official source: https://knight-hennessy.stanford.edu/admission/p
+ reparing-your-applications/application-deadlines
+URL:https://knight-hennessy.stanford.edu/admission/preparing-your-applicat
+ ions/application-deadlines
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Knight-Hennessy Scholars closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Knight-Hennessy Scholars closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gates-cambridge-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Deadline: Gates Cambridge
+DESCRIPTION:2027-28\, international round. Open to Nigerians: Nigerians us
+ e the international round: 8 Dec 2026 or 6 Jan 2027 by course. The origin
+ al row listed the U.S. round (14 Oct). Date note: 8 Dec 2026 or 6 Jan 202
+ 7\, set by the course. Official source: https://www.gatescambridge.org/ap
+ ply/timeline/
+URL:https://www.gatescambridge.org/apply/timeline/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Gates Cambridge closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Gates Cambridge closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gates-cambridge-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260912
+SUMMARY:Opens: Gates Cambridge
+DESCRIPTION:2027-28\, international round. Open to Nigerians: Nigerians us
+ e the international round: 8 Dec 2026 or 6 Jan 2027 by course. The origin
+ al row listed the U.S. round (14 Oct). Official source: https://www.gates
+ cambridge.org/apply/timeline/
+URL:https://www.gatescambridge.org/apply/timeline/
+END:VEVENT
+BEGIN:VEVENT
+UID:open-doors-russia-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Deadline: Open Doors (Russia)
+DESCRIPTION:Open Doors 2026-27 registration. Open to Nigerians: Foreign ci
+ tizens of any country. Official source: https://od.globaluni.ru/rules
+URL:https://od.globaluni.ru/rules
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Open Doors (Russia) closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Open Doors (Russia) closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:open-doors-russia-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260820
+DTEND;VALUE=DATE:20260821
+SUMMARY:Opens: Open Doors (Russia)
+DESCRIPTION:Open Doors 2026-27 registration. Open to Nigerians: Foreign ci
+ tizens of any country. Official source: https://od.globaluni.ru/rules
+URL:https://od.globaluni.ru/rules
+END:VEVENT
+BEGIN:VEVENT
+UID:lester-b-pearson-international-scholarship-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Deadline: Lester B. Pearson International Scholarship
+DESCRIPTION:September 2027 entry. Open to Nigerians: International first-e
+ ntry applicants nominated by their secondary school. Official source: htt
+ ps://future.utoronto.ca/pearson-scholarships
+URL:https://future.utoronto.ca/pearson-scholarships
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Lester B. Pearson International Scholarship closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Lester B. Pearson International Scholarship closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eth-zurich-excellence-scholarship-esop-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Deadline: ETH Zurich Excellence Scholarship (ESOP)
+DESCRIPTION:Autumn 2027. Open to Nigerians: Open to all ETH master's appli
+ cants. Official source: https://ethz.ch/en/studies/master/application/dat
+ es.html
+URL:https://ethz.ch/en/studies/master/application/dates.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:ETH Zurich Excellence Scholarship (ESOP) closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:ETH Zurich Excellence Scholarship (ESOP) closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eth-zurich-excellence-scholarship-esop-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:Opens: ETH Zurich Excellence Scholarship (ESOP)
+DESCRIPTION:Autumn 2027. Open to Nigerians: Open to all ETH master's appli
+ cants. Official source: https://ethz.ch/en/studies/master/application/dat
+ es.html
+URL:https://ethz.ch/en/studies/master/application/dates.html
+END:VEVENT
+BEGIN:VEVENT
+UID:justus-louise-van-effen-excellence-tu-delft-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Deadline: Justus & Louise van Effen Excellence (TU Delft)
+DESCRIPTION:2027 entry. Open to Nigerians: International applicants. Offic
+ ial source: https://www.tudelft.nl/
+URL:https://www.tudelft.nl/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Justus & Louise van Effen Excellence (TU Delft) closes in 7 da
+ ys
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Justus & Louise van Effen Excellence (TU Delft) closes tomorro
+ w
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:epfl-master-excellence-fellowships-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: EPFL Master Excellence Fellowships
+DESCRIPTION:External route\, 2027. Open to Nigerians: Open to all EPFL mas
+ ter's applicants. Official source: https://www.epfl.ch/education/master/m
+ aster-excellence-fellowships/
+URL:https://www.epfl.ch/education/master/master-excellence-fellowships/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:EPFL Master Excellence Fellowships closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:EPFL Master Excellence Fellowships closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mbzuai-scholarships-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: MBZUAI Scholarships
+DESCRIPTION:Most MSc and PhD programmes. Open to Nigerians: International 
+ applicants. Official source: https://mbzuai.ac.ae/admissions/graduate-mas
+ ters-admissions
+URL:https://mbzuai.ac.ae/admissions/graduate-masters-admissions
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:MBZUAI Scholarships closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:MBZUAI Scholarships closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mbzuai-scholarships-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:Opens: MBZUAI Scholarships
+DESCRIPTION:Most MSc and PhD programmes. Open to Nigerians: International 
+ applicants. Official source: https://mbzuai.ac.ae/admissions/graduate-mas
+ ters-admissions
+URL:https://mbzuai.ac.ae/admissions/graduate-masters-admissions
+END:VEVENT
+BEGIN:VEVENT
+UID:kaust-fellowship-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: KAUST Fellowship
+DESCRIPTION:Fall 2027\, round 2. Open to Nigerians: International applican
+ ts. Official source: https://admissions.kaust.edu.sa/how-to-apply/admissi
+ on-timelines
+URL:https://admissions.kaust.edu.sa/how-to-apply/admission-timelines
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:KAUST Fellowship closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:KAUST Fellowship closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kaust-fellowship-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Opens: KAUST Fellowship
+DESCRIPTION:Fall 2027\, round 2. Open to Nigerians: International applican
+ ts. Official source: https://admissions.kaust.edu.sa/how-to-apply/admissi
+ on-timelines
+URL:https://admissions.kaust.edu.sa/how-to-apply/admission-timelines
+END:VEVENT
+BEGIN:VEVENT
+UID:france-excellence-eiffel-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Deadline: France Excellence Eiffel
+DESCRIPTION:2027 campaign. Open to Nigerians: Any foreign national nominat
+ ed by a French institution. Date note: Deadline for the French institutio
+ n's nomination. Official source: https://www.campusfrance.org/en/france-e
+ xcellence-eiffel-scholarship-program
+URL:https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-p
+ rogram
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:France Excellence Eiffel closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:France Excellence Eiffel closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:france-excellence-eiffel-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261002
+DTEND;VALUE=DATE:20261003
+SUMMARY:Opens: France Excellence Eiffel
+DESCRIPTION:2027 campaign. Open to Nigerians: Any foreign national nominat
+ ed by a French institution. Official source: https://www.campusfrance.org
+ /en/france-excellence-eiffel-scholarship-program
+URL:https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-p
+ rogram
+END:VEVENT
+BEGIN:VEVENT
+UID:nthu-international-student-scholarship-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: NTHU International Student Scholarship
+DESCRIPTION:Spring 2027\, Type 1. Open to Nigerians: International student
+ s. Official source: https://dos-scholarships.vm.nthu.edu.tw/en
+URL:https://dos-scholarships.vm.nthu.edu.tw/en
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:NTHU International Student Scholarship closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:NTHU International Student Scholarship closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maastricht-nl-high-potential-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Maastricht NL-High Potential
+DESCRIPTION:2027-28. Open to Nigerians: Non-EU/EEA applicants. Official so
+ urce: https://www.maastrichtuniversity.nl/
+URL:https://www.maastrichtuniversity.nl/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Maastricht NL-High Potential closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Maastricht NL-High Potential closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maastricht-nl-high-potential-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+SUMMARY:Opens: Maastricht NL-High Potential
+DESCRIPTION:2027-28. Open to Nigerians: Non-EU/EEA applicants. Official so
+ urce: https://www.maastrichtuniversity.nl/
+URL:https://www.maastrichtuniversity.nl/
+END:VEVENT
+BEGIN:VEVENT
+UID:kaist-international-student-scholarship-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Deadline: KAIST International Student Scholarship
+DESCRIPTION:Fall 2027 graduate. Open to Nigerians: International applicant
+ s. Official source: https://admission.kaist.ac.kr/intl-graduate/
+URL:https://admission.kaist.ac.kr/intl-graduate/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:KAIST International Student Scholarship closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:KAIST International Student Scholarship closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kaist-international-student-scholarship-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Opens: KAIST International Student Scholarship
+DESCRIPTION:Fall 2027 graduate. Open to Nigerians: International applicant
+ s. Official source: https://admission.kaist.ac.kr/intl-graduate/
+URL:https://admission.kaist.ac.kr/intl-graduate/
+END:VEVENT
+BEGIN:VEVENT
+UID:chinese-government-scholarship-csc-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Deadline: Chinese Government Scholarship (CSC)
+DESCRIPTION:Listed route: China embassy in Indonesia. Nigerian route diffe
+ rs: Nigerians apply through the Chinese Embassy in Abuja (Type A) or a Ch
+ inese university's own CSC call (Type B\, many close Feb-Mar 2027). Date 
+ note: Indonesia route date\; check the Abuja embassy and university calls
+ . Official source: https://www.campuschina.org/
+URL:https://www.campuschina.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Chinese Government Scholarship (CSC) closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Chinese Government Scholarship (CSC) closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:joint-japan-world-bank-graduate-scholarship-jj-w-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Deadline: Joint Japan/World Bank Graduate Scholarship (JJ/WBGSP)
+DESCRIPTION:Developing-country applicants\, window 1. Open to Nigerians: N
+ igeria is an eligible developing country. Official source: https://www.wo
+ rldbank.org/en/programs/scholarships/jj-wbgsp
+URL:https://www.worldbank.org/en/programs/scholarships/jj-wbgsp
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Joint Japan/World Bank Graduate Scholarship (JJ/WBGSP) closes 
+ in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Joint Japan/World Bank Graduate Scholarship (JJ/WBGSP) closes 
+ tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:joint-japan-world-bank-graduate-scholarship-jj-w-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Opens: Joint Japan/World Bank Graduate Scholarship (JJ/WBGSP)
+DESCRIPTION:Developing-country applicants\, window 1. Open to Nigerians: N
+ igeria is an eligible developing country. Official source: https://www.wo
+ rldbank.org/en/programs/scholarships/jj-wbgsp
+URL:https://www.worldbank.org/en/programs/scholarships/jj-wbgsp
+END:VEVENT
+BEGIN:VEVENT
+UID:axel-adler-scholarship-gothenburg-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Deadline: Axel Adler Scholarship (Gothenburg)
+DESCRIPTION:2027. Open to Nigerians: Tuition-fee-paying students\, any nat
+ ionality. Official source: https://www.gu.se/
+URL:https://www.gu.se/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Axel Adler Scholarship (Gothenburg) closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Axel Adler Scholarship (Gothenburg) closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:axel-adler-scholarship-gothenburg-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Opens: Axel Adler Scholarship (Gothenburg)
+DESCRIPTION:2027. Open to Nigerians: Tuition-fee-paying students\, any nat
+ ionality. Official source: https://www.gu.se/
+URL:https://www.gu.se/
+END:VEVENT
+BEGIN:VEVENT
+UID:taiwanicdf-higher-education-scholarship-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: TaiwanICDF Higher Education Scholarship
+DESCRIPTION:2027. Confirm eligibility: Partner-country list decides\; conf
+ irm Nigeria on the 2027 catalogue. Official source: https://www.icdf.org.
+ tw/
+URL:https://www.icdf.org.tw/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:TaiwanICDF Higher Education Scholarship closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:TaiwanICDF Higher Education Scholarship closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:taiwanicdf-higher-education-scholarship-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Opens: TaiwanICDF Higher Education Scholarship
+DESCRIPTION:2027. Confirm eligibility: Partner-country list decides\; conf
+ irm Nigeria on the 2027 catalogue. Official source: https://www.icdf.org.
+ tw/
+URL:https://www.icdf.org.tw/
+END:VEVENT
+BEGIN:VEVENT
+UID:royal-holloway-prof-mike-walker-obe-scholarship-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Deadline: Royal Holloway Prof. Mike Walker OBE Scholarship
+DESCRIPTION:2027. Open to Nigerians: UK and international applicants with 
+ an offer. Official source: https://www.royalholloway.ac.uk/
+URL:https://www.royalholloway.ac.uk/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Royal Holloway Prof. Mike Walker OBE Scholarship closes in 7 d
+ ays
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Royal Holloway Prof. Mike Walker OBE Scholarship closes tomorr
+ ow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:unsw-commencing-international-awards-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Deadline: UNSW commencing international awards
+DESCRIPTION:Term 3 2027. Open to Nigerians: International students. Offici
+ al source: https://www.scholarships.unsw.edu.au/
+URL:https://www.scholarships.unsw.edu.au/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:UNSW commencing international awards closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:UNSW commencing international awards closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:unsw-commencing-international-awards-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Opens: UNSW commencing international awards
+DESCRIPTION:Term 3 2027. Open to Nigerians: International students. Offici
+ al source: https://www.scholarships.unsw.edu.au/
+URL:https://www.scholarships.unsw.edu.au/
+END:VEVENT
+BEGIN:VEVENT
+UID:stipendium-hungaricum-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Stipendium Hungaricum
+DESCRIPTION:2027-28. Nigerian route differs: Nigeria is a sending partner\
+ ; the Federal Ministry of Education's scholarship department must nominat
+ e you. Date note: Expected\; last close 15 Jan 2026\, 14:00 CET. Official
+  source: https://stipendiumhungaricum.hu/
+URL:https://stipendiumhungaricum.hu/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Stipendium Hungaricum closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Stipendium Hungaricum closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t-rkiye-scholarships-t-rkiye-burslar-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Deadline: Türkiye Scholarships (Türkiye Bursları)
+DESCRIPTION:Full-time programmes. Open to Nigerians: Open to all nationali
+ ties. Date note: Standing annual window 10 Jan-20 Feb. Official source: h
+ ttps://www.turkiyeburslari.gov.tr/calendar
+URL:https://www.turkiyeburslari.gov.tr/calendar
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Türkiye Scholarships (Türkiye Bursları) closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Türkiye Scholarships (Türkiye Bursları) closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:t-rkiye-scholarships-t-rkiye-burslar-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Opens: Türkiye Scholarships (Türkiye Bursları)
+DESCRIPTION:Full-time programmes. Open to Nigerians: Open to all nationali
+ ties. Official source: https://www.turkiyeburslari.gov.tr/calendar
+URL:https://www.turkiyeburslari.gov.tr/calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:aauw-international-fellowships-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:Deadline: AAUW International Fellowships
+DESCRIPTION:2027-28. Open to Nigerians: Non-U.S. women in U.S. STEM gradua
+ te study. 2027-28 closed 17 Sep 2026\; next window Aug-Sep 2027. Official
+  source: https://www.aauw.org/resources/programs/international-fellowship
+ s/
+URL:https://www.aauw.org/resources/programs/international-fellowships/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:AAUW International Fellowships closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:AAUW International Fellowships closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aauw-international-fellowships-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:Opens: AAUW International Fellowships
+DESCRIPTION:2027-28. Open to Nigerians: Non-U.S. women in U.S. STEM gradua
+ te study. 2027-28 closed 17 Sep 2026\; next window Aug-Sep 2027. Official
+  source: https://www.aauw.org/resources/programs/international-fellowship
+ s/
+URL:https://www.aauw.org/resources/programs/international-fellowships/
+END:VEVENT
+BEGIN:VEVENT
+UID:si-scholarship-for-global-professionals-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Deadline: SI Scholarship for Global Professionals
+DESCRIPTION:2027-28. Open to Nigerians: Nigeria is one of the eligible cou
+ ntries. Apply for the master's by ~15 Jan 2027\, then the scholarship 8-2
+ 4 Feb 2027. Date note: University admission deadline ~15 Jan 2027 comes f
+ irst. Official source: https://si.se/en/apply/scholarships/swedish-instit
+ ute-scholarships-for-global-professionals/
+URL:https://si.se/en/apply/scholarships/swedish-institute-scholarships-for
+ -global-professionals/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:SI Scholarship for Global Professionals closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:SI Scholarship for Global Professionals closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:si-scholarship-for-global-professionals-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Opens: SI Scholarship for Global Professionals
+DESCRIPTION:2027-28. Open to Nigerians: Nigeria is one of the eligible cou
+ ntries. Apply for the master's by ~15 Jan 2027\, then the scholarship 8-2
+ 4 Feb 2027. Official source: https://si.se/en/apply/scholarships/swedish-
+ institute-scholarships-for-global-professionals/
+URL:https://si.se/en/apply/scholarships/swedish-institute-scholarships-for
+ -global-professionals/
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-mundus-joint-masters-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Erasmus Mundus Joint Masters
+DESCRIPTION:Per programme. Open to Nigerians: Any nationality. Most 2027 s
+ cholarship deadlines fall between 3 and 31 Jan 2027. Date note: Each prog
+ ramme sets its own date\; most fall 3-31 Jan 2027. Official source: https
+ ://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-m
+ undus-joint-masters
+URL:https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/e
+ rasmus-mundus-joint-masters
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Erasmus Mundus Joint Masters closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Erasmus Mundus Joint Masters closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mext-research-student-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260423
+SUMMARY:Deadline: MEXT Research Student
+DESCRIPTION:Listed route: Japan embassy in Indonesia. Nigerian route diffe
+ rs: Nigerians apply through the Embassy of Japan in Abuja\; its 2027 call
+  opened 7 May 2026\, so the 2028 call is expected around April-May 2027. 
+ Official source: https://www.ng.emb-japan.go.jp/itpr_en/edu.html
+URL:https://www.ng.emb-japan.go.jp/itpr_en/edu.html
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:MEXT Research Student closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:MEXT Research Student closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mext-research-student-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:Opens: MEXT Research Student
+DESCRIPTION:Listed route: Japan embassy in Indonesia. Nigerian route diffe
+ rs: Nigerians apply through the Embassy of Japan in Abuja\; its 2027 call
+  opened 7 May 2026\, so the 2028 call is expected around April-May 2027. 
+ Official source: https://www.ng.emb-japan.go.jp/itpr_en/edu.html
+URL:https://www.ng.emb-japan.go.jp/itpr_en/edu.html
+END:VEVENT
+BEGIN:VEVENT
+UID:nlng-undergraduate-scholarship-scheme-ugss-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: NLNG Undergraduate Scholarship Scheme (UGSS)
+DESCRIPTION:2026-27\, first-year students. Open to Nigerians: Nigerian cit
+ izens in Nigeria\, full-time 100 level at a federal or state university\,
+  aged 16-25. ₦300\,000 a year. Date note: Closes 11:59 pm WAT. Official
+  source: https://www.nigerialng.com/
+URL:https://www.nigerialng.com/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:NLNG Undergraduate Scholarship Scheme (UGSS) closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:NLNG Undergraduate Scholarship Scheme (UGSS) closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nlng-undergraduate-scholarship-scheme-ugss-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Opens: NLNG Undergraduate Scholarship Scheme (UGSS)
+DESCRIPTION:2026-27\, first-year students. Open to Nigerians: Nigerian cit
+ izens in Nigeria\, full-time 100 level at a federal or state university\,
+  aged 16-25. ₦300\,000 a year. Official source: https://www.nigerialng.
+ com/
+URL:https://www.nigerialng.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:nnpc-chevron-jv-national-university-scholarship-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:Deadline: NNPC/Chevron JV National University Scholarship
+DESCRIPTION:2026 awards\, 200 level. Open to Nigerians: Full-time 200 leve
+ l students\; CBT. 2026 closed 30 Jun 2026\; next call expected mid-2027. 
+ Official source: https://candidate.scholastica.ng/
+URL:https://candidate.scholastica.ng/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:NNPC/Chevron JV National University Scholarship closes in 7 da
+ ys
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:NNPC/Chevron JV National University Scholarship closes tomorro
+ w
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:agbami-medical-engineering-professionals-scholar-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: Agbami Medical & Engineering Professionals Scholarship
+DESCRIPTION:200 level medicine\, dentistry\, pharmacy\, engineering. Open 
+ to Nigerians: 2026 e-application closed 17 Jan 2026\; watch for the 2027 
+ call in January. Date note: Expected from the last close (17 Jan 2026). O
+ fficial source: https://www.chevron.com/worldwide/nigeria
+URL:https://www.chevron.com/worldwide/nigeria
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Agbami Medical & Engineering Professionals Scholarship closes 
+ in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Agbami Medical & Engineering Professionals Scholarship closes 
+ tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mtn-foundation-scholarships-sts-blind-students-m-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Deadline: MTN Foundation Scholarships (STS\, Blind Students\, Medi
+ cal)
+DESCRIPTION:300 level STEM\; 400 level medicine\; blind students. Open to 
+ Nigerians: Public universities\, polytechnics\, colleges of education. 
+ ₦300\,000 a year. 2026 closed 31 May 2026. Date note: Expected from the
+  2026 close (31 May). Official source: https://mtnonline.com/foundation/
+URL:https://mtnonline.com/foundation/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:MTN Foundation Scholarships (STS\, Blind Students\, Medical) c
+ loses in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:MTN Foundation Scholarships (STS\, Blind Students\, Medical) c
+ loses tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fajim-scholars-programme-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+SUMMARY:Deadline: FAJIM Scholars Programme
+DESCRIPTION:2026-27 applications and renewals. Open to Nigerians: 2026-27 
+ closed 11 Oct 2026. Official source: https://fajimfoundation.org/
+URL:https://fajimfoundation.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:FAJIM Scholars Programme closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:FAJIM Scholars Programme closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:commonwealth-scholarships-csfp-via-federal-minis-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:Deadline: Commonwealth Scholarships (CSFP via Federal Ministry of 
+ Education)
+DESCRIPTION:Master's and PhD\, 2027-28. Open to Nigerians: Nominated by th
+ e Federal Ministry of Education. 2027-28 closed 20 Oct 2026. Official sou
+ rce: https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholars
+ hips/
+URL:https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarshi
+ ps/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Commonwealth Scholarships (CSFP via Federal Ministry of Educat
+ ion) closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Commonwealth Scholarships (CSFP via Federal Ministry of Educat
+ ion) closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:commonwealth-scholarships-csfp-via-federal-minis-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260908
+DTEND;VALUE=DATE:20260909
+SUMMARY:Opens: Commonwealth Scholarships (CSFP via Federal Ministry of Edu
+ cation)
+DESCRIPTION:Master's and PhD\, 2027-28. Open to Nigerians: Nominated by th
+ e Federal Ministry of Education. 2027-28 closed 20 Oct 2026. Official sou
+ rce: https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholars
+ hips/
+URL:https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarshi
+ ps/
+END:VEVENT
+BEGIN:VEVENT
+UID:commonwealth-shared-scholarships-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Deadline: Commonwealth Shared Scholarships
+DESCRIPTION:UK master's\, 2027-28. Open to Nigerians: Nigeria is on the el
+ igible list. Closed 8 Dec 2026. Official source: https://cscuk.fcdo.gov.u
+ k/scholarships/commonwealth-shared-scholarships
+URL:https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarship
+ s
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Commonwealth Shared Scholarships closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Commonwealth Shared Scholarships closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:queen-elizabeth-commonwealth-scholarships-qecs-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Deadline: Queen Elizabeth Commonwealth Scholarships (QECS)
+DESCRIPTION:2027-28\, cycle 1. Open to Nigerians: Commonwealth citizens\; 
+ two-year master's in a low- or middle-income Commonwealth country (not yo
+ ur own). Date note: 15:00 UTC. Official source: https://www.acu.ac.uk/fun
+ ding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth
+ -scholarships/
+URL:https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/
+ queen-elizabeth-commonwealth-scholarships/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Queen Elizabeth Commonwealth Scholarships (QECS) closes in 7 d
+ ays
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Queen Elizabeth Commonwealth Scholarships (QECS) closes tomorr
+ ow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:queen-elizabeth-commonwealth-scholarships-qecs-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Opens: Queen Elizabeth Commonwealth Scholarships (QECS)
+DESCRIPTION:2027-28\, cycle 1. Open to Nigerians: Commonwealth citizens\; 
+ two-year master's in a low- or middle-income Commonwealth country (not yo
+ ur own). Official source: https://www.acu.ac.uk/funding-opportunities/for
+ -students/scholarships/queen-elizabeth-commonwealth-scholarships/
+URL:https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/
+ queen-elizabeth-commonwealth-scholarships/
+END:VEVENT
+BEGIN:VEVENT
+UID:ptdf-overseas-postgraduate-scholarship-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Deadline: PTDF Overseas Postgraduate Scholarship
+DESCRIPTION:Master's and PhD\, UK/Germany/France/Malaysia. Open to Nigeria
+ ns: Nigerian graduates in oil-and-gas-related fields. 2026 call closed 27
+  Feb 2026. Date note: Expected from the 2026 close (27 Feb). Official sou
+ rce: https://scholarship.ptdf.gov.ng/
+URL:https://scholarship.ptdf.gov.ng/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:PTDF Overseas Postgraduate Scholarship closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:PTDF Overseas Postgraduate Scholarship closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ptdf-overseas-postgraduate-scholarship-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Opens: PTDF Overseas Postgraduate Scholarship
+DESCRIPTION:Master's and PhD\, UK/Germany/France/Malaysia. Open to Nigeria
+ ns: Nigerian graduates in oil-and-gas-related fields. 2026 call closed 27
+  Feb 2026. Official source: https://scholarship.ptdf.gov.ng/
+URL:https://scholarship.ptdf.gov.ng/
+END:VEVENT
+BEGIN:VEVENT
+UID:mandela-rhodes-scholarship-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Deadline: Mandela Rhodes Scholarship
+DESCRIPTION:Class of 2028. Open to Nigerians: African citizens\; honours o
+ r master's at a South African university. Date note: Opening date is offi
+ cial\; closing date from one secondary source. Official source: https://w
+ ww.mandelarhodes.org/scholarship/apply/
+URL:https://www.mandelarhodes.org/scholarship/apply/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Mandela Rhodes Scholarship closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mandela Rhodes Scholarship closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mandela-rhodes-scholarship-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Opens: Mandela Rhodes Scholarship
+DESCRIPTION:Class of 2028. Open to Nigerians: African citizens\; honours o
+ r master's at a South African university. Official source: https://www.ma
+ ndelarhodes.org/scholarship/apply/
+URL:https://www.mandelarhodes.org/scholarship/apply/
+END:VEVENT
+BEGIN:VEVENT
+UID:rhodes-scholarship-west-africa-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Deadline: Rhodes Scholarship (West Africa)
+DESCRIPTION:2028 cohort. Open to Nigerians: Nigeria sits in the West Afric
+ a constituency. 2027 cohort closed\; the next window opens in June 2027. 
+ Date note: Expected from the June-August pattern. Official source: https:
+ //www.rhodeshouse.ox.ac.uk/scholarships/applications/
+URL:https://www.rhodeshouse.ox.ac.uk/scholarships/applications/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Rhodes Scholarship (West Africa) closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Rhodes Scholarship (West Africa) closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rhodes-scholarship-west-africa-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Opens: Rhodes Scholarship (West Africa)
+DESCRIPTION:2028 cohort. Open to Nigerians: Nigeria sits in the West Afric
+ a constituency. 2027 cohort closed\; the next window opens in June 2027. 
+ Official source: https://www.rhodeshouse.ox.ac.uk/scholarships/applicatio
+ ns/
+URL:https://www.rhodeshouse.ox.ac.uk/scholarships/applications/
+END:VEVENT
+BEGIN:VEVENT
+UID:mastercard-foundation-scholars-edinburgh-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:Deadline: Mastercard Foundation Scholars (Edinburgh)
+DESCRIPTION:2027-28. Open to Nigerians: Africans 35 or under\; climate-foc
+ used master's. 2027-28 closed October 2026. Official source: https://regi
+ stryservices.ed.ac.uk/student-funding/postgraduate/the-mastercard-foundat
+ ion-scholars
+URL:https://registryservices.ed.ac.uk/student-funding/postgraduate/the-mas
+ tercard-foundation-scholars
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Mastercard Foundation Scholars (Edinburgh) closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mastercard Foundation Scholars (Edinburgh) closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fulbright-visiting-scholar-program-nigeria-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:Deadline: Fulbright Visiting Scholar Program (Nigeria)
+DESCRIPTION:2027-28. Open to Nigerians: Nigerian academics. Closed 30 Jun 
+ 2026. Official source: https://apply.iie.org/
+URL:https://apply.iie.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Fulbright Visiting Scholar Program (Nigeria) closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Fulbright Visiting Scholar Program (Nigeria) closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotary-peace-fellowship-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Deadline: Rotary Peace Fellowship
+DESCRIPTION:2028-29. Open to Nigerians: All nationalities. Application ope
+ ns February 2027\; last close was 15 May. Date note: Expected from the 15
+  May pattern. Official source: https://www.rotary.org/en/get-involved/our
+ -programs/peace-fellowships
+URL:https://www.rotary.org/en/get-involved/our-programs/peace-fellowships
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Rotary Peace Fellowship closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Rotary Peace Fellowship closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotary-peace-fellowship-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Opens: Rotary Peace Fellowship
+DESCRIPTION:2028-29. Open to Nigerians: All nationalities. Application ope
+ ns February 2027\; last close was 15 May. Official source: https://www.ro
+ tary.org/en/get-involved/our-programs/peace-fellowships
+URL:https://www.rotary.org/en/get-involved/our-programs/peace-fellowships
+END:VEVENT
+BEGIN:VEVENT
+UID:chinese-government-scholarship-university-type-b-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Deadline: Chinese Government Scholarship\, university Type B
+DESCRIPTION:e.g. CUMT 1 Mar\, CUGB 15 Mar 2027. Open to Nigerians: Nigeria
+ ns apply directly to the Chinese university's CSC call. Date note: Dates 
+ vary by university. Official source: https://www.campuschina.org/
+URL:https://www.campuschina.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Chinese Government Scholarship\, university Type B closes in 7
+  days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Chinese Government Scholarship\, university Type B closes tomo
+ rrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mext-scholarship-embassy-of-japan-in-nigeria-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Opens: MEXT Scholarship (Embassy of Japan in Nigeria)
+DESCRIPTION:2028 Research/Undergraduate. Open to Nigerians: Embassy recomm
+ endation route in Abuja. Official source: https://www.ng.emb-japan.go.jp/
+ itpr_en/edu.html
+URL:https://www.ng.emb-japan.go.jp/itpr_en/edu.html
+END:VEVENT
+BEGIN:VEVENT
+UID:mandela-washington-fellowship-yali-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Deadline: Mandela Washington Fellowship (YALI)
+DESCRIPTION:2028 fellowship. Open to Nigerians: Ages 25-35 (21-24 exceptio
+ nal). 2027 closed 13 Oct 2026. Official source: https://www.mandelawashin
+ gtonfellowship.org/apply
+URL:https://www.mandelawashingtonfellowship.org/apply
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Mandela Washington Fellowship (YALI) closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mandela Washington Fellowship (YALI) closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mandela-washington-fellowship-yali-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:Opens: Mandela Washington Fellowship (YALI)
+DESCRIPTION:2028 fellowship. Open to Nigerians: Ages 25-35 (21-24 exceptio
+ nal). 2027 closed 13 Oct 2026. Official source: https://www.mandelawashin
+ gtonfellowship.org/apply
+URL:https://www.mandelawashingtonfellowship.org/apply
+END:VEVENT
+BEGIN:VEVENT
+UID:african-development-bank-internship-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:Deadline: African Development Bank Internship
+DESCRIPTION:2027\, session 1. Open to Nigerians: AfDB member nationals\, 3
+ 0 or under. Session 1 closed 12 Oct 2026\; the bank runs two sessions a y
+ ear. Official source: https://www.afdb.org/en/about-us/careers/internship
+ s
+URL:https://www.afdb.org/en/about-us/careers/internships
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:African Development Bank Internship closes in 7 days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:African Development Bank Internship closes tomorrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:african-development-bank-internship-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20260928
+DTEND;VALUE=DATE:20260929
+SUMMARY:Opens: African Development Bank Internship
+DESCRIPTION:2027\, session 1. Open to Nigerians: AfDB member nationals\, 3
+ 0 or under. Session 1 closed 12 Oct 2026\; the bank runs two sessions a y
+ ear. Official source: https://www.afdb.org/en/about-us/careers/internship
+ s
+URL:https://www.afdb.org/en/about-us/careers/internships
+END:VEVENT
+BEGIN:VEVENT
+UID:tony-elumelu-foundation-entrepreneurship-program-deadline@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Tony Elumelu Foundation Entrepreneurship Programme
+DESCRIPTION:2027. Open to Nigerians: Africans 18+\, all 54 countries. US$5
+ \,000 seed capital. Opens 1 Jan 2027\; the usual close is 1 Mar. Date not
+ e: Close date expected from the usual 1 Mar. Official source: https://www
+ .tonyelumelufoundation.org/
+URL:https://www.tonyelumelufoundation.org/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Tony Elumelu Foundation Entrepreneurship Programme closes in 7
+  days
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tony Elumelu Foundation Entrepreneurship Programme closes tomo
+ rrow
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tony-elumelu-foundation-entrepreneurship-program-opens@grantcgpa
+DTSTAMP:20261212T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Opens: Tony Elumelu Foundation Entrepreneurship Programme
+DESCRIPTION:2027. Open to Nigerians: Africans 18+\, all 54 countries. US$5
+ \,000 seed capital. Opens 1 Jan 2027\; the usual close is 1 Mar. Official
+  source: https://www.tonyelumelufoundation.org/
+URL:https://www.tonyelumelufoundation.org/
+END:VEVENT
+END:VCALENDAR

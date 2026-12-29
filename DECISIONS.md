@@ -254,3 +254,4 @@ is edited.
 - Adekunle Ajasin University (`aaua`) and National Open University of Nigeria (`noun`) added to `content/universities.json`, on the founder's yes.
 - **Merging (founder):** manchi does all merging.
 - The six-option, fill-in and essay screens (PR #4) are merged. They are still not in student tests: they show only at `/dev/formats` in development, no question uses them yet, and written answers are not scored.
+- **Deadlines (PR #14) merged** onto the new interface: `/deadlines`, a pill and a chat answer lead to it. Reminders are off until a student turns them on and stay on the phone. A reminder for a date worked out from last year's cycle now says that it is expected and not announced. Rest: `handoff/NOTIFICATIONS.md`.

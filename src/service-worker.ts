@@ -15,6 +15,8 @@
  */
 import { build, files, version } from '$service-worker';
 import { stringify } from 'devalue';
+import { runDeadlineCheck } from '$lib/notify/check';
+import { SYNC_TAG } from '$lib/notify/state';
 
 const sw = self as unknown as ServiceWorkerGlobalScope;
 const APP = `app-${version}`;
@@ -25,9 +27,9 @@ const WAIT = 6000;
 
 const ASSETS = [
 	...build.filter((f) => !f.endsWith('.woff')),
-	...files.filter((f) => /^\/(icon-|favicon|apple-touch|manifest\.|brand\/)/.test(f))
+	...files.filter((f) => /^\/(icon-|favicon|apple-touch|manifest\.|brand\/|feeds\/deadlines\.json)/.test(f))
 ];
-const SCREENS = /^\/(dashboard|lessons|settings|analytics|offline|cgpa-calculator|cgpa-converter|whatsapp-groups|signup|login|onboarding|faculties)(\/|$)/;
+const SCREENS = /^\/(dashboard|deadlines|lessons|settings|analytics|offline|cgpa-calculator|cgpa-converter|whatsapp-groups|signup|login|onboarding|faculties)(\/|$)/;
 const isScreen = (path: string) => SCREENS.test(path) && !path.endsWith('/mastery');
 
 async function get(url: string, init?: RequestInit): Promise<Response> {
@@ -160,4 +162,28 @@ sw.addEventListener('fetch', (event) => {
 	if (request.mode === 'navigate') return event.respondWith(openPage(request, url));
 	if (path.startsWith('/_app/immutable/') || ASSETS.includes(path))
 		event.respondWith(caches.match(request, { ignoreVary: true }).then((hit) => hit ?? fetch(request)));
+});
+
+/*
+ * Deadline reminders (src/lib/notify). Periodic Background Sync runs the same check the page runs on open, from the
+ * saved feed, with no network and no server. Browsers without it (iOS, desktop Firefox) rely on the check when the app
+ * opens, or on the calendar file. The settings live in their own cache (notify-state-v1), which no release touches.
+ */
+type PeriodicSyncEvent = ExtendableEvent & { tag: string };
+
+sw.addEventListener('periodicsync' as keyof ServiceWorkerGlobalScopeEventMap, (event) => {
+	const e = event as unknown as PeriodicSyncEvent;
+	if (e.tag === SYNC_TAG) e.waitUntil(runDeadlineCheck(sw.registration).catch(() => 0));
+});
+
+sw.addEventListener('notificationclick', (event) => {
+	event.notification.close();
+	const target = new URL((event.notification.data?.url as string) || '/deadlines', sw.location.origin).href;
+	event.waitUntil(
+		sw.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((windows) => {
+			const open = windows.find((w) => new URL(w.url).origin === sw.location.origin);
+			if (open) return open.navigate(target).then((w) => w?.focus());
+			return sw.clients.openWindow(target);
+		})
+	);
 });

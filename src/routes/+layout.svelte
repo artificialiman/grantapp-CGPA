@@ -6,6 +6,7 @@
 	import { bootOffline } from '$lib/offline/boot';
 	import { examActive } from '$lib/stores/examActive';
 	import UpdatePrompt from '$lib/components/offline/UpdatePrompt.svelte';
+	import { checkNow } from '$lib/notify/client';
 	import ChatBar from '$lib/components/shell/ChatBar.svelte';
 
 	let online = true;
@@ -24,6 +25,8 @@
 		window.addEventListener('offline', down);
 		online = navigator.onLine;
 		const stopOffline = bootOffline();
+		// Deadline reminders: silent unless the student turned them on (src/lib/notify).
+		void checkNow();
 		return () => {
 			stopOffline();
 			window.removeEventListener('online', up);
