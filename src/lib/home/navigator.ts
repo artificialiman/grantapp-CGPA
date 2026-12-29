@@ -1,5 +1,6 @@
 // What the chat bar can open, and what it says back. It is a way around the app, not an AI: every answer
 // is a card for something the app holds, so it works with no network and costs nothing.
+import { EXPLORE_URL, MODELS, exploreHref } from '../content/explore.ts';
 import { find, terms, type Find } from './finder.ts';
 import type { IconName } from '$lib/components/shell/Icon.svelte';
 
@@ -31,6 +32,7 @@ export function places(whatsapp: string, all: boolean): Find[] {
 		p('Upload course material', 'Send notes or past questions', '/upload-course-material', 'submit add file pdf send'),
 		p('My submissions', 'Material you have sent', '/my-submissions', 'uploads sent status')
 	];
+	list.push(p('Take it apart', '3D models to turn, cut and be tested on', EXPLORE_URL, '3d model models explore'), ...MODELS.map((m) => p(m.title, m.slug === 'bench' ? 'Build a part from its drawing' : '3D model', exploreHref(m.slug), `3d model ${m.words}`)));
 	if (all) list.push(p('All faculties', 'Every faculty and department', '/faculties', 'browse departments change'));
 	return list;
 }
@@ -51,7 +53,7 @@ export function everything(k: Known | null, tools: Find[]): Find[] {
 
 const ICON: Record<Find['kind'], IconName> = { test: 'test', essay: 'write', lesson: 'lesson', course: 'course', tool: 'arrow' };
 const icon = (f: Find): IconName =>
-	f.kind !== 'tool' ? ICON[f.kind] : f.href.startsWith('http') ? 'chat' : f.href === '/settings' ? 'settings' : f.href === '/analytics' ? 'results' : /cgpa|transcript|first-class/.test(f.href) ? 'cgpa' : f.href.startsWith('/dashboard') ? 'home' : 'grid';
+	f.kind !== 'tool' ? ICON[f.kind] : f.href.startsWith(EXPLORE_URL) ? 'grid' : f.href.startsWith('http') ? 'chat' : f.href === '/settings' ? 'settings' : f.href === '/analytics' ? 'results' : /cgpa|transcript|first-class/.test(f.href) ? 'cgpa' : f.href.startsWith('/dashboard') ? 'home' : 'grid';
 const card = (f: Find): Card => ({ title: f.title, sub: f.sub, href: f.href, icon: icon(f) });
 
 /** "open settings", "go to results", "take me to year 2" go straight there. Anything else gets cards to choose from. */

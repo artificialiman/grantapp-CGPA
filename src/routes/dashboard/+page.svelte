@@ -6,6 +6,7 @@
 	import { saveForDepartment } from '$lib/offline/boot';
 	import YearDeck from '$lib/components/home/YearDeck.svelte';
 	import Icon from '$lib/components/shell/Icon.svelte';
+	import { exploreFor, exploreHref } from '$lib/content/explore';
 
 	export let data: PageData;
 	let name = '';
@@ -20,6 +21,7 @@
 			// Storage blocked: the page simply has no last test to offer.
 		}
 	});
+	$: models = exploreFor(data.programme.departmentSlug);
 	$: again = last && data.programme.courses.find((c) => c.packKey === last?.key);
 </script>
 
@@ -31,6 +33,12 @@
 	{#if last && again}
 		<a class="last" href={again.testHref}><span>Last test: {last.title}, <b>{last.correct} of {last.total}</b></span><span class="nx">Next test <Icon name="arrow" size={18} /></span></a>
 	{/if}
+	{#if models.length}
+		<nav class="models" aria-label="3D models">
+			<span class="mt"><b>Take it apart</b> 3D models to turn, cut and be tested on</span>
+			<span class="ml">{#each models as m (m.slug)}<a href={exploreHref(m.slug)}>{m.title}</a>{/each}</span>
+		</nav>
+	{/if}
 	<YearDeck programme={data.programme} />
 </div>
 
@@ -38,6 +46,12 @@
 	h1, .lead { text-align: center; }
 	.last { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 48px; margin-bottom: 1rem; padding: 0.4rem 1.1rem; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); line-height: 1.35; }
 	.last b { font-weight: 600; }
+	.models { margin-bottom: 1rem; padding: 0.8rem 1.1rem 1rem; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); }
+	.mt { display: block; margin-bottom: 0.6rem; line-height: 1.35; }
+	.mt b { display: block; font-weight: 600; }
+	.ml { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+	.ml a { display: inline-flex; align-items: center; min-height: 44px; padding: 0.3rem 1rem; border: 1px solid var(--border); border-radius: 99px; text-decoration: none; }
+	.ml a:hover { border-color: currentColor; }
 	.nx { display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 600; white-space: nowrap; }
 	.last :global(.ic) { transition: transform 0.18s ease; }
 	.last:hover :global(.ic) { transform: translateX(3px); }
