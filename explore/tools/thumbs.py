@@ -1,0 +1,18 @@
+"""Photographs every model for the home screen. Run a preview first: npx vite preview --port 4180"""
+import asyncio, glob, io, re, pathlib
+from PIL import Image
+from playwright.async_api import async_playwright
+root = pathlib.Path(__file__).resolve().parents[1]
+slugs = re.findall(r"slug: '(\w+)'", (root / 'src/content/models.js').read_text()) + ['bench/bearing']
+async def main():
+    async with async_playwright() as p:
+        ex = glob.glob('/opt/pw-browsers/chromium-*/chrome-linux*/chrome')
+        b = await p.chromium.launch(executable_path=ex[0] if ex else None, args=['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'])
+        for s in slugs:
+            g = await b.new_page(viewport={'width': 640, 'height': 640})
+            await g.add_init_script("addEventListener('DOMContentLoaded',()=>{const s=document.createElement('style');s.textContent='.top,.strip,.sheet,.tools,.say,.sl,.mark,.lines{display:none!important}.m{display:block!important}.view{height:100vh}';document.head.append(s)})")
+            await g.goto(f'http://localhost:4180/#{s}'); await g.wait_for_timeout(3500)
+            if 'bench' in s: await g.evaluate("document.querySelector('#ghost').click()"); await g.wait_for_timeout(500)
+            Image.open(io.BytesIO(await g.screenshot())).convert('RGB').resize((320, 320), Image.LANCZOS).save(root / f"public/t/{s.split('/')[0]}.webp", quality=78); await g.close()
+        await b.close()
+asyncio.run(main())

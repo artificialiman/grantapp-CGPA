@@ -1,0 +1,193 @@
+@ engine
+# moving | Moving parts | #9aa6b8 | Press play, then cut from the front. Watch the straight line become a circle.
+Piston = piston | Takes the push of the hot gas and passes it to the rod. | Aluminium alloy, for low mass; Crown, ring lands, skirt; Stroke = 2 x crank radius | A seized piston has run hot or dry of oil.
+Piston rings = rings | Seal the gap to the cylinder wall. | Two compression rings, one oil ring; They pass heat to the wall | Blue smoke: oil is getting past them.
+Gudgeon pin = gudgeon | The hinge between piston and rod. | Hollow and hardened; Loaded in shear and bending | A light double knock at idle means it is loose.
+Connecting rod = rod | Turns up-and-down motion into rotation. | Small end at the piston, big end at the crank; In compression on the power stroke; I-section to resist buckling | Big-end failure: a deep knock under load, then a hole in the block.
+Crankshaft = crank | Turns the push into torque. | Torque = force x crank radius x sin of the angle, nearly; Journals run on a film of oil | Two turns for one full cycle.
+Flywheel = flywheel | Stores energy from the one power stroke to carry the other three. | Energy = half I omega squared; The starter gear bites its rim | Too light: the engine runs unevenly at idle.
+# valves | Valves and timing | #5d8fcf | One turn of the camshaft for two turns of the crank.
+Inlet valve = inletValve | Lets the fresh charge in. | Larger than the exhaust valve, because the push of the air is small | Opens a little before the top and closes after the bottom.
+Exhaust valve = exhaustValve | Lets the burnt gas out. | Runs at 650 to 800 degrees C; Often filled with sodium to carry heat | Burnt edge: loss of compression.
+Valve springs = springs | Shut the valves and keep them on the cam. | Force must beat the inertia of the valve | At too high a speed the valve floats.
+Tappets = tappets | Sit between the cam and the valve. | A clearance allows for growth with heat | Ticking noise: too much clearance.
+Inlet camshaft = inletCam | Its lobe decides when and how far the inlet valve opens. | Half crank speed | Changing its angle while running is variable valve timing.
+Exhaust camshaft = exhaustCam | The same for the exhaust valve. | Overlap: both valves open for a moment near the top | Overlap helps to sweep out burnt gas at high speed.
+Timing belt = belt | Keeps cams and crank in step. | Teeth ratio 2 to 1 | If it snaps, pistons can hit open valves.
+# charge | Air, fuel, spark | #e8a33a | Fourteen point seven parts of air by mass to one of petrol.
+Intake manifold and filter = intake | Brings clean air. | Below air pressure when the throttle is part shut | A leak after the meter makes the mixture weak.
+Throttle = throttle | A plate that sets how much air enters. | The driver controls air; the computer adds fuel | A diesel has none: it is controlled by fuel alone.
+Injector = injector | Sprays fuel as a fine mist. | Opens for a few thousandths of a second | Small drops burn faster and cleaner.
+Spark plug = plug | Lights the charge. | Gap about 0.7 to 1 mm; Fires before the top so that pressure peaks just after it | Wet and black: rich. White: weak or hot.
+Gas in the cylinder = gas | The working fluid. | Otto efficiency = 1 - 1/r^(k-1); With r = 10 and k = 1.4 that is 60 per cent; a real engine gets 25 to 35 | If it lights by itself you hear knock. Higher octane resists it.
+Exhaust = exhaust | Carries burnt gas through the catalyst. | Changes CO, NOx and unburnt fuel to CO2, N2 and water | Lead poisons the catalyst.
+# body | Block and head | #7c879b | What holds the fire in.
+Cylinder block = block | The main body. | Cast iron or aluminium; Holds the crank in its main bearings | Cracks if coolant freezes or runs out.
+Cylinder liner = liner | The hard surface the rings slide on. | Honed with fine crossed lines that hold oil | Wear is worst near the top.
+Head gasket = gasket | Seals gas, water and oil between block and head. | Tighten the bolts in order, from the centre out | Blown: white smoke, milky oil, bubbles in the radiator.
+Cylinder head = head | The roof, with ports, seats and spark plug. | Its shape sets the compression ratio with the piston | Warps when overheated.
+Cam cover = cover | Keeps oil in and dirt out. | The breather returns crankcase gas to the intake | A leak smells of hot oil.
+Sump = sump | The oil tank. | Baffles stop the oil from surging | Check the level on flat ground.
+# service | Cooling and oil | #3f9be0 | About a third of the heat of the fuel leaves by the water.
+Water jacket = jacket | Coolant round the hot cylinder. | Runs near 90 degrees C, under pressure so that it boils later | Never open a hot radiator.
+Water pump = waterPump | Keeps the coolant moving. | Centrifugal, driven by the belt | A drip from its weep hole means the seal is gone.
+Oil pump = oilPump | Sends oil under pressure to the bearings. | Gear or rotor type, with a relief valve | Red oil light: stop the engine at once.
+Oil filter = filter | Catches metal and soot. | A bypass opens if it blocks | Change it with the oil.
+Oil = oil | Cuts friction, cools, cleans and seals. | 5W-30: flows like 5 when cold, like 30 when hot | Sticky black sludge: changed too late.
+@ jet
+# air | Cold end | #6ea8dc | Suck, squeeze.
+Spinner = spinner | Smooths the air into the fan. | The painted spiral warns ground crew that it is turning | Ice is flung off it.
+Fan = fan | Makes most of the thrust by pushing a lot of air a little faster. | Bypass ratio: air round the core divided by air through it, 5 to 12 today; Titanium or carbon | One lost blade must be held in by the casing.
+Low-pressure compressor = lpc | The first squeeze. | On the same shaft as the fan | Also called the booster.
+High-pressure compressor = hpc | Squeezes the air 10 times or more again. | The blades get shorter as the air gets denser; Overall ratio 30 to 50 | Stall: the flow breaks away and the engine bangs.
+Stator vanes = stators | Fixed blades that turn speed into pressure. | One row after every moving row; The first rows can change angle | They keep the air at the right angle for the next row.
+Outlet guide vanes = ogv | Take the swirl out of the bypass air. | Swirl is wasted energy | They also hold the core in the casing.
+# hot | Hot end | #e2583a | Bang, blow.
+Combustor = combustor | Burns fuel at almost constant pressure. | Only part of the air burns; the rest cools the walls | Holes in the liner lay a cool film along it.
+Flame = flame | Reaches about 2000 degrees C. | Hotter than the melting point of the blades behind it | Kept off the walls by air.
+Fuel injectors = injectors | Spray kerosene. | Around 18 to 24 in a ring | A blocked one makes a hot streak that burns a blade.
+High-pressure turbine = hpt | Drives the high-pressure compressor. | Single-crystal nickel alloy; Air is blown through tiny holes in each blade | Creep sets its life: it slowly stretches under heat and load.
+Low-pressure turbine = lpt | Drives the fan. | Several stages, because it turns slowly | Limits how slow the fan can turn. A gearbox solves that.
+Nozzle and cone = nozzle | Speeds up the gas as it leaves. | Thrust = mass flow x (exit speed - flight speed) + pressure term | The small ripples on some nozzles cut noise.
+# shafts | Shafts and bearings | #e8c36a | One shaft inside the other.
+Low-pressure shaft = lpShaft | Runs the whole length, from turbine to fan. | About 3000 turns a minute | Long and thin, so vibration limits it.
+High-pressure shaft = hpShaft | A tube round the other shaft. | 10 000 turns a minute or more | The starter turns this one.
+Bearings = bearings | Hold both shafts. | Ball bearings take thrust, rollers take load across the shaft | Metal bits in the oil warn of failure.
+# case | Casings | #9aa6b8 | What holds pressure and flying metal.
+Core casing = coreCase | The pressure vessel of the engine. | Made to grow at the same rate as the blades | The gap at the blade tips costs efficiency.
+Nacelle = nacelle | Guides air in and round, and cuts noise. | The space between it and the core is the bypass duct | Doors in it turn the flow forward to brake.
+@ motor
+# stator | Stator | #e2483a | Stands still, yet makes a field that turns.
+Stator core = stator | Carries the field. | Thin silicon-steel sheets, about 0.5 mm, insulated from each other | Thin sheets cut eddy current loss, which grows with thickness squared.
+Phase A winding = phaseA | One third of the winding. | Three phases, 120 degrees apart in space and in time | Swap any two supply leads and the motor turns the other way.
+Phase B winding = phaseB | Peaks a third of a cycle after A. | The sum of the three currents is zero | One phase lost: it hums, heats and may not start.
+Phase C winding = phaseC | Peaks two thirds of a cycle after A. | Star or delta connection; star gives 1/root 3 of the voltage per phase | Star-delta starting cuts the starting current to a third.
+Rotating field = field | The sum of the three phases: constant in size, turning steadily. | Synchronous speed = 120 f / poles; 50 Hz and 4 poles: 1500 turns a minute | The motor can never quite reach it.
+# rotor | Rotor | #e0a06a | No wires go to it. The field makes its current.
+Rotor core = rotor | Steel sheets on the shaft. | The air gap is only 0.3 to 1 mm | A small gap means less magnetising current.
+Rotor bars = bars | Aluminium or copper bars cut by the field. | Slip s = (ns - n) / ns, about 2 to 5 per cent at full load; Rotor frequency = s f | At start s = 1, so the current is 5 to 8 times normal.
+End rings = endRings | Join the bars into a cage. | With the bars: the squirrel cage | A cracked bar makes the torque pulse.
+Shaft = shaft | Delivers the torque. | Power = torque x angular speed; The key stops the pulley from slipping | Poor alignment kills bearings.
+Bearings = bearings | Hold the rotor in the middle of a tiny gap. | Grease, not too much | The commonest cause of motor failure.
+# body | Body and cooling | #3f6f9f | Heat decides the life of a motor.
+Frame and fins = frame | Holds the core and sheds heat. | More area, more cooling | Dust on the fins is a slow death.
+End shields = shields | Carry the bearings. | Must be exactly concentric | A rub here sounds like scraping.
+Fan = fan | Blows air along the fins. | On the shaft, so a slow motor is poorly cooled | Add a separate fan if the speed is varied.
+Fan cowl = cowl | Guides the air and guards fingers. | Keep space behind it | Blocked by rags in dusty shops.
+Terminal box = terminals | Six ends of three windings. | Links set star or delta | Isolate and lock off before opening it.
+@ column
+# inside | Inside the column | #d6dbe3 | Hot at the bottom, about 350 degrees C. Cool at the top, about 110.
+Column shell = shell | Holds the change of temperature from bottom to top. | At about air pressure; Heavier residue goes on to a vacuum column | Corrosion is worst at the top, where acid water condenses.
+Trays = trays | Each one is a meeting place for rising vapour and falling liquid. | One ideal tray = one equilibrium stage; McCabe-Thiele counts them | Real trays needed = ideal trays / efficiency.
+Bubble caps = caps | Force vapour to bubble through the liquid. | Sieve and valve trays do the same for less | Too little vapour: liquid weeps through.
+Downcomers = downcomers | Pass liquid down to the next tray. | They seal against vapour | Backed-up liquid floods the column.
+Liquid on the trays = liquid | Light parts boil out of it; heavy parts condense into it. | Deeper liquid: better contact, more pressure drop | Foam carries heavy oil upwards.
+Skirt = skirt | Stands the column on its foundation. | Bears wind as well as weight | Fireproofed with concrete.
+# heat | Heating and feed | #ff8a2b | The furnace does the boiling.
+Furnace = furnace | Heats crude to about 350 to 370 degrees C. | Above that the oil starts to crack and leave coke | The largest user of fuel in the refinery.
+Furnace coil = coil | Tubes that carry the crude through the fire. | Fast flow keeps coke away | A hot spot shows as a bright patch.
+Feed line = feed | Enters part way up, in the flash zone. | Salt is washed out first | Salt gives hydrochloric acid when hot.
+Stripping steam = steam | Lifts light parts out of the residue. | Lowers the partial pressure, so oil boils cooler | Wet steam can blow trays off.
+# top | Top of the column | #3f9be0 | What is cooled and sent back.
+Overhead line = overhead | Carries the lightest vapour. | Gas, petrol and steam | Kept above the dew point of acid.
+Condenser = condenser | Turns vapour to liquid. | Q = U A times the log mean temperature difference | Fouled tubes raise the pressure of the whole column.
+Reflux drum = drum | Splits gas, petrol and water. | Water leaves at the bottom | Its level is a key control.
+Reflux = reflux | Liquid sent back to the top tray. | Reflux ratio R = L / D; More reflux: purer product, more heat | At minimum reflux you need endless trays.
+# products | Products | #e0b04a | In order of boiling point, top to bottom.
+Naphtha and petrol = naphtha | About 40 to 180 degrees C. | C5 to C10 or so | Reformed to raise its octane number.
+Kerosene = kerosene | About 150 to 250 degrees C. | C10 to C15; Lamps, stoves, jet fuel | Petrol mixed in it makes stoves explode.
+Diesel = diesel | About 250 to 350 degrees C. | C15 to C20; Cetane number measures how readily it lights | Sulphur is taken out with hydrogen.
+Fuel oil = fuelOil | Above about 350 degrees C. | For ships and boilers | Or cracked into petrol.
+Residue = residue | What will not boil here. | To the vacuum column: lubricating oil and bitumen | Bitumen for roads.
+@ frame
+# concrete | Concrete | #c9c3b5 | Strong when squeezed, about ten times weaker when pulled.
+Slab = slab | Carries people and furniture to the beams. | Long side / short side: more than 2 spans one way, else two ways | Thickness is about span / 28 or so for a simple one-way slab; check deflection.
+Beams = beams | Carry the slab to the columns. | Moment wL^2/8 in the middle if simply supported; Depth matters most: strength grows with depth squared | Sagging cracks open at the bottom, in the middle.
+Columns = columns | Carry everything down. | Short if effective length / width is 15 or less, when braced | A column fails without warning. Never cut one.
+Ground beams = groundBeams | Tie the columns and carry walls. | Stop the bases from spreading | Keep them on the drawings even for a bungalow.
+Footings = footings | Spread the load on the soil. | Area = service load / safe bearing pressure | Check punching round the column.
+Blinding = blinding | A thin clean bed of weak concrete. | About 50 mm | Keeps steel out of the mud.
+# steel | Steel | #c9402f | Goes where concrete would be pulled apart.
+Bottom bars = bottomBars | Resist sagging in the middle of the beam. | As = M / (0.95 fy z) to BS 8110; High-yield steel: 460 N/mm2 | Lap them near the supports, not in the middle.
+Top bars = topBars | Resist hogging over the supports. | Usually run at least a quarter of the span or so past the support | Trodden down by workers, they stop working.
+Stirrups = stirrups | Resist shear, which cracks at about 45 degrees. | Closer together near the supports, where shear is highest | Too few: a slanting crack and sudden failure.
+Column bars = columnBars | Help the concrete carry load and bending. | At least four in a square column; Between 0.4 and 6 per cent of the area to BS 8110 | Stagger the laps.
+Column links = links | Stop the bars from buckling outwards. | Size at least a quarter of the largest bar; Spacing at most 12 times the smallest bar | Missing links are found in many collapsed buildings.
+Starter bars = starters | Tie the column to its base. | Bent to rest on the mesh | Set them out twice. They cannot be moved.
+Footing mesh = footingMesh | Resists the upward push of the soil on the base. | At the bottom, both ways | Give it 50 mm of cover against damp ground.
+Slab mesh = slabMesh | Main bars along the short span, distribution bars across. | Main bars go lowest | Spacers hold the cover. Stones do not.
+@ crystals solo
+# bcc | Body-centred cubic | #5b8fd6 | Iron below 912 degrees C, chromium, tungsten.
+Corner atoms = bccCorner | Eight corners, each shared by eight cells. | 8 x 1/8 = 1 atom | They do not touch one another.
+Centre atom = bccCentre | Wholly inside the cell. | 1 atom, so 2 in the cell; Touches 8 neighbours | Coordination number 8.
+Body diagonal = bccLine | Atoms touch along it. | Root 3 a = 4r; Packing = 2 x (4/3) pi r^3 / a^3 = 0.68 | No close-packed planes, so it turns brittle in the cold.
+Unit cell = bccCell | The box that repeats. | a = 4r / root 3 | Iron: a = 0.287 nm.
+# fcc | Face-centred cubic | #e8a33a | Aluminium, copper, gold, and iron from 912 to 1394 degrees C.
+Corner atoms = fccCorner | Eight, each shared by eight. | 1 atom in all | 
+Face atoms = fccFace | Six, each shared by two cells. | 6 x 1/2 = 3, so 4 in the cell | Coordination number 12.
+Face diagonal = fccLine | Atoms touch along it. | Root 2 a = 4r; Packing = 0.74, the most that equal balls can fill | 12 slip systems, so it bends easily.
+Unit cell = fccCell | The box that repeats. | a = 2 root 2 r | Its gaps are larger, so hot iron dissolves far more carbon. That is how steel is hardened.
+# hcp | Close-packed hexagonal | #5b8fd6 | Magnesium, zinc, titanium.
+Layers A = hcpA | Top and bottom layers. | 12 corners x 1/6 + 2 faces x 1/2 = 3 atoms | 
+Layer B = hcpB | Three atoms in the dips between. | 3 inside, so 6 in the cell; Order ABAB | FCC is the same layers in the order ABCABC.
+Unit cell = hcpCell | A six-sided box. | c / a = 1.633 when ideal; Packing 0.74 | Few slip systems, so magnesium cracks when bent cold.
+# nacl | Rock salt | #7cc48a | Two interlocking face-centred sets.
+Chloride ions = cl | The larger ions, face-centred. | 4 in the cell; radius 0.181 nm | 
+Sodium ions = na | Fill every octahedral gap. | 4 in the cell; Each has 6 neighbours; Radius ratio 0.56, between 0.414 and 0.732 | Shift one layer and like charges meet: it splits.
+Edges = naclCell | Na and Cl touch along the edge. | a = 2(r+ + r-) | 
+# diamond | Diamond | #c7ccd6 | Carbon, silicon, germanium.
+Face-centred atoms = diaFcc | The same as FCC. | 4 atoms | 
+Inner atoms = diaIn | Four of the eight small gaps. | 4 more: 8 in the cell | 
+Bonds = diaBond | Four strong bonds at 109.5 degrees. | Packing only 0.34, held by direction, not by filling | Hard in diamond. In silicon a small gap in energy makes a semiconductor.
+Unit cell = diaCell | Two FCC sets, a quarter of the diagonal apart. | Bond = root 3 a / 4 | 
+# defects | Point defects | #d9553f | No crystal is perfect, and that is useful.
+Host atoms = host | The parent metal. | | 
+Vacancy = vacancy | A missing atom. | n = N exp(-Q / kT); More when hotter | Atoms diffuse by jumping into them.
+Substitutional atom = substitute | Takes the place of a host atom. | Sizes within 15 per cent, same structure, similar valence (Hume-Rothery) | Zinc in copper makes brass.
+Interstitial atom = interstitial | Squeezes between hosts. | Only small atoms: C, N, H | Carbon in iron makes steel.
+# dislocation | Edge dislocation | #ffc53d | Why real metal bends at a thousandth of the stress a perfect one could take.
+Extra half plane = plane | A row of atoms that ends inside the crystal. | Its edge is the dislocation line; The Burgers vector is at right angles to it | 
+Lattice = lattice | Squeezed above the edge, stretched below it. | | 
+Slip plane = slip | The dislocation glides along it, one row at a time. | Like moving a carpet by a ruck | Small grains, alloying and cold work all block it: stronger metal. Hall-Petch: sigma = sigma0 + k / root d.
+@ earth solo
+# fold | Folds | #c98f5c | Rock squeezed slowly bends. Slide the cut to see it run through.
+Sandstone = foldSand | The oldest layer here, so it is lowest. | Law of superposition: lower is older, if not overturned | It holds water and oil.
+Shale = foldShale | Pressed mud. Splits in sheets. | Seals what lies below | Weak in cuttings when wet.
+Limestone = foldLime | Mostly calcium carbonate. | Fizzes with dilute acid | Dissolves into caves. The raw material of cement.
+Coal seam = foldCoal | Buried plants. | Peat, lignite, bituminous, anthracite | Mined at Enugu.
+Top layer = foldTop | The youngest here. | Worn away at the crest | So old rock shows in the middle of a worn upfold.
+Axial plane of the anticline = axisUp | The upfold. | Old rock in the core when worn | The place to look for oil.
+Axial plane of the syncline = axisDown | The downfold. | Young rock in the core when worn | Often holds water under pressure.
+# normal | Normal fault | #ff6a4d | The ground is pulled apart.
+Footwall = nf* | The block under the fault plane. | A miner stands on it | 
+Hanging wall = nh* | The block above the plane. It has gone down. | Stretching; Steep, about 60 degrees | Normal faults bound the Niger Delta oil fields.
+Fault plane = normalPlane | The surface of the break. | Dip: its angle down from level; Throw: how far up or down | Do not put a dam or a tall building across one.
+# reverse | Reverse fault | #ff6a4d | The ground is squeezed.
+Footwall = rf* | The block under the plane. | | 
+Hanging wall = rh* | It has gone up. | Squeezing; Under 45 degrees it is called a thrust | Old rock can end up on top of young.
+Fault plane = reversePlane | The surface of the break. | A borehole can meet the same bed twice | 
+# trap | Oil trap | #2e6b3c | Five things: source, reservoir, seal, trap, timing.
+Source rock = source | Dark shale rich in dead plankton. | Oil forms at about 60 to 120 degrees C, gas when hotter | In the Niger Delta: the Akata and lower Agbada shales.
+Carrier bed = carrier | The path up. | Oil rises because it floats on water | 
+Water zone = water | The lower part of the reservoir. | Salty; It pushes the oil up as the well is drained | Too fast a flow draws water into the well: coning.
+Oil zone = oil | Oil in the pores of sand, not in a cave. | Oil in place = area x thickness x porosity x (1 - Sw) / Bo; Darcy: q = k A dP / (mu L) | About a third is recovered without help.
+Gas cap = gasCap | The lightest, so it is on top. | Its push drives oil out; leave it in | Flared gas is money burnt.
+Seal = seal | Shale that nothing passes. | No seal, no field | 
+Overlying rock = over | Its weight gives pressure and heat. | About 25 to 30 degrees C per km | Mud weight must balance the pressure, or the well blows out.
+Well = well | Casing, cement and drill string. | Drilled in steps, each lined before the next | A blowout preventer sits on top.
+# volcano | Volcano | #ff5a1f | A cone built by its own eruptions. Cut it to see the layers.
+Magma chamber = magma | Melted rock some kilometres down. | Basalt: runny, 1000 to 1200 degrees C; Rhyolite: sticky, 650 to 850 | Sticky magma traps gas and explodes.
+Main vent = vent | The pipe to the crater. | Hardened, it can outlast the cone as a plug | 
+Side vent = side | A branch to the flank. | Builds a small cone | 
+Sill = sill | A sheet squeezed between layers. A dyke cuts across them. | Cools slowly, so its crystals are larger than in lava | 
+Ash and lava layers = ash1, ash2, ash3, lava1, lava2 | They take turns: ash, then lava. | Called a composite or strato-volcano | Old volcanic soil is rich: the Jos and Biu plateaus.
+Crust = crust | The older rock below. | Granite under continents, basalt under oceans | 
+Ash plume = plume | Gas, dust and broken rock. | Can stop flights and cool the climate | Mount Cameroon is the nearest active one to Nigeria.
+# river | River to the sea | #3f9be0 | Cuts in the hills, winds on the plain, drops its load at the sea.
+Channel = channel | Carries water and sediment. | Q = A V; Manning: V = (1/n) R^(2/3) S^(1/2) | Fast on the outside of a bend, so it cuts there and drops on the inside.
+Oxbow lake = oxbow | A cut-off bend. | The river takes the short way in a flood | It silts up slowly.
+Ground surface = ground | Steep valley above, wide flood plain below. | Flood plain soil is young and rich | Houses on it will flood.
+Aquifer = aquifer | Wet, open rock under the ground. | Darcy: Q = k i A | Pumping too much near the coast draws in salt water.
+Bedrock = bed | Tight rock that stops the water. | | 
+Delta = delta | Sediment dropped where the river slows. | Branching channels | The Niger Delta covers about 70 000 square km.
+Sea = sea | The base level of the river. | A river cannot cut below it | Dams hold back sand, so coasts wear away.

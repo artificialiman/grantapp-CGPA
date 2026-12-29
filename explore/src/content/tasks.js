@@ -1,0 +1,12 @@
+// x runs left to right, y up from the base, z from the back to the front. Blocks: corner nearest the origin. Cylinders: centre of the first end.
+const B = (op, size, at) => ({ op, kind: 'block', size, at, axis: 'y' }), H = (op, d, l, axis, at) => ({ op, kind: 'cylinder', size: [d, l], axis, at });
+export const TASKS = [
+	{ id: 'step', title: 'Step block', sub: '2 blocks', about: 'Two blocks, one on the other.', use: 'Used under clamps on a milling table.', make: [B('add', [60, 20, 40], [0, 0, 0]), B('add', [30, 20, 40], [0, 20, 0])] },
+	{ id: 'bracket', title: 'Angle bracket', sub: '2 blocks, 1 hole', about: 'A base, an upright at the left, one hole.', use: 'The hole sits clear of the corner so a spanner can turn.', make: [B('add', [70, 10, 40], [0, 0, 0]), B('add', [10, 40, 40], [0, 10, 0]), H('cut', 12, 10, 'y', [45, 0, 20])] },
+	{ id: 'bush', title: 'Flanged bush', sub: '2 cylinders, 1 hole', about: 'All round one centre.', use: 'Pressed into a housing to carry a shaft. The flange stops it sliding through.', make: [H('add', 60, 10, 'y', [30, 0, 30]), H('add', 36, 30, 'y', [30, 10, 30]), H('cut', 20, 40, 'y', [30, 0, 30])] },
+	{ id: 'bearing', title: 'Bearing block', sub: '2 blocks, 3 holes', about: 'The large hole runs front to back.', use: 'The two small holes bolt it down.', make: [B('add', [90, 12, 40], [0, 0, 0]), B('add', [44, 32, 40], [23, 12, 0]), H('cut', 24, 40, 'z', [45, 28, 0]), H('cut', 9, 12, 'y', [11, 0, 20]), H('cut', 9, 12, 'y', [79, 0, 20])] },
+	{ id: 'tslot', title: 'T-slot', sub: '1 block, 2 slots', about: 'A wide slot below a narrow one.', use: 'Holds the head of a bolt on a machine table.', make: [B('add', [80, 32, 50], [0, 0, 0]), B('cut', [36, 10, 50], [22, 8, 0]), B('cut', [16, 14, 50], [32, 18, 0])] },
+	{ id: 'clevis', title: 'Clevis', sub: '1 block, 1 slot, 1 hole', about: 'A fork with a pin hole through both arms.', use: 'Joins a rod to a lever and lets it swing.', make: [B('add', [70, 36, 40], [0, 0, 0]), B('cut', [44, 36, 16], [26, 0, 12]), H('cut', 14, 40, 'z', [52, 18, 0])] },
+	{ id: 'flange', title: 'Pipe flange', sub: '1 disc, 5 holes', about: 'Four bolt holes on a circle of 60 mm.', use: 'Bolts are tightened crosswise so the gasket is pressed evenly.', make: [H('add', 80, 12, 'y', [40, 0, 40]), H('cut', 40, 12, 'y', [40, 0, 40]), H('cut', 10, 12, 'y', [70, 0, 40]), H('cut', 10, 12, 'y', [10, 0, 40]), H('cut', 10, 12, 'y', [40, 0, 70]), H('cut', 10, 12, 'y', [40, 0, 10])] },
+	{ id: 'own', title: 'Your own part', sub: 'No target', about: '', make: null }
+];

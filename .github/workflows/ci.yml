@@ -54,6 +54,10 @@ jobs:
       - name: Offline engine tests
         run: npm test
 
+      - name: Explore app tests and build
+        working-directory: explore
+        run: npm ci --no-audit --no-fund && npm test && npm run build
+
       - name: Type check
         run: npm run check
 
