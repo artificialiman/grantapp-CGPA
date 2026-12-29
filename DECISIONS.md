@@ -248,3 +248,9 @@ is edited.
 - 301 questions added: the six courses every Engineering department shares (119), years 1 and 2 of Human Medicine (84) and five Nursing courses (98). Source in `scripts/banks`; build with `python3 scripts/banks/build.py`.
 - `check-content.py` compares options with their symbols, so "−320 kJ" and "+320 kJ" are different answers. Before, signs and powers were ignored and valid maths options were refused.
 - Migration `0029` puts them in the online bank. Tests run from the packs and do not wait for it.
+
+## 2026-12-29: Universities added, older branches merged
+
+- Adekunle Ajasin University (`aaua`) and National Open University of Nigeria (`noun`) added to `content/universities.json`, on the founder's yes.
+- **Merging (founder):** manchi does all merging.
+- The six-option, fill-in and essay screens (PR #4) are merged. They are still not in student tests: they show only at `/dev/formats` in development, no question uses them yet, and written answers are not scored.
