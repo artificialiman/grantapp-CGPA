@@ -1,0 +1,311 @@
+@CHM102|5|Alkyl halides|Alkyl-Halides|electronegativity, nucleophiles, alkenes
+spine The carbon that holds the halogen is slightly positive, so nucleophiles attack it. || The carbon that holds the halogen is slightly positive. So nucleophiles attack it.
+## What they are
+l An alkane with one or more H replaced by a halogen. General formula **R–X**. || An alkyl halide is an alkane with a hydrogen replaced by a halogen. The general formula is R X.
+t Class|Carbon holding X is joined to|Example|| Class depends on the carbon that holds the halogen.
+r Primary, 1°|one carbon|CH_3CH_2Br || Primary, joined to one other carbon.
+r Secondary, 2°|two carbons|CH_3CHClCH_3 || Secondary, joined to two.
+r Tertiary, 3°|three carbons|(CH_3)_3CCl || Tertiary, joined to three.
+l **CH_3Br** has no other carbon. It is named methyl. || A methyl halide has no other carbon.
+## Naming check
+q Class of 1-chloro-2-methylpropane, (CH_3)_2CHCH_2Cl? || What is the class of one-chloro-two-methylpropane?
+a Primary. The Cl is on a CH_2, joined to one carbon. Branching elsewhere does not count. || Primary. The chlorine is on a carbon joined to only one other carbon.
+## Physical properties
+t Change|Boiling point|| 
+r Alkane to alkyl halide|rises || They boil higher than alkanes with the same number of carbons.
+r F to Cl to Br to I|rises || Boiling point rises from fluoride to iodide, as the halogen gets heavier.
+l They are **insoluble in water**, although the C–X bond is polar. They cannot form strong hydrogen bonds with it. || They do not dissolve in water, because they do not form strong hydrogen bonds with it.
+## Making them from alcohols
+l This is the usual laboratory route. || Alcohols are the usual starting point.
+e CH_3CH_2CH_2OH + HBr ->[H_2SO_4, heat] CH_3CH_2CH_2Br + H_2O || Propan-one-ol and hydrogen bromide give one-bromopropane.
+e 3CH_3CH_2OH + PBr_3 -> 3CH_3CH_2Br + H_3PO_3 || Phosphorus tribromide also works.
+l Rate with HX: **3° > 2° > 1°**. || Tertiary alcohols react fastest.
+## Other ways to make them
+t Start|Reagent|Watch for|| There are other routes.
+r Alkane|Cl_2, light|mixtures, unless all H are alike || Chlorination of an alkane usually gives mixtures.
+r Alkene|HX|Markovnikov || Adding H X to an alkene follows Markovnikov's rule.
+r Alkene|X_2|gives a dihalide || 
+r R–Cl or R–Br|NaI in propanone|gives R–I || Sodium iodide in propanone changes a chloride or bromide to an iodide.
+## Substitution
+e R–X + Nu^− -> R–Nu + X^− || A nucleophile brings a pair of electrons. The halide ion leaves.
+t Nucleophile|Product|| The nucleophile decides the product.
+r OH^−, in water|alcohol || Hydroxide gives an alcohol.
+r OR^−|ether || An alkoxide gives an ether.
+r CN^−|nitrile, one carbon longer || Cyanide gives a nitrile, with one more carbon.
+r NH_3|amine || Ammonia gives an amine.
+r RC≡C^−|longer alkyne || An alkynide gives a longer alkyne.
+## Two mechanisms
+t |S_N2|S_N1|| Substitution can happen in one step or in two.
+r Steps|one|two, through a carbocation || S N two has one step. S N one passes through a carbocation.
+r Rate depends on|R–X and nucleophile|R–X only || 
+r Fastest for|methyl, then 1°|3° || S N two is fastest with methyl and primary. S N one is fastest with tertiary.
+l Leaving group: **I^− > Br^− > Cl^− > F^−**. || Iodide leaves most easily, and fluoride least.
+## Substitute or eliminate?
+t KOH in|Main product|| The solvent decides.
+r water, warm|alcohol, by substitution || Aqueous potassium hydroxide gives the alcohol.
+r ethanol, hot|alkene, by elimination || Hot alcoholic potassium hydroxide gives the alkene.
+## With magnesium
+e R–X + Mg ->[dry ether] R–Mg–X || With magnesium in dry ether, the product is a Grignard reagent.
+e (CH_3)_3CMgCl + D_2O -> (CH_3)_3CD + Mg(OD)Cl || Water turns it to an alkane. Heavy water places a deuterium where the halogen was.
+l The ether must be dry, because water destroys the reagent. || The ether must be dry, because water destroys the reagent.
+## Questions
+q Give the product when bromoethane is warmed with KCN in ethanol. || Give the product when bromoethane is warmed with potassium cyanide.
+a CH_3CH_2CN, propanenitrile. Three carbons. || Propanenitrile. The chain now has three carbons.
+## Working backwards
+q C_4H_9Br reacts with water in one slow step to a carbocation. With hot alcoholic KOH it gives only 2-methylpropene. Name it. || In reverse. C four H nine B r forms a carbocation easily, and gives only two-methylpropene with hot alcoholic K O H. Name it.
+a 2-Bromo-2-methylpropane, a 3° halide. || Two-bromo-two-methylpropane. A tertiary halide.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Formula|R–X; carbon slightly positive || 
+r Main source|alcohols || 
+r Aqueous; alcoholic KOH|alcohol; alkene || 
+r Cyanide|adds one carbon || 
+r S_N1; S_N2|3°; methyl and 1° || 
+r Mg, dry ether|Grignard reagent || 
+
+@CHM102|6|Ethers|Ethers|alcohols, alkyl halides, hydrogen bonding
+spine An ether is oxygen between two carbon groups. It has no O–H, so it is unreactive. || An ether is an oxygen between two carbon groups. It has no O H, so it is unreactive.
+## Structure and class
+t Type|Formula|Example|| Three types.
+r Dialkyl|R–O–R|C_2H_5OC_2H_5 || Both groups alkyl.
+r Alkyl aryl|Ar–O–R|C_6H_5OCH_3 || One group aromatic.
+r Diaryl|Ar–O–Ar|C_6H_5OC_6H_5 || Or both.
+l Same groups: **simple or symmetrical**. Different groups: **mixed or unsymmetrical**. || If both groups are the same, the ether is symmetrical.
+## Naming
+t Formula|Common name|IUPAC name|| Common names give the two groups, then the word ether.
+r CH_3CH_2OCH_2CH_3|diethyl ether|ethoxyethane || Diethyl ether is ethoxyethane.
+r CH_3OC(CH_3)_3|tert-butyl methyl ether|2-methoxy-2-methylpropane || 
+r CH_3CH_2OCH_2CH_2OH||2-ethoxyethanol || With an O H group present, the ether part is named as an alkoxy group.
+l The longer chain gives the parent name. The smaller group with oxygen becomes **alkoxy**. || The longer chain is the parent. The smaller group with oxygen becomes alkoxy.
+## Physical properties
+t Compound|M_r|Boiling point|| Compare three compounds of nearly equal mass.
+r Pentane|72|36 °C || 
+r Diethyl ether|74|35 °C || Ether boils close to the alkane.
+r Butan-1-ol|74|118 °C || The alcohol boils far higher, because its molecules form hydrogen bonds with each other.
+l Ether molecules cannot hydrogen-bond to each other, but they **can accept** hydrogen bonds from water. So small ethers dissolve a little. || Ethers accept hydrogen bonds from water, so small ethers dissolve a little.
+## Williamson synthesis
+e R–O^−Na^+ + R'–X -> R–O–R' + NaX || An alkoxide ion replaces a halide ion. This is the Williamson synthesis.
+e 2C_2H_5OH + 2Na -> 2C_2H_5O^−Na^+ + H_2 || The alkoxide comes from an alcohol and sodium.
+e C_2H_5ONa + CH_3I -> C_2H_5OCH_3 + NaI || Then it reacts with the halide.
+## The choice that matters
+l Yield falls in the order **methyl > 1° > 2° > 3°** for the halide. A 3° halide gives an alkene instead. || The halide should be methyl or primary. A tertiary halide gives an alkene instead.
+q Make tert-butyl methyl ether. Which pair is right? || To make tert-butyl methyl ether, which pair is right?
+a CH_3Br + (CH_3)_3CO^−Na^+ || Bromomethane with sodium tert-butoxide.
+l The other pair, (CH_3)_3CBr + CH_3ONa, gives 2-methylpropene by elimination. || The other pair gives two-methylpropene by elimination.
+## Two other routes
+e 2C_2H_5OH ->[conc. H_2SO_4, 140 °C] C_2H_5OC_2H_5 + H_2O || Ethanol with concentrated acid at one hundred and forty degrees gives diethyl ether. At one hundred and seventy it gives ethene.
+l **Alkoxymercuration:** alkene + ROH with a mercury(II) salt, then NaBH_4. It follows Markovnikov, with no rearrangement. || Alkoxymercuration adds an alcohol to an alkene. It follows Markovnikov's rule.
+## Reactions
+l Ethers resist bases, oxidising agents and reducing agents. || Ethers resist bases, oxidising agents and reducing agents.
+l They are split only by **hot concentrated HBr or HI**. || They are split only by hot concentrated hydrogen bromide or iodide.
+e (CH_3)_2CH–O–CH(CH_3)_2 + 2HBr ->[heat] 2(CH_3)_2CHBr + H_2O || Di-isopropyl ether gives two molecules of two-bromopropane.
+l An aryl–oxygen bond does not break: C_6H_5OCH_3 + HI → **C_6H_5OH + CH_3I**. || The bond from oxygen to a benzene ring does not break. So methoxybenzene gives phenol and iodomethane.
+## Safety
+l Ether vapour is heavier than air and very flammable. In air and light, ethers slowly form **explosive peroxides**. || Ether vapour is dense and very flammable. On standing in air, ethers form explosive peroxides.
+n Ethers undergo just one kind of reaction, cleavage by acids.|This is the main one. They also react slowly with air to form peroxides. || An annotation. The notes give one reaction only, cleavage by acids. The slow reaction with air matters for safety.
+## Question
+q Two isomers have the formula C_2H_6O. One boils at 78 °C and reacts with sodium. The other boils at −24 °C and does not. Name both. || Two isomers have the formula C two H six O. One reacts with sodium. The other does not. Name both.
+a Ethanol, and methoxymethane (dimethyl ether). || Ethanol, and methoxymethane.
+## Working backwards
+q An ether with hot excess HI gives only iodoethane. Name the ether. || In reverse. An ether with excess hydrogen iodide gives only iodoethane. Name it.
+a Ethoxyethane. Both groups must be ethyl. || Ethoxyethane. Both groups must be ethyl.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Formula|R–O–R' || 
+r Boiling point|near the alkane, far below the alcohol || 
+r Williamson|alkoxide + methyl or 1° halide || 
+r Ethanol, 140 °C; 170 °C|ether; ethene || 
+r Split by|hot conc. HBr or HI || 
+r Hazard|flammable; peroxides || 
+
+@CHM102|7|Amines|Amines|ammonia, acids and bases, nitriles
+spine An amine is ammonia with hydrogen replaced by carbon groups. Its lone pair explains its reactions. || An amine is ammonia with one or more hydrogens replaced by carbon groups. Its lone pair explains its reactions.
+## Classes
+t Class|Groups on nitrogen|Example|| Count the carbon groups on nitrogen.
+r Primary|one|CH_3NH_2 || One group, primary.
+r Secondary|two|(CH_3)_2NH || Two, secondary.
+r Tertiary|three|(CH_3)_3N || Three, tertiary.
+r Quaternary salt|four, with a + charge|(CH_3)_4N^+ Cl^− || Four gives a quaternary ammonium salt.
+## The trap
+q (CH_3)_3COH is a tertiary alcohol. Is (CH_3)_3CNH_2 a tertiary amine? || Tert-butyl alcohol is a tertiary alcohol. Is tert-butylamine a tertiary amine?
+a No. It is primary. Only one carbon group is on the nitrogen. || No. It is primary. Only one carbon group is on the nitrogen.
+l Alcohols and halides are classed by the **carbon**. Amines are classed by the **nitrogen**. || Alcohols are classed by the carbon. Amines are classed by the nitrogen.
+## Physical properties
+l Boiling point order at similar mass: **alkane < amine < alcohol < carboxylic acid**. || Amines boil above alkanes, but below alcohols and acids of similar mass.
+l N–H···N bonds are weaker than O–H···O, because N is less electronegative than O. || This is because hydrogen bonds between nitrogen atoms are weaker than those between oxygens.
+l **Tertiary amines** have no N–H, so they boil lower than their isomers. They still accept hydrogen bonds from water. || Tertiary amines have no N H, so they boil lower than their isomers.
+l Aromatic amines are toxic, and darken as air oxidises them. || Aromatic amines are toxic, and darken in air.
+## Making them: same number of carbons
+t Start|Reagent|Product|| Six routes. Sort them by what happens to the carbons.
+r Nitro compound, RNO_2|Sn + HCl, or H_2 / Pt|1° amine || Reduce a nitro compound. This is how phenylamine is made from nitrobenzene.
+r Amide, RCONH_2|LiAlH_4|RCH_2NH_2 || Reduce an amide with lithium aluminium hydride.
+r Aldehyde or ketone|NH_3, then H_2 / Ni|amine || Reductive amination turns an aldehyde or ketone to an amine.
+r Alkyl halide|excess NH_3|1° amine, with others || An alkyl halide with ammonia gives a mixture.
+## Making them: carbons change
+t Route|Carbons|| Two routes change the number of carbons.
+r Halide to nitrile, then H_2 / Ni|one more || Through a nitrile, one carbon is added.
+r Hofmann: RCONH_2 with Br_2 and NaOH|one fewer || The Hofmann reaction removes one.
+e CH_3CH_2Br ->[KCN] CH_3CH_2CN ->[H_2, Ni] CH_3CH_2CH_2NH_2 || Two carbons become three.
+e CH_3(CH_2)_4CONH_2 ->[Br_2, NaOH] CH_3(CH_2)_4NH_2 || Hexanamide has six carbons. The product, pentylamine, has five.
+## Why ammonia gives mixtures
+e NH_3 ->[RX] RNH_2 ->[RX] R_2NH ->[RX] R_3N ->[RX] R_4N^+X^− || The first amine still has a lone pair, so it reacts again.
+l Use a large excess of ammonia to favour the primary amine. || A large excess of ammonia favours the primary amine.
+## Amines as bases
+e RNH_2 + H^+ -> RNH_3^+ || The lone pair on nitrogen accepts a proton.
+t Base strength in water|| 
+r alkylamine > ammonia > phenylamine || Alkylamines are stronger bases than ammonia. Phenylamine is weaker.
+l Alkyl groups push electrons toward N. In phenylamine the lone pair is spread into the ring. || Alkyl groups push electrons to nitrogen. In phenylamine, the lone pair is spread into the ring.
+## Question one
+q Give the product of CH_3CHO with (CH_3)_2NH, then H_2 over Ni. State its class. || Ethanal reacts with dimethylamine, then hydrogen over nickel. Give the product and its class.
+a CH_3CH_2N(CH_3)_2, ethyldimethylamine. Tertiary. || Ethyl dimethylamine. It is tertiary.
+n The product is labelled dimethylamine.|Dimethylamine is the reactant. The product has an ethyl group as well: ethyldimethylamine. || An annotation. The notes label the product dimethylamine. That is the reactant.
+## Working backwards
+q You need butan-1-amine. Name the halide for the nitrile route and the amide for the Hofmann route. || In reverse. You need butan-one-amine, with four carbons. Name the halide for the nitrile route, and the amide for the Hofmann route.
+a 1-Bromopropane (3 C + 1). Pentanamide (5 C − 1). || One-bromopropane, three carbons plus one. Pentanamide, five carbons minus one.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Class|count carbon groups on N || 
+r Nitrile route|one carbon more || 
+r Hofmann|one carbon fewer || 
+r Nitro reduction|same carbons || 
+r Base strength|alkylamine > NH₃ > phenylamine || 
+r Tertiary amine|no N–H; lower boiling point || 
+
+@CHM102|8|Chemical kinetics|Chemical-Kinetics|logarithms, straight-line graphs, activation energy
+spine Rate is measured. The order comes from experiment, never from the balanced equation. || Rate is measured. The order comes from experiment, never from the balanced equation.
+## Rate
+l **Rate:** change in concentration per unit time. Unit: mol dm^{−3} s^{−1}. || Rate is the change in concentration per unit time.
+f \text{Rate} = -\frac{d[A]}{dt} = \frac{d[P]}{dt} || The reactant falls, so its sign is negative. The product rises.
+t Factor|Why the rate changes|| Five factors change the rate.
+r Temperature|more molecules reach the activation energy || 
+r Concentration|more collisions per second || 
+r Nature of reactants|stronger bonds react more slowly || 
+r Catalyst|a path of lower activation energy || A catalyst gives a path of lower activation energy.
+r Light|supplies energy: H_2 + Cl_2 || Light starts some reactions, such as hydrogen with chlorine.
+n The rate doubles or triples for a rise of only 100 °C.|The usual rule is a rise of **10 °C**. This looks like a printing error for 10 °C. || An annotation. The notes print a rise of one hundred degrees. The usual rule is ten degrees.
+## Order and molecularity
+f \text{Rate} = k[A]^{x}[B]^{y} \qquad n = x + y || The order is the sum of the powers in the rate law.
+t |Order|Molecularity|| Compare order with molecularity.
+r Found from|experiment|one step of the mechanism || Order is measured. Molecularity counts the particles in one step.
+r Values|0, 1, 2 or a fraction|1, 2 or 3 only || Order can be zero or a fraction. Molecularity cannot.
+## Three integrated laws
+t Order|Law|Straight line|| Each order has its own straight line.
+r 0|[A] = [A]₀ − kt|[A] against t || Zero order. Concentration against time.
+r 1|ln[A] = ln[A]₀ − kt|ln[A] against t || First order. The logarithm against time.
+r 2|1/[A] = 1/[A]₀ + kt|1/[A] against t || Second order. The reciprocal against time.
+## Half-life tells the order
+t Order|Half-life|As the reactant is used up|| Watch the half-life as the reaction goes on.
+r 0|[A]₀ / 2k|gets shorter || 
+r 1|0.693 / k|stays the same || If it stays the same, the reaction is first order.
+r 2|1 / k[A]₀|gets longer || 
+## The unit of k
+f k:\ \left(\text{mol dm}^{-3}\right)^{1-n}\ \text{s}^{-1} || The unit of k shows the order.
+t Order|Unit of k|| 
+r 0|mol dm^{−3} s^{−1} || 
+r 1|s^{−1} || First order, per second.
+r 2|dm^3 mol^{−1} s^{−1} || 
+## Question one
+q A first-order reaction takes 1 hour to go from C to C/2. How long from C/2 to C/4? How much is left after 3 hours? || A first-order reaction takes one hour to go from C to half C. How long from a half to a quarter? How much is left after three hours?
+a 1 hour again. After 3 half-lives: C/8. || One hour again. After three half-lives, one eighth is left.
+## Question two
+q A first-order reaction is 75% complete in 40 min. Find k. || A first-order reaction is seventy-five per cent complete in forty minutes. Find k.
+l 25% is left, so two half-lives have passed. Half-life = 20 min. || A quarter is left. That is two half-lives. So the half-life is twenty minutes.
+f k = \frac{0.693}{20 \times 60} = 5.8\times10^{-4}\ \text{s}^{-1} || K is zero point six nine three over twelve hundred seconds. Five point eight times ten to the minus four per second.
+## Pseudo-first-order
+e C_{12}H_{22}O_{11} + H_2O ->[H^+] glucose + fructose || Cane sugar and water. Two reactants, yet the rate follows sugar alone.
+l Water is in such excess that [H_2O] hardly changes. It is taken into the constant: k' = k[H_2O]. || Water is in such excess that its concentration hardly changes, so it becomes part of the constant.
+## Temperature: Arrhenius
+f k = Ae^{-E_a/RT} \qquad \ln\frac{k_2}{k_1} = \frac{E_a}{R}\left(\frac1{T_1} - \frac1{T_2}\right) || The Arrhenius equation links k to temperature.
+q The rate doubles from 300 K to 310 K. Find E_a. || The rate doubles from three hundred to three hundred and ten kelvin. Find the activation energy.
+f E_a = \frac{8.314 \times 0.693}{\frac1{300}-\frac1{310}} = 53.6\ \text{kJ/mol} || About fifty-four kilojoules per mole.
+## Catalysis
+t Type|Phases|Example|| A catalyst is not used up, and does not move the position of equilibrium.
+r Homogeneous|same phase|H^+ in ester hydrolysis; NO in CO oxidation || Homogeneous, the same phase.
+r Heterogeneous|different phases|Fe in the Haber process || Heterogeneous, different phases.
+## Working backwards
+q For A → P, the times to fall from 0.80 to 0.40, then from 0.40 to 0.20 mol dm^{−3}, are 10 s and 20 s. Find the order and k. || In reverse. The first half-life is ten seconds, and the next is twenty. Find the order and k.
+l The half-life doubles when the concentration halves: **second order**. || The half-life doubled when the concentration halved. That is second order.
+f k = \frac{1}{t_{1/2}[A]_0} = \frac{1}{10\times0.80} = 0.125\ \text{dm}^3\,\text{mol}^{-1}\,\text{s}^{-1} || K is one over ten times zero point eight. Zero point one two five.
+## Facts to keep
+t Order|Straight line|Half-life|| These are the facts to keep.
+r 0|[A] v t|[A]₀ / 2k || 
+r 1|ln[A] v t|0.693 / k || 
+r 2|1/[A] v t|1 / k[A]₀ || 
+r Order|from experiment|0, whole or fraction || 
+r Excess water|pseudo-first-order| || 
+r Arrhenius|ln k v 1/T|slope −Eₐ/R || 
+
+@CHM102|9|Metals and transition metals|Metals-and-Transition-Metals|electron configuration, redox, complexes
+spine Metals lose electrons. Transition metals can lose them from two subshells. || Metals lose electrons. Transition metals can lose them from two subshells.
+## The metallic bond
+l Positive ions in a lattice, held by outer electrons that are free to move. || A metal is a lattice of positive ions held together by outer electrons that are free to move.
+t Property|Explained by|| The free electrons explain most properties.
+r Conducts electricity and heat|electrons move freely || Free electrons carry charge and heat.
+r Malleable, ductile|layers slide; the bond is not broken || Layers slide without breaking the bond.
+r Lustrous|free electrons reflect light || 
+l Three common structures: **body-centred cubic, face-centred cubic, hexagonal close-packed**. || Three crystal structures are common.
+## Limits of the rules
+t Rule|Exception|| Every rule here has an exception.
+r Metals are solids|mercury is a liquid || Mercury is a liquid.
+r Metals are hard|sodium is cut with a knife || Sodium is soft.
+r Metals are dense|lithium floats on water || Lithium floats on water. Osmium is the densest.
+n Gold is the densest metal.|Osmium is denser: 22.6 g/cm^3 against 19.3 for gold. || An annotation. The notes give gold as the densest. Osmium is denser.
+## With oxygen
+e 4Na + O_2 -> 2Na_2O || 
+e 2Ca + O_2 -> 2CaO || 
+e 4Al + 3O_2 -> 2Al_2O_3 || Metals form oxides. Balance each equation.
+l Metal oxides are usually **basic**. Non-metal oxides are usually **acidic**. Al_2O_3 and ZnO are **amphoteric**. || Metal oxides are usually basic. Non-metal oxides are usually acidic. Aluminium and zinc oxides are both.
+n 4Ca + O_2 → 2CaO|Calcium does not balance. It should be 2Ca + O_2 → 2CaO. || An annotation. The notes print four calcium. Two balances the equation.
+## Corrosion
+l Aluminium, chromium and titanium form a thin oxide layer that seals the metal. **Rust flakes off**, so iron keeps corroding. || Aluminium forms a thin oxide that seals the surface. Rust flakes off, so iron keeps corroding.
+t Method|How it protects|| 
+r Paint, oil|keeps out air and water || 
+r Zinc coating|zinc corrodes first, even if scratched || Zinc protects iron even when scratched, because zinc is more reactive and corrodes first.
+r Tin coating|a barrier only; if scratched, iron rusts faster || Tin is only a barrier. Once scratched, the iron rusts faster.
+r Anodising|thickens the oxide on aluminium || 
+## Categories
+t Category|Meaning|Examples|| Four names for groups of metals.
+r Base|oxidise easily|Fe, Ni, Pb, Zn || 
+r Noble|resist oxidation|Au, Pt, Rh, Ir || 
+r Precious|rare and valuable|Ag, Au, Pt || 
+r Ferrous|contain iron|steel, cast iron || Ferrous means containing iron.
+## Alloys
+t Alloy|Made of|Gained|| Alloys improve on the pure metal.
+r Carbon steel|Fe + up to about 2% C|strength || 
+r Stainless steel|Fe + Cr, often Ni|resists rust || Chromium makes steel stainless.
+r Cast iron|Fe + 2 to 4% C, with Si|easy to cast || 
+r Brass; bronze|Cu + Zn; Cu + Sn|harder than copper || Brass is copper and zinc. Bronze is copper and tin.
+n Iron with Cr, Ni or Mo is called carbon steel.|Those are alloy steels, such as stainless steel. Carbon steel is iron and carbon. || An annotation. The notes call iron with chromium or nickel carbon steel. That is alloy steel.
+## Transition metals
+l **Definition:** an element that forms at least one ion with a **partly filled d subshell**. || A transition metal forms at least one ion with a partly filled d subshell.
+t Element|Ion|d electrons|Transition?|| Test the definition.
+r Fe|Fe^{2+}|3d⁶|yes || Iron, yes.
+r Cu|Cu^{2+}|3d⁹|yes || Copper, yes.
+r Zn|Zn^{2+}|3d¹⁰|no || Zinc, no. Its only ion has a full d subshell.
+r Sc|Sc^{3+}|3d⁰|no || Scandium, no. Its ion has none.
+## Losing electrons
+l The **4s electrons leave first**. Fe: [Ar]3d⁶4s². Fe^{2+}: [Ar]3d⁶. Fe^{3+}: [Ar]3d⁵. || Four s electrons leave first.
+l Two exceptions: Cr is [Ar]3d⁵4s¹ and Cu is [Ar]3d¹⁰4s¹. || Chromium and copper keep only one four s electron.
+## Five properties
+t Property|Reason|| 
+r Several oxidation states|3d and 4s are close in energy || Several oxidation states, because three d and four s are close in energy.
+r Coloured ions|electrons move between split d levels || Coloured ions.
+r Form complexes|small ions with empty orbitals || Complexes, with ligands that give electron pairs.
+r Catalysts|change oxidation state easily || Catalysts.
+r Often magnetic|unpaired d electrons || And magnetism, from unpaired electrons.
+l **Ligand:** a molecule or ion that gives a pair of electrons to the metal: NH_3, H_2O, Cl^−, CN^−. || A ligand gives a pair of electrons to the metal ion.
+## Questions
+q Why is Zn^{2+} colourless while Cu^{2+} is blue? || Why is the zinc ion colourless, while the copper two ion is blue?
+a Zn^{2+} is 3d¹⁰. A full d subshell leaves no space for an electron to move into. || Zinc has a full d subshell, so no electron can move within it.
+## Working backwards
+q In [Fe(CN)_6]^{4−}, find the oxidation state of iron and its number of d electrons. || In reverse. In this complex ion, find the oxidation state of iron, and its d electrons.
+f x + 6(-1) = -4 \;\Rightarrow\; x = +2 || X minus six is minus four. So iron is plus two.
+a Fe^{2+}: 3d⁶, six d electrons. || Iron two has six d electrons.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Metallic bond|ions + free electrons || 
+r Zinc; tin on iron|protects when scratched; does not || 
+r Transition metal|ion with partly filled d || 
+r Not transition|Zn, Sc || 
+r First to leave|4s || 
+r Oxides|metal basic; non-metal acidic || 

@@ -1,5 +1,5 @@
 import { redirect } from '@sveltejs/kit';
-import { safeGetSessionOrDevBypass } from '$lib/auth/devMode';
+import { frozenStudent, safeGetSessionOrDevBypass } from '$lib/auth/devMode';
 import { AUTH_FROZEN } from '$lib/auth/freeze';
 import type { PageServerLoad } from './$types';
 
@@ -17,9 +17,9 @@ import type { PageServerLoad } from './$types';
  * to the fixed dev student, so the homepage always redirects to
  * /dashboard during build/test rather than bouncing to signup.
  */
-export const load: PageServerLoad = async ({ locals }) => {
-	// Frozen demo: start at the sign-up screen so the whole flow can be shown.
-	if (AUTH_FROZEN) throw redirect(303, '/signup');
+export const load: PageServerLoad = async ({ locals, cookies }) => {
+	// Frozen demo: a phone that has chosen a department opens on it; a new one starts at sign-up.
+	if (AUTH_FROZEN) throw redirect(303, frozenStudent({ cookies }).department_slug ? '/dashboard' : '/signup');
 	const { session } = await safeGetSessionOrDevBypass(locals);
 	throw redirect(303, session ? '/dashboard' : '/signup');
 };

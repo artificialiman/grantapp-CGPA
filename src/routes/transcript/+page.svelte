@@ -57,7 +57,7 @@
 </script>
 
 <div class="wrap">
-	<h1 class="page-title">Transcript Tracker</h1>
+	<h1 class="page-title">My record</h1>
 	<p class="page-intro">Every course you've added, grouped by year.</p>
 
 	<div class="schema-note">
@@ -105,7 +105,7 @@
 	{/each}
 
 	{#if years.length === 0}
-		<p class="empty-state">No courses added yet — add some from your onboarding path.</p>
+		<p class="empty-state">No courses here yet. Open a course and choose "Add to my record".</p>
 	{/if}
 </div>
 
@@ -113,12 +113,11 @@
 	.wrap {
 		max-width: 800px;
 		margin: 0 auto;
-		padding: 2rem;
+		padding: 1.5rem clamp(1rem, 4vw, 2rem) 4rem;
 	}
 
 	.page-title {
 		font-size: clamp(1.75rem, 4vw, 2.25rem);
-		letter-spacing: -0.03em;
 		margin-bottom: 0.4rem;
 	}
 
@@ -128,7 +127,7 @@
 	}
 
 	.schema-note {
-		font-size: 0.78rem;
+		font-size: 0.875rem;
 		color: var(--muted);
 		background: var(--surface-2);
 		border: 1px solid var(--border-2);
@@ -149,7 +148,7 @@
 	.result-cgpa {
 		font-family: var(--font-display);
 		font-size: 2rem;
-		font-weight: 800;
+		font-weight: 600;
 		color: var(--accent);
 	}
 
@@ -177,9 +176,7 @@
 	.transcript-table th {
 		text-align: left;
 		font-family: var(--font-mono);
-		text-transform: uppercase;
-		letter-spacing: 0.04em;
-		font-size: 0.65rem;
+		font-size: 0.875rem;
 		color: var(--muted);
 		padding: 0.4rem 0.5rem;
 		border-bottom: 1px solid var(--border);
@@ -188,7 +185,7 @@
 	.transcript-table td {
 		padding: 0.5rem;
 		border-bottom: 1px solid var(--border);
-		font-size: 0.85rem;
+		font-size: 0.95rem;
 	}
 
 	.kind-cell {

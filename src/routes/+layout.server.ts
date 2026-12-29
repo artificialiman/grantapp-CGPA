@@ -56,7 +56,9 @@ export const load: LayoutServerLoad = async (event) => {
 			session,
 			student,
 			user,
-			devAuthBypass: isDevAuthBypassEnabled()
+			devAuthBypass: isDevAuthBypassEnabled(),
+			/** True only in the data the service worker makes up when there is no network. */
+			offline: false
 		};
 	} catch (err) {
 		console.error('Layout server load error:', err);
@@ -64,7 +66,9 @@ export const load: LayoutServerLoad = async (event) => {
 			session: null,
 			student: null,
 			user: null,
-			devAuthBypass: isDevAuthBypassEnabled()
+			devAuthBypass: isDevAuthBypassEnabled(),
+			/** True only in the data the service worker makes up when there is no network. */
+			offline: false
 		};
 	}
 };

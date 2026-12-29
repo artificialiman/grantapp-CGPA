@@ -38,12 +38,11 @@
 	.wrap {
 		max-width: 600px;
 		margin: 0 auto;
-		padding: 2rem;
+		padding: 1.5rem clamp(1rem, 4vw, 2rem) 4rem;
 	}
 
 	.page-title {
 		font-size: clamp(1.75rem, 4vw, 2.25rem);
-		letter-spacing: -0.03em;
 		margin-bottom: 0.4rem;
 	}
 
@@ -62,7 +61,7 @@
 	}
 
 	.group-desc {
-		font-size: 0.82rem;
+		font-size: 0.95rem;
 		color: var(--muted);
 		margin-top: 0.2rem;
 	}
@@ -73,7 +72,7 @@
 	}
 
 	.schema-note {
-		font-size: 0.78rem;
+		font-size: 0.875rem;
 		color: var(--muted);
 		background: var(--surface-2);
 		border: 1px solid var(--border-2);

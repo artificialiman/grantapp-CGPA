@@ -50,7 +50,6 @@
 
 	.page-title {
 		font-size: clamp(2rem, 5vw, 2.75rem);
-		letter-spacing: -0.03em;
 		margin-bottom: 0.6rem;
 	}
 
@@ -100,15 +99,14 @@
 
 	.faculty-name {
 		font-family: var(--font-display);
-		font-weight: 800;
+		font-weight: 600;
 		font-size: clamp(1.15rem, 3vw, 1.4rem);
-		letter-spacing: -0.02em;
 		padding-right: 1.5rem;
 	}
 
 	.faculty-meta {
 		font-family: var(--font-mono);
-		font-size: 0.72rem;
+		font-size: 0.875rem;
 		color: var(--muted);
 	}
 
