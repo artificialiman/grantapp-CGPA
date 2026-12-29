@@ -1,0 +1,617 @@
+{
+  "faculty_slug": "engineering",
+  "course_slug": "introduction-to-engineering",
+  "department_slugs": [
+    "*"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The body that registers engineers and regulates engineering practice in Nigeria is",
+      "options": [
+        {
+          "id": "a",
+          "text": "NAFDAC"
+        },
+        {
+          "id": "b",
+          "text": "SON"
+        },
+        {
+          "id": "c",
+          "text": "COREN"
+        },
+        {
+          "id": "d",
+          "text": "NSE"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "COREN is set up by law. The Nigerian Society of Engineers (NSE) is the professional society.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The Nigerian agency responsible for product standards is",
+      "options": [
+        {
+          "id": "a",
+          "text": "NERC"
+        },
+        {
+          "id": "b",
+          "text": "COREN"
+        },
+        {
+          "id": "c",
+          "text": "FERMA"
+        },
+        {
+          "id": "d",
+          "text": "SON"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The Standards Organisation of Nigeria sets and enforces standards. NERC regulates electricity.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The first step of the engineering design process is to",
+      "options": [
+        {
+          "id": "a",
+          "text": "select the material"
+        },
+        {
+          "id": "b",
+          "text": "test the solution"
+        },
+        {
+          "id": "c",
+          "text": "define the problem"
+        },
+        {
+          "id": "d",
+          "text": "build a prototype"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Without a clear need and constraints, later steps may solve the wrong problem.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A prototype is built mainly to",
+      "options": [
+        {
+          "id": "a",
+          "text": "replace the final drawings"
+        },
+        {
+          "id": "b",
+          "text": "test and improve a design"
+        },
+        {
+          "id": "c",
+          "text": "reduce the number of engineers"
+        },
+        {
+          "id": "d",
+          "text": "sell to the first customer"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Faults found at this stage are cheaper to correct than faults found in production.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The SI base unit of mass is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "tonne"
+        },
+        {
+          "id": "b",
+          "text": "gram"
+        },
+        {
+          "id": "c",
+          "text": "newton"
+        },
+        {
+          "id": "d",
+          "text": "kilogram"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The newton is the derived unit of force.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Which of these is an SI base unit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ampere"
+        },
+        {
+          "id": "b",
+          "text": "Watt"
+        },
+        {
+          "id": "c",
+          "text": "Volt"
+        },
+        {
+          "id": "d",
+          "text": "Joule"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The seven base units are metre, kilogram, second, ampere, kelvin, mole and candela.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The dimensions of force are",
+      "options": [
+        {
+          "id": "a",
+          "text": "M L⁻¹ T⁻²"
+        },
+        {
+          "id": "b",
+          "text": "M L T⁻²"
+        },
+        {
+          "id": "c",
+          "text": "M L T⁻¹"
+        },
+        {
+          "id": "d",
+          "text": "M L² T⁻²"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Force is mass times acceleration. M L² T⁻² is energy, M L T⁻¹ is momentum and M L⁻¹ T⁻² is pressure.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The dimensions M L² T⁻³ belong to",
+      "options": [
+        {
+          "id": "a",
+          "text": "force"
+        },
+        {
+          "id": "b",
+          "text": "energy"
+        },
+        {
+          "id": "c",
+          "text": "power"
+        },
+        {
+          "id": "d",
+          "text": "pressure"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Power is energy divided by time.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The prefix that stands for one million is",
+      "options": [
+        {
+          "id": "a",
+          "text": "kilo"
+        },
+        {
+          "id": "b",
+          "text": "micro"
+        },
+        {
+          "id": "c",
+          "text": "giga"
+        },
+        {
+          "id": "d",
+          "text": "mega"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Kilo is a thousand, giga is a thousand million, and micro is one millionth.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The factor of safety of a part is",
+      "options": [
+        {
+          "id": "a",
+          "text": "strain divided by stress"
+        },
+        {
+          "id": "b",
+          "text": "failure stress divided by working stress"
+        },
+        {
+          "id": "c",
+          "text": "working stress divided by failure stress"
+        },
+        {
+          "id": "d",
+          "text": "load multiplied by area"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "A value above 1 leaves a margin for overload, defects and wear.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Repeated measurements that are close together but far from the true value are",
+      "options": [
+        {
+          "id": "a",
+          "text": "precise but not accurate"
+        },
+        {
+          "id": "b",
+          "text": "accurate but not precise"
+        },
+        {
+          "id": "c",
+          "text": "both accurate and precise"
+        },
+        {
+          "id": "d",
+          "text": "neither accurate nor precise"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "A constant offset such as a zero error gives this result.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The branch of engineering most concerned with roads, bridges and water supply is",
+      "options": [
+        {
+          "id": "a",
+          "text": "electrical"
+        },
+        {
+          "id": "b",
+          "text": "chemical"
+        },
+        {
+          "id": "c",
+          "text": "mechanical"
+        },
+        {
+          "id": "d",
+          "text": "civil"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Structural, highway, geotechnical and water resources engineering are parts of it.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "The branch that scales a laboratory reaction up to a factory process is",
+      "options": [
+        {
+          "id": "a",
+          "text": "chemical engineering"
+        },
+        {
+          "id": "b",
+          "text": "petroleum geology"
+        },
+        {
+          "id": "c",
+          "text": "electrical engineering"
+        },
+        {
+          "id": "d",
+          "text": "civil engineering"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Chemical engineers design reactors, separators and heat exchangers.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q014",
+      "prompt": "An engineer finds that a drawing he approved has an unsafe error. He should first",
+      "options": [
+        {
+          "id": "a",
+          "text": "tell the client and stop the affected work"
+        },
+        {
+          "id": "b",
+          "text": "wait to see if it fails"
+        },
+        {
+          "id": "c",
+          "text": "change the file without telling anyone"
+        },
+        {
+          "id": "d",
+          "text": "blame the contractor"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Codes of ethics put the safety of the public above all other duties.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q015",
+      "prompt": "In project planning, a chart that shows tasks as bars against time is a",
+      "options": [
+        {
+          "id": "a",
+          "text": "pie chart"
+        },
+        {
+          "id": "b",
+          "text": "Pareto chart"
+        },
+        {
+          "id": "c",
+          "text": "Gantt chart"
+        },
+        {
+          "id": "d",
+          "text": "Mollier chart"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The critical path is the longest chain of dependent tasks.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q016",
+      "prompt": "The longest chain of dependent tasks in a project network is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "shortest path"
+        },
+        {
+          "id": "b",
+          "text": "critical path"
+        },
+        {
+          "id": "c",
+          "text": "work breakdown"
+        },
+        {
+          "id": "d",
+          "text": "free float"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "A delay on this path delays the whole project.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q017",
+      "prompt": "Making a product from waste material that has been processed again is",
+      "options": [
+        {
+          "id": "a",
+          "text": "reducing"
+        },
+        {
+          "id": "b",
+          "text": "recycling"
+        },
+        {
+          "id": "c",
+          "text": "reusing"
+        },
+        {
+          "id": "d",
+          "text": "landfilling"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Reusing keeps the item in its present form.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q018",
+      "prompt": "A lathe is used mainly to produce",
+      "options": [
+        {
+          "id": "a",
+          "text": "cylindrical shapes"
+        },
+        {
+          "id": "b",
+          "text": "gear teeth only"
+        },
+        {
+          "id": "c",
+          "text": "welded joints"
+        },
+        {
+          "id": "d",
+          "text": "flat sheets"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The work rotates against a fixed cutting tool.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q019",
+      "prompt": "Steel is an alloy made mainly of iron and",
+      "options": [
+        {
+          "id": "a",
+          "text": "tin"
+        },
+        {
+          "id": "b",
+          "text": "zinc"
+        },
+        {
+          "id": "c",
+          "text": "carbon"
+        },
+        {
+          "id": "d",
+          "text": "copper"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Bronze is copper and tin, and brass is copper and zinc.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

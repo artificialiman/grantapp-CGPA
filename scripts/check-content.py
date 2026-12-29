@@ -178,9 +178,9 @@ def check_file(path, allowed, seen_prompts):
                 else:
                     if len(text) > MAX_OPTION:
                         warnings.append(f"{tag}: option {oid} over {MAX_OPTION} characters")
-                    if norm(text) in texts:
+                    if ' '.join(text.casefold().split()) in texts:
                         errors.append(f"{tag}: two options have identical text")
-                    texts.add(norm(text))
+                    texts.add(' '.join(text.casefold().split()))
             if option_ids != sorted(option_ids):
                 errors.append(f"{tag}: option ids must run in order a, b, c...")
 

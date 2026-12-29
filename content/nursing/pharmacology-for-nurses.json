@@ -1,0 +1,585 @@
+{
+  "faculty_slug": "nursing",
+  "course_slug": "pharmacology-for-nurses",
+  "department_slugs": [
+    "nursing-science"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "A drug given under the tongue acts quickly because it",
+      "options": [
+        {
+          "id": "a",
+          "text": "is not absorbed into the blood"
+        },
+        {
+          "id": "b",
+          "text": "dissolves only in stomach acid"
+        },
+        {
+          "id": "c",
+          "text": "avoids first-pass metabolism in the liver"
+        },
+        {
+          "id": "d",
+          "text": "is absorbed in the large bowel"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Veins under the tongue drain to the superior vena cava, not to the portal vein.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The half-life of a drug is the time taken for",
+      "options": [
+        {
+          "id": "a",
+          "text": "half of patients to recover"
+        },
+        {
+          "id": "b",
+          "text": "its plasma level to fall by half"
+        },
+        {
+          "id": "c",
+          "text": "half of the dose to be absorbed"
+        },
+        {
+          "id": "d",
+          "text": "its effect to begin"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "After about 5 half-lives almost all of the drug has gone.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Before giving digoxin to an adult, the nurse checks the",
+      "options": [
+        {
+          "id": "a",
+          "text": "apical pulse for one full minute"
+        },
+        {
+          "id": "b",
+          "text": "blood glucose"
+        },
+        {
+          "id": "c",
+          "text": "respiratory rate only"
+        },
+        {
+          "id": "d",
+          "text": "temperature by mouth"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "A dose is usually withheld and reported if the rate is below 60 beats per minute.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A sign of digoxin toxicity is",
+      "options": [
+        {
+          "id": "a",
+          "text": "dark brown urine"
+        },
+        {
+          "id": "b",
+          "text": "nausea with yellow-green vision"
+        },
+        {
+          "id": "c",
+          "text": "loss of hearing"
+        },
+        {
+          "id": "d",
+          "text": "high fever with a rash"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Low potassium makes toxicity more likely.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The drug used to reverse opioid overdose is",
+      "options": [
+        {
+          "id": "a",
+          "text": "protamine"
+        },
+        {
+          "id": "b",
+          "text": "atropine"
+        },
+        {
+          "id": "c",
+          "text": "naloxone"
+        },
+        {
+          "id": "d",
+          "text": "flumazenil"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Flumazenil reverses benzodiazepines and protamine reverses heparin.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The antidote for paracetamol overdose is",
+      "options": [
+        {
+          "id": "a",
+          "text": "acetylcysteine"
+        },
+        {
+          "id": "b",
+          "text": "naloxone"
+        },
+        {
+          "id": "c",
+          "text": "vitamin K"
+        },
+        {
+          "id": "d",
+          "text": "calcium gluconate"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It restores glutathione in the liver and works best within 8 hours.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The antidote for warfarin is",
+      "options": [
+        {
+          "id": "a",
+          "text": "protamine sulphate"
+        },
+        {
+          "id": "b",
+          "text": "acetylcysteine"
+        },
+        {
+          "id": "c",
+          "text": "vitamin K"
+        },
+        {
+          "id": "d",
+          "text": "naloxone"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Warfarin blocks vitamin K recycling. Protamine is for heparin.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The test used to monitor warfarin is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "haemoglobin"
+        },
+        {
+          "id": "b",
+          "text": "bleeding time"
+        },
+        {
+          "id": "c",
+          "text": "platelet count"
+        },
+        {
+          "id": "d",
+          "text": "INR"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The usual target for atrial fibrillation is 2 to 3.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The most important adverse effect of morphine to watch for is",
+      "options": [
+        {
+          "id": "a",
+          "text": "ringing in the ears"
+        },
+        {
+          "id": "b",
+          "text": "high blood pressure"
+        },
+        {
+          "id": "c",
+          "text": "hair loss"
+        },
+        {
+          "id": "d",
+          "text": "respiratory depression"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The respiratory rate is checked before and after each dose.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "A patient on frusemide is most at risk of",
+      "options": [
+        {
+          "id": "a",
+          "text": "high sodium"
+        },
+        {
+          "id": "b",
+          "text": "low potassium"
+        },
+        {
+          "id": "c",
+          "text": "high potassium"
+        },
+        {
+          "id": "d",
+          "text": "high calcium"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Loop diuretics increase loss of potassium, sodium, calcium and magnesium.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "A persistent dry cough is a known effect of",
+      "options": [
+        {
+          "id": "a",
+          "text": "ACE inhibitors"
+        },
+        {
+          "id": "b",
+          "text": "calcium channel blockers"
+        },
+        {
+          "id": "c",
+          "text": "beta blockers"
+        },
+        {
+          "id": "d",
+          "text": "thiazide diuretics"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Bradykinin builds up in the lungs. An angiotensin receptor blocker is a common substitute.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Beta blockers such as propranolol are avoided in patients with",
+      "options": [
+        {
+          "id": "a",
+          "text": "migraine"
+        },
+        {
+          "id": "b",
+          "text": "hypertension"
+        },
+        {
+          "id": "c",
+          "text": "asthma"
+        },
+        {
+          "id": "d",
+          "text": "anxiety"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Blocking beta-2 receptors narrows the airways.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "The insulin that may be given into a vein is",
+      "options": [
+        {
+          "id": "a",
+          "text": "isophane (NPH) insulin"
+        },
+        {
+          "id": "b",
+          "text": "soluble (regular) insulin"
+        },
+        {
+          "id": "c",
+          "text": "premixed insulin"
+        },
+        {
+          "id": "d",
+          "text": "insulin glargine"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Only clear, short-acting insulin preparations are suitable for intravenous use.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q014",
+      "prompt": "A diabetic patient is sweating, shaking and confused. If awake and able to swallow, give first",
+      "options": [
+        {
+          "id": "a",
+          "text": "a fast-acting sugar by mouth"
+        },
+        {
+          "id": "b",
+          "text": "a high-protein meal"
+        },
+        {
+          "id": "c",
+          "text": "the next dose of insulin"
+        },
+        {
+          "id": "d",
+          "text": "a large glass of water"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "These are signs of hypoglycaemia. Glucose is checked if possible, but treatment is not delayed.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q015",
+      "prompt": "Tetracycline is avoided in young children because it",
+      "options": [
+        {
+          "id": "a",
+          "text": "lowers blood glucose"
+        },
+        {
+          "id": "b",
+          "text": "causes deafness"
+        },
+        {
+          "id": "c",
+          "text": "thins the blood"
+        },
+        {
+          "id": "d",
+          "text": "stains developing teeth"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It binds calcium in growing teeth and bones, so it is also avoided in pregnancy.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q016",
+      "prompt": "Gentamicin can damage the",
+      "options": [
+        {
+          "id": "a",
+          "text": "teeth and bones"
+        },
+        {
+          "id": "b",
+          "text": "lungs and spleen"
+        },
+        {
+          "id": "c",
+          "text": "eyes and skin"
+        },
+        {
+          "id": "d",
+          "text": "ears and kidneys"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Blood levels and kidney function are monitored.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q017",
+      "prompt": "Minutes after a penicillin injection a patient wheezes and collapses. The first-line drug is",
+      "options": [
+        {
+          "id": "a",
+          "text": "adrenaline by intramuscular injection"
+        },
+        {
+          "id": "b",
+          "text": "chlorphenamine by mouth"
+        },
+        {
+          "id": "c",
+          "text": "salbutamol by inhaler only"
+        },
+        {
+          "id": "d",
+          "text": "hydrocortisone by mouth"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "This is anaphylaxis. Adrenaline treats airway swelling, bronchospasm and low pressure. The others are added later.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q018",
+      "prompt": "Iron tablets are absorbed better with",
+      "options": [
+        {
+          "id": "a",
+          "text": "milk"
+        },
+        {
+          "id": "b",
+          "text": "orange juice"
+        },
+        {
+          "id": "c",
+          "text": "tea"
+        },
+        {
+          "id": "d",
+          "text": "antacids"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Vitamin C keeps iron in the ferrous form. Tea, milk and antacids reduce absorption.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

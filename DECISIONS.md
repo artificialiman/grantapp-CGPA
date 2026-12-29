@@ -241,3 +241,10 @@ is edited.
 - **The dashboard makes no database call.** The running CGPA moved to My record.
 - **Department chosen once.** The "Change my programme" link is gone. While sign-in is frozen, signing out clears the choice so the flow can be shown again.
 - **Open:** Adekunle Ajasin University and National Open University of Nigeria are not in `content/universities.json` (founder adds entries). The source university of the BIO 102 and CHM 102 notes, the PHY 102 lecture notes and three of the GST 112 files is not known.
+
+## 2026-12-29: Focus on Medicine, Nursing and Engineering
+
+- **Focus (founder):** content work goes first to Medicine, Nursing and Engineering.
+- 301 questions added: the six courses every Engineering department shares (119), years 1 and 2 of Human Medicine (84) and five Nursing courses (98). Source in `scripts/banks`; build with `python3 scripts/banks/build.py`.
+- `check-content.py` compares options with their symbols, so "−320 kJ" and "+320 kJ" are different answers. Before, signs and powers were ignored and valid maths options were refused.
+- Migration `0029` puts them in the online bank. Tests run from the packs and do not wait for it.

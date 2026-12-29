@@ -1,0 +1,649 @@
+{
+  "faculty_slug": "medicine",
+  "course_slug": "physiology-ii",
+  "department_slugs": [
+    "human-medicine"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The amount of air moved in or out during one quiet breath is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "inspiratory reserve volume"
+        },
+        {
+          "id": "b",
+          "text": "residual volume"
+        },
+        {
+          "id": "c",
+          "text": "vital capacity"
+        },
+        {
+          "id": "d",
+          "text": "tidal volume"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Tidal volume is about 500 mL in an adult at rest.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The lung volume that simple spirometry cannot measure is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "vital capacity"
+        },
+        {
+          "id": "b",
+          "text": "expiratory reserve volume"
+        },
+        {
+          "id": "c",
+          "text": "tidal volume"
+        },
+        {
+          "id": "d",
+          "text": "residual volume"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Residual air is never breathed out, so it needs helium dilution or body plethysmography.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Surfactant makes the lungs easier to inflate by",
+      "options": [
+        {
+          "id": "a",
+          "text": "raising surface tension in the alveoli"
+        },
+        {
+          "id": "b",
+          "text": "thickening the alveolar wall"
+        },
+        {
+          "id": "c",
+          "text": "widening the bronchi"
+        },
+        {
+          "id": "d",
+          "text": "lowering surface tension in the alveoli"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Type II alveolar cells make surfactant. Preterm babies may lack it.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The oxygen dissociation curve shifts to the right with a rise in",
+      "options": [
+        {
+          "id": "a",
+          "text": "pH"
+        },
+        {
+          "id": "b",
+          "text": "fetal haemoglobin"
+        },
+        {
+          "id": "c",
+          "text": "carbon monoxide"
+        },
+        {
+          "id": "d",
+          "text": "carbon dioxide"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "More carbon dioxide, acid, heat and 2,3-BPG shift the curve right, so oxygen is released more easily.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Most carbon dioxide travels in blood as",
+      "options": [
+        {
+          "id": "a",
+          "text": "bicarbonate"
+        },
+        {
+          "id": "b",
+          "text": "carbonic acid"
+        },
+        {
+          "id": "c",
+          "text": "carbaminohaemoglobin"
+        },
+        {
+          "id": "d",
+          "text": "dissolved gas"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "About 70 percent travels as bicarbonate formed in red cells with carbonic anhydrase.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The strongest minute-to-minute drive to breathing in a healthy person is arterial",
+      "options": [
+        {
+          "id": "a",
+          "text": "oxygen"
+        },
+        {
+          "id": "b",
+          "text": "bicarbonate"
+        },
+        {
+          "id": "c",
+          "text": "nitrogen"
+        },
+        {
+          "id": "d",
+          "text": "carbon dioxide"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Carbon dioxide acts through hydrogen ions on the central chemoreceptors. Oxygen matters mainly below about 60 mmHg.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The normal glomerular filtration rate in a young adult is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 mL per minute"
+        },
+        {
+          "id": "b",
+          "text": "125 mL per minute"
+        },
+        {
+          "id": "c",
+          "text": "625 mL per minute"
+        },
+        {
+          "id": "d",
+          "text": "1200 mL per minute"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Renal plasma flow is about 625 mL per minute, so about one-fifth is filtered.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "In health, all filtered glucose is reabsorbed in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "collecting duct"
+        },
+        {
+          "id": "b",
+          "text": "proximal tubule"
+        },
+        {
+          "id": "c",
+          "text": "distal tubule"
+        },
+        {
+          "id": "d",
+          "text": "loop of Henle"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Sodium-glucose transporters in the proximal tubule reabsorb it. Above the renal threshold glucose appears in urine.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Antidiuretic hormone acts on the collecting duct to increase",
+      "options": [
+        {
+          "id": "a",
+          "text": "water reabsorption"
+        },
+        {
+          "id": "b",
+          "text": "water secretion"
+        },
+        {
+          "id": "c",
+          "text": "glucose reabsorption"
+        },
+        {
+          "id": "d",
+          "text": "sodium secretion"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It inserts aquaporin-2 channels. Without it, large volumes of dilute urine are passed.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Aldosterone acts on the kidney to",
+      "options": [
+        {
+          "id": "a",
+          "text": "lose sodium and retain potassium"
+        },
+        {
+          "id": "b",
+          "text": "lose both sodium and potassium"
+        },
+        {
+          "id": "c",
+          "text": "retain sodium and lose potassium"
+        },
+        {
+          "id": "d",
+          "text": "retain both sodium and potassium"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It acts on principal cells of the late distal tubule and collecting duct.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Renin is released from the juxtaglomerular cells when",
+      "options": [
+        {
+          "id": "a",
+          "text": "plasma glucose rises"
+        },
+        {
+          "id": "b",
+          "text": "plasma sodium rises"
+        },
+        {
+          "id": "c",
+          "text": "renal perfusion pressure falls"
+        },
+        {
+          "id": "d",
+          "text": "blood volume rises"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Renin turns angiotensinogen into angiotensin I, which starts the restoration of pressure.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Gastric acid is secreted by",
+      "options": [
+        {
+          "id": "a",
+          "text": "mucous neck cells"
+        },
+        {
+          "id": "b",
+          "text": "parietal cells"
+        },
+        {
+          "id": "c",
+          "text": "G cells"
+        },
+        {
+          "id": "d",
+          "text": "chief cells"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Parietal cells also make intrinsic factor. Chief cells make pepsinogen.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "Loss of intrinsic factor leads to poor absorption of",
+      "options": [
+        {
+          "id": "a",
+          "text": "vitamin C"
+        },
+        {
+          "id": "b",
+          "text": "vitamin B12"
+        },
+        {
+          "id": "c",
+          "text": "iron"
+        },
+        {
+          "id": "d",
+          "text": "folate"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The B12 and intrinsic factor complex is absorbed in the terminal ileum.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q014",
+      "prompt": "The hormone that makes the gallbladder contract after a fatty meal is",
+      "options": [
+        {
+          "id": "a",
+          "text": "gastrin"
+        },
+        {
+          "id": "b",
+          "text": "motilin"
+        },
+        {
+          "id": "c",
+          "text": "cholecystokinin"
+        },
+        {
+          "id": "d",
+          "text": "secretin"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Secretin mainly makes the pancreas release bicarbonate.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q015",
+      "prompt": "The hormone that lowers blood glucose is",
+      "options": [
+        {
+          "id": "a",
+          "text": "cortisol"
+        },
+        {
+          "id": "b",
+          "text": "insulin"
+        },
+        {
+          "id": "c",
+          "text": "glucagon"
+        },
+        {
+          "id": "d",
+          "text": "adrenaline"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Insulin comes from the beta cells of the pancreatic islets. The others raise blood glucose.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q016",
+      "prompt": "Parathyroid hormone raises plasma calcium partly by",
+      "options": [
+        {
+          "id": "a",
+          "text": "increasing bone resorption"
+        },
+        {
+          "id": "b",
+          "text": "decreasing bone resorption"
+        },
+        {
+          "id": "c",
+          "text": "increasing calcium loss in urine"
+        },
+        {
+          "id": "d",
+          "text": "decreasing vitamin D activation"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It also raises renal calcium reabsorption and activates vitamin D.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q017",
+      "prompt": "The hormone surge that triggers ovulation is",
+      "options": [
+        {
+          "id": "a",
+          "text": "luteinising hormone"
+        },
+        {
+          "id": "b",
+          "text": "oxytocin"
+        },
+        {
+          "id": "c",
+          "text": "progesterone"
+        },
+        {
+          "id": "d",
+          "text": "prolactin"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "High oestrogen in mid-cycle gives positive feedback, and luteinising hormone surges about 36 hours before ovulation.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q018",
+      "prompt": "A patient with very high TSH and low free T4 most probably has",
+      "options": [
+        {
+          "id": "a",
+          "text": "primary hypothyroidism"
+        },
+        {
+          "id": "b",
+          "text": "primary hyperthyroidism"
+        },
+        {
+          "id": "c",
+          "text": "pituitary failure"
+        },
+        {
+          "id": "d",
+          "text": "normal thyroid function"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The thyroid fails, so the pituitary raises TSH. In pituitary failure TSH is not high.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q019",
+      "prompt": "The part of the brain most concerned with coordination of movement is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "medulla"
+        },
+        {
+          "id": "b",
+          "text": "thalamus"
+        },
+        {
+          "id": "c",
+          "text": "cerebellum"
+        },
+        {
+          "id": "d",
+          "text": "hypothalamus"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Damage causes intention tremor and an unsteady gait on the same side.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q020",
+      "prompt": "Accommodation for near vision occurs when the ciliary muscle",
+      "options": [
+        {
+          "id": "a",
+          "text": "relaxes and the lens becomes flatter"
+        },
+        {
+          "id": "b",
+          "text": "contracts and the lens becomes flatter"
+        },
+        {
+          "id": "c",
+          "text": "contracts and the lens becomes rounder"
+        },
+        {
+          "id": "d",
+          "text": "relaxes and the lens becomes rounder"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Contraction slackens the suspensory ligaments, so the elastic lens becomes more curved.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    }
+  ]
+}
