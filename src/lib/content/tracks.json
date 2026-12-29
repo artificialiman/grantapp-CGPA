@@ -1,0 +1,43 @@
+[
+ {
+  "slug": "1st-mb",
+  "title": "1st MB",
+  "also": "Also called Part I MBBS or 2nd MBBS",
+  "about": "Anatomy, Physiology and Biochemistry, drawn part by part, silent. Works with no network.",
+  "years": "after Year 2",
+  "departments": [
+   "human-medicine"
+  ],
+  "format": "Three subjects, each with theory, practical and oral. Theory has essays and true or false questions. The practical includes a steeplechase: name the marked part within seconds.",
+  "groups": [
+   {
+    "title": "Anatomy",
+    "courses": [
+     "1st MB Anatomy"
+    ]
+   },
+   {
+    "title": "Physiology",
+    "courses": [
+     "1st MB Physiology"
+    ]
+   },
+   {
+    "title": "Biochemistry",
+    "courses": [
+     "1st MB Biochemistry"
+    ]
+   }
+  ],
+  "practise": [
+   "Anatomy I",
+   "Anatomy II (Histology and Embryology)",
+   "General Embryology",
+   "Neuroanatomy",
+   "Physiology I",
+   "Physiology II",
+   "Biochemistry I",
+   "Biochemistry II"
+  ]
+ }
+]

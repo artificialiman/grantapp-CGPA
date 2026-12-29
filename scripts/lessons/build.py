@@ -23,6 +23,7 @@ import re
 import shutil
 import subprocess
 import sys
+import base64
 
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
@@ -57,9 +58,11 @@ OUTLINES = {
     'abumet': 'Outline: Ahmadu Bello University, Zaria (Metallurgical and Materials Engineering handbook)',
     'abuagr': 'Outline: Ahmadu Bello University, Zaria (Agricultural and Bio-Resources Engineering handbook, 2025)',
     'unizik': 'Outline: Nnamdi Azikiwe University, Awka (Electrical Engineering course descriptions)',
+    'mb': 'Outline: University of Benin MBBS curriculum (Anatomy, Physiology and Biochemistry, 200 to 300 level). Drawings by Grant App',
     'ccmasm': 'Outline: national core curriculum for Medicine (CCMAS, federal course listing)',
 }
 EVERYONE = 'every university that teaches this course'
+EVERYONE_MB = 'medical students preparing for the 1st MB, at every university'
 
 
 def slugify(t):
@@ -175,6 +178,8 @@ def words(h, i):
 
 def seconds(p, i):
     """Time on screen: reading speed for text, longer for a diagram or a formula, a pause after a question."""
+    if len(p['steps'][i]) == 4:  # an illustrated page sets its own time
+        return p['steps'][i][3]
     _, live, pause = p['steps'][i]
     w, tag = words(p['html'], i)
     if p['title'] == 'Map of the lesson':
@@ -201,6 +206,37 @@ def tex(all_pages):
     return dict(zip(found, json.loads(r.stdout)))
 
 
+def player(pack=None):
+    """The page that plays a lesson. With a pack it carries its lessons, fonts and mark inside and needs nothing else."""
+    s = (HERE / 'player.html').read_text(encoding='utf-8')
+    css = (ROOT / 'static/lesson-player/katex.css').read_text(encoding='utf-8')
+    a, b = s.rindex('<script>') + 8, s.rindex('</script>')
+    r = subprocess.run(['node', '-e', "const c=require('fs').readFileSync(0,'utf8');console.log(require('esbuild').transformSync(c,{target:'es2015',minifyWhitespace:true}).code)"],
+                       input=s[a:b], capture_output=True, text=True, cwd=ROOT)
+    if r.returncode:
+        sys.exit(r.stderr)
+    s = s[:a] + r.stdout + s[b:]
+    if pack:
+        body = json.dumps(pack, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+        s = s.replace('<!--PACK-->', f'<script>var PACK={body}</script>')
+        if 'katex' not in body:
+            css = ''
+        img = base64.b64encode((ROOT / 'static/brand/cap-cream.webp').read_bytes()).decode()
+        s = s.replace('/brand/cap-cream.webp', f'data:image/webp;base64,{img}')
+    s = s.replace('<!--PACK-->', '').replace('<!--HEAD-->', f'<style>{css}</style>' if css else '')
+    if pack:
+        s = re.sub(r'url\(([^)]+\.woff2)\)', lambda m: 'url(data:font/woff2;base64,' + base64.b64encode((ROOT / 'static/lesson-player' / m[1].strip('\'"')).read_bytes()).decode() + ')', s)
+    return s
+
+
+def tracks(index):
+    """src/lib/content/tracks.json, with each group's lessons found by course. One page to a track."""
+    for t in json.loads((ROOT / 'src/lib/content/tracks.json').read_text(encoding='utf-8')):
+        groups = [dict(title=g['title'], slugs=[x['slug'] for c in g['courses'] for x in index if x['course_title'] == c]) for g in t['groups']]
+        assert all(g['slugs'] for g in groups), (t['slug'], [g['title'] for g in groups if not g['slugs']])
+        yield dict(file=t['slug'], title=t['title'], note=t['about'], groups=groups)
+
+
 def main():
     lessons = sum((parse(HERE / 'src' / f'{f}.txt') for f in ('bio', 'phy', 'chm', 'chm2', 'gst', 'mcb')), [])
     written = sum((parse_courses(f) for f in sorted((HERE / 'courses').glob('*.txt'))), [])
@@ -208,6 +244,10 @@ def main():
     assert len(ids) == len(set(ids)), f'course written twice: {sorted(x for x in ids if ids.count(x) > 1)}'
     lessons += [v for v, _ in written if v['scenes']]
     built = [(v, pages(v)) for v in lessons]
+    import drawn  # the illustrated series for qualifying exams: scripts/lessons/drawn
+    for v, ps in drawn.lessons(fx):
+        TITLES[v['code']] = v['course']
+        built.append((v, ps))
     done = tex([p for _, ps in built for p in ps])
     out, index = {}, []
     for v, ps in built:
@@ -221,7 +261,7 @@ def main():
         total = round(sum(s[1] for p in body for s in p['steps']))
         doc = {'code': ps[0]['code'], 'title': v['title'], 'seconds': total, 'pages': body}
         out[ROOT / 'static/lesson-player/data' / f'{slug}.json'] = json.dumps(doc, ensure_ascii=False, separators=(',', ':'))
-        index.append({'slug': slug, 'course': v['code'].lower(), 'course_title': TITLES[v['code']], 'from': origin(v), 'for': EVERYONE if v.get('outline') else MOSTLY_FOR, 'n': v['n'], 'title': v['title'], 'seconds': total,
+        index.append({'slug': slug, 'course': v['code'].lower(), 'course_title': TITLES[v['code']], 'from': origin(v), 'for': EVERYONE_MB if v.get('drawn') else EVERYONE if v.get('outline') else MOSTLY_FOR, 'n': v['n'], 'title': v['title'], 'seconds': total,
                       'parts': [s['title'] for s in v['scenes'] if not s['title'].startswith('Facts')]})
     order = {}
     for x in index:
@@ -236,14 +276,21 @@ def main():
         essays.append({'slug': v['code'], 'course_title': TITLES[v['code']], 'count': len(qs), 'from': origin(v)})
     out[ROOT / 'src/lib/content/essays.json'] = '[\n' + ',\n'.join(json.dumps(x, ensure_ascii=False) for x in essays) + '\n]\n'
 
+    out[ROOT / 'static/lesson-player/index.html'] = player()
+    # Every lesson and essay in one file. It compresses to about the size of a photo, and the app saves it when it installs.
+    docs = {p.stem: json.loads(t) for p, t in out.items() if p.parent.name == 'data'}
+    out[ROOT / 'static/lesson-player/all.json'] = json.dumps({'data': docs, 'essays': {p.stem: json.loads(t) for p, t in out.items() if p.parent.name == 'essays'}}, ensure_ascii=False, separators=(',', ':'))
+    for t in tracks(index):
+        out[ROOT / 'static/lesson-player/tracks' / f"{t['file']}.html"] = player(dict(title=t['title'], note=t['note'], groups=t['groups'], lessons={x: docs[x] for g in t['groups'] for x in g['slugs']}))
+
     if '--check' in sys.argv:
         stale = [str(p.relative_to(ROOT)) for p, t in out.items() if not p.exists() or p.read_text(encoding='utf-8') != t]
-        extra = [p.name for d in ('data', 'essays') for p in (ROOT / 'static/lesson-player' / d).glob('*.json') if p not in out]
+        extra = [p.name for d in ('data', 'essays', 'tracks') for p in (ROOT / 'static/lesson-player' / d).glob('*.*') if p not in out]
         if stale or extra:
             sys.exit(f'lessons are out of date: {stale + extra}')
         print(f'lessons are current: {len(index)}')
         return
-    for d in ('data', 'essays'):
+    for d in ('data', 'essays', 'tracks'):
         shutil.rmtree(ROOT / 'static/lesson-player' / d, ignore_errors=True)
         (ROOT / 'static/lesson-player' / d).mkdir(parents=True)
     for p, t in out.items():

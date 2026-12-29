@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Grant App CGPA lesson</title>
+<!--HEAD-->
+<!-- Draws one lesson, named after the # in the address: from window.PACK if the page carries its lessons, else data/<slug>.json.
+     Source: scripts/lessons/player.html. build.py puts the maths styles in and lowers the script to 2015 JavaScript, so it runs
+     on phones older than the app itself needs. No flex gaps, no `inset`, no `replaceChildren` here for the same reason.
+     A page's steps come in one after another; time is a sum of the steps' seconds, so any moment can be drawn directly. -->
+<style>
+@font-face{font-family:EB,Georgia,serif;src:url(fonts/eb-garamond-latin-wght-normal.woff2);font-weight:400 800;font-display:swap}
+@font-face{font-family:SS;src:url(fonts/source-sans-3-latin-wght-normal.woff2);font-weight:200 900;font-display:swap}
+@font-face{font-family:SS;src:url(fonts/source-sans-3-latin-ext-wght-normal.woff2);font-weight:200 900;font-display:swap;unicode-range:U+100-2AF,U+1E00-1EFF,U+2090-20CF}
+@font-face{font-family:SS;src:url(fonts/source-sans-3-greek-wght-normal.woff2);font-weight:200 900;font-display:swap;unicode-range:U+370-3FF}
+@font-face{font-family:SS;src:url(fonts/source-sans-3-extra-wght-normal.woff2);font-weight:200 900;font-display:swap;unicode-range:U+2070-208F,U+2190-21FF,U+2200-22FF}
+*{box-sizing:border-box;margin:0}#s{position:absolute;left:0;top:0;width:1080px;height:1700px;transform-origin:0 0;visibility:hidden}
+#s #wm{position:absolute;left:150px;top:500px;width:780px;opacity:.10}
+#hd{position:absolute;left:70px;right:70px;top:56px;display:flex;align-items:center;font-family:EB,Georgia,serif;font-weight:700;font-size:34px;letter-spacing:.06em}
+#hd img{height:62px;margin-right:20px}#hd span{margin-left:auto;color:#E3B968;letter-spacing:.03em}
+#pr{position:absolute;left:70px;top:134px;height:5px;width:940px;background:#263059}#pr i{display:block;height:5px;background:#F0563F}
+#t{position:absolute;left:70px;right:70px;top:172px;font-family:EB,Georgia,serif;font-weight:700;font-size:74px;line-height:1.04;text-wrap:balance}
+#b{position:absolute;left:70px;width:940px;top:0;display:flex;flex-direction:column;transform-origin:0 0}
+#b>*{opacity:0}#b>*+*{margin-top:30px}.l{font-size:51px;line-height:1.27;font-weight:500}.l b,td b{color:#E3B968;font-weight:700}
+.s{border-left:9px solid #F0563F;padding:6px 0 6px 28px;font-size:53px;line-height:1.2;font-weight:700}
+.e{font-size:46px;font-weight:600;line-height:1.45;background:#152048;border-radius:20px;padding:20px 26px;text-align:center}
+.f{font-size:52px;text-align:center;padding:4px 0}.f .tx{display:inline-block;white-space:nowrap;width:max-content}.tx svg{margin-left:0}.f .katex{font-size:1.12em}
+.q{border:4px solid #E3B968;border-radius:22px;padding:24px 30px;font-size:50px;line-height:1.24;font-weight:600}.q:before{content:"Question";display:block;color:#E3B968;font-family:EB,Georgia,serif;font-size:36px;font-weight:700;margin-bottom:6px}
+.a{background:#1C3A34;border-radius:20px;padding:20px 28px;font-size:49px;font-weight:700;line-height:1.25}
+.n{border-left:9px dashed #E3B968;padding:4px 0 4px 26px;font-size:43px;line-height:1.24;display:flex;flex-direction:column}.n p+p{margin-top:12px}.n u{display:block;text-decoration:none;font-family:EB,Georgia,serif;font-weight:700;font-size:34px;color:#AEB6CE}.n p:first-child{color:#C9CFE2;font-weight:500}.n p+p{font-weight:600}.n p+p u{color:#E3B968}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:45px;line-height:1.18}th{text-align:left;color:#E3B968;font-family:EB,Georgia,serif;font-size:45px;border-bottom:4px solid #E3B968;padding:6px 14px 8px 0}td{padding:12px 14px 12px 0;box-shadow:inset 0 -2px #33406F;vertical-align:top;font-weight:500}td:first-child{font-weight:700}
+.r{opacity:0}svg{width:1040px;margin-left:-50px;display:block;font-family:SS,"Segoe UI",Roboto,sans-serif}
+.m{font-size:46px;font-weight:600;display:flex;align-items:baseline;line-height:1.2}.m i{font-style:normal;font-family:EB,Georgia,serif;color:#F0563F;font-weight:700;width:52px;margin-right:24px;flex:none;font-size:50px}
+sub,sup{font-size:.68em;line-height:0}.ar{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 10px;line-height:1}.ar i{font-style:normal;font-size:.62em;color:#E3B968;margin-bottom:2px;white-space:nowrap}.ar u{display:block;min-width:80px;width:100%;height:4px;background:#F7EFE0;position:relative;text-decoration:none;margin-top:4px;margin-bottom:8px}.ar u:after{content:"";position:absolute;right:-2px;top:-8px;border-left:16px solid #F7EFE0;border-top:10px solid transparent;border-bottom:10px solid transparent}
+.big{font-family:EB,Georgia,serif;font-weight:700;font-size:118px;line-height:1.02;text-wrap:balance}.code{font-family:EB,Georgia,serif;font-weight:700;font-size:62px;color:#E3B968}
+
+html,body{height:100%;margin:0;background:#0B1230;color:#F7EFE0;font-family:SS,system-ui,sans-serif;overflow:hidden;font-variant-numeric:lining-nums;color-scheme:dark}
+#app{height:100vh;height:100dvh;display:grid;grid-template-rows:minmax(0,1fr) auto}
+#stage{position:relative;overflow:hidden;cursor:pointer}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid #E3B968;outline-offset:2px;border-radius:8px}
+#bar{background:#080D24;border-top:1px solid #1F2A57;padding:2px 12px calc(6px + env(safe-area-inset-bottom))}
+#seek{position:relative;height:30px;display:flex;align-items:center;touch-action:none;cursor:pointer}
+#seek .t{position:relative;height:5px;width:100%;border-radius:3px;background:#263059}
+#seek .p{position:absolute;left:0;top:0;bottom:0;background:#F0563F;border-radius:3px}
+#seek .k{position:absolute;top:-1px;width:2px;height:7px;background:#080D24}
+#seek .g{position:absolute;top:50%;width:16px;height:16px;margin:-8px;border-radius:50%;background:#F7EFE0}
+.ctl{display:flex;align-items:center;font-size:15px}
+.ctl button{min-width:44px;height:44px;padding:0 10px;border-radius:10px}
+.ctl svg{width:22px;height:22px;margin:auto;fill:currentColor;display:block}
+#time{color:#AEB6CE;margin-right:auto;padding-left:4px;font-variant-numeric:tabular-nums}
+#parts{position:absolute;left:0;top:0;right:0;bottom:0;background:#0B1230;overflow:auto;padding:12px 16px 24px;z-index:3;font-size:17px;cursor:default}
+#parts button{display:flex;width:100%;text-align:left;min-height:48px;align-items:center;border-bottom:1px solid #1F2A57}
+#parts span{color:#AEB6CE;width:56px;flex:none;font-variant-numeric:tabular-nums}
+#parts .now{color:#E3B968;font-weight:700}
+#msg{position:absolute;left:0;top:0;right:0;bottom:0;display:grid;place-items:center;padding:24px;text-align:center;color:#C9CFE2;font-size:17px;line-height:1.5}
+[hidden]{display:none!important}
+.st{opacity:1!important}.st svg{overflow:visible}.cs{display:grid;margin-top:26px;min-height:200px}.cp{grid-area:1/1;font-size:49px;line-height:1.25;font-weight:600;opacity:0}.cp b{color:#E3B968}
+.qm{opacity:0}.hide .lb{opacity:0!important}.hide .qm{opacity:1}
+#menu{position:absolute;left:0;top:0;right:0;bottom:0;background:#0B1230;overflow:auto;z-index:5;padding:20px 18px 40px;-webkit-overflow-scrolling:touch}
+#menu h1{font-family:EB,Georgia,serif;font-size:30px;line-height:1.15}#menu h2{font-family:EB,Georgia,serif;font-size:21px;color:#E3B968;margin:26px 0 6px}#menu p{color:#AEB6CE;font-size:16px;line-height:1.45;margin-top:6px}
+#menu button{display:flex;width:100%;text-align:left;min-height:52px;align-items:center;border-bottom:1px solid #1F2A57;font-size:17px;line-height:1.3;padding:8px 0}#menu button span{margin-left:auto;padding-left:14px;color:#AEB6CE;white-space:nowrap}#menu button.ok span{color:#7CCB8F}
+</style>
+</head>
+<body>
+<div id="app">
+<div id="stage"><div id="s"><img id="wm" src="/brand/cap-cream.webp" alt=""><div id="hd"><img src="/brand/cap-cream.webp" alt="">GRANT APP CGPA<span></span></div><div id="pr"><i></i></div><div id="t"></div><div id="b"></div></div>
+<div id="msg" role="status">Opening the lesson…</div><div id="parts" hidden></div></div><div id="menu" hidden></div>
+<div id="bar">
+<div id="seek" role="slider" tabindex="0" aria-label="Position in the lesson" aria-valuemin="0"><div class="t"><div class="p"></div></div></div>
+<div class="ctl">
+<button id="prev" aria-label="Previous part"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9.500 12z"/></svg></button>
+<button id="play" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M7 4.500v15L20 12z"/></svg></button>
+<button id="next" aria-label="Next part"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l10.500-7z"/></svg></button>
+<span id="time"></span>
+<button id="all" hidden>All</button>
+<button id="list" aria-expanded="false">Parts</button>
+</div></div></div>
+<!--PACK-->
+<script>
+const $=q=>document.querySelector(q),stage=$('#stage'),S=$('#s');
+let L=null,E=[],at=-1,t=0,tot=0,on=false,last=0,starts=[],cum=[];
+const ez=x=>{x=Math.max(0,Math.min(1,x));return 1-(1-x)**3};
+const clock=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+const PLAY='M7 4.5v15L20 12z',PAUSE='M7 5h3.500v14H7zM13.500 5H17v14h-3.500z';
+function size(){const r=stage.getBoundingClientRect(),k=Math.min(r.width/1080,r.height/1700);S.style.transform=`translate(${(r.width-1080*k)/2}px,${(r.height-1700*k)/2}px) scale(${k})`}
+function page(o){
+ $('#hd span').textContent=L.code;$('#t').textContent=o.title;const b=$('#b');b.innerHTML=o.html;
+ b.style.transform='none';b.style.width='940px';
+ b.querySelectorAll('.f').forEach(e=>{const w=e.firstElementChild.offsetWidth;if(w>930)e.style.fontSize=Math.floor(52*925/w)+'px'});
+ E=[...b.querySelectorAll('[data-s]')].sort((x,y)=>x.dataset.s-y.dataset.s);
+ const top=o.title?$('#t').offsetTop+$('#t').offsetHeight+40:250,av=1660-top,h=b.scrollHeight;let k=1;
+ if(h>av){k=av/h;for(let i=0;i<4;i++){b.style.width=(940/k)+'px';k=Math.min(1,av/b.scrollHeight)}b.style.width=(940/k)+'px'}
+ const pad=k<1?0:Math.min((av-h)*.36,190);b.style.top=(top+pad)+'px';b.style.transform='scale('+k+')'}
+function dia(s,p){s.querySelectorAll('[data-a]').forEach(e=>{const a=+e.dataset.a,b=+e.dataset.b,q=Math.max(0,Math.min(1,(p-a)/(b-a||1)));
+ if(e.classList.contains('dr')){e.style.strokeDasharray=q>=1?'none':q+' 2';e.style.opacity=q>0?1:0}
+ else if(e.classList.contains('mv')){let P=e._p;if(!P){P=document.createElementNS('http://www.w3.org/2000/svg','path');P.setAttribute('d',e.dataset.d);e._p=P;e._l=P.getTotalLength()}
+  const n=+e.dataset.n,z=q>=1&&n==1?1:(q*n)%1,c=P.getPointAtLength(z*e._l);e.setAttribute('transform',`translate(${c.x} ${c.y})`);e.style.opacity=q>0?1:0}
+ else e.style.opacity=q})}
+function draw(){
+ let p=starts.length-1;while(p>0&&t<starts[p])p--;
+ if(p!==at){at=p;page(L.pages[p]);marks()}
+ let n=cum[p].length-1;while(n>0&&t<cum[p][n])n--;
+ const live=L.pages[p].steps[n][0],d=L.pages[p].steps[n][1],x=t-cum[p][n],q=x/.36,dp=live?Math.min(1,x/(live==1?Math.min(8,d):d)):1;
+ E.forEach(e=>{const s=+e.dataset.s,live1=s==n;if(!live1&&e._n===n)return;e._n=live1?-1:n;
+  if(e.classList.contains('sg')){e.style.opacity=s<=n?1:0;return dia(e,s<n?1:s==n?Math.min(1,x/(d*.55)):0)}
+  if(e.classList.contains('cp')){e.style.opacity=s==n?ez(q):0;return}
+  const o=s<n?1:s==n?ez(q):0;e.style.opacity=o;if(!e.closest('table')||e.tagName=='TABLE')e.style.transform=o<1?`translateY(${(1-o)*26}px)`:'none';
+  const v=e.querySelector(':scope>svg');if(v)dia(v,s<n?1:s==n?dp:0)});
+ const R=$('#b svg[data-r]');if(R)R.classList.toggle('hide',+R.dataset.r==n&&x<d*.62);
+ const f=t/tot*100+'%';$('#pr i').style.width=f;$('#seek .p').style.width=f;$('#seek .g').style.left=f;
+ $('#time').textContent=clock(t)+' / '+clock(tot);$('#seek').setAttribute('aria-valuenow',Math.round(t));$('#seek').setAttribute('aria-valuetext',clock(t)+' of '+clock(tot))}
+function marks(){document.querySelectorAll('#parts button').forEach((b,i)=>b.classList.toggle('now',i===at))}
+function tick(now){if(!on)return;t=Math.min(tot,t+Math.min(.25,(now-last)/1000));last=now;draw();if(t>=tot)return play(false);requestAnimationFrame(tick)}
+let lock=null;
+function play(v){on=v;if(v&&t>=tot-.05)t=0;$('#play').setAttribute('aria-label',v?'Pause':'Play');$('#play path').setAttribute('d',v?PAUSE:PLAY);
+ if(v){last=performance.now();requestAnimationFrame(tick);if(navigator.wakeLock)navigator.wakeLock.request('screen').then(l=>lock=l).catch(()=>{})}else{if(lock&&lock.release)lock.release();lock=null}
+ if(!v&&L&&t>=tot){done(location.hash.slice(1));if(parent!==window)parent.postMessage({type:'lesson-done',slug:location.hash.slice(1)},'*')}}
+function go(x){t=Math.max(0,Math.min(tot,x));draw()}
+function part(d){if(d<0&&t-starts[at]>2)return go(starts[at]);go(starts[Math.max(0,Math.min(starts.length-1,at+d))]+.01)}
+function parts(v){$('#parts').hidden=!v;$('#list').setAttribute('aria-expanded',v);$('#list').textContent=v?'Close':'Parts'}
+let again='';
+async function load(slug,n){ // three tries, each given longer, before the student is told
+ try{const c=window.AbortController?new AbortController():null,k=setTimeout(()=>c&&c.abort(),8000+n*8000);
+  const r=await fetch('data/'+slug+'.json',c?{signal:c.signal}:{});clearTimeout(k);if(r.status==404)return null;if(!r.ok)throw 0;return await r.json()}
+ catch(e){if(n>=2||!navigator.onLine)throw e;await new Promise(ok=>setTimeout(ok,600*(n+1)));return load(slug,n+1)}}
+addEventListener('online',()=>again&&open());
+const DONE='lessons_done';
+function done(slug){let d=[];try{d=JSON.parse(localStorage.getItem(DONE)||'[]')}catch(e){}if(slug&&d.indexOf(slug)<0){d.push(slug);try{localStorage.setItem(DONE,JSON.stringify(d))}catch(e){}}return d}
+function menu(){play(false);const m=$('#menu'),d=done();m.innerHTML='';const h=document.createElement('h1');h.textContent=PACK.title;const p=document.createElement('p');p.textContent=PACK.note;m.appendChild(h);m.appendChild(p);
+ PACK.groups.forEach(g=>{const t=document.createElement('h2');t.textContent=g.title;m.appendChild(t);g.slugs.forEach(s=>{const x=PACK.lessons[s],b=document.createElement('button'),e=document.createElement('span');b.textContent=x.title;const ok=d.indexOf(s)>=0;e.textContent=ok?'Seen':clock(x.seconds);if(ok)b.className='ok';b.appendChild(e);b.onclick=()=>{location.hash=s};m.appendChild(b)})});
+ m.hidden=false;m.scrollTop=menu.y||0}
+async function open(){
+ if(window.PACK){$('#all').hidden=false;$('#menu').hidden=true;if(!location.hash.slice(1))return menu()}
+ const slug=location.hash.slice(1);play(false);$('#msg').hidden=false;$('#msg').textContent='Opening the lesson…';
+ try{
+  if(!/^[a-z0-9-]+$/.test(slug))throw 0;
+  L=window.PACK?PACK.lessons[slug]:await load(slug,0);if(!L)throw 0;
+ }catch(e){again=slug;$('#msg').textContent=navigator.onLine?'This lesson could not open yet. Tap here to try again.':'This lesson is not on your phone yet. It opens by itself when the network is back.';return}
+ again='';document.title=L.title;
+ // The lesson never waits for its fonts: the phone's own come first and the sizes are worked out again when ours arrive.
+ if(document.fonts&&document.fonts.load){const want=['700 40px EB','500 40px SS','700 40px SS'].map(f=>document.fonts.load(f));
+  const late=()=>{if(at>=0){at=-1;draw()}};await Promise.race([Promise.all(want).catch(()=>{}),new Promise(ok=>setTimeout(ok,700))]);Promise.all(want).then(late,()=>{})}
+ t=0;at=-1;starts=[];cum=[];let a=0;
+ for(const p of L.pages){starts.push(a);const c=[];for(const s of p.steps){c.push(a);a+=s[1]}cum.push(c)}tot=a;
+ $('#seek').setAttribute('aria-valuemax',Math.round(tot));
+ document.querySelectorAll('#seek .k,#seek .g').forEach(e=>e.remove());
+ starts.slice(1).forEach(x=>{const k=document.createElement('div');k.className='k';k.style.left=x/tot*100+'%';$('#seek .t').appendChild(k)});
+ const g=document.createElement('div');g.className='g';$('#seek .t').appendChild(g);
+ $('#parts').innerHTML='';L.pages.forEach((p,i)=>{const b=document.createElement('button'),s=document.createElement('span');s.textContent=clock(starts[i]);b.appendChild(s);b.appendChild(document.createTextNode(p.title||L.title));b.onclick=e=>{e.stopPropagation();parts(false);go(starts[i]+.01);play(true)};$('#parts').appendChild(b)});
+ size();S.style.visibility='visible';$('#msg').hidden=true;draw();play(true)}
+stage.onclick=()=>{if(again)return open();if(L&&$('#parts').hidden)play(!on)};$('#play').onclick=()=>L&&play(!on);$('#prev').onclick=()=>L&&part(-1);$('#next').onclick=()=>L&&part(1);
+$('#all').onclick=()=>{menu.y=$('#menu').scrollTop;location.hash='';menu()};$('#list').onclick=()=>L&&parts($('#parts').hidden);
+const sk=$('#seek'),to=e=>{const r=sk.getBoundingClientRect();go((e.clientX-r.left)/r.width*tot)};let was=false;
+sk.onpointerdown=e=>{if(!L)return;was=on;play(false);if(sk.setPointerCapture)sk.setPointerCapture(e.pointerId);to(e);sk.onpointermove=to};
+sk.onpointerup=sk.onpointercancel=()=>{sk.onpointermove=null;if(was&&t<tot)play(true);was=false};
+addEventListener('keydown',e=>{if(!L)return;const k=e.key;if(k==='ArrowRight')go(t+5);else if(k==='ArrowLeft')go(t-5);else if(k===' '&&e.target.tagName!=='BUTTON')play(!on);else if(k==='Escape')parts(false);else return;e.preventDefault()});
+addEventListener('resize',size);addEventListener('hashchange',open);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)play(false)});
+open();
+</script>
+</body>
+</html>
