@@ -1,0 +1,458 @@
+@BIO102|1|Algae|Algae|photosynthesis, food chains, cell structure
+spine Pigment decides the division of an alga. || Algae are sorted by pigment. Learn the pigments first, and the divisions follow.
+## What an alga is
+l A simple, mostly aquatic organism that has chlorophyll and photosynthesises. || An alga is a simple, mostly aquatic organism with chlorophyll. It makes its own food by photosynthesis.
+d algae || Some are single cells, like Chlamydomonas and the diatoms. Some are filaments, like Spirogyra. The kelps are large and many-celled.
+l All are eukaryotes, **except the blue-green algae**, which are bacteria. || All are eukaryotes, with one exception. The blue-green algae are bacteria.
+## Pigments and divisions
+t Division|Pigments besides chlorophyll a|| Every division has chlorophyll a. What is added to it gives the colour and the name.
+r Chlorophyta, green|chlorophyll b || Green algae add chlorophyll b, the same pair found in land plants.
+r Euglenophyta|chlorophyll b || Euglena has the same pair.
+r Phaeophyta, brown|chlorophyll c, fucoxanthin || Brown algae add chlorophyll c and fucoxanthin.
+r Bacillariophyta, diatoms|chlorophyll c, fucoxanthin || So do the diatoms, which look golden brown.
+r Rhodophyta, red|phycoerythrin, phycocyanin || Red algae carry phycoerythrin and phycocyanin.
+r Cyanobacteria, blue-green|phycocyanin, phycoerythrin || Blue-green algae carry the same two, with phycocyanin usually the stronger.
+n Euglenophyta has about 18 species.|Current counts are far higher, near 1000. || An annotation. The notes give eighteen species of Euglena-type algae. Current counts are near one thousand.
+## When two share a pigment
+s Pigment first. Then ask what it stores, and where. || Two pairs share the same pigments. Food store and cell wall separate them.
+t Division|Food store|Wall|| 
+r Green|starch, inside the chloroplast|cellulose || Green algae store starch inside the chloroplast.
+r Euglenoid|paramylon|none; a flexible pellicle || Euglena stores paramylon and has no cell wall.
+r Brown|laminarin|cellulose and alginic acid || Brown algae store laminarin.
+r Diatom|chrysolaminarin, oil|silica, called a frustule || Diatoms have a wall of silica, called the frustule.
+r Red|starch, outside the chloroplast|cellulose and agar or carrageenan || Red algae store starch outside the chloroplast.
+## Exceptions examiners use
+l **Red algae** have no flagella at any stage. || Red algae have no flagella at any stage of life.
+l **Euglena** feeds by photosynthesis in light, and by taking in food in the dark. || Euglena photosynthesises in light, and takes in ready-made food in the dark.
+l **Anabaena** fixes nitrogen in thick-walled cells called heterocysts. || Anabaena fixes nitrogen in special cells called heterocysts.
+l **Haematococcus**, a green alga, turns red under stress. The pigment is astaxanthin. || Haematococcus is a green alga that turns red under stress.
+n The notes call diatoms brown algae.|They share pigments with the brown algae, but form their own division, Bacillariophyta. || An annotation. The notes call diatoms brown algae. They share pigments with that group, but have their own division.
+## How algae reproduce
+l **Asexual:** binary fission, fragmentation, spores made by mitosis. || Asexual reproduction is by fission, by fragments breaking off, or by spores made by mitosis.
+l **Sexual:** gametes fuse to a diploid zygote. Meiosis returns the number to haploid. || In sexual reproduction, gametes fuse to a diploid zygote. Meiosis then restores the haploid number.
+## Uses, by substance
+t Substance|From|Use|| Uses are easier to keep when tied to the substance.
+r Agar|Gelidium, Gracilaria|culture media || Agar, from red algae, sets culture media.
+r Alginic acid|Laminaria|thickener, stabiliser in ice cream || Alginic acid, from Laminaria, thickens food and steadies ice cream.
+r Iodine|Laminaria|treating iodine deficiency, goitre || Laminaria is also rich in iodine.
+r Oil|Botryococcus, diatoms|fuel research || Botryococcus produces hydrocarbons that can be made into fuel.
+r Whole plant|Porphyra|food, sushi wrap || Porphyra is eaten.
+## Questions
+q An alga has chlorophyll a and c, fucoxanthin, and a wall of silica. Name the division. || An alga has chlorophyll a and c, fucoxanthin, and a silica wall. Name the division.
+a Bacillariophyta, the diatoms. Brown algae share the pigments, but their wall is cellulose. || Bacillariophyta, the diatoms. The silica wall rules out the brown algae.
+q Starch is found outside the chloroplast and no flagella are ever seen. Which division? || Starch lies outside the chloroplast, and no flagella are ever seen. Which division?
+a Rhodophyta, the red algae. || Rhodophyta, the red algae.
+## Working backwards
+q A pond sample is Chlorophyta. State its two chlorophylls, its food store, and where the store is kept. || Now in reverse. A pond sample is Chlorophyta. State its chlorophylls, its food store, and where the store is kept.
+a Chlorophylls a and b. Starch, inside the chloroplast. || Chlorophylls a and b. Starch, inside the chloroplast.
+q True or false: every alga is a eukaryote. || True or false. Every alga is a eukaryote.
+a False. Blue-green algae are prokaryotes. || False. The blue-green algae are prokaryotes.
+## Facts to keep
+t Division|Look for|| These are the facts to keep.
+r Green|a, b; starch inside chloroplast || 
+r Euglenoid|a, b; paramylon; no wall || 
+r Brown|a, c, fucoxanthin; laminarin || 
+r Diatom|a, c, fucoxanthin; silica wall || 
+r Red|phycoerythrin; starch outside; no flagella || 
+r Blue-green|prokaryote; heterocysts in some || 
+
+@BIO102|2|Fungi|Fungi|enzymes, plant disease, cell walls
+spine A fungus digests its food outside its body, then absorbs it. || A fungus digests food outside its body, then absorbs it. Its structure follows from that.
+## What a fungus is
+t Feature|Fungus|Green plant|| Compare a fungus with a green plant.
+r Chlorophyll|none|present || A fungus has no chlorophyll, so it cannot make its own food.
+r Nutrition|heterotrophic|autotrophic || It is a heterotroph.
+r Cell wall|chitin|cellulose || Its wall is made of chitin.
+r Carbohydrate store|glycogen|starch || It stores glycogen, as animals do.
+l Fungi are eukaryotes. They reproduce by spores. The study of fungi is **mycology**. || Fungi are eukaryotes that reproduce by spores. Their study is called mycology.
+## The body
+l **Hypha:** one tubular thread. **Mycelium:** the whole mass of threads. || One thread is a hypha. The whole mass is the mycelium.
+d hyphae || Some hyphae are divided by cross walls called septa, as in Penicillium. Mucor has no septa, so its many nuclei share one cytoplasm.
+l **Exception:** yeast is a single cell and has no hyphae. || Yeast is the exception. It is a single cell.
+## How it feeds
+e Enzyme out -> food digested -> soluble product absorbed || The hypha releases enzymes. The food is digested outside. The soluble products are absorbed through the wall.
+t Enzyme|Digests|| Each enzyme is named after what it digests.
+r Amylase|starch || 
+r Lipase|lipids || 
+r Protease|proteins || 
+r Cellulase|cellulose of plant walls || 
+r Pectinase|pectin between plant cells || Pectinase breaks the layer between plant cells, which causes soft rot.
+n Parasites kill cells with the aid of cellulose, which digests the walls.|The enzyme is **cellulase**. Cellulose is the wall material that it digests. || An annotation. The notes print cellulose as the enzyme. The enzyme is cellulase. Cellulose is what it digests.
+## Dead food or living host
+l **Saprotroph:** feeds on dead matter. Penicillium, Mucor. || A saprotroph feeds on dead matter.
+l **Parasite:** feeds on a living host. || A parasite feeds on a living host. There are two kinds.
+t Parasite|Host must be alive?|Examples|| Ask one question. Must the host stay alive?
+r Obligate|yes; usually does not kill it|rusts, smuts, mildews || An obligate parasite needs a living host, so it does not normally kill it.
+r Facultative|no; kills, then feeds on the remains|Pythium, Phytophthora || A facultative parasite can kill the host and live on the remains.
+## Diseases to know
+t Fungus|Disease|| Four names come up often.
+r Pythium|damping off of seedlings || Pythium causes damping off of seedlings.
+r Phytophthora|potato blight || Phytophthora causes potato blight.
+r Candida albicans|thrush, in humans || Candida albicans causes thrush in humans.
+r Rusts and smuts|diseases of cereals || Rusts and smuts attack cereals.
+n Pythium and Phytophthora are listed as fungi.|Their walls are cellulose, not chitin. Many books now class them as **oomycetes**. || An annotation. The notes list Pythium and Phytophthora as fungi. Their walls are cellulose, so many books now place them outside the true fungi.
+## Uses
+t Fungus|Use|| Now the useful ones.
+r Saccharomyces|bread, alcohol, the enzyme invertase || Yeast is used for bread, alcohol and the enzyme invertase.
+r Penicillium|the antibiotic penicillin || Penicillium gives penicillin.
+r Aspergillus niger|citric and gluconic acids || Aspergillus niger gives organic acids.
+r Soil fungi|decay, which returns nutrients || Soil fungi break down dead matter and return its nutrients.
+## Questions
+q A fungus feeds on a cereal leaf for weeks. The leaf stays alive. Which kind of parasite is it? || A fungus feeds on a cereal leaf for weeks, and the leaf stays alive. Which kind of parasite is it?
+a Obligate. It needs a living host. || Obligate. It needs a living host.
+q A hypha has many nuclei and no cross walls. Name the condition and one example. || A hypha has many nuclei and no cross walls. Name the condition, and one example.
+a Non-septate, also called aseptate. Mucor. || Non-septate. Mucor.
+## Working backwards
+q A carrot turns to mush. Which enzyme acted first, and on what? || Now from effect to cause. A carrot turns to mush. Which enzyme acted first, and on what?
+a Pectinase, on the middle lamella that holds the cells together. || Pectinase, on the middle lamella that holds the cells together.
+q Fill the gap: fungi store carbohydrate as ______ and have walls of ______. || Fill the gaps. Fungi store carbohydrate as what, and have walls of what?
+a Glycogen; chitin. || Glycogen, and chitin.
+## Facts to keep
+t Term|Meaning|| These are the facts to keep.
+r Hypha, mycelium|one thread; the whole mass || 
+r Septate|hyphae with cross walls: Penicillium || 
+r Non-septate|no cross walls: Mucor || 
+r Wall and store|chitin; glycogen || 
+r Obligate parasite|needs a living host || 
+r Facultative parasite|can live on the dead host || 
+
+@BIO102|3|Bacteria: structure|Bacteria-Structure|microscopy, cell theory, antibiotics
+spine A bacterium has no nucleus and no membrane-bound organelles. || A bacterium has no nucleus and no membrane-bound organelles. Every other difference starts there.
+## Prokaryote and eukaryote
+t Feature|Prokaryote|Eukaryote|| Compare the two cell types.
+r Nucleus|none; nucleoid|present || A prokaryote has a nucleoid, not a nucleus.
+r DNA|one circular chromosome|several linear, with histones || Its DNA is usually one circular chromosome.
+r Ribosomes|70S|80S, and 70S in organelles || Its ribosomes are seventy S. A eukaryote's are eighty S, but its mitochondria and chloroplasts also have seventy S.
+r Organelles|none with membranes|mitochondria, Golgi, ER || 
+r Flagellum|protein flagellin|microtubules, 9 + 2 || Its flagellum is made of flagellin, not of microtubules.
+r Division|binary fission|mitosis || It divides by binary fission.
+n One version of the notes prints 9 + 2 microtubules under prokaryotes.|The 9 + 2 pattern belongs to eukaryotes. The 2025 version corrects this. || An annotation. One version of the notes prints the nine plus two pattern under prokaryotes. It belongs to eukaryotes.
+## The bacterial cell
+d bcell || From outside in: a rigid cell wall, then the membrane. The nucleoid holds the circular D N A. A plasmid is a small extra ring. Ribosomes make protein. The flagellum moves the cell.
+l **Mesosome:** infolded membrane described in many notes. **Capsule:** outer layer that resists phagocytosis. || Some cells also have a capsule, which resists being engulfed by white blood cells.
+n Mesosomes carry respiratory enzymes and help division.|Many microbiologists now treat mesosomes as an effect of preparing cells for the electron microscope. || An annotation. The notes give mesosomes a role in respiration. Many microbiologists now see them as an effect of preparing the cell for the microscope.
+## The wall: Gram's division
+l The wall is **peptidoglycan**: chains of two sugars, NAG and NAM, joined by peptides. || The wall is made of peptidoglycan: sugar chains joined by peptides.
+d gram || Gram-positive walls are thick peptidoglycan. Gram-negative walls are thin, with an outer membrane that carries lipopolysaccharide.
+l **Teichoic acid:** Gram-positive only. **LPS, an endotoxin:** Gram-negative only. || Teichoic acid is found in Gram-positive walls. Lipopolysaccharide, an endotoxin, is found in Gram-negative ones.
+l Wall fully removed: **protoplast**. Wall damaged: **spheroplast**. || With no wall, the cell is a protoplast. With a damaged wall, a spheroplast.
+## Shape
+d shapes || Shape gives the first name. A coccus is a sphere. A bacillus is a rod. A vibrio is a comma. A spirillum is a rigid spiral, and a spirochaete is a flexible one.
+l **Exception:** Mycoplasma has no cell wall, so it has no fixed shape. || Mycoplasma has no cell wall, so it has no fixed shape.
+## Arrangement
+d arrange || Cocci also take names from how they stay together after dividing. Pairs, chains, fours, eights and clusters.
+l The planes of division decide it. One plane gives chains. Three regular planes give eights. Irregular planes give clusters. || The planes of division decide the pattern.
+## Flagella and pili
+d flag || One flagellum is monotrichous. A tuft at one end is lophotrichous. Both ends is amphitrichous. All over is peritrichous.
+l **Pili** are shorter and thinner. They attach the cell, and the sex pilus joins two cells in conjugation. They do not swim. || Pili are shorter. They attach cells, or join them in conjugation. They are not for movement.
+## Microscopes
+t Microscope|How it shows the cell|| Four microscopes are named in the course.
+r Light, compound|two sets of lenses; stained cells || 
+r Phase contrast|refractive index becomes contrast; living cells || Phase contrast shows living cells without stain.
+r Dark field|scattered light on black; thin spirochaetes || Dark field shows very thin cells, such as spirochaetes.
+r Electron|electron beam in a vacuum; fine structure || The electron microscope needs a vacuum, because gas molecules scatter electrons.
+## Questions
+q Spheres in clusters, formed by division in irregular planes. Name the arrangement. || Spheres in clusters. Name the arrangement.
+a Staphylococci. || Staphylococci.
+q Why does penicillin harm bacteria but not human cells? || Why does penicillin harm bacteria but not human cells?
+a It blocks the making of peptidoglycan. Human cells have none. || It blocks the making of peptidoglycan, and human cells have none.
+## Working backwards
+q A cell wall contains lipopolysaccharide. State its Gram reaction and the thickness of its peptidoglycan. || In reverse. A wall contains lipopolysaccharide. State its Gram reaction and the thickness of its peptidoglycan.
+a Gram-negative. Thin. || Gram-negative, and thin.
+q A bacterium is 2 µm long. In a photograph it is 30 mm long. Find the magnification. || A bacterium is two micrometres long. In a photograph it is thirty millimetres. Find the magnification.
+a 30 mm = 30 000 µm. 30 000 ÷ 2 = **× 15 000** || Thirty millimetres is thirty thousand micrometres. Divide by two. Fifteen thousand times.
+## Facts to keep
+t Look for|It means|| These are the facts to keep.
+r 70S, nucleoid|prokaryote || 
+r Thick peptidoglycan, teichoic acid|Gram-positive || 
+r Outer membrane, LPS|Gram-negative || 
+r Chains, clusters|strepto-, staphylo- || 
+r Tuft at one end|lophotrichous || 
+r No cell wall|Mycoplasma || 
+
+@BIO102|4|Bacteria: growth|Bacteria-Growth|logarithms, food storage, antibiotics
+spine Growth of bacteria means a rise in the number of cells. || For bacteria, growth means a rise in the number of cells.
+## Binary fission
+l One cell copies its DNA, lengthens, and divides into two equal cells. || One cell copies its D N A and divides into two.
+f N = N_0 \times 2^{n} || Each generation doubles the number. N equals N nought times two to the power n.
+f n = \frac{\text{time}}{\text{generation time}} || Here n is the time divided by the generation time.
+l True sexual reproduction is absent. Genes still move by **conjugation, transformation and transduction**. || There is no true sexual reproduction, but genes still move between cells in three ways.
+t Method|DNA arrives by|| 
+r Conjugation|contact, through a sex pilus || Conjugation needs contact.
+r Transformation|uptake of free DNA || Transformation takes up free D N A.
+r Transduction|a bacteriophage || Transduction uses a virus as the carrier.
+## The growth curve
+d growth || Place cells in fresh liquid medium and count the living ones. First the lag phase. Then the log phase. Then stationary. Then decline.
+## What happens in each phase
+t Phase|Number|Cells|| Know the reason for each phase.
+r Lag|steady|adapt and enlarge; largest at its end || In lag, cells adapt and enlarge, but do not yet divide.
+r Log|doubles at a constant rate|small, stain evenly || In log, division is fastest and constant.
+r Stationary|births equal deaths|spores, exotoxins, antibiotics || In stationary, food runs low and waste builds up. New cells equal dying cells.
+r Decline|falls|abnormal shapes || In decline, more cells die than form.
+l **Total count** includes dead cells. **Viable count** counts only cells able to divide. || A total count includes dead cells. A viable count does not.
+## Oxygen
+t Group|Oxygen|Example|| Bacteria are grouped by what oxygen does to them.
+r Obligate aerobe|must have it|Mycobacterium tuberculosis || 
+r Facultative anaerobe|grows with or without|most of medical importance || Most bacteria of medical importance are facultative anaerobes.
+r Microaerophile|a little only|Campylobacter || 
+r Obligate anaerobe|harmed by it|Clostridium || Clostridium is harmed by oxygen.
+n Vibrio cholerae is given as an obligate aerobe.|It can also grow without oxygen, so most textbooks class it as a facultative anaerobe. || An annotation. The notes give Vibrio cholerae as an obligate aerobe. Most textbooks class it as a facultative anaerobe.
+## Temperature
+t Group|Best temperature|| Temperature gives three groups.
+r Psychrophile|below 20 °C || Psychrophiles grow best below twenty degrees.
+r Mesophile|25 to 40 °C || Mesophiles, twenty-five to forty. Those that infect humans are here.
+r Thermophile|55 to 80 °C || Thermophiles, fifty-five to eighty.
+l Most disease-causing bacteria prefer pH 7.2 to 7.6. || Most disease-causing bacteria prefer a p H of about seven point two to seven point six.
+## Food and energy
+t Term|Source|| Two pairs of terms describe nutrition.
+r Phototroph|energy from light || Phototroph and chemotroph describe the energy source.
+r Chemotroph|energy from chemical reactions || 
+r Autotroph|carbon from carbon(IV) oxide || Autotroph and heterotroph describe the carbon source.
+r Heterotroph|carbon from organic compounds || 
+## Endospores
+l An endospore resists heat, drying and chemicals. || An endospore resists heat, drying and chemicals.
+l **It is not reproduction.** One cell forms one spore, and one spore gives one cell. || It is not reproduction. One cell forms one spore, and one spore gives one cell.
+## Question one
+q 100 cells divide every 20 minutes. How many are there after 2 hours? || One hundred cells divide every twenty minutes. How many after two hours?
+f n = \frac{120}{20} = 6 || Six generations.
+f N = 100 \times 2^{6} = 6400 || One hundred times sixty-four. Six thousand four hundred cells.
+## Working backwards
+q 50 cells become 3200 in 3 hours of log phase. Find the generation time. || In reverse. Fifty cells become three thousand two hundred in three hours. Find the generation time.
+f 2^{n} = \frac{3200}{50} = 64 = 2^{6} || The number rose sixty-four times. That is two to the power six.
+f \text{Generation time} = \frac{180\ \text{min}}{6} = 30\ \text{min} || One hundred and eighty minutes, divided by six. Thirty minutes.
+l **Trap:** the formula holds only in the log phase. || The formula holds only in the log phase.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Order|lag, log, stationary, decline || 
+r Largest cells|end of lag || 
+r Spores, antibiotics|stationary || 
+r Doubling|N = N₀ × 2ⁿ, log phase only || 
+r Mesophile|25 to 40 °C || 
+r Endospore|survival, not reproduction || 
+
+@BIO102|5|Bryophytes|Bryophytes|alternation of generations, soil, water transport
+spine In bryophytes the green plant is the gametophyte, and it needs water to reproduce. || In a bryophyte the green plant is the gametophyte. It needs water to reproduce.
+## What a bryophyte is
+l Small land plants with **no true roots, stems or leaves**, and no xylem or phloem. || Bryophytes are small land plants with no xylem or phloem. So they have no true roots, stems or leaves.
+l **Rhizoids** fix the plant to the ground. || Rhizoids fix the plant to the ground.
+l They survive drying and revive when wetted. The term is **poikilohydric**. || They can dry out and revive when wetted. The term is poikilohydric.
+l They form an embryo, so they are the simplest **embryophytes**. || They form an embryo, so they are placed with the land plants.
+n The power to revive after drying is called poikilothermic.|Poikilothermic refers to body temperature. The word for water content is **poikilohydric**. || An annotation. The notes print poikilothermic. That word is about temperature. The word for drying is poikilohydric.
+## The three classes
+t Class|Common name|Examples|| There are three classes.
+r Hepaticopsida|liverworts|Marchantia, Riccia || Liverworts, such as Marchantia.
+r Anthocerotopsida|hornworts|Anthoceros || Hornworts, such as Anthoceros.
+r Bryopsida|mosses|Funaria, Sphagnum, Polytrichum || And mosses, such as Funaria and Sphagnum.
+l Liverworts are often taken as the most primitive, and mosses as the most advanced. || Liverworts are usually described as the most primitive, and mosses as the most advanced.
+## Two plants in one
+d moss || The leafy plant below is the gametophyte. It is haploid. The stalk and capsule above are the sporophyte. It is diploid, and it depends on the gametophyte for food.
+## The life cycle
+d cymoss || The moss plant makes gametes by mitosis. The sperm swims to the egg. The zygote grows into the sporophyte. Meiosis in its capsule makes spores, and each spore grows into a new gametophyte.
+## The parts and their work
+t Part|Work|| Learn the parts by their work.
+r Antheridium|makes antherozoids, the sperm || The antheridium makes sperm.
+r Archegonium|makes and holds one egg || The archegonium holds one egg.
+r Foot|absorbs food from the gametophyte || The foot absorbs food from the parent.
+r Seta|raises the capsule || The seta raises the capsule.
+r Elaters|help scatter spores, in liverworts || Elaters twist as they dry, and help to scatter the spores.
+## Without gametes
+l **Marchantia** forms **gemmae** in small cups. Each grows into a new gametophyte. || Marchantia also reproduces asexually. Gemmae form in small cups, and each grows into a new plant.
+l Older parts of a thallus die, and the young branches live on as separate plants. || A thallus can also break up as its older parts die.
+n Marchantia produces small cups known as gemmae.|The cups are gemma cups. The gemmae are the small bodies inside them. || An annotation. The notes call the cups gemmae. The gemmae are the small bodies inside the cups.
+## Where they grow
+t Habitat|Term|Example|| Habitat terms are often tested.
+r On rock|saxicolous|Porella || Saxicolous means on rock.
+r On bark|corticolous|Frullania || Corticolous, on bark.
+r On leaves|epiphyllous|Radula || Epiphyllous, on leaves.
+r In fresh water|aquatic|Riccia fluitans || 
+r In bogs|bog moss|Sphagnum || Sphagnum grows in bogs.
+## Why they matter
+l **Pioneers:** they colonise bare rock and start soil. || They colonise bare rock and help to form soil.
+l **Soil:** dense mats hold water and slow erosion. || Their mats hold water and slow erosion.
+l **Sphagnum:** absorbs water, slows microbes, used in dressings; its peat is a fuel. || Sphagnum absorbs large amounts of water, and was used to dress wounds.
+l **Indicators:** some species die where air or water is polluted. || Some species show pollution by disappearing.
+## Questions
+q A moss leaf cell has 14 chromosomes. How many are in the seta, a spore, and an antherozoid? || A moss leaf cell has fourteen chromosomes. How many are in the seta, a spore and a sperm?
+a The leaf is gametophyte, so n = 14. Seta: 28. Spore: 14. Antherozoid: 14. || The leaf is gametophyte, so n is fourteen. The seta has twenty-eight. The spore and the sperm have fourteen.
+q Why can bryophytes not reproduce sexually in dry conditions? || Why can they not reproduce sexually in dry conditions?
+a The flagellated antherozoid must swim through a film of water to the egg. || The sperm must swim through a film of water to the egg.
+## Working backwards
+q A capsule cell has 36 chromosomes before meiosis. How many are in a rhizoid cell? || In reverse. A capsule cell has thirty-six chromosomes before meiosis. How many are in a rhizoid?
+a 2n = 36, so n = 18. The rhizoid is gametophyte: **18**. || Two n is thirty-six, so n is eighteen. The rhizoid is gametophyte. Eighteen.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Main plant|gametophyte, n || 
+r Sporophyte|foot, seta, capsule; 2n; dependent || 
+r Conducting tissue|no xylem or phloem || 
+r Classes|liverworts, hornworts, mosses || 
+r Fertilisation|needs water || 
+r Gemmae|asexual, Marchantia || 
+
+@BIO102|6|Pteridophytes|Pteridophytes|alternation of generations, xylem and phloem, nitrogen fixation
+spine Ferns have xylem and phloem but no seeds. || Ferns and their relatives have xylem and phloem, but no seeds.
+## Where they stand
+t Group|Vascular tissue|Seeds|| Two questions place every land plant. Vascular tissue, and seeds.
+r Bryophytes|no|no || Bryophytes have neither.
+r Pteridophytes|yes|no || Pteridophytes have vascular tissue only.
+r Spermatophytes|yes|yes || Seed plants have both.
+l They are the **vascular cryptogams**. Their xylem usually has tracheids, not vessels. Their phloem has no companion cells. || They are called vascular cryptogams. Their xylem usually lacks vessels, and their phloem lacks companion cells.
+## The fern plant
+d fern || The large leafy fern is the sporophyte. Under its fronds are sori, groups of sporangia. The gametophyte is a small, heart-shaped prothallus.
+## The life cycle
+d cyfern || Compare this with the moss. Here the main plant is the diploid sporophyte. The spore grows into a prothallus, which makes the gametes. The sperm still has to swim.
+n The archegonium is the female gametophyte and produces the ovule.|It is an organ on the gametophyte, and holds an egg. Ovules are found only in seed plants. || An annotation. The notes call the archegonium a gametophyte that makes an ovule. It is an organ on the prothallus, and it holds an egg.
+## One kind of spore, or two
+t Type|Spores|Example|| Look at the spores.
+r Homosporous|one size|Lycopodium, Pteris || Homosporous plants make one size of spore.
+r Heterosporous|microspores and megaspores|Selaginella, Marsilea || Heterosporous plants make two. Small ones give male gametophytes, and large ones give female.
+l Heterospory matters because it is the step that leads to the seed. || Heterospory is the step that leads to the seed.
+## The four classes
+t Class|Common name|Mark|Example|| There are four classes.
+r Psilopsida|whisk fern|no true roots, forked stem|Psilotum || Psilopsida have rhizoids and a forked green stem.
+r Lycopsida|club moss|small leaves|Selaginella || Lycopsida are the club mosses.
+r Sphenopsida|horsetail|jointed stem, scale leaves|Equisetum || Sphenopsida are the horsetails.
+r Pteropsida|fern|large fronds|Dryopteris || Pteropsida are the ferns.
+## Uses
+t Plant|Use|| Tie each use to a plant.
+r Azolla|holds Anabaena, which fixes nitrogen in rice fields || Azolla carries Anabaena, which fixes nitrogen. It is used in rice fields.
+r Marsilea|starchy sporocarps are eaten || Marsilea is eaten for its starch.
+r Dryopteris|rhizome gave a drug against worms || Dryopteris gave a drug against intestinal worms.
+r Equisetum|takes up minerals; described as an indicator of gold || Equisetum is described as an indicator of gold.
+r Ferns|ornamentals; bind soil on slopes || 
+## Questions
+q A plant has xylem and phloem, and reproduces by spores. Name the group. || A plant has xylem and phloem, and reproduces by spores. Name the group.
+a Pteridophytes. || Pteridophytes.
+q A fern frond cell has 52 chromosomes. How many are in a prothallus cell and in the zygote? || A fern frond cell has fifty-two chromosomes. How many are in the prothallus, and in the zygote?
+a The frond is sporophyte, so 2n = 52. Prothallus: 26. Zygote: 52. || The frond is sporophyte, so two n is fifty-two. The prothallus has twenty-six. The zygote has fifty-two.
+l **Trap:** in a moss the green plant is n. In a fern it is 2n. || In a moss the green plant is n. In a fern it is two n.
+## Working backwards
+q Two spores, one large and one small, come from the same plant. Name the condition and give an example. || In reverse. One plant makes large and small spores. Name the condition, and one example.
+a Heterospory. Selaginella. || Heterospory. Selaginella.
+q True or false: a prothallus is diploid. || True or false. A prothallus is diploid.
+a False. It grows from a haploid spore by mitosis. || False. It grows from a haploid spore.
+## Facts to keep
+t Item|Bryophyte|Pteridophyte|| These are the facts to keep, side by side.
+r Main plant|gametophyte, n|sporophyte, 2n || 
+r Vascular tissue|absent|present || 
+r Anchorage|rhizoids|true roots || 
+r Water for sperm|needed|needed || 
+r Seeds|none|none || 
+
+@BIO102|7|Seed plants|Seed-Plants|flower structure, meiosis, food crops
+spine Is the ovule bare, or enclosed in an ovary? || One question divides the seed plants. Is the ovule bare, or enclosed in an ovary?
+## Bare or enclosed
+d ovule || In a gymnosperm the ovule sits bare on a scale. In an angiosperm it is enclosed in an ovary, and the ovary becomes the fruit.
+l Seed plants are **spermatophytes**. The gametophyte is now very small and lives inside the sporophyte. || Seed plants are the spermatophytes. Their gametophytes are tiny, and live inside the sporophyte.
+## Gymnosperms
+t Group|Example|| Four groups are living today.
+r Cycads|Cycas || The cycads look like palms.
+r Conifers|Pinus, Cupressus || The conifers are the largest group.
+r Ginkgo|Ginkgo biloba, one species || Ginkgo has one living species.
+r Gnetophytes|Gnetum, Ephedra, Welwitschia || The gnetophytes include Gnetum, eaten in Nigeria as okazi or afang.
+## What differs
+t Feature|Gymnosperm|Angiosperm|| Compare the two.
+r Reproductive part|cones|flowers || 
+r Seed|naked|inside a fruit || 
+r Xylem|tracheids; vessels only in gnetophytes|vessels and tracheids || Gymnosperm xylem usually has no vessels.
+r Pollination|mostly wind|wind, insects, other animals || Gymnosperms are mostly pollinated by wind.
+r Fertilisation|single|double || Fertilisation is double in angiosperms.
+r Food store of the seed|haploid, n|endosperm, 3n || So the food store differs. It is haploid in gymnosperms and triploid in angiosperms.
+n Three different ages are given for the first flowering plants: 125, 132 and 200 to 250 million years.|The first two come from fossils. The older ones are estimates from DNA. || An annotation. The notes give three ages for the first flowering plants. The younger ones come from fossils, and the older from D N A estimates.
+## Inside the ovule
+d sac || Meiosis gives four megaspores. Three die. The one left divides three times by mitosis, giving eight nuclei in seven cells. One sperm joins the egg, forming the embryo. The other joins the two polar nuclei, forming the endosperm.
+## Counting the sets
+t Tissue|Sets|| The number of sets is a favourite question.
+r Leaf, root, zygote, embryo|2n || Body cells, zygote and embryo are two n.
+r Egg, sperm, synergid, antipodal|n || Everything in the embryo sac before fertilisation is built from n.
+r Endosperm|3n || Endosperm is three n.
+n Angiosperms have triploid tissue; gymnosperms have haploid tissue.|This is true of the seed food store only. The plant body is 2n in both. || An annotation. The notes give angiosperm tissue as triploid. That is true of the endosperm only. The plant body is two n.
+## Monocots and eudicots
+t Feature|Monocot|Eudicot|| Angiosperms divide into two main groups.
+r Cotyledons|one|two || One seed leaf or two.
+r Leaf veins|parallel|network || 
+r Stem bundles|scattered|in a ring || Scattered bundles, or a ring.
+r Roots|fibrous|taproot || 
+r Flower parts|threes|fours or fives || Flower parts in threes, or in fours and fives.
+r Examples|maize, rice, palm|beans, mango, sunflower || 
+## Where the flowers are
+t Term|Meaning|Example|| Three terms describe where the sexes are.
+r Hermaphrodite|both in one flower|Hibiscus || 
+r Monoecious|separate flowers, same plant|maize || Monoecious, separate flowers on one plant. Maize.
+r Dioecious|separate plants|pawpaw || Dioecious, separate plants. Pawpaw.
+## Questions
+q A leaf cell of a bean has 22 chromosomes. How many are in the endosperm, a synergid and the embryo? || A bean leaf cell has twenty-two chromosomes. How many are in the endosperm, a synergid and the embryo?
+a n = 11. Endosperm: 33. Synergid: 11. Embryo: 22. || N is eleven. Endosperm, thirty-three. Synergid, eleven. Embryo, twenty-two.
+## Working backwards
+q The endosperm of a maize grain has 30 chromosomes. How many are in its pollen nucleus and its root cell? || In reverse. Maize endosperm has thirty chromosomes. How many are in a pollen nucleus, and in a root cell?
+a 3n = 30, so n = 10. Pollen: 10. Root: 20. || Three n is thirty, so n is ten. Pollen, ten. Root, twenty.
+q How many nuclei and how many cells are in a mature embryo sac? || How many nuclei, and how many cells, are in a mature embryo sac?
+a Eight nuclei, seven cells. The central cell holds two. || Eight nuclei, seven cells. The central cell holds two.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Gymnosperm|naked seed, cones, single fertilisation || 
+r Angiosperm|seed in fruit, flowers, double fertilisation || 
+r Embryo sac|1 egg, 2 synergids, 3 antipodals, 2 polar nuclei || 
+r Embryo|2n || 
+r Endosperm|3n || 
+r Monocot|one cotyledon, parallel veins, parts in threes || 
+
+@BIO102|8|Viruses|Viruses|DNA and RNA, vaccines, bacteria
+spine A virus is genetic material in a protein coat. It can multiply only inside a living cell. || A virus is genetic material in a protein coat. It multiplies only inside a living cell.
+## What a virus lacks
+l No cytoplasm, no ribosomes, no metabolism of its own. || A virus has no cytoplasm, no ribosomes and no metabolism of its own.
+l Size: about 20 to 350 nm. One complete particle is a **virion**. || Most are between twenty and three hundred and fifty nanometres. One complete particle is called a virion.
+l So it is an **obligate intracellular parasite**. || So it is called an obligate intracellular parasite.
+l Antibiotics that act on cell walls or 70S ribosomes have nothing to act on. || Antibiotics have no target in it. It has no cell wall and no ribosomes.
+## The parts
+t Part|Made of|Work|| Learn the parts.
+r Genome|DNA or RNA, not both|carries the instructions || The genome is D N A or R N A, not both.
+r Capsid|protein units, capsomeres|protects the genome || The capsid is a coat of protein units.
+r Envelope, in some|host membrane with viral protein|helps entry || Some have an envelope, taken from the host membrane.
+r Glycoproteins|protein with sugar|attach to the host receptor || Glycoproteins attach to the host.
+l **Enveloped viruses are the more fragile.** Soap and drying break the lipid. || Enveloped viruses are the more fragile, because soap and drying break the lipid layer.
+## Shape
+d virus || Three shapes. Icosahedral, with twenty triangular faces. Helical, a coil. And complex, such as a bacteriophage with a head and a tail.
+## How it multiplies
+l **1. Attachment** to a receptor on the host cell. || First, attachment to a receptor.
+l **2. Entry** by fusion, by being engulfed, or by injection. || Second, entry.
+l **3. Replication** of the genome and making of viral protein, using the host's ribosomes. || Third, the genome is copied, and the host's ribosomes make viral protein.
+l **4. Assembly** of new particles. || Fourth, assembly.
+l **5. Release** by bursting the cell or by budding. || Fifth, release, by bursting the cell or by budding from it.
+l The receptor explains **host specificity**: no matching receptor, no infection. || The receptor explains why a virus infects some hosts and not others.
+## Sorting by genome
+t Genome|Examples|| Ask two questions. D N A or R N A? One strand or two?
+r dsDNA|herpes, adenovirus, papilloma || Double-stranded D N A. Herpes viruses and adenoviruses.
+r ssDNA|parvovirus || Single-stranded D N A. Parvovirus.
+r dsRNA|reovirus || Double-stranded R N A. Reovirus.
+r ssRNA, positive|polio, hepatitis C, dengue, coronavirus || Positive single-stranded R N A. Polio and coronavirus.
+r ssRNA, negative|influenza, rabies, measles, mumps || Negative single-stranded R N A. Influenza, rabies and measles.
+## Positive and negative
+l **Positive sense:** the RNA is read directly as mRNA. || Positive sense R N A is read directly by the ribosome.
+l **Negative sense:** it must first be copied into a positive strand. || Negative sense R N A must first be copied into a positive strand.
+l **HIV** has RNA, but copies it into DNA with reverse transcriptase. || H I V has R N A, but copies it into D N A with the enzyme reverse transcriptase.
+## Who found what
+t Year|Person|Finding|| Dates and names.
+r 1892|Ivanovsky|tobacco mosaic agent passes a bacterial filter || Ivanovsky showed that the tobacco mosaic agent passes a filter that stops bacteria.
+r 1898|Beijerinck|it multiplies only in living cells; used the name virus || Beijerinck showed that it multiplies only in living cells.
+r 1915, 1917|Twort, d'Herelle|bacteriophages || Twort and d'Herelle found the bacteriophages.
+r 1935|Stanley|crystallised tobacco mosaic virus || Stanley crystallised the tobacco mosaic virus, as if it were a chemical.
+r 1930s|electron microscope|viruses seen directly || The electron microscope made viruses visible.
+n One version says viruses are unable to pass through bacterial filters.|They do pass through. That is how Ivanovsky detected them. || An annotation. One version of the notes says viruses cannot pass through bacterial filters. They do pass. That is how they were detected.
+## Questions
+q A virus has single-stranded RNA that ribosomes read at once. Is it positive or negative sense? Name one. || A virus has single-stranded R N A that ribosomes read at once. Positive or negative sense? Name one.
+a Positive sense. Poliovirus. || Positive sense. Poliovirus.
+q Why does hand washing with soap work well against influenza virus? || Why does soap work well against influenza virus?
+a Influenza is enveloped. Soap breaks its lipid envelope. || Influenza is enveloped, and soap breaks the lipid.
+## Working backwards
+q An agent passes a filter of 200 nm pores and grows only in living cells. What is it, and what is its largest likely width? || In reverse. An agent passes a filter with two hundred nanometre pores, and grows only in living cells. What is it?
+a A virus, under 200 nm. That is 0.2 µm. || A virus, less than two hundred nanometres wide. That is zero point two micrometres.
+q True or false: a virus may contain both DNA and RNA as its genome. || True or false. A virus may use both D N A and R N A as its genome.
+a False. One or the other. || False. One or the other.
+## Facts to keep
+t Item|Fact|| These are the facts to keep.
+r Genome|DNA or RNA, never both || 
+r Coat|capsid, made of capsomeres || 
+r Cycle|attach, enter, replicate, assemble, release || 
+r Shapes|icosahedral, helical, complex || 
+r Negative RNA|influenza, rabies, measles || 
+r Phage|virus of bacteria || 

@@ -1,5 +1,6 @@
 <script lang="ts">
 	import type { PageData } from './$types';
+	import YearDeck from '$lib/components/home/YearDeck.svelte';
 
 	export let data: PageData;
 
@@ -12,12 +13,6 @@
 	let newCourseYear = activeYear;
 	let submitting = false;
 	let submitMessage = '';
-
-	const kindLabel: Record<string, string> = {
-		core: 'Core',
-		elective: 'Elective',
-		extra_credit: 'Extra credit'
-	};
 
 	async function submitCourse() {
 		if (!newCourseName.trim()) return;
@@ -49,50 +44,12 @@
 	}
 </script>
 
-<div class="wrap faculty-context--{data.faculty.slug}">
-	<div class="breadcrumb">
-		<a href="/faculties">Faculties</a><span class="sep">/</span>
-		<a href="/faculties/{data.faculty.slug}">{data.faculty.name}</a><span class="sep">/</span>
-		<span class="current">{data.department.name}</span>
-	</div>
+<svelte:head><title>{data.department.name} | Grant App CGPA</title></svelte:head>
 
-	<h1 class="page-title">{data.department.name}</h1>
-
-	{#if data.years.length === 0}
-		<p class="empty-state">No courses listed yet for this department.</p>
-	{:else}
-		<div class="year-tabs">
-			{#each data.years as y}
-				<button
-					type="button"
-					class="year-tab"
-					class:active={activeYear === y.year}
-					on:click={() => (activeYear = y.year)}
-				>
-					Year {y.year}
-				</button>
-			{/each}
-		</div>
-
-		{#each data.years as y}
-			{#if activeYear === y.year}
-				<ul class="course-list">
-					{#each y.courses as course}
-						<li>
-							<a
-								href="/faculties/{data.faculty.slug}/{data.department.slug}/{course.slug}"
-								class="course-row"
-							>
-								<span class="course-name">{course.name}</span>
-								{#if course.code}<span class="course-code">{course.code}</span>{/if}
-								<span class="course-kind kind-{course.kind}">{kindLabel[course.kind]}</span>
-							</a>
-						</li>
-					{/each}
-				</ul>
-			{/if}
-		{/each}
-	{/if}
+<div class="page">
+	<h1>{data.department.name}</h1>
+	<p class="lead">{data.faculty.name}</p>
+	{#key data.department.slug}<YearDeck programme={data.programme} />{/key}
 
 	{#if !showAddForm}
 		<button class="btn btn-secondary" on:click={() => { showAddForm = true; newCourseYear = activeYear; }}>
@@ -143,122 +100,8 @@
 </div>
 
 <style>
-	.wrap {
-		max-width: 900px;
-		margin: 0 auto;
-		padding: 2rem;
-	}
-
-	.breadcrumb {
-		font-size: 0.8rem;
-		color: var(--muted);
-		margin-bottom: 1rem;
-	}
-
-	.breadcrumb a {
-		color: var(--muted);
-	}
-
-	.sep {
-		margin: 0 0.4rem;
-	}
-
-	.current {
-		color: var(--text);
-	}
-
-	.page-title {
-		font-size: clamp(1.75rem, 4vw, 2.25rem);
-		letter-spacing: -0.03em;
-		margin-bottom: 1.5rem;
-	}
-
-	.empty-state {
-		color: var(--muted);
-		padding: 2rem 0;
-		text-align: center;
-	}
-
-	.year-tabs {
-		display: flex;
-		gap: 0.5rem;
-		flex-wrap: wrap;
-		margin-bottom: 1.25rem;
-	}
-
-	.year-tab {
-		padding: 0.4rem 0.9rem;
-		border-radius: 999px;
-		border: 1px solid var(--border-2);
-		background: var(--surface);
-		color: var(--muted);
-		font-size: 0.82rem;
-		cursor: pointer;
-	}
-
-	.year-tab.active {
-		border-color: var(--accent);
-		color: var(--text);
-		background: var(--accent-dim);
-	}
-
-	.course-list {
-		list-style: none;
-		padding: 0;
-		margin: 0 0 1.5rem;
-	}
-
-	.course-row {
-		display: flex;
-		align-items: center;
-		gap: 0.6rem;
-		padding: 0.9rem 1rem;
-		border-bottom: 1px solid var(--border);
-		border-left: 3px solid transparent;
-		color: var(--text);
-		text-decoration: none;
-		transition: border-color 0.15s ease, background 0.15s ease;
-	}
-
-	.course-row:hover {
-		border-left-color: var(--accent);
-		background: var(--accent-dim);
-	}
-
-	.course-name {
-		font-weight: 600;
-		flex: 1;
-	}
-
-	.course-code {
-		font-family: var(--font-mono);
-		font-size: 0.75rem;
-		color: var(--muted);
-	}
-
-	.course-kind {
-		font-size: 0.7rem;
-		padding: 0.15rem 0.5rem;
-		border-radius: 999px;
-		text-transform: uppercase;
-		letter-spacing: 0.04em;
-	}
-
-	.kind-core {
-		background: var(--accent-dim);
-		color: var(--accent);
-	}
-
-	.kind-elective {
-		background: var(--surface-2);
-		color: var(--muted);
-	}
-
-	.kind-extra_credit {
-		background: var(--surface-2);
-		color: var(--muted);
-	}
-
+	h1, .lead { text-align: center; }
+	.page > .btn { margin-top: 1.25rem; }
 	.add-course-form {
 		margin-top: 1rem;
 		padding: 1.25rem;
@@ -277,7 +120,7 @@
 	}
 
 	.form-note {
-		font-size: 0.8rem;
+		font-size: 0.95rem;
 		color: var(--muted);
 		margin: -0.4rem 0 0.2rem;
 	}
@@ -286,7 +129,7 @@
 		display: flex;
 		flex-direction: column;
 		gap: 0.3rem;
-		font-size: 0.82rem;
+		font-size: 0.95rem;
 		color: var(--muted);
 	}
 
@@ -306,13 +149,8 @@
 	}
 
 	.submit-message {
-		font-size: 0.82rem;
+		font-size: 0.95rem;
 		color: var(--muted);
 	}
 
-	@media (max-width: 480px) {
-		.wrap {
-			padding: 1.2rem;
-		}
-	}
 </style>

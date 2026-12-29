@@ -260,6 +260,518 @@
       ],
       "difficulty": 2,
       "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "In the anatomical position the palms face",
+      "options": [
+        {
+          "id": "a",
+          "text": "upwards"
+        },
+        {
+          "id": "b",
+          "text": "towards the thighs"
+        },
+        {
+          "id": "c",
+          "text": "forwards"
+        },
+        {
+          "id": "d",
+          "text": "backwards"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The body stands upright with the arms at the sides and the palms facing forwards.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "A plane that divides the body into left and right parts is",
+      "options": [
+        {
+          "id": "a",
+          "text": "sagittal"
+        },
+        {
+          "id": "b",
+          "text": "transverse"
+        },
+        {
+          "id": "c",
+          "text": "coronal"
+        },
+        {
+          "id": "d",
+          "text": "oblique"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The coronal plane separates front from back, and the transverse plane separates upper from lower.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "A fracture of the surgical neck of the humerus may injure the",
+      "options": [
+        {
+          "id": "a",
+          "text": "axillary nerve"
+        },
+        {
+          "id": "b",
+          "text": "ulnar nerve"
+        },
+        {
+          "id": "c",
+          "text": "radial nerve"
+        },
+        {
+          "id": "d",
+          "text": "median nerve"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The axillary nerve winds around the surgical neck. The radial nerve lies in the spiral groove of the shaft.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Wrist drop follows damage to the",
+      "options": [
+        {
+          "id": "a",
+          "text": "musculocutaneous nerve"
+        },
+        {
+          "id": "b",
+          "text": "median nerve"
+        },
+        {
+          "id": "c",
+          "text": "ulnar nerve"
+        },
+        {
+          "id": "d",
+          "text": "radial nerve"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The radial nerve supplies the extensors of the wrist and fingers.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "The nerve compressed in carpal tunnel syndrome is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "radial nerve"
+        },
+        {
+          "id": "b",
+          "text": "axillary nerve"
+        },
+        {
+          "id": "c",
+          "text": "median nerve"
+        },
+        {
+          "id": "d",
+          "text": "ulnar nerve"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The median nerve passes under the flexor retinaculum. The ulnar nerve passes over it.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q014",
+      "prompt": "The four rotator cuff muscles are supraspinatus, infraspinatus, subscapularis and",
+      "options": [
+        {
+          "id": "a",
+          "text": "deltoid"
+        },
+        {
+          "id": "b",
+          "text": "latissimus dorsi"
+        },
+        {
+          "id": "c",
+          "text": "teres major"
+        },
+        {
+          "id": "d",
+          "text": "teres minor"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Teres major is not part of the cuff, because it does not blend with the shoulder capsule.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q015",
+      "prompt": "Winging of the scapula follows injury to the",
+      "options": [
+        {
+          "id": "a",
+          "text": "suprascapular nerve"
+        },
+        {
+          "id": "b",
+          "text": "long thoracic nerve"
+        },
+        {
+          "id": "c",
+          "text": "axillary nerve"
+        },
+        {
+          "id": "d",
+          "text": "thoracodorsal nerve"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The long thoracic nerve supplies serratus anterior, which holds the scapula against the chest wall.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q016",
+      "prompt": "The artery felt at the wrist when counting the pulse is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "cephalic artery"
+        },
+        {
+          "id": "b",
+          "text": "radial artery"
+        },
+        {
+          "id": "c",
+          "text": "ulnar artery"
+        },
+        {
+          "id": "d",
+          "text": "brachial artery"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It lies on the lateral side of the front of the wrist, over the lower end of the radius.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q017",
+      "prompt": "From lateral to medial, the structures in the femoral triangle are the femoral",
+      "options": [
+        {
+          "id": "a",
+          "text": "nerve, artery and vein"
+        },
+        {
+          "id": "b",
+          "text": "artery, nerve and vein"
+        },
+        {
+          "id": "c",
+          "text": "vein, artery and nerve"
+        },
+        {
+          "id": "d",
+          "text": "nerve, vein and artery"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The order is remembered from outside inwards: nerve, artery, vein. The nerve lies outside the femoral sheath.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q018",
+      "prompt": "Foot drop is most often caused by injury to the",
+      "options": [
+        {
+          "id": "a",
+          "text": "obturator nerve"
+        },
+        {
+          "id": "b",
+          "text": "common fibular nerve"
+        },
+        {
+          "id": "c",
+          "text": "femoral nerve"
+        },
+        {
+          "id": "d",
+          "text": "tibial nerve"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The common fibular (peroneal) nerve is exposed at the neck of the fibula and supplies the dorsiflexors.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q019",
+      "prompt": "The safest quadrant of the gluteal region for an intramuscular injection is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "lower outer"
+        },
+        {
+          "id": "b",
+          "text": "upper inner"
+        },
+        {
+          "id": "c",
+          "text": "upper outer"
+        },
+        {
+          "id": "d",
+          "text": "lower inner"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The sciatic nerve lies in the lower inner part, so the upper outer quadrant avoids it.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q020",
+      "prompt": "The anterior cruciate ligament stops the tibia from sliding",
+      "options": [
+        {
+          "id": "a",
+          "text": "backwards on the femur"
+        },
+        {
+          "id": "b",
+          "text": "forwards on the femur"
+        },
+        {
+          "id": "c",
+          "text": "sideways towards the fibula"
+        },
+        {
+          "id": "d",
+          "text": "sideways away from the fibula"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The posterior cruciate ligament stops backward movement.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q021",
+      "prompt": "The heart apex beat in an adult is normally felt in the left",
+      "options": [
+        {
+          "id": "a",
+          "text": "eighth intercostal space"
+        },
+        {
+          "id": "b",
+          "text": "third intercostal space"
+        },
+        {
+          "id": "c",
+          "text": "second intercostal space"
+        },
+        {
+          "id": "d",
+          "text": "fifth intercostal space"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It lies at the midclavicular line, about 9 cm from the midline.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q022",
+      "prompt": "An inhaled foreign body most often enters the right main bronchus because it is",
+      "options": [
+        {
+          "id": "a",
+          "text": "wider, longer and more horizontal"
+        },
+        {
+          "id": "b",
+          "text": "narrower, longer and more vertical"
+        },
+        {
+          "id": "c",
+          "text": "wider, shorter and more vertical"
+        },
+        {
+          "id": "d",
+          "text": "narrower, shorter and more horizontal"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The left main bronchus is longer and more horizontal, because it passes under the aortic arch.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q023",
+      "prompt": "The phrenic nerve arises mainly from spinal segments",
+      "options": [
+        {
+          "id": "a",
+          "text": "C3, C4 and C5"
+        },
+        {
+          "id": "b",
+          "text": "C8 and T1"
+        },
+        {
+          "id": "c",
+          "text": "C1, C2 and C3"
+        },
+        {
+          "id": "d",
+          "text": "C5, C6 and C7"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The phrenic nerve is the only motor supply of the diaphragm.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q024",
+      "prompt": "The brachial plexus is formed from the anterior rami of",
+      "options": [
+        {
+          "id": "a",
+          "text": "C1 to C4"
+        },
+        {
+          "id": "b",
+          "text": "C3 to C7"
+        },
+        {
+          "id": "c",
+          "text": "T1 to T4"
+        },
+        {
+          "id": "d",
+          "text": "C5 to T1"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "C1 to C4 form the cervical plexus.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
     }
   ]
 }

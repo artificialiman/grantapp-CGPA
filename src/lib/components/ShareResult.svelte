@@ -145,7 +145,7 @@
 	.note,
 	.file {
 		color: var(--muted);
-		font-size: 0.85rem;
+		font-size: 0.95rem;
 		line-height: 1.5;
 	}
 	.help {
@@ -157,7 +157,7 @@
 	}
 	.field span {
 		display: block;
-		font-size: 0.8rem;
+		font-size: 0.95rem;
 		margin-bottom: 0.25rem;
 	}
 	.field input {
@@ -176,7 +176,7 @@
 	}
 	.status {
 		margin-top: 0.75rem;
-		font-size: 0.88rem;
+		font-size: 0.95rem;
 		line-height: 1.5;
 	}
 	.status p {
@@ -187,6 +187,6 @@
 	}
 	.group {
 		margin: 0.75rem 0 0;
-		font-size: 0.88rem;
+		font-size: 0.95rem;
 	}
 </style>

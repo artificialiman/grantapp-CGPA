@@ -65,7 +65,7 @@
 	}
 	.count {
 		font-family: var(--font-mono);
-		font-size: 0.75rem;
+		font-size: 0.95rem;
 		color: var(--muted);
 		margin: 0.4rem 0 1.5rem;
 	}

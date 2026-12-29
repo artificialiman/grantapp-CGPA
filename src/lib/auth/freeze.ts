@@ -30,3 +30,30 @@ export function rememberProgramme(facultySlug: string, departmentSlug: string): 
 		// Cookies blocked: the demo still works, the programme just is not remembered.
 	}
 }
+
+/** Sign-out while frozen: the next person on this phone starts at the sign-up screen. */
+export function forgetProgramme(): void {
+	try {
+		document.cookie = `${PROGRAMME_COOKIE}=; path=/; max-age=0; samesite=lax`;
+		localStorage.removeItem('first_name');
+	} catch {
+		// Storage blocked: nothing was kept, so there is nothing to clear.
+	}
+}
+
+/** The name typed at sign-up, kept on this phone only, for the greeting. */
+export function rememberFirstName(fullName: string): void {
+	const first = fullName.trim().split(/\s+/)[0]?.slice(0, 24);
+	try {
+		if (first) localStorage.setItem('first_name', first);
+	} catch {
+		// Storage blocked: the greeting goes without a name.
+	}
+}
+export function firstName(): string {
+	try {
+		return localStorage.getItem('first_name') ?? '';
+	} catch {
+		return '';
+	}
+}

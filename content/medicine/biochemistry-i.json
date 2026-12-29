@@ -1,0 +1,777 @@
+{
+  "faculty_slug": "medicine",
+  "course_slug": "biochemistry-i",
+  "department_slugs": [
+    "human-medicine"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The bond that joins amino acids in a protein is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "ester bond"
+        },
+        {
+          "id": "b",
+          "text": "glycosidic bond"
+        },
+        {
+          "id": "c",
+          "text": "phosphodiester bond"
+        },
+        {
+          "id": "d",
+          "text": "peptide bond"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "A peptide bond forms between the carboxyl group of one amino acid and the amino group of the next.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The alpha helix of a protein is held together mainly by",
+      "options": [
+        {
+          "id": "a",
+          "text": "peptide bonds"
+        },
+        {
+          "id": "b",
+          "text": "ionic bonds"
+        },
+        {
+          "id": "c",
+          "text": "disulphide bonds"
+        },
+        {
+          "id": "d",
+          "text": "hydrogen bonds"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Hydrogen bonds form between the C=O of one residue and the N-H four residues along.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The amino acid that forms disulphide bridges is",
+      "options": [
+        {
+          "id": "a",
+          "text": "cysteine"
+        },
+        {
+          "id": "b",
+          "text": "methionine"
+        },
+        {
+          "id": "c",
+          "text": "glycine"
+        },
+        {
+          "id": "d",
+          "text": "serine"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Two cysteine side chains (-SH) are oxidised to form a disulphide bond. Methionine contains sulphur but has no free -SH group.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "At a pH equal to its isoelectric point, an amino acid",
+      "options": [
+        {
+          "id": "a",
+          "text": "carries a net negative charge"
+        },
+        {
+          "id": "b",
+          "text": "carries a net positive charge"
+        },
+        {
+          "id": "c",
+          "text": "carries no net charge"
+        },
+        {
+          "id": "d",
+          "text": "carries no charged groups"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "At the isoelectric point positive and negative charges balance, so the molecule does not move in an electric field.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "A competitive inhibitor changes enzyme kinetics by",
+      "options": [
+        {
+          "id": "a",
+          "text": "raising both Km and Vmax"
+        },
+        {
+          "id": "b",
+          "text": "lowering Vmax and leaving Km unchanged"
+        },
+        {
+          "id": "c",
+          "text": "lowering both Km and Vmax"
+        },
+        {
+          "id": "d",
+          "text": "raising Km and leaving Vmax unchanged"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Enough substrate can overcome a competitive inhibitor, so Vmax is still reached, but more substrate is needed.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Km is the substrate concentration at which",
+      "options": [
+        {
+          "id": "a",
+          "text": "the reaction rate is half of Vmax"
+        },
+        {
+          "id": "b",
+          "text": "the enzyme is fully saturated"
+        },
+        {
+          "id": "c",
+          "text": "the reaction is at equilibrium"
+        },
+        {
+          "id": "d",
+          "text": "the reaction rate equals Vmax"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "A low Km means that the enzyme works well at low substrate concentration.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Enzymes speed up reactions by",
+      "options": [
+        {
+          "id": "a",
+          "text": "changing the equilibrium constant"
+        },
+        {
+          "id": "b",
+          "text": "raising the temperature of the cell"
+        },
+        {
+          "id": "c",
+          "text": "raising the energy of the products"
+        },
+        {
+          "id": "d",
+          "text": "lowering the activation energy"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "An enzyme gives a route with lower activation energy. It does not change the equilibrium.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The committed, rate-limiting step of glycolysis is catalysed by",
+      "options": [
+        {
+          "id": "a",
+          "text": "phosphofructokinase-1"
+        },
+        {
+          "id": "b",
+          "text": "aldolase"
+        },
+        {
+          "id": "c",
+          "text": "hexokinase"
+        },
+        {
+          "id": "d",
+          "text": "enolase"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Phosphofructokinase-1 is slowed by ATP and citrate and activated by AMP and fructose 2,6-bisphosphate.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The net gain of ATP when one glucose is changed to two lactate is",
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "32"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Glycolysis makes 4 ATP and uses 2. The NADH is used to reduce pyruvate to lactate.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "In red blood cells, energy comes only from glycolysis because the mature cells lack",
+      "options": [
+        {
+          "id": "a",
+          "text": "haemoglobin"
+        },
+        {
+          "id": "b",
+          "text": "mitochondria"
+        },
+        {
+          "id": "c",
+          "text": "glucose transporters"
+        },
+        {
+          "id": "d",
+          "text": "cytosol"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The citric acid cycle and oxidative phosphorylation need mitochondria, which mature red cells have lost.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Pyruvate enters the citric acid cycle after it is changed to",
+      "options": [
+        {
+          "id": "a",
+          "text": "glycerol"
+        },
+        {
+          "id": "b",
+          "text": "acetyl-CoA"
+        },
+        {
+          "id": "c",
+          "text": "lactate"
+        },
+        {
+          "id": "d",
+          "text": "oxaloacetate only"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The pyruvate dehydrogenase complex in the mitochondrion makes acetyl-CoA.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The cofactor of pyruvate dehydrogenase that is missing in beriberi is made from",
+      "options": [
+        {
+          "id": "a",
+          "text": "folate"
+        },
+        {
+          "id": "b",
+          "text": "vitamin C"
+        },
+        {
+          "id": "c",
+          "text": "niacin"
+        },
+        {
+          "id": "d",
+          "text": "thiamine"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Thiamine pyrophosphate is needed by pyruvate dehydrogenase and alpha-ketoglutarate dehydrogenase.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "The final electron acceptor of the respiratory chain is",
+      "options": [
+        {
+          "id": "a",
+          "text": "cytochrome c"
+        },
+        {
+          "id": "b",
+          "text": "NAD+"
+        },
+        {
+          "id": "c",
+          "text": "oxygen"
+        },
+        {
+          "id": "d",
+          "text": "water"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Oxygen accepts electrons at complex IV and is reduced to water.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q014",
+      "prompt": "Cyanide kills by blocking",
+      "options": [
+        {
+          "id": "a",
+          "text": "pyruvate kinase"
+        },
+        {
+          "id": "b",
+          "text": "ATP synthase"
+        },
+        {
+          "id": "c",
+          "text": "cytochrome c oxidase"
+        },
+        {
+          "id": "d",
+          "text": "phosphofructokinase"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Cyanide binds the iron of complex IV, so electrons cannot reach oxygen and ATP production stops.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q015",
+      "prompt": "The main storage form of glucose in animals is",
+      "options": [
+        {
+          "id": "a",
+          "text": "glycogen"
+        },
+        {
+          "id": "b",
+          "text": "starch"
+        },
+        {
+          "id": "c",
+          "text": "cellulose"
+        },
+        {
+          "id": "d",
+          "text": "sucrose"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Glycogen is stored mainly in liver and skeletal muscle.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q016",
+      "prompt": "Muscle glycogen cannot raise blood glucose directly because muscle lacks",
+      "options": [
+        {
+          "id": "a",
+          "text": "hexokinase"
+        },
+        {
+          "id": "b",
+          "text": "phosphoglucomutase"
+        },
+        {
+          "id": "c",
+          "text": "glycogen phosphorylase"
+        },
+        {
+          "id": "d",
+          "text": "glucose 6-phosphatase"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Without glucose 6-phosphatase, glucose 6-phosphate stays in the muscle cell. Liver has the enzyme.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q017",
+      "prompt": "The enzyme that is deficient in von Gierke disease is",
+      "options": [
+        {
+          "id": "a",
+          "text": "muscle phosphorylase"
+        },
+        {
+          "id": "b",
+          "text": "branching enzyme"
+        },
+        {
+          "id": "c",
+          "text": "glucose 6-phosphatase"
+        },
+        {
+          "id": "d",
+          "text": "acid maltase"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Lack of glucose 6-phosphatase causes severe fasting hypoglycaemia and an enlarged liver.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q018",
+      "prompt": "The pentose phosphate pathway protects red cells by supplying",
+      "options": [
+        {
+          "id": "a",
+          "text": "ATP"
+        },
+        {
+          "id": "b",
+          "text": "FADH2"
+        },
+        {
+          "id": "c",
+          "text": "NADPH"
+        },
+        {
+          "id": "d",
+          "text": "NADH"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "NADPH keeps glutathione reduced. G6PD deficiency lowers it, so oxidant drugs can cause haemolysis.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q019",
+      "prompt": "Fatty acids enter the mitochondrion for beta-oxidation attached to",
+      "options": [
+        {
+          "id": "a",
+          "text": "albumin"
+        },
+        {
+          "id": "b",
+          "text": "cholesterol"
+        },
+        {
+          "id": "c",
+          "text": "carnitine"
+        },
+        {
+          "id": "d",
+          "text": "glycerol"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Long-chain fatty acids cross the inner membrane as acylcarnitine.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q020",
+      "prompt": "Ketone bodies are made in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "brain"
+        },
+        {
+          "id": "b",
+          "text": "liver"
+        },
+        {
+          "id": "c",
+          "text": "kidney"
+        },
+        {
+          "id": "d",
+          "text": "muscle"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The liver makes ketone bodies but cannot use them, because it lacks thiophorase.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q021",
+      "prompt": "The toxic product of amino acid breakdown that the liver turns into urea is",
+      "options": [
+        {
+          "id": "a",
+          "text": "uric acid"
+        },
+        {
+          "id": "b",
+          "text": "ammonia"
+        },
+        {
+          "id": "c",
+          "text": "bilirubin"
+        },
+        {
+          "id": "d",
+          "text": "creatinine"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The urea cycle joins ammonia and carbon dioxide to form urea, which the kidney removes.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q022",
+      "prompt": "Lack of phenylalanine hydroxylase causes",
+      "options": [
+        {
+          "id": "a",
+          "text": "alkaptonuria"
+        },
+        {
+          "id": "b",
+          "text": "phenylketonuria"
+        },
+        {
+          "id": "c",
+          "text": "homocystinuria"
+        },
+        {
+          "id": "d",
+          "text": "albinism"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Phenylalanine builds up because it cannot be changed to tyrosine.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q023",
+      "prompt": "The buffer system that matters most in plasma is",
+      "options": [
+        {
+          "id": "a",
+          "text": "bicarbonate and carbonic acid"
+        },
+        {
+          "id": "b",
+          "text": "phosphate salts"
+        },
+        {
+          "id": "c",
+          "text": "ammonia and ammonium"
+        },
+        {
+          "id": "d",
+          "text": "haemoglobin and its salts"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Lungs control carbon dioxide and kidneys control bicarbonate, so this buffer can be adjusted at both ends.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q024",
+      "prompt": "The rate-limiting enzyme of cholesterol synthesis, blocked by statins, is",
+      "options": [
+        {
+          "id": "a",
+          "text": "HMG-CoA reductase"
+        },
+        {
+          "id": "b",
+          "text": "HMG-CoA lyase"
+        },
+        {
+          "id": "c",
+          "text": "lipoprotein lipase"
+        },
+        {
+          "id": "d",
+          "text": "acetyl-CoA carboxylase"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Statins inhibit HMG-CoA reductase. Acetyl-CoA carboxylase controls fatty acid synthesis.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

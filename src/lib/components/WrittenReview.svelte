@@ -102,14 +102,12 @@
 	.flag {
 		font-family: var(--font-mono);
 		font-size: 0.68rem;
-		text-transform: uppercase;
 		color: var(--muted);
 		margin-left: 0.5rem;
 	}
 	.label {
 		font-family: var(--font-mono);
-		font-size: 0.7rem;
-		text-transform: uppercase;
+		font-size: 0.95rem;
 		color: var(--muted);
 		margin: 0.8rem 0 0.25rem;
 	}
@@ -147,8 +145,7 @@
 	}
 	th {
 		font-family: var(--font-mono);
-		font-size: 0.7rem;
-		text-transform: uppercase;
+		font-size: 0.95rem;
 		color: var(--muted);
 	}
 	td.ok {

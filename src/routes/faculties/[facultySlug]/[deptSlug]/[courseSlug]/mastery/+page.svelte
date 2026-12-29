@@ -113,7 +113,7 @@
 
 <div class="wrap">
 	<div class="breadcrumb">
-		<a href="/faculties/{data.facultySlug}/{data.deptSlug}/{data.courseSlug}">{data.courseCode}</a>
+		<a href="/faculties/{data.facultySlug}/{data.deptSlug}/{data.courseSlug}">{data.courseName}</a>
 		<span class="sep">/</span><span class="current">100-day Mastery</span>
 	</div>
 
@@ -158,7 +158,7 @@
 	}
 
 	.breadcrumb {
-		font-size: 0.8rem;
+		font-size: 0.95rem;
 		color: var(--muted);
 		margin-bottom: 1rem;
 	}
@@ -177,7 +177,6 @@
 
 	.page-title {
 		font-size: clamp(1.75rem, 4vw, 2.25rem);
-		letter-spacing: -0.03em;
 		margin: 1rem 0 0.4rem;
 	}
 
@@ -189,7 +188,7 @@
 
 	.progress-note {
 		font-family: var(--font-mono);
-		font-size: 0.78rem;
+		font-size: 0.875rem;
 		color: var(--muted);
 		margin-bottom: 1rem;
 	}

@@ -46,10 +46,15 @@ CONTENT = ROOT / "content"
 STATUSES = {"pending", "approved", "rejected"}
 TYPES = {"mcq", "fill", "essay"}
 # The six-option multiple choice (content/FORMATS.md): one right answer and one wrong answer of each kind.
-KINDS = {"figurative", "grammatical", "situational", "units", "opposite"}
+SLIPS = {"figurative", "grammatical", "situational", "units", "opposite"}
 LENGTH_RATIO_LIMIT = 1.5  # the correct option may be the longest, but not by more than this factor
 MAX_BLANKS = 40
 OPTION_ID = re.compile(r"^[a-f]$")
+# Optional question kinds. Absent means a plain multiple-choice question. true_false has exactly the
+# options True and False; assertion_reason has the five standard options a to e; cloze carries a "cloze" object
+# (text with ____ blanks plus the answers) and keeps a multiple-choice fallback for blank 1 (handoff/QUESTION_KINDS.md).
+KINDS = {"mcq", "true_false", "assertion_reason", "cloze"}
+BLANK = "____"
 SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 QID = re.compile(r"^q\d{3,}$")
 MAX_PROMPT = 700
@@ -57,6 +62,17 @@ MAX_OPTION = 300
 MIN_EXPLANATION = 20
 BIAS_LIMIT = 0.5  # warn if one option letter is the answer for more than this share
 BIAS_MIN_N = 8
+
+
+def load_universities():
+    path = CONTENT / "universities.json"
+    if not path.exists():
+        return set()
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    return {u["slug"] for u in raw.get("universities", [])}
+
+
+UNIVERSITIES = load_universities()
 
 
 def norm(text):
@@ -91,11 +107,11 @@ def six_option_problems(q, option_ids):
         k = kinds.get(i)
         if k is None:
             out.append(f"wrong option {i} has no kind")
-        elif k not in KINDS:
+        elif k not in SLIPS:
             out.append(f"option {i}: unknown kind '{k}'")
         else:
             seen.append(k)
-    for k in sorted(KINDS - set(seen)):
+    for k in sorted(SLIPS - set(seen)):
         out.append(f"no wrong option is of kind '{k}'")
     if len(set(seen)) != len(seen):
         out.append("each kind must be used once")
@@ -250,11 +266,11 @@ def check_file(path, allowed, seen_prompts):
 
         qtype = q.get("type", "mcq")
         option_ids = []
+        options = q.get("options")
         correct = q.get("correct_option_id")
         if qtype not in TYPES:
             errors.append(f"{tag}: type must be one of {sorted(TYPES)}")
         elif qtype == "mcq":
-            options = q.get("options")
             if not isinstance(options, list) or not 2 <= len(options) <= 6:
                 errors.append(f"{tag}: options must be a list of 2 to 6")
             else:
@@ -273,9 +289,11 @@ def check_file(path, allowed, seen_prompts):
                     else:
                         if len(text) > MAX_OPTION:
                             warnings.append(f"{tag}: option {oid} over {MAX_OPTION} characters")
-                        if norm(text) in texts:
+                        # symbols count: "−320 kJ" and "+320 kJ" are different answers
+                        plain = " ".join(text.casefold().split())
+                        if plain in texts:
                             errors.append(f"{tag}: two options have identical text")
-                        texts.add(norm(text))
+                        texts.add(plain)
                 if option_ids != sorted(option_ids):
                     errors.append(f"{tag}: option ids must run in order a, b, c...")
                 if len(options) == 6:
@@ -289,6 +307,44 @@ def check_file(path, allowed, seen_prompts):
         else:
             errors.extend(f"{tag}: {m}" for m in essay_problems(q))
         type_counts[qtype if qtype in TYPES else "other"] += 1
+
+        kind = q.get("kind")
+        if kind is not None:
+            if kind not in KINDS:
+                errors.append(f"{tag}: kind must be one of {sorted(KINDS)}")
+            elif kind == "true_false" and [o.get("text") for o in options or [] if isinstance(o, dict)] != ["True", "False"]:
+                errors.append(f"{tag}: a true_false question has exactly the options True and False")
+            elif kind == "assertion_reason" and (not isinstance(options, list) or len(options) != 5):
+                errors.append(f"{tag}: an assertion_reason question has exactly five options")
+            elif kind == "cloze":
+                cz = q.get("cloze")
+                answers = cz.get("answers") if isinstance(cz, dict) else None
+                text = cz.get("text") if isinstance(cz, dict) else None
+                if not isinstance(text, str) or not isinstance(answers, list) or not answers \
+                        or not all(isinstance(a, str) and a.strip() for a in answers):
+                    errors.append(f"{tag}: a cloze question needs cloze.text and a non-empty cloze.answers list")
+                else:
+                    if text.count(BLANK) != len(answers):
+                        errors.append(f"{tag}: cloze.text has {text.count(BLANK)} blanks but {len(answers)} answers")
+                    if BLANK not in (q.get("prompt") or ""):
+                        errors.append(f"{tag}: a cloze prompt keeps blank 1 as {BLANK}")
+                    right = next((o.get("text") for o in options or [] if isinstance(o, dict) and o.get("id") == correct), None)
+                    if right is None or norm(right) != norm(answers[0]):
+                        errors.append(f"{tag}: the correct option must equal cloze.answers[0]")
+
+        if kind != "cloze" and isinstance(prompt, str) and BLANK in prompt:
+            errors.append(f"{tag}: the prompt has a ____ blank but kind is not cloze")
+        if kind != "cloze" and isinstance(options, list) and any(isinstance(o, dict) and ";" in str(o.get("text", "")) for o in options) and isinstance(prompt, str) and BLANK in prompt:
+            errors.append(f"{tag}: options look like blank answers joined by ';' but kind is not cloze")
+
+        origins = q.get("origin_universities")
+        if origins is not None:
+            if not isinstance(origins, list) or not origins or not all(isinstance(u, str) and SLUG.match(u) for u in origins):
+                errors.append(f"{tag}: origin_universities must be a non-empty list of university slugs")
+            else:
+                for u in origins:
+                    if u not in UNIVERSITIES:
+                        errors.append(f"{tag}: '{u}' is not in content/universities.json (the founder adds universities)")
 
         status = q.get("status")
         if status not in STATUSES:
@@ -338,7 +394,7 @@ def main(argv):
     strict = "--strict" in argv
     paths = [pathlib.Path(a) for a in argv if not a.startswith("--")]
     if not paths:
-        paths = sorted(p for p in CONTENT.rglob("*.json") if p.name != "taxonomy.json")
+        paths = sorted(p for p in CONTENT.rglob("*.json") if p.name not in ("taxonomy.json", "universities.json"))
     if not paths:
         print("no content files found under content/")
         return 0

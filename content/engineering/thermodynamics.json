@@ -1,0 +1,713 @@
+{
+  "faculty_slug": "engineering",
+  "course_slug": "thermodynamics",
+  "department_slugs": [
+    "*"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The zeroth law of thermodynamics is the basis of",
+      "options": [
+        {
+          "id": "a",
+          "text": "entropy"
+        },
+        {
+          "id": "b",
+          "text": "temperature measurement"
+        },
+        {
+          "id": "c",
+          "text": "heat engine efficiency"
+        },
+        {
+          "id": "d",
+          "text": "energy conservation"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Two bodies in thermal equilibrium with a third are in equilibrium with each other.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The first law of thermodynamics is a statement of the conservation of",
+      "options": [
+        {
+          "id": "a",
+          "text": "momentum"
+        },
+        {
+          "id": "b",
+          "text": "entropy"
+        },
+        {
+          "id": "c",
+          "text": "energy"
+        },
+        {
+          "id": "d",
+          "text": "temperature"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Heat supplied equals the rise in internal energy plus work done by the system.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A process with no heat transfer is",
+      "options": [
+        {
+          "id": "a",
+          "text": "adiabatic"
+        },
+        {
+          "id": "b",
+          "text": "isobaric"
+        },
+        {
+          "id": "c",
+          "text": "isothermal"
+        },
+        {
+          "id": "d",
+          "text": "isochoric"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Isothermal is constant temperature, isobaric constant pressure and isochoric constant volume.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "In a constant-volume process the work done by a gas is",
+      "options": [
+        {
+          "id": "a",
+          "text": "equal to the heat supplied"
+        },
+        {
+          "id": "b",
+          "text": "negative"
+        },
+        {
+          "id": "c",
+          "text": "a maximum"
+        },
+        {
+          "id": "d",
+          "text": "zero"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Boundary work is the integral of p dV, and dV is zero.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Which of these is an intensive property?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mass"
+        },
+        {
+          "id": "b",
+          "text": "Volume"
+        },
+        {
+          "id": "c",
+          "text": "Internal energy"
+        },
+        {
+          "id": "d",
+          "text": "Temperature"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "An intensive property does not depend on the amount of matter.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "For a cycle, the change in internal energy of the system is",
+      "options": [
+        {
+          "id": "a",
+          "text": "always positive"
+        },
+        {
+          "id": "b",
+          "text": "equal to the work done"
+        },
+        {
+          "id": "c",
+          "text": "equal to the heat supplied"
+        },
+        {
+          "id": "d",
+          "text": "zero"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Internal energy is a property, so it returns to its first value.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The entropy of an isolated system",
+      "options": [
+        {
+          "id": "a",
+          "text": "never increases"
+        },
+        {
+          "id": "b",
+          "text": "is always zero"
+        },
+        {
+          "id": "c",
+          "text": "never decreases"
+        },
+        {
+          "id": "d",
+          "text": "always falls to a minimum"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It stays constant in a reversible process and rises in an irreversible one.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Work done by a gas is shown on a p-V diagram by the",
+      "options": [
+        {
+          "id": "a",
+          "text": "area under the curve"
+        },
+        {
+          "id": "b",
+          "text": "slope of the curve"
+        },
+        {
+          "id": "c",
+          "text": "length of the curve"
+        },
+        {
+          "id": "d",
+          "text": "height of the curve"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "For a closed cycle the net work is the area enclosed.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The two constant-pressure processes of the Brayton cycle take place in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "compressor and turbine"
+        },
+        {
+          "id": "b",
+          "text": "combustor and heat rejection stage"
+        },
+        {
+          "id": "c",
+          "text": "turbine and combustor"
+        },
+        {
+          "id": "d",
+          "text": "compressor and nozzle"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Compression and expansion are ideally adiabatic.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "A heat engine works between 800 K and 300 K. Find its greatest possible efficiency.",
+      "options": [
+        {
+          "id": "a",
+          "text": "16.7 percent"
+        },
+        {
+          "id": "b",
+          "text": "62.5 percent"
+        },
+        {
+          "id": "c",
+          "text": "50 percent"
+        },
+        {
+          "id": "d",
+          "text": "37.5 percent"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Carnot efficiency = 1 − Tc/Th = 1 − 300/800 = 62.5 percent. Tc/Th alone is the share that must be rejected.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "A heat engine works between 600 K and 290 K. Find its greatest possible efficiency.",
+      "options": [
+        {
+          "id": "a",
+          "text": "48.3 percent"
+        },
+        {
+          "id": "b",
+          "text": "51.7 percent"
+        },
+        {
+          "id": "c",
+          "text": "10.7 percent"
+        },
+        {
+          "id": "d",
+          "text": "31 percent"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Carnot efficiency = 1 − Tc/Th = 1 − 290/600 = 51.7 percent. Tc/Th alone is the share that must be rejected.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "A heat engine works between 327 °C and 27 °C. Find its greatest possible efficiency.",
+      "options": [
+        {
+          "id": "a",
+          "text": "8.26 percent"
+        },
+        {
+          "id": "b",
+          "text": "91.7 percent"
+        },
+        {
+          "id": "c",
+          "text": "30 percent"
+        },
+        {
+          "id": "d",
+          "text": "50 percent"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Change to kelvin: 600 K and 300 K. Efficiency = 1 − 300/600 = 50 percent. Using degrees Celsius gives 91.7 percent, which is wrong.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "A closed system receives 500 kJ of heat and does 180 kJ of work on its surroundings. Find the change in internal energy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "+320 kJ"
+        },
+        {
+          "id": "b",
+          "text": "−320 kJ"
+        },
+        {
+          "id": "c",
+          "text": "−680 kJ"
+        },
+        {
+          "id": "d",
+          "text": "+680 kJ"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "ΔU = Q − W = 500 − 180 = 320 kJ. Work done by the system leaves it, so it is subtracted.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q014",
+      "prompt": "A closed system receives 240 kJ of heat and does 310 kJ of work on its surroundings. Find the change in internal energy.",
+      "options": [
+        {
+          "id": "a",
+          "text": "−70 kJ"
+        },
+        {
+          "id": "b",
+          "text": "+70 kJ"
+        },
+        {
+          "id": "c",
+          "text": "−550 kJ"
+        },
+        {
+          "id": "d",
+          "text": "+550 kJ"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "ΔU = Q − W = 240 − 310 = −70 kJ. Work done by the system leaves it, so it is subtracted.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q015",
+      "prompt": "A gas expands at a constant pressure of 200 kPa from 0.1 m³ to 0.4 m³. Find the work done.",
+      "options": [
+        {
+          "id": "a",
+          "text": "100 kJ"
+        },
+        {
+          "id": "b",
+          "text": "6 kJ"
+        },
+        {
+          "id": "c",
+          "text": "60 kJ"
+        },
+        {
+          "id": "d",
+          "text": "80 kJ"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "W = p(V₂ − V₁) = 200 × (0.4 − 0.1) = 60 kJ.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q016",
+      "prompt": "A gas expands at a constant pressure of 150 kPa from 0.2 m³ to 0.5 m³. Find the work done.",
+      "options": [
+        {
+          "id": "a",
+          "text": "105 kJ"
+        },
+        {
+          "id": "b",
+          "text": "45 kJ"
+        },
+        {
+          "id": "c",
+          "text": "75 kJ"
+        },
+        {
+          "id": "d",
+          "text": "4.5 kJ"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "W = p(V₂ − V₁) = 150 × (0.5 − 0.2) = 45 kJ.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q017",
+      "prompt": "Air at 100 kPa and 0.6 m³ is compressed at constant temperature to 0.2 m³. Find the final pressure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "300 kPa"
+        },
+        {
+          "id": "b",
+          "text": "33.3 kPa"
+        },
+        {
+          "id": "c",
+          "text": "12 kPa"
+        },
+        {
+          "id": "d",
+          "text": "466 kPa"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "At constant temperature p₁V₁ = p₂V₂, so p₂ = 100 × 0.6 / 0.2 = 300 kPa. Using the power 1.4 is for adiabatic compression.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q018",
+      "prompt": "Air at 120 kPa and 0.5 m³ is compressed at constant temperature to 0.15 m³. Find the final pressure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "647 kPa"
+        },
+        {
+          "id": "b",
+          "text": "9 kPa"
+        },
+        {
+          "id": "c",
+          "text": "400 kPa"
+        },
+        {
+          "id": "d",
+          "text": "36 kPa"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "At constant temperature p₁V₁ = p₂V₂, so p₂ = 120 × 0.5 / 0.15 = 400 kPa. Using the power 1.4 is for adiabatic compression.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q019",
+      "prompt": "A gas in a rigid tank is at 300 kPa and 27 °C. It is heated to 127 °C. Find the new pressure.",
+      "options": [
+        {
+          "id": "a",
+          "text": "1410 kPa"
+        },
+        {
+          "id": "b",
+          "text": "400 kPa"
+        },
+        {
+          "id": "c",
+          "text": "473 kPa"
+        },
+        {
+          "id": "d",
+          "text": "225 kPa"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Volume is constant, so p/T is constant: p₂ = 300 × 400/300 = 400 kPa. Temperatures must be in kelvin.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q020",
+      "prompt": "Find the heat needed to warm 5 kg of water from 20 °C to 80 °C. Take the specific heat as 4.2 kJ/(kg K).",
+      "options": [
+        {
+          "id": "a",
+          "text": "1260 kJ"
+        },
+        {
+          "id": "b",
+          "text": "252 kJ"
+        },
+        {
+          "id": "c",
+          "text": "420 kJ"
+        },
+        {
+          "id": "d",
+          "text": "1680 kJ"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Q = mcΔT = 5 × 4.2 × 60 = 1260 kJ. A temperature change has the same size in °C and K.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q021",
+      "prompt": "A refrigerator removes 6 kW of heat while its compressor uses 2 kW. Find its coefficient of performance.",
+      "options": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "0.333"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "COP = heat removed / work = 6/2 = 3. As a heat pump the same machine delivers 8 kW, with a COP of 4.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q022",
+      "prompt": "Find the entropy change when 600 kJ of heat is added reversibly to a system at 27 °C.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.5 kJ/K"
+        },
+        {
+          "id": "b",
+          "text": "22.2 kJ/K"
+        },
+        {
+          "id": "c",
+          "text": "180 kJ/K"
+        },
+        {
+          "id": "d",
+          "text": "2 kJ/K"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "ΔS = Q/T = 600/300 = 2 kJ/K. The temperature is 27 + 273 = 300 K.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

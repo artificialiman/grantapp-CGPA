@@ -81,7 +81,7 @@
 	}
 	.letter {
 		font-family: var(--font-mono);
-		font-size: 0.78rem;
+		font-size: 0.95rem;
 		color: var(--muted);
 		min-width: 1.1rem;
 		padding-top: 0.15rem;

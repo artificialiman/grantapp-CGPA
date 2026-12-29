@@ -260,6 +260,486 @@
       ],
       "difficulty": 1,
       "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Differentiate 3x⁴ with respect to x.",
+      "options": [
+        {
+          "id": "a",
+          "text": "7x³"
+        },
+        {
+          "id": "b",
+          "text": "12x⁴"
+        },
+        {
+          "id": "c",
+          "text": "3x³"
+        },
+        {
+          "id": "d",
+          "text": "12x³"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Multiply by the power and reduce the power by one: 3 × 4 = 12.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Differentiate 5x³ with respect to x.",
+      "options": [
+        {
+          "id": "a",
+          "text": "5x²"
+        },
+        {
+          "id": "b",
+          "text": "8x²"
+        },
+        {
+          "id": "c",
+          "text": "15x³"
+        },
+        {
+          "id": "d",
+          "text": "15x²"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Multiply by the power and reduce the power by one: 5 × 3 = 15.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Differentiate sin 3x with respect to x.",
+      "options": [
+        {
+          "id": "a",
+          "text": "cos 3x"
+        },
+        {
+          "id": "b",
+          "text": "3 cos 3x"
+        },
+        {
+          "id": "c",
+          "text": "(1/3) cos 3x"
+        },
+        {
+          "id": "d",
+          "text": "−3 cos 3x"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "By the chain rule, multiply cos 3x by the derivative of 3x.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Differentiate x² eˣ with respect to x.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x² eˣ"
+        },
+        {
+          "id": "b",
+          "text": "(x² − 2x) eˣ"
+        },
+        {
+          "id": "c",
+          "text": "(x² + 2x) eˣ"
+        },
+        {
+          "id": "d",
+          "text": "2x eˣ"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Product rule: x² eˣ + 2x eˣ. The slip 2x eˣ multiplies the two derivatives.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "Evaluate the integral of 3x² from x = 0 to x = 3.",
+      "options": [
+        {
+          "id": "a",
+          "text": "27"
+        },
+        {
+          "id": "b",
+          "text": "9.5"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "81"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The integral is x³, so the value is 3³ − 0³ = 27.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q014",
+      "prompt": "Evaluate the integral of 3x² from x = 1 to x = 4.",
+      "options": [
+        {
+          "id": "a",
+          "text": "15.5"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "63"
+        },
+        {
+          "id": "d",
+          "text": "189"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The integral is x³, so the value is 4³ − 1³ = 63.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q015",
+      "prompt": "Find the integral of 1/x with respect to x, for x > 0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "x⁰ + C"
+        },
+        {
+          "id": "b",
+          "text": "−1/x² + C"
+        },
+        {
+          "id": "c",
+          "text": "ln x + C"
+        },
+        {
+          "id": "d",
+          "text": "1/x² + C"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The power rule fails at n = −1. The derivative of ln x is 1/x.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q016",
+      "prompt": "Find the limit of (sin x)/x as x approaches 0, with x in radians.",
+      "options": [
+        {
+          "id": "a",
+          "text": "infinity"
+        },
+        {
+          "id": "b",
+          "text": "0.5"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "This standard limit is 1. For small angles sin x is nearly equal to x.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q017",
+      "prompt": "Find the limit of (x² − 9)/(x − 3) as x approaches 3.",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "no limit"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Factorise: (x − 3)(x + 3)/(x − 3) = x + 3, which approaches 6.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q018",
+      "prompt": "Find the value of x at which y = x² − 6x + 5 has its minimum.",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "−4"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "dy/dx = 2x − 6 = 0 gives x = 3. The least value of y is −4.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q019",
+      "prompt": "Find the modulus of the complex number 3 + 4j.",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "25"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Modulus = √(3² + 4²) = 5. The value 25 leaves out the square root.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q020",
+      "prompt": "Simplify j³, where j is the square root of −1.",
+      "options": [
+        {
+          "id": "a",
+          "text": "−j"
+        },
+        {
+          "id": "b",
+          "text": "j"
+        },
+        {
+          "id": "c",
+          "text": "−1"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "j² is −1, so j³ = j² × j = −j. The value −1 is j².",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q021",
+      "prompt": "Find the sum to infinity of 8 + 4 + 2 + 1 + …",
+      "options": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "15.5"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "no finite sum"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "S = a/(1 − r) = 8/(1 − 0.5) = 16.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q022",
+      "prompt": "A sphere has radius 5 cm, measured with an error of 0.01 cm. Estimate the greatest error in its volume.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.0314 cm³"
+        },
+        {
+          "id": "b",
+          "text": "3.14 cm³"
+        },
+        {
+          "id": "c",
+          "text": "31.4 cm³"
+        },
+        {
+          "id": "d",
+          "text": "1.05 cm³"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "dV = 4πr² dr = 4π × 25 × 0.01 = 3.14 cm³.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q023",
+      "prompt": "Convert 150° to radians.",
+      "options": [
+        {
+          "id": "a",
+          "text": "3π/4"
+        },
+        {
+          "id": "b",
+          "text": "5π/6"
+        },
+        {
+          "id": "c",
+          "text": "6π/5"
+        },
+        {
+          "id": "d",
+          "text": "2π/3"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Multiply by π/180: 150 × π/180 = 5π/6.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
     }
   ]
 }

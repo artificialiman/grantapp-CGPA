@@ -109,8 +109,7 @@
 	th {
 		background: var(--surface);
 		font-family: var(--font-mono);
-		font-size: 0.72rem;
-		text-transform: uppercase;
+		font-size: 0.95rem;
 		color: var(--muted);
 	}
 	input {

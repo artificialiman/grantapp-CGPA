@@ -1,0 +1,585 @@
+{
+  "faculty_slug": "nursing",
+  "course_slug": "medical-surgical-nursing-i",
+  "department_slugs": [
+    "nursing-science"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The first priority when a patient returns from theatre is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "airway"
+        },
+        {
+          "id": "b",
+          "text": "intake and output chart"
+        },
+        {
+          "id": "c",
+          "text": "wound dressing"
+        },
+        {
+          "id": "d",
+          "text": "pain score"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The order is airway, breathing, circulation.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Early signs of shock from bleeding include",
+      "options": [
+        {
+          "id": "a",
+          "text": "slow breathing and fever"
+        },
+        {
+          "id": "b",
+          "text": "high blood pressure and flushing"
+        },
+        {
+          "id": "c",
+          "text": "a slow pulse and warm, dry skin"
+        },
+        {
+          "id": "d",
+          "text": "a fast pulse and cold, clammy skin"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The pressure may stay normal at first, because vessels constrict and the heart speeds up.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "After surgery, deep breathing and leg exercises are taught to prevent",
+      "options": [
+        {
+          "id": "a",
+          "text": "urinary infection and fever"
+        },
+        {
+          "id": "b",
+          "text": "nausea and vomiting"
+        },
+        {
+          "id": "c",
+          "text": "pneumonia and deep vein thrombosis"
+        },
+        {
+          "id": "d",
+          "text": "wound pain and itching"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Teaching works best before the operation, when the patient is awake and free of pain.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Calf pain, swelling and warmth in one leg after surgery suggest",
+      "options": [
+        {
+          "id": "a",
+          "text": "deep vein thrombosis"
+        },
+        {
+          "id": "b",
+          "text": "arterial blockage"
+        },
+        {
+          "id": "c",
+          "text": "muscle cramp"
+        },
+        {
+          "id": "d",
+          "text": "varicose veins"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The leg must not be massaged, because a clot may move to the lungs.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The classical signs of inflammation are redness, heat, swelling, pain and",
+      "options": [
+        {
+          "id": "a",
+          "text": "loss of weight"
+        },
+        {
+          "id": "b",
+          "text": "loss of appetite"
+        },
+        {
+          "id": "c",
+          "text": "loss of hair"
+        },
+        {
+          "id": "d",
+          "text": "loss of function"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The first four are due to widened, leaky vessels and chemical mediators.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Kussmaul breathing, which is deep and rapid, is typical of",
+      "options": [
+        {
+          "id": "a",
+          "text": "hypothyroidism"
+        },
+        {
+          "id": "b",
+          "text": "diabetic ketoacidosis"
+        },
+        {
+          "id": "c",
+          "text": "opioid overdose"
+        },
+        {
+          "id": "d",
+          "text": "hypoglycaemia"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The lungs remove carbon dioxide to reduce the acidity of the blood.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "A patient with heart failure should be weighed",
+      "options": [
+        {
+          "id": "a",
+          "text": "only on discharge"
+        },
+        {
+          "id": "b",
+          "text": "daily, at the same time"
+        },
+        {
+          "id": "c",
+          "text": "weekly, after lunch"
+        },
+        {
+          "id": "d",
+          "text": "only on admission"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "A gain of about 1 kg in a day is about 1 litre of retained fluid.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Crushing chest pain that spreads to the left arm and lasts over 20 minutes suggests",
+      "options": [
+        {
+          "id": "a",
+          "text": "myocardial infarction"
+        },
+        {
+          "id": "b",
+          "text": "stable angina"
+        },
+        {
+          "id": "c",
+          "text": "pleurisy"
+        },
+        {
+          "id": "d",
+          "text": "indigestion"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Stable angina is usually relieved by rest within minutes.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Right-sided heart failure mainly causes",
+      "options": [
+        {
+          "id": "a",
+          "text": "crackles in both lungs"
+        },
+        {
+          "id": "b",
+          "text": "pink frothy sputum"
+        },
+        {
+          "id": "c",
+          "text": "swelling of the legs and neck vein distension"
+        },
+        {
+          "id": "d",
+          "text": "breathlessness lying flat"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The other three are signs of left-sided failure, where blood backs up into the lungs.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "In a sickle cell crisis, nursing care gives priority to",
+      "options": [
+        {
+          "id": "a",
+          "text": "iron tablets"
+        },
+        {
+          "id": "b",
+          "text": "pain relief, fluids and warmth"
+        },
+        {
+          "id": "c",
+          "text": "fluid restriction and cold packs"
+        },
+        {
+          "id": "d",
+          "text": "vigorous exercise"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Dehydration, cold and low oxygen increase sickling. Iron is given only if a deficiency is proved.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Oxygen for a patient with chronic obstructive disease who retains carbon dioxide is usually set to a saturation of",
+      "options": [
+        {
+          "id": "a",
+          "text": "80 to 85 percent"
+        },
+        {
+          "id": "b",
+          "text": "70 to 75 percent"
+        },
+        {
+          "id": "c",
+          "text": "88 to 92 percent"
+        },
+        {
+          "id": "d",
+          "text": "98 to 100 percent"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Too much oxygen can raise carbon dioxide further in these patients.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "During a generalised seizure the nurse should",
+      "options": [
+        {
+          "id": "a",
+          "text": "put a spoon between the teeth"
+        },
+        {
+          "id": "b",
+          "text": "protect the head and turn the patient on the side"
+        },
+        {
+          "id": "c",
+          "text": "hold the limbs down firmly"
+        },
+        {
+          "id": "d",
+          "text": "give water to drink"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Nothing is put in the mouth. The time and pattern of the seizure are recorded.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "A blood transfusion reaction is suspected. The first action is to",
+      "options": [
+        {
+          "id": "a",
+          "text": "take the next set of vital signs"
+        },
+        {
+          "id": "b",
+          "text": "give paracetamol"
+        },
+        {
+          "id": "c",
+          "text": "stop the transfusion"
+        },
+        {
+          "id": "d",
+          "text": "slow the transfusion"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The line is kept open with normal saline through new tubing, and the doctor and blood bank are told.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q014",
+      "prompt": "Coffee-ground vomit suggests bleeding from the",
+      "options": [
+        {
+          "id": "a",
+          "text": "lower digestive tract"
+        },
+        {
+          "id": "b",
+          "text": "upper digestive tract"
+        },
+        {
+          "id": "c",
+          "text": "kidneys"
+        },
+        {
+          "id": "d",
+          "text": "lungs"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Stomach acid turns haemoglobin brown. Bright red frothy sputum suggests the lungs.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q015",
+      "prompt": "A patient has a new plaster cast and numb, pale, cold fingers. The nurse should",
+      "options": [
+        {
+          "id": "a",
+          "text": "report it at once"
+        },
+        {
+          "id": "b",
+          "text": "give a sleeping tablet"
+        },
+        {
+          "id": "c",
+          "text": "raise the arm and check in the morning"
+        },
+        {
+          "id": "d",
+          "text": "apply heat over the cast"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "These are signs of poor circulation or compartment syndrome, which can destroy muscle within hours.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q016",
+      "prompt": "A cataract is a clouding of the",
+      "options": [
+        {
+          "id": "a",
+          "text": "retina"
+        },
+        {
+          "id": "b",
+          "text": "vitreous only"
+        },
+        {
+          "id": "c",
+          "text": "cornea"
+        },
+        {
+          "id": "d",
+          "text": "lens"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It causes painless, gradual loss of vision.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q017",
+      "prompt": "A burn that is dry, leathery and painless is",
+      "options": [
+        {
+          "id": "a",
+          "text": "full thickness"
+        },
+        {
+          "id": "b",
+          "text": "superficial"
+        },
+        {
+          "id": "c",
+          "text": "partial thickness"
+        },
+        {
+          "id": "d",
+          "text": "first degree"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The nerve endings have been destroyed.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q018",
+      "prompt": "By the rule of nines, an adult with burns of the whole of one arm and the front of the trunk has burnt",
+      "options": [
+        {
+          "id": "a",
+          "text": "45 percent"
+        },
+        {
+          "id": "b",
+          "text": "36 percent"
+        },
+        {
+          "id": "c",
+          "text": "18 percent"
+        },
+        {
+          "id": "d",
+          "text": "27 percent"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "One arm is 9 percent and the front of the trunk is 18 percent.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

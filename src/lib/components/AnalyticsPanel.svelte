@@ -65,15 +65,14 @@
 	.note,
 	.meta {
 		color: var(--muted);
-		font-size: 0.85rem;
+		font-size: 0.95rem;
 	}
 	.meta {
 		margin: 0 0 0.75rem;
 	}
 	.sub {
 		font-family: var(--font-mono);
-		font-size: 0.72rem;
-		text-transform: uppercase;
+		font-size: 0.875rem;
 		color: var(--muted);
 		margin: 1rem 0 0.4rem;
 	}
@@ -90,11 +89,11 @@
 		display: grid;
 		grid-template-columns: 1fr auto;
 		gap: 0.15rem 0.75rem;
-		font-size: 0.88rem;
+		font-size: 0.95rem;
 	}
 	.figure {
 		color: var(--muted);
-		font-size: 0.82rem;
+		font-size: 0.95rem;
 	}
 	.bar {
 		grid-column: 1 / -1;
@@ -109,6 +108,6 @@
 		background: var(--accent);
 	}
 	.focus li {
-		font-size: 0.88rem;
+		font-size: 0.95rem;
 	}
 </style>

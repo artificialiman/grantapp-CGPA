@@ -3,6 +3,7 @@
 
 Input : content/{faculty}/{course}.json   (validated by scripts/check-content.py)
 Output: static/packs/manifest.json
+        src/lib/content/packIndex.json  the same list cut to what the screens need, bundled with the app
         static/packs/{faculty}/{course}.{hash8}.json   one pack per course
 
 Decisions this implements (DECISIONS 2026-10-30, INVARIANTS #23-#24):
@@ -17,7 +18,8 @@ Decisions this implements (DECISIONS 2026-10-30, INVARIANTS #23-#24):
 Usage:
   python3 scripts/build-packs.py                 # write packs and manifest
   python3 scripts/build-packs.py --release 2026-11-07
-  python3 scripts/build-packs.py --check         # exit 1 if the files on disk are stale (CI)
+  python3 scripts/build-packs.py --check         # exit 1 if the files on disk are stale (CI). Compressed sizes in the
+                                                 # manifest may differ by 1% between zlib builds; nothing else may.
 
 Standard library only.
 """
@@ -33,6 +35,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 OUT = ROOT / "static" / "packs"
+INDEX = ROOT / "src" / "lib" / "content" / "packIndex.json"
 FORMAT = 1
 STARTER_TARGET = 500        # questions in the first install, spread across all faculties
 PACK_MAX_BYTES = 1_500_000  # one course pack; about 10,000 questions with answers is the design ceiling
@@ -47,6 +50,10 @@ FIELDS = (
     "information_types",
     "difficulty",
 )
+
+
+# Present only on questions that have them, so packs of ordinary questions keep their hashes.
+OPTIONAL_FIELDS = ("kind", "cloze", "origin_universities")
 
 
 def dumps(obj):
@@ -78,7 +85,7 @@ def load_courses():
                 "faculty": doc["faculty_slug"],
                 "course": doc["course_slug"],
                 "departments": doc["department_slugs"],
-                "questions": [{k: q[k] for k in FIELDS} for q in approved],
+                "questions": [{k: q[k] for k in FIELDS + tuple(x for x in OPTIONAL_FIELDS if x in q)} for q in approved],
             }
         )
     return courses
@@ -102,6 +109,31 @@ def build_pack(course):
         "gz_bytes": len(gzip.compress(raw, 9, mtime=0)),
         "relpath": f'packs/{course["faculty"]}/{course["course"]}.{digest[:8]}.json',
     }
+
+
+def close(a, b):
+    """gz_bytes is a download-budget estimate. Different zlib builds differ by a few bytes, so the check allows 1% or 16 bytes."""
+    return abs(a - b) <= max(16, 0.01 * max(a, b))
+
+
+def same_manifest(on_disk_bytes, fresh_bytes):
+    """True if the manifest on disk matches a fresh build, ignoring zlib-version noise in the compressed sizes only."""
+    try:
+        old, new = json.loads(on_disk_bytes), json.loads(fresh_bytes)
+    except ValueError:
+        return False
+    if len(old.get("packs", [])) != len(new["packs"]):
+        return False
+    for a, b in zip(old["packs"], new["packs"]):
+        if {k: v for k, v in a.items() if k != "gz_bytes"} != {k: v for k, v in b.items() if k != "gz_bytes"}:
+            return False
+        if not close(a.get("gz_bytes", -1), b["gz_bytes"]):
+            return False
+    ta, tb = dict(old.get("totals", {})), dict(new["totals"])
+    if not close(ta.pop("starter_gz_bytes", -1), tb.pop("starter_gz_bytes")):
+        return False
+    rest = lambda m: {k: v for k, v in m.items() if k not in ("packs", "totals")}
+    return ta == tb and rest(old) == rest(new)
 
 
 def pick_starter(courses):
@@ -202,10 +234,27 @@ def main():
     }
     files["manifest.json"] = (json.dumps(manifest, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode("utf-8")
 
+    index = "[\n" + ",\n".join(
+        json.dumps({k: p[k] for k in ("key", "faculty", "course", "departments", "count")}, ensure_ascii=False) for p in packs
+    ) + "\n]\n"
+
     on_disk = {str(p.relative_to(OUT)) for p in OUT.rglob("*") if p.is_file()} if OUT.exists() else set()
     wanted = set(k.replace("packs/", "", 1) if k.startswith("packs/") else k for k in files)
     stale = on_disk - wanted
-    drift = [k for k in wanted if not (OUT / k).exists() or (OUT / k).read_bytes() != files[k if k == "manifest.json" else "packs/" + k]]
+    drift = []
+    for k in wanted:
+        target = OUT / k
+        fresh = files[k if k == "manifest.json" else "packs/" + k]
+        if not target.exists():
+            drift.append(k)
+        elif k == "manifest.json" and args.check:
+            if not same_manifest(target.read_bytes(), fresh):
+                drift.append(k)
+        elif target.read_bytes() != fresh:
+            drift.append(k)
+
+    if not INDEX.exists() or INDEX.read_text(encoding="utf-8") != index:
+        drift.append(str(INDEX.relative_to(ROOT)))
 
     if args.check:
         if stale or drift:
@@ -221,6 +270,7 @@ def main():
         target = OUT / rel
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(data)
+    INDEX.write_text(index, encoding="utf-8")
     t = manifest["totals"]
     print(f'{t["packs"]} packs, {t["questions"]} questions; starter: {t["starter_packs"]} packs, '
           f'{t["starter_questions"]} questions, {t["starter_gz_bytes"]/1024:.1f} KB compressed')

@@ -190,3 +190,67 @@ is edited.
 1. The faculty-to-Supabase-account mapping (one project today, so nothing
    blocks the build).
 2. What manual sign-up holders receive beyond updates, if anything.
+
+## 2026-10-30: University of origin, and question kinds
+
+- **University of origin is a tag on questions and feedback notes.** Sponsors collect each university's own material, so accuracy
+  can be traced to a source. Field: `origin_universities` (list of slugs from `content/universities.json`). The founder owns the
+  registry. Content written from general knowledge is never labelled with a university.
+- **Question kinds beyond multiple choice** (`true_false`, `assertion_reason`, `cloze`) are added without breaking the existing
+  screen: each still carries a multiple-choice form. Details and rules in `handoff/QUESTION_KINDS.md`.
+- **Fill-in-the-blank (cloze) is the test type for definitions, quotations and professional registers.** Chosen for memorisation
+  of exact wording. Needs its own screen; until then it shows as a multiple-choice question on blank 1.
+- **Medical Physics added as a department under Science.** No verified undergraduate course table was found; its ten subject
+  rows are derived from the UNN postgraduate list and are marked as such in `curriculum/medical-physics.txt`. Replace them when a
+  sponsor supplies a university's own table.
+- **Content limit raised for the focus group:** at least 30 questions per course, up to 100 for heavy courses (was 500 per install).
+- **The 40-question cap per content commit and per batch is removed** (founder, 2026-10-30). `handoff/VETTING.md` and `handoff/LANES.md` updated. The 200-line figure in LANES.md is guidance that encourages incremental commits, not a limit (founder, 2026-10-30).
+- **FLAG: the Medical Physics course list comes from postgraduate sources.** The only list found is the UNN Medical Physics list (PHY 620 to 629, 600-level). No undergraduate table has been found. The ten courses and 432 questions are postgraduate-level subject areas placed at year 4 of an undergraduate department. Treat them as provisional until a sponsor supplies an undergraduate table.
+
+## 2026-10-30: General Studies for everybody, electives, semesters
+
+- **General Studies (GST and ENT) courses appear in every department's course list**, by their year (year 1 for GST101 to GST106, GST111, GST112). They keep one page at `/faculties/general-studies/general-studies/<course>`, so there is one question bank and one set of results per course. Source: `listCourses()` in `src/lib/catalog.ts`; used by the department page and the dashboard programme list.
+- **Both numbering schemes are listed.** The older GST101 to GST106 set and the CCMAS GST111/GST112/ENT/GST2xx-3xx set sit side by side because universities still use either. Nothing is hidden or merged by name.
+- **Year 1 and 2 electives:** the twelve year-2 electives in the curriculum data (common law 4, economics 6, insurance 1, microbiology 1) are now in the catalog. No year-1 electives exist in the curriculum data and none were invented. No General Studies electives exist in the data either.
+- **Each year is split into First and Second semester.** Rule: odd last digit of the course code = first semester, even = second (the usual Nigerian numbering). Courses with no code take the semester of the same-named course in `curriculum/build`. The rest show under "Semester not yet assigned". This is derived, not verified per university; a university's own table overrides it by setting `semester` on the catalog line.
+- **Order inside a semester:** department core, department electives, then General Studies.
+
+## 2026-10-30: Science subjects in the first three years
+
+- **Every Science department takes the same year-1 chemistry, physics, mathematics and biology as compulsory courses** (founder rule): CHM101, 102, 107, 108; PHY101, 102, 107, 108; MTH101, 102; BIO101, 102, 107, 108. Source: `curriculum/shared/science-year1.txt` (NUC CCMAS 100-level science core). Applies to computer science and cybersecurity too, on the founder's instruction.
+- **Years 2 and 3:** each department also lists the chemistry, physics, mathematics, biology, zoology and botany courses its own curriculum table names (for example BIO201, CHM210 to 212 and CHM303 in biochemistry; BIO201 to 207 and CHM202, 205, 207, 291, 292 in microbiology; MTH201, 202, 209 in computer science). Kinds are as the data gives them: compulsory except MTH209 (elective).
+- **Gaps, not filled:** medical physics, environmental management and toxicology, and cybersecurity have no year 2 or 3 science rows in the curriculum data. Later-year science electives are not in the data either. Nothing was invented.
+- **Credit units:** neither the curriculum data nor the database has a credit-unit column (the dashboard assumes 3 per course), so "high credit" cannot be shown yet.
+- Biochemistry's existing database row BCH101 is now in the catalog. Migration `0028` adds the new course rows.
+
+## 2026-10-30: Titles, not codes
+
+- **Students see course titles; codes are not shown** (founder: codes vary between universities). Applies to department lists, the dashboard, course and mastery pages, transcript, my-submissions and the upload picker. The admin screen keeps codes, and code detection in uploaded material still uses them.
+- **Same title in the same year = one course in lists.** `withoutRepeatedTitles()` in `src/lib/catalog.ts` keeps the later catalog entry (the newer national scheme). Left out of lists today: GST103 (GST112 kept), GST301 (GST312 kept), the codeless General Pathology (MAN326 kept). The left-out courses keep their pages.
+
+## 2026-12-29: New interface, lessons drawn by code, UTME's upgrades carried over
+
+- **Flow (founder):** sign-up, then the student's own department, which is also what the installed app opens on. The student's year is a card in front; the other years sit faint behind it, from the centre to the top, and clear on hover. On a phone a tap brings a year forward.
+- **Course cards (founder):** everything in a course is a pill (its test, each lesson topic). A "Get 1-on-1 tutorial" button beside each course opens the WhatsApp group, for now.
+- **Chat bar (founder):** at the bottom of every screen, with Dashboard and Settings beside the send button. It is the way around the whole app. It is not an AI: it searches what the app holds (`src/lib/home/navigator.ts`), so it works offline and costs nothing. The Tools menu is gone. The bar is hidden during a test.
+- **University annotation (founder):** every material says which university it is from and which it is mostly for. A university is named as the source only when the file names it; otherwise "University not named in the source". Kept in `scripts/lessons/build.py`. The question banks are general NUC-level questions and say so.
+- **Lessons are code, not video,** as in UTME. 33 lessons (BIO 102, PHY 102, CHM 102, GST 112, MCB 102), about 0.7 MB in all. Source `scripts/lessons/src`, built by `scripts/lessons/build.py`, drawn by `static/lesson-player/index.html`. A doubtful fact in a note is shown with an annotation, never changed in silence.
+- **Same title, same year, one bank.** `packFor()` applies the "Titles, not codes" rule to tests, which opens 70 course tests in the six Science departments that showed almost none in year 1.
+- **Order of questions,** as in UTME: nothing repeats until the bank has been met, then misses, then correct ones; weak areas open the test; options are dealt in a new order (`src/lib/offline/next.ts`).
+- **Offline,** as in UTME: one bare page opens every student screen. The first visit to the dashboard saves the department's question banks and lessons; updates to a saved bank still ask first. My record, submissions and 100-day mastery reopen from the last copy seen.
+- **The dashboard makes no database call.** The running CGPA moved to My record.
+- **Department chosen once.** The "Change my programme" link is gone. While sign-in is frozen, signing out clears the choice so the flow can be shown again.
+- **Open:** Adekunle Ajasin University and National Open University of Nigeria are not in `content/universities.json` (founder adds entries). The source university of the BIO 102 and CHM 102 notes, the PHY 102 lecture notes and three of the GST 112 files is not known.
+
+## 2026-12-29: Focus on Medicine, Nursing and Engineering
+
+- **Focus (founder):** content work goes first to Medicine, Nursing and Engineering.
+- 301 questions added: the six courses every Engineering department shares (119), years 1 and 2 of Human Medicine (84) and five Nursing courses (98). Source in `scripts/banks`; build with `python3 scripts/banks/build.py`.
+- `check-content.py` compares options with their symbols, so "−320 kJ" and "+320 kJ" are different answers. Before, signs and powers were ignored and valid maths options were refused.
+- Migration `0029` puts them in the online bank. Tests run from the packs and do not wait for it.
+
+## 2026-12-29: Universities added, older branches merged
+
+- Adekunle Ajasin University (`aaua`) and National Open University of Nigeria (`noun`) added to `content/universities.json`, on the founder's yes.
+- **Merging (founder):** manchi does all merging.
+- The six-option, fill-in and essay screens (PR #4) are merged. They are still not in student tests: they show only at `/dev/formats` in development, no question uses them yet, and written answers are not scored.

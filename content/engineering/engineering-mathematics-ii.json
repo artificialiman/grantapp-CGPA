@@ -1,0 +1,681 @@
+{
+  "faculty_slug": "engineering",
+  "course_slug": "engineering-mathematics-ii",
+  "department_slugs": [
+    "*"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "A square matrix has an inverse only if its determinant is",
+      "options": [
+        {
+          "id": "a",
+          "text": "positive"
+        },
+        {
+          "id": "b",
+          "text": "equal to 1"
+        },
+        {
+          "id": "c",
+          "text": "not zero"
+        },
+        {
+          "id": "d",
+          "text": "zero"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "A matrix with zero determinant is singular.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The order of the differential equation y″ + 3(y′)⁴ + y = 0 is",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The order is that of the highest derivative. The power 4 does not change it.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The Laplace transform of 1 is",
+      "options": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "s"
+        },
+        {
+          "id": "c",
+          "text": "1/s"
+        },
+        {
+          "id": "d",
+          "text": "1/s²"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The transform of t is 1/s².",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The general solution of y″ + ω²y = 0 is",
+      "options": [
+        {
+          "id": "a",
+          "text": "A e^(ωt) + B e^(−ωt)"
+        },
+        {
+          "id": "b",
+          "text": "(A + Bt) e^(ωt)"
+        },
+        {
+          "id": "c",
+          "text": "A cos ωt + B sin ωt"
+        },
+        {
+          "id": "d",
+          "text": "A + B ln t"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The auxiliary equation m² + ω² = 0 has imaginary roots, so the solution oscillates.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Two vectors are perpendicular when their",
+      "options": [
+        {
+          "id": "a",
+          "text": "magnitudes are equal"
+        },
+        {
+          "id": "b",
+          "text": "dot product is zero"
+        },
+        {
+          "id": "c",
+          "text": "sum is zero"
+        },
+        {
+          "id": "d",
+          "text": "cross product is zero"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The cross product is zero when they are parallel.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Find the determinant of the 2 × 2 matrix with rows (3, 2) and (1, 4).",
+      "options": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "−5"
+        },
+        {
+          "id": "d",
+          "text": "−10"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "ad − bc = (3)(4) − (2)(1) = 10.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Find the determinant of the 2 × 2 matrix with rows (5, −2) and (3, 1).",
+      "options": [
+        {
+          "id": "a",
+          "text": "−11"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "−1"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "ad − bc = (5)(1) − (−2)(3) = 11.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Find the eigenvalues of the 2 × 2 matrix with rows (2, 1) and (1, 2).",
+      "options": [
+        {
+          "id": "a",
+          "text": "−1 and 3"
+        },
+        {
+          "id": "b",
+          "text": "2 and 2"
+        },
+        {
+          "id": "c",
+          "text": "1 and 2"
+        },
+        {
+          "id": "d",
+          "text": "1 and 3"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "(2 − λ)² − 1 = 0 gives λ = 1 and λ = 3. Check: they add to the trace, 4, and multiply to the determinant, 3.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "If z = x²y + y³, find ∂z/∂x.",
+      "options": [
+        {
+          "id": "a",
+          "text": "2x + y"
+        },
+        {
+          "id": "b",
+          "text": "2xy + 3y²"
+        },
+        {
+          "id": "c",
+          "text": "x² + 3y²"
+        },
+        {
+          "id": "d",
+          "text": "2xy"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Hold y constant: the derivative of x²y is 2xy and that of y³ is 0.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "If z = x²y + y³, find ∂²z/∂x∂y.",
+      "options": [
+        {
+          "id": "a",
+          "text": "2xy"
+        },
+        {
+          "id": "b",
+          "text": "2x"
+        },
+        {
+          "id": "c",
+          "text": "6y"
+        },
+        {
+          "id": "d",
+          "text": "2y"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "∂z/∂y = x² + 3y², and its derivative with respect to x is 2x.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Solve dy/dx = 2y, given that y = 3 when x = 0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = 3e^(2x)"
+        },
+        {
+          "id": "b",
+          "text": "y = e^(2x) + 2"
+        },
+        {
+          "id": "c",
+          "text": "y = 3 + x²"
+        },
+        {
+          "id": "d",
+          "text": "y = 2e^(3x)"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Separate: dy/y = 2 dx, so ln y = 2x + c and y = Ae^(2x). The condition gives A = 3.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Find the general solution of y″ − 5y′ + 6y = 0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ae^(2x) + Be^(3x)"
+        },
+        {
+          "id": "b",
+          "text": "A cos 2x + B sin 3x"
+        },
+        {
+          "id": "c",
+          "text": "Ae^(−2x) + Be^(−3x)"
+        },
+        {
+          "id": "d",
+          "text": "(A + Bx)e^(5x)"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "m² − 5m + 6 = 0 has roots 2 and 3, which are real and different.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "Find the general solution of y″ − 4y′ + 4y = 0.",
+      "options": [
+        {
+          "id": "a",
+          "text": "A cos 2x + B sin 2x"
+        },
+        {
+          "id": "b",
+          "text": "Ae^(2x) + Be^(−2x)"
+        },
+        {
+          "id": "c",
+          "text": "Ae^(2x) + Be^(2x)"
+        },
+        {
+          "id": "d",
+          "text": "(A + Bx)e^(2x)"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "m² − 4m + 4 = 0 has the repeated root 2. A repeated root needs the extra factor x, or the two terms are the same.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q014",
+      "prompt": "Find the integrating factor of dy/dx + 3y = x.",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(3x)"
+        },
+        {
+          "id": "b",
+          "text": "3x"
+        },
+        {
+          "id": "c",
+          "text": "e^(−3x)"
+        },
+        {
+          "id": "d",
+          "text": "e^x"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The integrating factor is e to the integral of 3 dx.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q015",
+      "prompt": "Find the Laplace transform of e^(−4t).",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/(s + 4)"
+        },
+        {
+          "id": "b",
+          "text": "1/s⁴"
+        },
+        {
+          "id": "c",
+          "text": "1/(s − 4)"
+        },
+        {
+          "id": "d",
+          "text": "4/(s + 4)"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "L{e^(at)} = 1/(s − a), and here a = −4.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q016",
+      "prompt": "Find the Laplace transform of sin 5t.",
+      "options": [
+        {
+          "id": "a",
+          "text": "s/(s² + 25)"
+        },
+        {
+          "id": "b",
+          "text": "5/(s² + 25)"
+        },
+        {
+          "id": "c",
+          "text": "1/(s² + 25)"
+        },
+        {
+          "id": "d",
+          "text": "5/(s² − 25)"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "L{sin ωt} = ω/(s² + ω²). The form with s on top is for cosine.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q017",
+      "prompt": "Find the dot product of (2, −1, 3) and (4, 5, 1).",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "8 − 5 + 3 = 6. A dot product is a number, not a vector.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q018",
+      "prompt": "Find the magnitude of the cross product of two vectors of size 6 and 5 at 30° to each other.",
+      "options": [
+        {
+          "id": "a",
+          "text": "26"
+        },
+        {
+          "id": "b",
+          "text": "7.5"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "30"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "|a × b| = ab sin θ = 30 × 0.5 = 15. Using cosine gives 26, the dot product.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q019",
+      "prompt": "Evaluate the double integral of xy over 0 ≤ x ≤ 2, 0 ≤ y ≤ 3.",
+      "options": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "36"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The integral of x from 0 to 2 is 2, and of y from 0 to 3 is 4.5. Their product is 9.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q020",
+      "prompt": "Find the gradient of f = x² + 3y at the point (2, 1).",
+      "options": [
+        {
+          "id": "a",
+          "text": "(4, 1)"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "(4, 3)"
+        },
+        {
+          "id": "d",
+          "text": "(2, 3)"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "∂f/∂x = 2x = 4 and ∂f/∂y = 3. The gradient is a vector; 7 is the value of f.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q021",
+      "prompt": "One step of Newton’s method for x² − 2 = 0 from x = 1 gives",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.5"
+        },
+        {
+          "id": "b",
+          "text": "1.5"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "1.41"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "x₁ = x₀ − f/f′ = 1 − (−1)/2 = 1.5. The root itself is 1.414.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}
