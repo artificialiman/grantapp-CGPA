@@ -260,6 +260,518 @@
       ],
       "difficulty": 1,
       "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The bones of the forearm are the",
+      "options": [
+        {
+          "id": "a",
+          "text": "carpals and metacarpals"
+        },
+        {
+          "id": "b",
+          "text": "humerus and radius"
+        },
+        {
+          "id": "c",
+          "text": "tibia and fibula"
+        },
+        {
+          "id": "d",
+          "text": "radius and ulna"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The tibia and fibula are the bones of the leg.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The longest bone in the body is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "fibula"
+        },
+        {
+          "id": "b",
+          "text": "femur"
+        },
+        {
+          "id": "c",
+          "text": "tibia"
+        },
+        {
+          "id": "d",
+          "text": "humerus"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The femur runs from the hip to the knee.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The vein most often used to draw blood at the elbow is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "jugular vein"
+        },
+        {
+          "id": "b",
+          "text": "median cubital vein"
+        },
+        {
+          "id": "c",
+          "text": "great saphenous vein"
+        },
+        {
+          "id": "d",
+          "text": "subclavian vein"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It is large, near the surface and well fixed at the front of the elbow.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "In adults, a common deltoid injection is given",
+      "options": [
+        {
+          "id": "a",
+          "text": "in the thick part of the upper arm muscle"
+        },
+        {
+          "id": "b",
+          "text": "at the lower third of the upper arm"
+        },
+        {
+          "id": "c",
+          "text": "on the inner side of the upper arm"
+        },
+        {
+          "id": "d",
+          "text": "at the front of the elbow"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The needle goes about 2 to 3 finger widths below the acromion. Lower down, the radial nerve is at risk.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "The preferred intramuscular site for an infant is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "biceps"
+        },
+        {
+          "id": "b",
+          "text": "deltoid"
+        },
+        {
+          "id": "c",
+          "text": "vastus lateralis"
+        },
+        {
+          "id": "d",
+          "text": "gluteus maximus"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The outer thigh muscle is well developed at birth and has no large nerve or vessel nearby.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q014",
+      "prompt": "The number of lobes in the right lung is",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The left lung has 2 lobes and a notch for the heart.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q015",
+      "prompt": "The membrane that covers the lungs is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "pericardium"
+        },
+        {
+          "id": "b",
+          "text": "pleura"
+        },
+        {
+          "id": "c",
+          "text": "peritoneum"
+        },
+        {
+          "id": "d",
+          "text": "meninges"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The pericardium covers the heart and the peritoneum lines the abdomen.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q016",
+      "prompt": "The appendix is attached to the",
+      "options": [
+        {
+          "id": "a",
+          "text": "rectum"
+        },
+        {
+          "id": "b",
+          "text": "sigmoid colon"
+        },
+        {
+          "id": "c",
+          "text": "ileum"
+        },
+        {
+          "id": "d",
+          "text": "caecum"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It lies in the right lower part of the abdomen.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q017",
+      "prompt": "The tube that carries urine from the kidney to the bladder is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "urethra"
+        },
+        {
+          "id": "b",
+          "text": "vas deferens"
+        },
+        {
+          "id": "c",
+          "text": "ureter"
+        },
+        {
+          "id": "d",
+          "text": "renal vein"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The urethra carries urine from the bladder to the outside.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q018",
+      "prompt": "A female is more prone to bladder infection partly because the urethra is",
+      "options": [
+        {
+          "id": "a",
+          "text": "shorter"
+        },
+        {
+          "id": "b",
+          "text": "narrower"
+        },
+        {
+          "id": "c",
+          "text": "curved"
+        },
+        {
+          "id": "d",
+          "text": "longer"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The female urethra is about 4 cm long and lies near the anus.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q019",
+      "prompt": "The cervical region of the spine has",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 vertebrae"
+        },
+        {
+          "id": "b",
+          "text": "5 vertebrae"
+        },
+        {
+          "id": "c",
+          "text": "7 vertebrae"
+        },
+        {
+          "id": "d",
+          "text": "4 vertebrae"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "There are 12 thoracic and 5 lumbar vertebrae.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q020",
+      "prompt": "The largest organ of the body is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "liver"
+        },
+        {
+          "id": "b",
+          "text": "brain"
+        },
+        {
+          "id": "c",
+          "text": "lung"
+        },
+        {
+          "id": "d",
+          "text": "skin"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The liver is the largest internal organ.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q021",
+      "prompt": "The layer of skin that contains blood vessels and nerve endings is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "nail bed"
+        },
+        {
+          "id": "b",
+          "text": "epidermis"
+        },
+        {
+          "id": "c",
+          "text": "stratum corneum"
+        },
+        {
+          "id": "d",
+          "text": "dermis"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The epidermis has no blood vessels.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q022",
+      "prompt": "The liver lies mainly in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "right upper abdomen"
+        },
+        {
+          "id": "b",
+          "text": "left upper abdomen"
+        },
+        {
+          "id": "c",
+          "text": "left lower abdomen"
+        },
+        {
+          "id": "d",
+          "text": "right lower abdomen"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The spleen lies in the left upper abdomen.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q023",
+      "prompt": "The muscle that separates the chest from the abdomen is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "diaphragm"
+        },
+        {
+          "id": "b",
+          "text": "rectus abdominis"
+        },
+        {
+          "id": "c",
+          "text": "pectoralis major"
+        },
+        {
+          "id": "d",
+          "text": "external oblique"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It is also the main muscle of quiet breathing.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q024",
+      "prompt": "The pulse at the back of the knee is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "posterior tibial pulse"
+        },
+        {
+          "id": "b",
+          "text": "femoral pulse"
+        },
+        {
+          "id": "c",
+          "text": "popliteal pulse"
+        },
+        {
+          "id": "d",
+          "text": "brachial pulse"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The posterior tibial pulse is felt behind the inner ankle.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
     }
   ]
 }

@@ -1,0 +1,681 @@
+{
+  "faculty_slug": "engineering",
+  "course_slug": "mechanics-of-solids",
+  "department_slugs": [
+    "*"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Hooke's law states that, within the limit of proportionality, stress is proportional to",
+      "options": [
+        {
+          "id": "a",
+          "text": "strain"
+        },
+        {
+          "id": "b",
+          "text": "area"
+        },
+        {
+          "id": "c",
+          "text": "load rate"
+        },
+        {
+          "id": "d",
+          "text": "temperature"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The constant of proportionality in tension is Young's modulus.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The gradient of the straight part of a stress-strain graph is",
+      "options": [
+        {
+          "id": "a",
+          "text": "toughness"
+        },
+        {
+          "id": "b",
+          "text": "Young's modulus"
+        },
+        {
+          "id": "c",
+          "text": "Poisson's ratio"
+        },
+        {
+          "id": "d",
+          "text": "yield stress"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The area under the whole curve is a measure of toughness.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The property of a metal that lets it be drawn into wire is",
+      "options": [
+        {
+          "id": "a",
+          "text": "hardness"
+        },
+        {
+          "id": "b",
+          "text": "ductility"
+        },
+        {
+          "id": "c",
+          "text": "brittleness"
+        },
+        {
+          "id": "d",
+          "text": "stiffness"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Malleability is the ability to be beaten into sheets.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Poisson's ratio is",
+      "options": [
+        {
+          "id": "a",
+          "text": "stress divided by strain"
+        },
+        {
+          "id": "b",
+          "text": "shear stress divided by shear strain"
+        },
+        {
+          "id": "c",
+          "text": "longitudinal strain divided by lateral strain"
+        },
+        {
+          "id": "d",
+          "text": "lateral strain divided by longitudinal strain"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It has no unit. For steel it is about 0.3.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "A simply supported beam with a central point load has its greatest bending moment at the",
+      "options": [
+        {
+          "id": "a",
+          "text": "centre"
+        },
+        {
+          "id": "b",
+          "text": "quarter points"
+        },
+        {
+          "id": "c",
+          "text": "ends of the load arrows"
+        },
+        {
+          "id": "d",
+          "text": "supports"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The moment is zero at simple supports and WL/4 at the centre.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "At a point where the shear force changes sign, the bending moment is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a maximum or minimum"
+        },
+        {
+          "id": "b",
+          "text": "always zero"
+        },
+        {
+          "id": "c",
+          "text": "equal to the reaction"
+        },
+        {
+          "id": "d",
+          "text": "always negative"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Shear force is the rate of change of bending moment along the beam.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "When a beam bends, the stress at the neutral axis is",
+      "options": [
+        {
+          "id": "a",
+          "text": "equal to the yield stress"
+        },
+        {
+          "id": "b",
+          "text": "the greatest tension"
+        },
+        {
+          "id": "c",
+          "text": "zero"
+        },
+        {
+          "id": "d",
+          "text": "the greatest compression"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Bending stress rises in proportion to the distance from the neutral axis.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "A slender column under an axial load is most likely to fail by",
+      "options": [
+        {
+          "id": "a",
+          "text": "shearing"
+        },
+        {
+          "id": "b",
+          "text": "crushing"
+        },
+        {
+          "id": "c",
+          "text": "tearing"
+        },
+        {
+          "id": "d",
+          "text": "buckling"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Euler's load falls with the square of the effective length.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "A steel rod of diameter 20 mm carries an axial tensile load of 40 kN. Find the stress.",
+      "options": [
+        {
+          "id": "a",
+          "text": "31.8 MPa"
+        },
+        {
+          "id": "b",
+          "text": "100 MPa"
+        },
+        {
+          "id": "c",
+          "text": "127 MPa"
+        },
+        {
+          "id": "d",
+          "text": "637 MPa"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Area = πd²/4 = 314 mm². Stress = 40 000 / 314 = 127 N/mm², which is the same as MPa. The slip πd² uses the diameter as if it were the radius.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "A steel rod of diameter 25 mm carries an axial tensile load of 75 kN. Find the stress.",
+      "options": [
+        {
+          "id": "a",
+          "text": "153 MPa"
+        },
+        {
+          "id": "b",
+          "text": "38.2 MPa"
+        },
+        {
+          "id": "c",
+          "text": "120 MPa"
+        },
+        {
+          "id": "d",
+          "text": "955 MPa"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Area = πd²/4 = 491 mm². Stress = 75 000 / 491 = 153 N/mm², which is the same as MPa. The slip πd² uses the diameter as if it were the radius.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "A bar is under a stress of 120 MPa. Young's modulus is 200 GPa. Find the strain.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.024"
+        },
+        {
+          "id": "b",
+          "text": "0.0006"
+        },
+        {
+          "id": "c",
+          "text": "0.6"
+        },
+        {
+          "id": "d",
+          "text": "0.00167"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Strain = stress / E = 120 × 10⁶ / (200 × 10⁹) = 0.0006. Leaving GPa and MPa unconverted gives a value 1000 times too large.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "A bar is under a stress of 84 MPa. Young's modulus is 70 GPa. Find the strain.",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.0012"
+        },
+        {
+          "id": "b",
+          "text": "1.2"
+        },
+        {
+          "id": "c",
+          "text": "0.00588"
+        },
+        {
+          "id": "d",
+          "text": "0.000833"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Strain = stress / E = 84 × 10⁶ / (70 × 10⁹) = 0.0012. Leaving GPa and MPa unconverted gives a value 1000 times too large.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "A bar 2 m long with a cross-section of 150 mm² carries a tensile load of 30 kN. With E = 200 GPa, find its extension.",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 mm"
+        },
+        {
+          "id": "b",
+          "text": "1 mm"
+        },
+        {
+          "id": "c",
+          "text": "20 mm"
+        },
+        {
+          "id": "d",
+          "text": "2 mm"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Extension = FL/(AE) = (30 000 × 2000) / (150 × 200 000) = 2 mm.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q014",
+      "prompt": "A bar 3 m long with a cross-section of 200 mm² carries a tensile load of 18 kN. With E = 100 GPa, find its extension.",
+      "options": [
+        {
+          "id": "a",
+          "text": "2.7 mm"
+        },
+        {
+          "id": "b",
+          "text": "0.9 mm"
+        },
+        {
+          "id": "c",
+          "text": "27 mm"
+        },
+        {
+          "id": "d",
+          "text": "5.4 mm"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Extension = FL/(AE) = (18 000 × 3000) / (200 × 100 000) = 2.7 mm.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q015",
+      "prompt": "A simply supported beam of span 6 m carries a point load of 20 kN at its centre. Find the greatest bending moment.",
+      "options": [
+        {
+          "id": "a",
+          "text": "120 kN m"
+        },
+        {
+          "id": "b",
+          "text": "30 kN m"
+        },
+        {
+          "id": "c",
+          "text": "15 kN m"
+        },
+        {
+          "id": "d",
+          "text": "60 kN m"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "M = WL/4 = 20 × 6 / 4 = 30 kN m at the centre. WL/8 is for a total load spread evenly, and WL is for a cantilever with an end load.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q016",
+      "prompt": "A simply supported beam of span 5 m carries a point load of 36 kN at its centre. Find the greatest bending moment.",
+      "options": [
+        {
+          "id": "a",
+          "text": "180 kN m"
+        },
+        {
+          "id": "b",
+          "text": "22.5 kN m"
+        },
+        {
+          "id": "c",
+          "text": "45 kN m"
+        },
+        {
+          "id": "d",
+          "text": "90 kN m"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "M = WL/4 = 36 × 5 / 4 = 45 kN m at the centre. WL/8 is for a total load spread evenly, and WL is for a cantilever with an end load.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q017",
+      "prompt": "A simply supported beam of span 8 m carries a uniformly distributed load of 5 kN/m. Find the greatest bending moment.",
+      "options": [
+        {
+          "id": "a",
+          "text": "80 kN m"
+        },
+        {
+          "id": "b",
+          "text": "160 kN m"
+        },
+        {
+          "id": "c",
+          "text": "40 kN m"
+        },
+        {
+          "id": "d",
+          "text": "5 kN m"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "M = wL²/8 = 5 × 8² / 8 = 40 kN m. The value wL²/2 is for a cantilever.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q018",
+      "prompt": "A simply supported beam of span 4 m carries a uniformly distributed load of 12 kN/m. Find the greatest bending moment.",
+      "options": [
+        {
+          "id": "a",
+          "text": "6 kN m"
+        },
+        {
+          "id": "b",
+          "text": "48 kN m"
+        },
+        {
+          "id": "c",
+          "text": "24 kN m"
+        },
+        {
+          "id": "d",
+          "text": "96 kN m"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "M = wL²/8 = 12 × 4² / 8 = 24 kN m. The value wL²/2 is for a cantilever.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q019",
+      "prompt": "A bar 400 mm long is stretched by 0.5 mm. Its width of 40 mm falls by 0.015 mm. Find Poisson’s ratio.",
+      "options": [
+        {
+          "id": "a",
+          "text": "3.33"
+        },
+        {
+          "id": "b",
+          "text": "0.0375"
+        },
+        {
+          "id": "c",
+          "text": "0.03"
+        },
+        {
+          "id": "d",
+          "text": "0.3"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Lateral strain = 0.015/40 = 0.000375. Longitudinal strain = 0.5/400 = 0.00125. The ratio is 0.3.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q020",
+      "prompt": "A rectangular section is 50 mm wide and 120 mm deep. Find its second moment of area about the horizontal axis through its centre.",
+      "options": [
+        {
+          "id": "a",
+          "text": "28.8 × 10⁶ mm⁴"
+        },
+        {
+          "id": "b",
+          "text": "7.2 × 10⁶ mm⁴"
+        },
+        {
+          "id": "c",
+          "text": "0.72 × 10⁶ mm⁴"
+        },
+        {
+          "id": "d",
+          "text": "1.25 × 10⁶ mm⁴"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "I = bd³/12 = 50 × 120³ / 12 = 7.2 × 10⁶ mm⁴. Exchanging b and d gives 1.25 × 10⁶ mm⁴.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q021",
+      "prompt": "A steel rail is fixed so that it cannot expand. Find the stress when it warms by 30 °C. Take E = 200 GPa and coefficient of expansion 12 × 10⁻⁶ per °C.",
+      "options": [
+        {
+          "id": "a",
+          "text": "2.4 MPa"
+        },
+        {
+          "id": "b",
+          "text": "7.2 MPa"
+        },
+        {
+          "id": "c",
+          "text": "360 MPa"
+        },
+        {
+          "id": "d",
+          "text": "72 MPa"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Stress = EαΔT = 200 000 × 12 × 10⁻⁶ × 30 = 72 MPa, in compression. The length does not matter.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    }
+  ]
+}

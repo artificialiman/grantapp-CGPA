@@ -1,0 +1,713 @@
+{
+  "faculty_slug": "nursing",
+  "course_slug": "physiology-for-nursing",
+  "department_slugs": [
+    "nursing-science"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Homeostasis means",
+      "options": [
+        {
+          "id": "a",
+          "text": "keeping the internal environment stable"
+        },
+        {
+          "id": "b",
+          "text": "keeping body weight constant"
+        },
+        {
+          "id": "c",
+          "text": "removing waste from the blood"
+        },
+        {
+          "id": "d",
+          "text": "producing energy from food"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Temperature, glucose and pH are kept within narrow limits, mostly by negative feedback.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Shivering in a cold room raises body temperature. This is an example of",
+      "options": [
+        {
+          "id": "a",
+          "text": "positive feedback"
+        },
+        {
+          "id": "b",
+          "text": "active transport"
+        },
+        {
+          "id": "c",
+          "text": "negative feedback"
+        },
+        {
+          "id": "d",
+          "text": "passive diffusion"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The response opposes the change that started it. In positive feedback, as in labour, the change is increased.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Red cells placed in pure water will",
+      "options": [
+        {
+          "id": "a",
+          "text": "swell and burst"
+        },
+        {
+          "id": "b",
+          "text": "stay the same size"
+        },
+        {
+          "id": "c",
+          "text": "shrink"
+        },
+        {
+          "id": "d",
+          "text": "stick together"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Water enters by osmosis because the solution is hypotonic. This is why pure water is never given into a vein.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The solution closest to plasma in tonicity is",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.45 percent sodium chloride"
+        },
+        {
+          "id": "b",
+          "text": "0.9 percent sodium chloride"
+        },
+        {
+          "id": "c",
+          "text": "3 percent sodium chloride"
+        },
+        {
+          "id": "d",
+          "text": "sterile water"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Normal saline is isotonic. The 0.45 percent solution is hypotonic and the 3 percent solution is hypertonic.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Oxygen passes from the alveoli to the blood by",
+      "options": [
+        {
+          "id": "a",
+          "text": "active transport"
+        },
+        {
+          "id": "b",
+          "text": "filtration"
+        },
+        {
+          "id": "c",
+          "text": "osmosis"
+        },
+        {
+          "id": "d",
+          "text": "diffusion"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It moves from a higher to a lower partial pressure and needs no energy.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Blood returning from the lungs enters the heart at the",
+      "options": [
+        {
+          "id": "a",
+          "text": "left atrium"
+        },
+        {
+          "id": "b",
+          "text": "right ventricle"
+        },
+        {
+          "id": "c",
+          "text": "right atrium"
+        },
+        {
+          "id": "d",
+          "text": "left ventricle"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Four pulmonary veins carry oxygenated blood to the left atrium.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The heart chamber with the thickest wall is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "right atrium"
+        },
+        {
+          "id": "b",
+          "text": "left atrium"
+        },
+        {
+          "id": "c",
+          "text": "right ventricle"
+        },
+        {
+          "id": "d",
+          "text": "left ventricle"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It pumps blood against the high pressure of the whole body.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Systolic pressure is the pressure in the arteries when the",
+      "options": [
+        {
+          "id": "a",
+          "text": "atria relax"
+        },
+        {
+          "id": "b",
+          "text": "ventricles relax"
+        },
+        {
+          "id": "c",
+          "text": "ventricles contract"
+        },
+        {
+          "id": "d",
+          "text": "valves are all closed"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Diastolic pressure is measured while the ventricles relax and fill.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The blood cells that carry oxygen are",
+      "options": [
+        {
+          "id": "a",
+          "text": "erythrocytes"
+        },
+        {
+          "id": "b",
+          "text": "leucocytes"
+        },
+        {
+          "id": "c",
+          "text": "lymphocytes"
+        },
+        {
+          "id": "d",
+          "text": "thrombocytes"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Erythrocytes contain haemoglobin. Thrombocytes help clotting.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "A low platelet count puts a patient at risk of",
+      "options": [
+        {
+          "id": "a",
+          "text": "jaundice"
+        },
+        {
+          "id": "b",
+          "text": "clotting"
+        },
+        {
+          "id": "c",
+          "text": "bleeding"
+        },
+        {
+          "id": "d",
+          "text": "infection"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Platelets form the first plug in a damaged vessel.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The mineral needed to make haemoglobin is",
+      "options": [
+        {
+          "id": "a",
+          "text": "iodine"
+        },
+        {
+          "id": "b",
+          "text": "iron"
+        },
+        {
+          "id": "c",
+          "text": "fluoride"
+        },
+        {
+          "id": "d",
+          "text": "zinc"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Iron sits at the centre of each haem group. Lack of it causes a microcytic anaemia.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The gas exchange unit of the lung is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "bronchus"
+        },
+        {
+          "id": "b",
+          "text": "alveolus"
+        },
+        {
+          "id": "c",
+          "text": "pleura"
+        },
+        {
+          "id": "d",
+          "text": "trachea"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Alveoli have thin walls and a rich capillary supply.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "Air enters the lungs when the diaphragm",
+      "options": [
+        {
+          "id": "a",
+          "text": "contracts and moves up"
+        },
+        {
+          "id": "b",
+          "text": "relaxes and moves up"
+        },
+        {
+          "id": "c",
+          "text": "contracts and moves down"
+        },
+        {
+          "id": "d",
+          "text": "relaxes and moves down"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The chest becomes larger and its pressure falls below atmospheric pressure.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q014",
+      "prompt": "The functional unit of the kidney is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "renal pelvis"
+        },
+        {
+          "id": "b",
+          "text": "nephron"
+        },
+        {
+          "id": "c",
+          "text": "neuron"
+        },
+        {
+          "id": "d",
+          "text": "ureter"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Each kidney has about one million nephrons.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q015",
+      "prompt": "Which substance should be absent from the urine of a healthy person?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Creatinine"
+        },
+        {
+          "id": "b",
+          "text": "Urea"
+        },
+        {
+          "id": "c",
+          "text": "Sodium"
+        },
+        {
+          "id": "d",
+          "text": "Glucose"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Glucose is fully reabsorbed when blood glucose is normal. Its presence suggests diabetes or a tubular problem.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q016",
+      "prompt": "Most nutrients are absorbed in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "stomach"
+        },
+        {
+          "id": "b",
+          "text": "large intestine"
+        },
+        {
+          "id": "c",
+          "text": "oesophagus"
+        },
+        {
+          "id": "d",
+          "text": "small intestine"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Villi and microvilli give the small intestine a very large surface. The large intestine absorbs mainly water.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q017",
+      "prompt": "Bile is made by the",
+      "options": [
+        {
+          "id": "a",
+          "text": "duodenum"
+        },
+        {
+          "id": "b",
+          "text": "liver"
+        },
+        {
+          "id": "c",
+          "text": "pancreas"
+        },
+        {
+          "id": "d",
+          "text": "gallbladder"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The gallbladder only stores and concentrates it.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q018",
+      "prompt": "The body's main heat-regulating centre is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "thalamus"
+        },
+        {
+          "id": "b",
+          "text": "medulla"
+        },
+        {
+          "id": "c",
+          "text": "cerebellum"
+        },
+        {
+          "id": "d",
+          "text": "hypothalamus"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "In fever the set point of the hypothalamus is raised.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q019",
+      "prompt": "The hormone called the fight-or-flight hormone is",
+      "options": [
+        {
+          "id": "a",
+          "text": "oestrogen"
+        },
+        {
+          "id": "b",
+          "text": "adrenaline"
+        },
+        {
+          "id": "c",
+          "text": "thyroxine"
+        },
+        {
+          "id": "d",
+          "text": "insulin"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The adrenal medulla releases it, raising heart rate and blood glucose.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q020",
+      "prompt": "The vital centres for breathing and heart rate lie in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "medulla oblongata"
+        },
+        {
+          "id": "b",
+          "text": "spinal cord"
+        },
+        {
+          "id": "c",
+          "text": "cerebellum"
+        },
+        {
+          "id": "d",
+          "text": "cerebrum"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Damage or pressure on the brain stem can stop breathing.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q021",
+      "prompt": "The normal pH of arterial blood is",
+      "options": [
+        {
+          "id": "a",
+          "text": "6.80 to 7.00"
+        },
+        {
+          "id": "b",
+          "text": "7.50 to 7.70"
+        },
+        {
+          "id": "c",
+          "text": "7.35 to 7.45"
+        },
+        {
+          "id": "d",
+          "text": "7.00 to 7.20"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "A value below 7.35 is acidosis and above 7.45 is alkalosis.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q022",
+      "prompt": "A patient who breathes too fast through anxiety is likely to develop",
+      "options": [
+        {
+          "id": "a",
+          "text": "respiratory alkalosis"
+        },
+        {
+          "id": "b",
+          "text": "metabolic alkalosis"
+        },
+        {
+          "id": "c",
+          "text": "respiratory acidosis"
+        },
+        {
+          "id": "d",
+          "text": "metabolic acidosis"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Fast breathing removes carbon dioxide, so blood pH rises.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    }
+  ]
+}
