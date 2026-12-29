@@ -85,3 +85,13 @@ test('chat bar: a topic gets a card, WhatsApp never opens by itself, and no matc
 	assert.ok(reply('zzz', known, tools).cards.length > 0);
 	assert.equal(reply('settings', null, tools).go, '/settings');
 });
+
+const { MODELS, exploreFor } = await import('../src/lib/content/explore.ts');
+const { CATALOG } = await import('../src/lib/catalog.ts');
+const shelf = (await import('node:fs')).readFileSync(new URL('../explore/src/content/models.js', import.meta.url), 'utf8');
+
+test('3D models: every link opens a model that exists, and the clinical and engineering departments all have some', () => {
+	for (const m of MODELS) assert.ok(m.slug === 'bench' || shelf.includes(`slug: '${m.slug}'`), m.slug);
+	for (const f of CATALOG.filter((x) => ['engineering', 'medicine', 'nursing', 'pharmacy'].includes(x.slug))) for (const d of f.departments) assert.ok(exploreFor(d.slug).length > 2, d.slug);
+	assert.match(reply('3d model of the heart', null, places('https://chat.whatsapp.com/x', false)).cards[0].href, /#heart$/);
+});

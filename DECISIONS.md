@@ -265,3 +265,14 @@ is edited.
 - Essay marks are not in Results, and are never sent to the server.
 - **Not checked by a lecturer or clinician.** Medical and nursing lessons need a second reader; list in `handoff/vetting-log.md`.
 - **Lesson player:** the square root sign was not drawn (a rule for diagrams moved it), in the first 33 lessons too. Fixed. Formulas now take one line each. All 283 lessons were measured in Chrome at phone width: nothing runs off the page.
+
+## 2026-12-29: Grant App Explore, a separate app of 3D models
+
+- **Founder:** students of the body, engines, materials and landforms should be able to move through a whole system by hand, as learn-arduino-red.vercel.app does for a board. This one may use any library; the rest of the app stays light. A small CAD section. A separate app.
+- **Where:** folder `explore/`, its own build and its own Vercel project `grantapp-explore` (https://grantapp-explore.vercel.app). CGPA only links to it: a card on the dashboard for the departments it suits, and the chat bar.
+- **13 models and a CAD bench.** Human body (13 systems), heart, brain, female pelvis, kidney, knee; petrol engine, jet, induction motor, distillation column, concrete frame, crystals, landforms. Each part has what it is, facts and use, and is mastered by finding or naming it in a test.
+- **Anatomy is real scan data** under CC BY 4.0 (BodyParts3D; Human Reference Atlas female set). The credit must stay on the home screen and in `ATTRIBUTION.txt`.
+- **Must not fail:** without WebGL the same parts are drawn by plain arithmetic; a model opens with no network once it has been opened before; a failed download says so and offers another try.
+- **Not in the scans:** limb nerves, lymph nodes and vessels, thyroid, lung tissue, liver tissue. The screens say so.
+- **Not checked** by a clinician, engineer or geologist. Not tried on a real phone.
+- Progress is on the phone only and is not in Results.
