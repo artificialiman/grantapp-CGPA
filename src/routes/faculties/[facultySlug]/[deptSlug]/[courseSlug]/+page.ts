@@ -1,6 +1,7 @@
 import { error } from '@sveltejs/kit';
 import { getCourse } from '$lib/catalog';
 import { packFor } from '$lib/content/packs';
+import { essaysFor } from '$lib/content/essays';
 import { lessonsFor } from '$lib/content/lessons';
 import type { PageLoad } from './$types';
 
@@ -13,6 +14,7 @@ export const load: PageLoad = ({ params }) => {
 		department: { slug: found.department.slug, name: found.department.name },
 		facultySlug: found.faculty.slug,
 		questions: packFor(params.facultySlug, params.deptSlug, params.courseSlug)?.count ?? 0,
-		lessons: lessonsFor(found.course)
+		lessons: lessonsFor(found.course),
+		essays: essaysFor(found.course)
 	};
 };

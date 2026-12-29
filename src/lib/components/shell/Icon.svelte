@@ -2,6 +2,7 @@
 	const PATHS = {
 		home: 'M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z',
 		test: 'M9 5h10M9 12h10M9 19h10M4 5l1 1 1.500-2M4 12l1 1 1.500-2M4 19l1 1 1.500-2',
+		write: 'M4 20l1-4L16 5l3 3L8 19zM14 7l3 3M12 20h8',
 		lesson: 'M4 5h16v11H4zM10 8.500v4l3.500-2zM8 20h8',
 		course: 'M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11',
 		results: 'M5 20V11M12 20V4M19 20v-6',

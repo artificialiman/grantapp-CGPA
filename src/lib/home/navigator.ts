@@ -8,7 +8,7 @@ export type Reply = { text: string; cards: Card[]; go?: string };
 
 type Known = {
 	departmentName: string;
-	courses: { name: string; href: string; testHref: string; year: number; questions: number; lessons: number }[];
+	courses: { name: string; href: string; testHref: string; year: number; questions: number; lessons: number; essays?: { slug: string; count: number } | null }[];
 	lessons: { slug: string; title: string; course_title: string; parts: string[]; seconds: number }[];
 	years: { year: number }[];
 };
@@ -43,12 +43,13 @@ export function everything(k: Known | null, tools: Find[]): Find[] {
 		...tools,
 		...k.years.map((y) => ({ kind: 'tool' as const, title: `Year ${y.year}`, sub: k.departmentName, href: `/dashboard?year=${y.year}`, words: `${y.year}00 level courses` })),
 		...k.courses.filter((c) => c.questions).map((c) => ({ kind: 'test' as const, title: c.name, sub: `Test from ${count(c.questions, 'question')}`, href: c.testHref })),
+		...k.courses.filter((c) => c.essays).map((c) => ({ kind: 'essay' as const, title: c.name, sub: `Essay practice, ${count(c.essays?.count ?? 0, 'question')}`, href: `/essays/${c.essays?.slug}` })),
 		...k.lessons.map((l) => ({ kind: 'lesson' as const, title: l.title, sub: `Lesson, ${l.course_title}`, href: `/lessons/${l.slug}`, words: l.parts.join(' ') })),
 		...k.courses.map((c) => ({ kind: 'course' as const, title: c.name, sub: `Course, year ${c.year}`, href: c.href }))
 	];
 }
 
-const ICON: Record<Find['kind'], IconName> = { test: 'test', lesson: 'lesson', course: 'course', tool: 'arrow' };
+const ICON: Record<Find['kind'], IconName> = { test: 'test', essay: 'write', lesson: 'lesson', course: 'course', tool: 'arrow' };
 const icon = (f: Find): IconName =>
 	f.kind !== 'tool' ? ICON[f.kind] : f.href.startsWith('http') ? 'chat' : f.href === '/settings' ? 'settings' : f.href === '/analytics' ? 'results' : /cgpa|transcript|first-class/.test(f.href) ? 'cgpa' : f.href.startsWith('/dashboard') ? 'home' : 'grid';
 const card = (f: Find): Card => ({ title: f.title, sub: f.sub, href: f.href, icon: icon(f) });

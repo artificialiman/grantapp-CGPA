@@ -8,6 +8,9 @@ Output : static/lesson-player/data/<slug>.json
          static/lesson-player/fonts/      the maths fonts the lessons use
          src/lib/content/lessons.json     the index the app reads
 
+         scripts/lessons/courses/*.txt    lessons and essay questions written to published course outlines (format: README there)
+         static/lesson-player/essays/<course>.json and src/lib/content/essays.json   essay questions with their marking guides
+
 A fact in a university note is never corrected in silence: use an "n" line, "what the notes say | annotation".
 
 Usage: python3 scripts/lessons/build.py            needs node_modules (npm ci) for KaTeX
@@ -39,11 +42,69 @@ MOSTLY_FOR = AAUA
 
 
 def origin(v):
+    if v.get('outline'):
+        return OUTLINES[v['outline']]
     return FROM.get(f"{v['code']}-{v['n']}") or FROM.get(v['code']) or UNNAMED
+
+# Lessons in courses/ are Grant App's own text, written to a published outline. The outline is named, never claimed as the
+# source of the words. "general" means no single outline was read for that course.
+OUTLINES = {
+    'general': 'Outline: general NUC-level course content, not one university',
+    'udus': 'Outline: Usmanu Danfodiyo University, Sokoto (Nursing handbook, 2023)',
+    'mouauc': 'Outline: Michael Okpara University of Agriculture, Umudike (Civil Engineering handbook, CCMAS)',
+    'mouauch': 'Outline: Michael Okpara University of Agriculture, Umudike (Chemical Engineering handbook, CCMAS)',
+    'iuopet': 'Outline: Igbinedion University, Okada (Petroleum Engineering handbook, 2021 to 2026)',
+    'abumet': 'Outline: Ahmadu Bello University, Zaria (Metallurgical and Materials Engineering handbook)',
+    'abuagr': 'Outline: Ahmadu Bello University, Zaria (Agricultural and Bio-Resources Engineering handbook, 2025)',
+    'unizik': 'Outline: Nnamdi Azikiwe University, Awka (Electrical Engineering course descriptions)',
+    'ccmasm': 'Outline: national core curriculum for Medicine (CCMAS, federal course listing)',
+}
+EVERYONE = 'every university that teaches this course'
+
+
+def slugify(t):
+    return re.sub('[^a-z0-9]+', '-', re.sub(r'\([^)]*\)', ' ', t).lower()).strip('-')
+
+
+def parse_courses(fn):
+    """courses/*.txt -> [(lesson, essays)], one lesson and its essay questions for each course."""
+    out, v, q = [], None, None
+    for no, ln in enumerate(fn.read_text(encoding='utf-8').splitlines(), 1):
+        if not ln.strip():
+            continue
+        k, _, rest = ln.partition(' ')
+        if k == '#':
+            course, title, adj, outline = rest.split('|')
+            assert outline in OUTLINES, f'{fn.name}:{no} unknown outline {outline}'
+            slug = slugify(course)
+            TITLES[slug] = course
+            v = dict(code=slug, n=1, title=title, slug=f'1-{slug}', id=f'{slug}-1', adj=adj, scenes=[], outline=outline)
+            q = []
+            out.append((v, q))
+        elif k == 'S':
+            v['spine'] = (rest, '')
+        elif k == '##':
+            v['scenes'].append(dict(title=rest, steps=[]))
+        elif k == 'E':
+            marks, prompt = rest.split('|', 1)
+            q.append(dict(prompt=prompt, marks=int(marks), points=[]))
+        elif k == '+':
+            m, name, text = rest.split('|')
+            q[-1]['points'].append([int(m), name, text])
+        else:
+            assert k in ('l', 's', 't', 'r', 'f', 'q', 'a', 'n', 'd'), f'{fn.name}:{no} {ln}'
+            v['scenes'][-1]['steps'].append((k, rest, ''))
+    for v, q in out:
+        assert v['scenes'] and q, v['code']
+        for x in q:
+            assert sum(p[0] for p in x['points']) == x['marks'], f"marks do not add up: {v['code']}: {x['prompt']}"
+    return out
+
 
 def fx(s,sub=True):
     s=html.escape(s,quote=False)
     s=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',s)
+    s=re.sub(r'(?<![*\w])\*(?!\s)([^*]+?)\*(?![*\w])',r'<i>\1</i>',s)
     s=re.sub(r'-&gt;\[(.*?)\]',lambda m:f'<span class=ar><i>{m[1] or "&nbsp;"}</i><u></u></span>',s).replace('-&gt;','<span class=ar><i>&nbsp;</i><u></u></span>')
     s=re.sub(r'\^(\{[^}]*\}|[\w+•−])',lambda m:'<sup>'+m[1].strip('{}')+'</sup>',s)
     s=re.sub(r'(?<!_)_(\{[^}]*\}|\w)',lambda m:'<sub>'+m[1].strip('{}')+'</sub>',s)
@@ -140,12 +201,16 @@ def tex(all_pages):
 
 def main():
     lessons = sum((parse(HERE / 'src' / f'{f}.txt') for f in ('bio', 'phy', 'chm', 'chm2', 'gst', 'mcb')), [])
+    written = sum((parse_courses(f) for f in sorted((HERE / 'courses').glob('*.txt'))), [])
+    ids = [v['code'] for v, _ in written]
+    assert len(ids) == len(set(ids)), f'course written twice: {sorted(x for x in ids if ids.count(x) > 1)}'
+    lessons += [v for v, _ in written if v['scenes']]
     built = [(v, pages(v)) for v in lessons]
     done = tex([p for _, ps in built for p in ps])
     out, index = {}, []
     for v, ps in built:
-        n, code, rest = v['slug'].split('-', 2)
-        slug = f'{code}-{n}-{rest}'.lower()
+        n, code, rest = v['slug'].split('-', 2) if 'id' not in v else ('', '', '')
+        slug = v.get('id') or f'{code}-{n}-{rest}'.lower()
         body = []
         for p in ps:
             h = re.sub(r'<span data-tex="([^"]*)"></span>', lambda m: f'<span class="tx">{done[html.unescape(m[1])]}</span>', p['html'])
@@ -154,7 +219,7 @@ def main():
         total = round(sum(s[1] for p in body for s in p['steps']))
         doc = {'code': ps[0]['code'], 'title': v['title'], 'seconds': total, 'pages': body}
         out[ROOT / 'static/lesson-player/data' / f'{slug}.json'] = json.dumps(doc, ensure_ascii=False, separators=(',', ':'))
-        index.append({'slug': slug, 'course': v['code'].lower(), 'course_title': TITLES[v['code']], 'from': origin(v), 'for': MOSTLY_FOR, 'n': v['n'], 'title': v['title'], 'seconds': total,
+        index.append({'slug': slug, 'course': v['code'].lower(), 'course_title': TITLES[v['code']], 'from': origin(v), 'for': EVERYONE if v.get('outline') else MOSTLY_FOR, 'n': v['n'], 'title': v['title'], 'seconds': total,
                       'parts': [s['title'] for s in v['scenes'] if not s['title'].startswith('Facts')]})
     order = {}
     for x in index:
@@ -162,19 +227,26 @@ def main():
     index.sort(key=lambda x: (order[x['course']], x['n']))
     out[ROOT / 'src/lib/content/lessons.json'] = '[\n' + ',\n'.join(json.dumps(x, ensure_ascii=False) for x in index) + '\n]\n'
 
+    essays = []
+    for v, qs in written:
+        doc = {'course': TITLES[v['code']], 'questions': qs}
+        out[ROOT / 'static/lesson-player/essays' / f"{v['code']}.json"] = json.dumps(doc, ensure_ascii=False, separators=(',', ':'))
+        essays.append({'slug': v['code'], 'course_title': TITLES[v['code']], 'count': len(qs), 'from': origin(v)})
+    out[ROOT / 'src/lib/content/essays.json'] = '[\n' + ',\n'.join(json.dumps(x, ensure_ascii=False) for x in essays) + '\n]\n'
+
     if '--check' in sys.argv:
         stale = [str(p.relative_to(ROOT)) for p, t in out.items() if not p.exists() or p.read_text(encoding='utf-8') != t]
-        extra = [p.name for p in (ROOT / 'static/lesson-player/data').glob('*.json') if p not in out]
+        extra = [p.name for d in ('data', 'essays') for p in (ROOT / 'static/lesson-player' / d).glob('*.json') if p not in out]
         if stale or extra:
             sys.exit(f'lessons are out of date: {stale + extra}')
         print(f'lessons are current: {len(index)}')
         return
-    data = ROOT / 'static/lesson-player/data'
-    shutil.rmtree(data, ignore_errors=True)
-    data.mkdir(parents=True)
+    for d in ('data', 'essays'):
+        shutil.rmtree(ROOT / 'static/lesson-player' / d, ignore_errors=True)
+        (ROOT / 'static/lesson-player' / d).mkdir(parents=True)
     for p, t in out.items():
         p.write_text(t, encoding='utf-8')
-    print(len(index), 'lessons', round(sum(len(t.encode()) for t in out.values()) / 1024), 'KB')
+    print(len(index), 'lessons', sum(e['count'] for e in essays), 'essay questions', round(sum(len(t.encode()) for t in out.values()) / 1024), 'KB')
 
 
 if __name__ == '__main__':

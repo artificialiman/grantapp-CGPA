@@ -1,6 +1,7 @@
 <script lang="ts">
 	/** One course: each thing in it is a pill that opens it, with the tutorial button beside the name. */
 	import { WHATSAPP_URL } from '$lib/content/contact';
+	import { essayCount, essayHref, essaysFor } from '$lib/content/essays';
 	import { lessonHref, lessonsFor } from '$lib/content/lessons';
 	import type { HomeCourse } from '$lib/home/programme';
 	import Icon from '$lib/components/shell/Icon.svelte';
@@ -9,6 +10,7 @@
 	const FIRST = 4;
 	let more = false;
 	$: lessons = lessonsFor(course);
+	$: essays = essaysFor(course);
 	$: shown = more || lessons.length <= FIRST + 1 ? lessons : lessons.slice(0, FIRST);
 </script>
 
@@ -19,9 +21,10 @@
 	</div>
 	<div class="pills">
 		{#if course.questions}<a class="pill strong" href={course.testHref}>Test, {course.questions} questions</a>{/if}
+		{#if essays}<a class="pill" href={essayHref(essays)}>{essayCount(essays.count)}</a>{/if}
 		{#each shown as l (l.slug)}<a class="pill" href={lessonHref(l)}>{l.title}</a>{/each}
 		{#if shown.length < lessons.length}<button type="button" class="pill" on:click={() => (more = true)}>{lessons.length - shown.length} more topics</button>{/if}
-		{#if !course.questions && !lessons.length}<span class="none">No test or lesson yet</span>{/if}
+		{#if !course.questions && !lessons.length && !essays}<span class="none">No test or lesson yet</span>{/if}
 	</div>
 </li>
 

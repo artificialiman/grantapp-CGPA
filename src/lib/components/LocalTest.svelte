@@ -10,6 +10,7 @@
 	import { nextTest } from '$lib/offline/next';
 	import { WHATSAPP_URL } from '$lib/content/contact';
 	import { lessonHref, type Lesson } from '$lib/content/lessons';
+	import { essayCount, essayHref, type EssaySet } from '$lib/content/essays';
 	import Icon from '$lib/components/shell/Icon.svelte';
 	import { loadPacks, recordAttempt, syncAttempts } from '$lib/offline/sync';
 	import { gradeAnswers, type TestQuestion, type TestResult } from '$lib/offline/session';
@@ -24,6 +25,7 @@
 	export let title: string;
 	/** Lessons of the same course, offered with the result. */
 	export let lessons: Lesson[] = [];
+	export let essays: EssaySet | null = null;
 	export let backHref: string | null = null;
 
 	const TEST_SIZE = 20; // same length as the online Quick Test
@@ -162,9 +164,9 @@
 	{#if !saved}
 		<p class="warn-note">This result could not be saved on your phone.</p>
 	{/if}
-	{#if lessons.length}
-		<p class="go">Lessons for this course</p>
-		<div class="row lift">{#each lessons as l (l.slug)}<a class="pill" href={lessonHref(l)}>{l.title}</a>{/each}</div>
+	{#if lessons.length || essays}
+		<p class="go">More on this course</p>
+		<div class="row lift">{#if essays}<a class="pill" href={essayHref(essays)}>{essayCount(essays.count)}</a>{/if}{#each lessons as l (l.slug)}<a class="pill" href={lessonHref(l)}>{l.title}</a>{/each}</div>
 	{/if}
 	{#if analytics}
 		<AnalyticsPanel {analytics} />

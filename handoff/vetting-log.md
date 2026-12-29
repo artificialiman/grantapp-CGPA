@@ -67,3 +67,7 @@ Written and checked by manchi alone; no second reader yet. Engineering calculati
 | nursing/medical-surgical-nursing-i.json | 18 | q001 to q018 | q001, q007, q013, q015, q018 |
 
 Total: 301 questions in 15 files.
+
+## 2026-12-29: lessons and essay guides without a second reader
+
+All 107 course blocks in `scripts/lessons/courses`. Read these first, because students may act on them: Pharmacology for Nurses, Critical Care Nursing, Midwifery, Paediatric Nursing, Obstetrics and Gynaecology I and II, Paediatrics I and II, Internal Medicine III, Surgery III, Psychiatry, Chemotherapy, Drilling Engineering, Reinforced Concrete Design.
