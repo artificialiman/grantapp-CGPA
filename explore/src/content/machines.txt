@@ -1,0 +1,168 @@
+@ turboprop
+# air | Air and compressor | #4f94d6 | Read it from the back: the air comes in there.
+Inlet screen = inlet | Air enters all round, near the back. | The screen keeps out stones and birds | Ice here starves the engine; a door throws ice and sand past it.
+Axial compressor = axial | Three stages, the first squeeze. | Straight-through flow | Dirty blades cost power; they are washed with water.
+Centrifugal impeller = impeller | Throws the air outwards for the last squeeze. | One wheel does the work of several axial stages | Short and tough: good for rough strips.
+Gas generator shaft = gasShaft | Joins the compressor to its own turbine. | About 37 000 turns a minute | It does not touch the propeller shaft.
+Accessory gearbox = accessory | Drives fuel pump, oil pump, starter-generator. | At the back, turned by the gas generator | The starter turns this shaft, not the propeller.
+# hot | Fire and turbines | #e2583a | The flow turns round on itself, which keeps the engine short.
+Combustor = combustor | A ring wrapped round the turbines. | Reverse flow: the gas turns through 180 degrees twice | Short engine, easy to reach.
+Flame = flame | Burns kerosene without stopping. | Lit once, by igniters | If it goes out: flameout, then relight.
+Fuel nozzles = nozzles | Fourteen sprayers. | A small spray makes a better flame | A streaky nozzle burns the turbine.
+Compressor turbine = gasTurbine | Takes just enough power to run the compressor. | Hottest wheel in the engine | Its temperature is the pilot's limit.
+Power turbine = powerTurbine | Takes the rest and turns the propeller. | Free: joined to the other only by gas | So the propeller can be held still while the engine runs.
+Exhaust = exhaust | Leaves by two stubs near the front. | Gives a little thrust too | About nine tenths of the push comes from the propeller.
+# drive | Propeller drive | #e0b04a | A propeller must turn slowly, or its tips pass the speed of sound.
+Power shaft = powerShaft | From the power turbine to the gearbox. | About 30 000 turns a minute | Its slight twist is measured: that is the torque gauge.
+Reduction gearbox = gearbox | Two sets of planet gears, about 15 to 1. | Power in = power out, so torque goes up 15 times | Metal chips in its oil are the first warning.
+Propeller = propeller | Moves a lot of air a little faster. | Blade angle changes to keep the speed steady; Efficiency = thrust x speed / power | Feathered edge-on if the engine stops.
+Spinner = spinner | Covers the hub and its pitch gear. | Oil pressure moves the blades | 
+# case | Casing | #8a95a8 | What holds it.
+Main casing = casing | Contains the pressure. | Splits so that the hot end can be changed on the wing | 
+Gearbox casing = gearCase | Carries the pull of the propeller. | The thrust bearing sits here | 
+@ radial
+# moving | Moving parts | #f0b04a | Seven pistons, one crank pin.
+Pistons = piston* | One in each cylinder. Gold means it has just fired. | Seven power strokes in two turns | The bottom ones fill with oil when parked. Turn the propeller by hand first.
+Master rod = masterRod | The only rod fixed square to the crank pin. | The other six hang from its big end | So the other pistons move slightly differently.
+Articulated rods = rod* | Six link rods pinned to the master rod. | Each has its own knuckle pin | 
+Crankshaft = crank | One throw for all seven. | Its counterweight balances the rods | Short and stiff, which saves weight.
+Propeller = propeller | Turned through a reduction gear. | Slower than the crank | 
+# valves | Valves and spark | #c0392f | One ring does the work of seven camshafts.
+Cam ring = camRing | A ring with lobes, turning slowly the other way. | With 7 cylinders and 4 lobes it turns at 1/8 of crank speed | 
+Pushrods = pushrods | Carry the lift out to each head. | In sealed tubes | 
+Rocker boxes = rockers | Turn the push round to open the valves. | One for inlet, one for exhaust | 
+Spark plugs = plugs | Two in each cylinder. | Two magnetos, each firing one set | If one fails the engine still runs. Checked before every take-off.
+# body | Body | #8e99ab | Cooled by air alone.
+Cylinders = cylinders | Steel barrels with thin fins. | Fins multiply the area that sheds heat | All face the wind, so all cool alike. In line, the back one cooks.
+Crankcase = crankcase | The drum they are bolted to. | | 
+Nose case = nose | Holds the reduction gear and thrust bearing. | | 
+# air | Air | #5f8fc0 | In through the blower, out through the ring.
+Supercharger = blower | A fan geared to the crank. | Thin air at height is squeezed back to sea-level pressure | 
+Intake pipes = intake | One to each cylinder. | | 
+Exhaust ring = exhaust | Collects from all seven. | | Cracks here can start a fire.
+@ ac
+# indoor | Indoor unit | #4fa3ea | It does not make cold. It carries heat out.
+Evaporator fins = evaporator | Aluminium sheets that take heat from the room air. | Air falls below its dew point here, so water forms | Dirt here is the usual reason for poor cooling.
+Evaporator tube = evapTube | The refrigerant boils in it at about 5 degrees C. | Boiling takes in latent heat | Ice on it: low gas or no air flow.
+Blower = blower | A long wheel that pulls room air through the coil. | | 
+Air filter = filter | Stops dust. | Wash it every two weeks in dusty weather | A blocked one raises the bill and freezes the coil.
+Drip tray and drain = tray | Catches the water. | Must slope outwards | Blocked: water runs down the wall.
+Louvre = louvre | Aims the air. | Cold air sinks, so aim it up | 
+Indoor casing = indoorCase | The cover. | | 
+# outdoor | Outdoor unit | #f0833a | Hot by design. Give it air.
+Compressor = compressor | Squeezes the gas, so that it becomes hotter than the air outside. | The heart, and most of the electricity | It must never be fed liquid. Wait three minutes before restarting.
+Condenser fins = condenser | Shed the heat of the room and of the compressor. | Heat out = heat in + work | 
+Condenser tube = condTube | Hot gas turns to liquid at about 45 to 50 degrees C. | | 
+Outdoor fan = fan | Pulls air through the condenser. | | A stopped fan trips the compressor.
+Fan motor = fanMotor | Turns it. | Its capacitor is a common failure | 
+Control board = board | An inverter board changes the speed of the compressor. | Inverter units slow down; ordinary ones stop and start | Voltage swings kill it: fit a protector.
+Outdoor casing = outdoorCase | Keep half a metre clear in front. | | 
+# loop | Refrigerant loop | #ff4a2f | Four steps, for ever: squeeze, cool, drop, boil.
+Refrigerant = drop* | The fluid that carries the heat. R32 or R410A today. | COP = heat moved / work done, about 3 to 4 | It is not used up. If it is low, there is a leak.
+Discharge pipe = discharge | Hot gas at high pressure. | About 70 to 90 degrees C | 
+Liquid line = liquidLine | Warm liquid at high pressure. | | 
+Expansion valve = valve | A narrow gap. Pressure drops and so does temperature. | Enthalpy stays the same across it | 
+Cold line = coldLine | A cold mixture of liquid and gas. | | Insulate it.
+Suction line = suction | Cool gas on its way back. | The thicker, lagged pipe | Sweating is normal, ice is not.
+@ computer
+# think | Processor and memory | #4f94d6 | Fetch, decode, execute, billions of times a second.
+Processor (CPU) = cpu | Carries out the instructions. | Cores, cache, clock; Speed = instructions x cycles per instruction / clock rate | Above about 95 degrees C it slows itself down.
+CPU socket = socket | Holds it and joins over a thousand contacts. | The chip fits one way only | Bent pins are the classic home-build mistake.
+Memory (RAM) = ram | Holds what is in use now. Lost when the power goes. | DRAM: one transistor and one capacitor per bit, refreshed all the time | Two sticks in matched slots double the width.
+RAM slots = ramSlots | Two channels. | Fill the second and fourth first on most boards | 
+Graphics card (GPU) = gpu | Thousands of small cores for the same sum on much data. | Draws the screen and trains AI | It often uses more power than the CPU.
+# store | Storage | #e0b04a | What stays when the power goes.
+M.2 SSD = nvme | Flash chips straight on the PCIe bus. | Around 3 to 7 GB/s | Each cell wears out after some thousands of writes.
+Hard drive and SATA SSD = drive | Older bus: at most about 0.55 GB/s. | Cheap room for backups | 
+# board | Motherboard | #2f8a66 | The roads between the parts.
+Motherboard = board | Layers of copper tracks. | | Stand it on spacers, or it shorts to the case.
+Chipset = chipset | Joins the slower things: USB, SATA, network. | | 
+PCIe slots = pcie | Lanes in pairs; x16 for the graphics card. | Each version doubles the speed | 
+Voltage regulators = vrm | Turn 12 V into about 1 V at over 100 A. | Buck converters working in turns | Swollen capacitors: the board is dying.
+Coin cell = battery | Keeps the clock and settings. | CR2032, 3 V | Wrong date at every start: change it.
+Rear ports = ports | USB, network, sound, screen. | | 
+# power | Power and cooling | #ef8354 | Every watt that goes in comes out as heat.
+Power supply = power | Mains to 12, 5 and 3.3 V. | A switched supply; 80 Plus is a mark of efficiency | Never open it. It holds a charge.
+Power cables = cables | 24-pin for the board, 8-pin for CPU and GPU. | | 
+CPU cooler = cooler | Heat pipes carry heat to thin fins. | Liquid inside boils at the chip and condenses at the fins | Dry paste: temperature climbs.
+CPU fan = cpuFan | Pushes air through the fins. | | 
+Graphics fans = gpuFans | Cool the card. | | 
+Front fans = caseFans | Bring cool air in. | More in than out keeps dust away | 
+Rear fan = rearFan | Takes hot air out. | | 
+Fan frames = fanFrames | The arrow on the frame shows the flow. | | 
+Case = tower | Shields and earths the parts. | | Touch it before you touch a chip.
+@ harddrive
+# store | Where data lives | #dfe6ef | Magnetism, read a few nanometres above the surface.
+Platters = platters | Glass or aluminium with a film of cobalt alloy. | 5400 or 7200 turns a minute; Average wait = half a turn: 4.2 ms at 7200 | 
+A sector on a track = track | Watch how long it takes to come round. | Usually 4096 bytes | A bad one is swapped for a spare.
+Heads = heads | One for each surface. They fly on air. | About 5 nm high; Read by a change of resistance | A knock while running: head crash.
+# move | What moves | #f0b04a | Two motors.
+Actuator arm = arm | Swings the heads over the disk. | Seek time about 9 ms | 
+Voice coil = coil | A coil in a strong field, as in a loudspeaker. | Force = B I L | 
+Magnet = magnet | Neodymium. | | Strong enough to pinch a finger.
+Spindle = spindle | Carries the platters. | | 
+Spindle motor = motor | Brushless, on a film of oil. | | A drive that clicks or will not spin needs a specialist, not a freezer.
+# rest | The rest | #7d899d | Clean, sealed and controlled.
+Parking ramp = ramp | Where the heads rest with the power off. | | 
+Air filter = filter | Catches any speck. | A smoke particle is far bigger than the gap | Never open a drive you want to keep.
+Circuit board = circuit | Controller, cache and motor driver. | | 
+Base = base | Cast aluminium. | | 
+Lid = lid | Seals it. Some are filled with helium. | | 
+@ transformer
+# active | Core and windings | #e0955a | No moving parts, and up to 99 per cent efficient.
+Core = core | Carries the flux. | Thin grain-oriented silicon steel; EMF = 4.44 f N Phi | Two losses: hysteresis and eddy currents. They run all day.
+Low-voltage winding = lv | Thick copper, next to the core. | V1/V2 = N1/N2 = I2/I1 | Inside, because it needs less insulation from the core.
+High-voltage winding, red = hv0 | Thin wire, many turns. | In delta on the 11 kV side here | 
+High-voltage winding, yellow = hv1 | A third of a cycle later. | Copper loss = I squared R, so it follows the load | 
+High-voltage winding, blue = hv2 | A third later again. | Best efficiency when copper loss = iron loss | 
+Insulation barrier = barrier | Pressed board between the windings. | Every 6 to 10 degrees too hot halves its life | 
+# cooling | Oil and cooling | #d9a63a | Oil insulates and carries heat.
+Oil = oil | Rises hot, sinks cool. | ONAN: oil natural, air natural | Tested for its breakdown voltage and for dissolved gas.
+Radiators = radiators | Shed the heat. | | Theft of oil is a common cause of failure in Nigeria.
+Conservator = conservator | A tank for the oil to swell into. | | 
+Breather = breather | Dries the air that goes in. | Silica gel: blue or orange when dry | Changed colour: replace it.
+Tank = tank | Steel, sealed. | | 
+# outside | Connections and safety | #e2483a | What the crew looks at.
+High-voltage bushings = hvBushings | Take the line through the lid. | Sheds make a long path for leaking current | 
+Low-voltage bushings = lvBushings | Three phases and neutral: 415 V. | Four of them: that is how you know the side | 
+Buchholz relay = relay | Gas from a fault collects in it. | First an alarm, then a trip | 
+Tap changer = tap | Changes the turns by a few per cent. | Off-load type: switch off first | 
+Earth = earth | Holds the tank at zero volts. | | Look at it before you touch anything.
+@ pump
+# wet | Wet end | #f0b04a | Where speed becomes pressure.
+Impeller vanes = vanes | Fling the water out. They curve backwards. | Euler head = u2 Vw2 / g | Backward vanes keep the motor from overloading.
+Shrouds = shrouds | The two side plates of a closed impeller. | Open impellers have none, for dirty water | 
+Volute casing = casing | A widening spiral that slows the water. | Bernoulli: less speed, more pressure | Fill it before starting: a pump cannot suck air.
+Suction = suction | Larger than the discharge, to keep the pressure up. | NPSH available must be more than NPSH required | Too low: the water boils and the bubbles eat the metal. It sounds like gravel. Cavitation.
+Discharge = discharge | To the pipe. | Start with this valve nearly shut | Never run long against a shut valve.
+Wear ring = wearRing | A cheap part that wears in place of the casing. | | Worn: water slips back and head falls.
+# drive | Drive end | #6bc08a | Kept dry.
+Shaft = shaft | Carries the torque. | Power = rho g Q H / efficiency | 
+Mechanical seal = seal | Two polished faces on a film of water. | | Run dry for a minute, it is ruined.
+Bearings = bearings | One takes the side thrust. | | 
+Bearing housing = housing | Holds the oil. | | 
+Coupling = coupling | Joins pump to motor. | | Line it up to a few hundredths of a millimetre.
+Motor = driver | Turns it. | Affinity laws: Q with N, H with N squared, P with N cubed | Slow it by a fifth and power falls by half.
+Baseplate = baseplate | Keeps them in line. | Grouted to the floor | 
+@ gearbox
+# shafts | Shafts | #8b97aa | Three shafts. All the forward gears stay in mesh all the time.
+Input shaft = input | From the clutch. | | Clutch down: this one slows to a stop.
+Layshaft = layshaft | One solid piece with all its gears. | Turns the other way | 
+Output shaft = output | To the wheels. | Runs through the gears without touching them, until one is locked | 
+Bearings = bearings | One pair for each shaft. | | A whine that changes with speed.
+# gears | Gears | #e8a33a | Ratio = teeth on the driven gear / teeth on the driver.
+First gear = gear1 | Biggest on the output, smallest on the layshaft. | Most torque, least speed | 
+Second gear = gear2 | A little smaller than first, on a larger layshaft gear. | Ratio about 2.5 here | 
+Third gear = gear3 | Equal wheels, so only the input pair reduces. | Ratio about 1.67 | 
+Fifth gear = gear5 | Smallest on the output. | Overdrive: output turns faster than input | Saves fuel on the highway.
+# select | Changing gear | #d07f3f | You do not move gears. You lock one to the shaft.
+Third and fourth synchroniser = sync34 | Slides left for fourth, right for third. | A cone rubs first and matches the speeds, then the teeth lock | Crunching: this cone is worn.
+First and second synchroniser = sync12 | Slides right for first, left for second. | Splined to the output shaft | 
+Fifth synchroniser = sync5 | Locks fifth to the output shaft. | | 
+Selector fork, third and fourth = fork34 | Pushes the ring. | | 
+Selector fork, first and second = fork12 | Moves its own ring. Only one fork can move at a time. | | 
+Selector fork, fifth = fork5 | On its own rail. | | 
+Rails and lever = rails | Your hand moves these. | An interlock stops two gears at once | 
+# case | Case | #7d899d | 
+Gearbox case = case | Aluminium. | | 
+Oil = oil | The layshaft throws it up over the rest. | Use the grade in the manual | 

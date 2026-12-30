@@ -1,0 +1,254 @@
+@ reaction solo
+# sn2 | SN2 substitution | #e2483a | One step. Hydroxide and bromomethane.
+Carbon = s2c | The centre. It is a little positive because bromine pulls. | Rate = k [substrate][nucleophile] | Crowding slows it: methyl > primary > secondary, tertiary almost never.
+Hydrogens = s2h* | They flip as the new bond forms. | Inversion: R becomes S, or S becomes R, when the order of priority is kept | 
+Nucleophile, OH = s2o, s2oh | Brings a pair of electrons to the back of the carbon. | Best in polar aprotic solvents, such as acetone or DMSO | 
+Leaving group, Br = s2br | Takes the old pair away. | I > Br > Cl >> F | A good one is the weak base.
+Breaking bond = s2bond | Weakens as the new one forms. | | 
+Forming bond = s2new | Grows on the opposite side. | | 
+# sn1 | SN1 substitution | #ffc53d | Two steps. A tertiary bromide in water.
+Carbon = s1c | Holds a positive charge for a moment. | Rate = k [substrate] only | 
+Methyl groups = s1r* | They feed electrons in and steady the charge. | 3 > 2 > 1 > methyl | The carbocation may rearrange to a steadier one.
+Leaving group = s1br | Goes first, by itself. | This is the slow step | 
+Water = s1w, s1wh | Attacks the flat ion from either face. | Gives a mixture of both mirror forms | 
+Positive charge = s1plus | Exists only between the two steps. | Polar protic solvents steady it | 
+# add | Addition to a double bond | #a5482f | Bromine and ethene: the brown colour goes.
+Carbons = adC | From flat, sp2, to tetrahedral, sp3. | | 
+Hydrogens = adH | Bend back as the carbons change shape. | | 
+Pi bond = adPi | Loose electrons above and below the plane. | Weaker than the sigma bond, so it reacts first | 
+Sigma bond = adS | Stays through the reaction. | | 
+First bromine = adBr1 | Forms a ring across both carbons. | | 
+Second bromine = adBr2 | Comes from the opposite side. | Anti addition | Decolouring bromine water is the test for C=C.
+# ester | Making an ester | #5fae7b | Acid + alcohol = ester + water, both ways.
+Acid part = esAcid | Ethanoic acid, less its OH. | Acid catalyst: concentrated sulphuric acid | 
+Carbonyl oxygen = esO | Takes a proton from the catalyst first. | | 
+OH that leaves = esOH | Comes from the acid, not the alcohol. | Proved with oxygen-18 | 
+Alcohol = esAlc, esAlk | Its oxygen, drawn in amber, stays in the ester. | | 
+Hydrogen = esH | Leaves with the OH as water. | K is about 4 for ethyl ethanoate; take water away to get more | 
+@ energy solo
+# glyco | Glycolysis | #4f94d6 | Glucose, six carbons, to two pyruvates, three each. In the cytosol.
+Glucose = gGlucose | Trapped in the cell as soon as it gets a phosphate. | Hexokinase; glucokinase in liver | 
+Glucose 6-phosphate = gG6P | A crossroads: glycolysis, glycogen or the pentose path. | | No G6PD: red cells burst with primaquine, fava beans or infection.
+Fructose 6-phosphate = gF6P | The same atoms as before, rearranged. | Phosphofructokinase-1 acts next: the main control point | 
+Fructose 1,6-bisphosphate = gF16BP | About to be cut in two by aldolase. | | 
+Glyceraldehyde 3-phosphate = gG3P | From here on, count everything twice. | | 
+1,3-bisphosphoglycerate = gBPG | Holds a high-energy phosphate. | Red cells make 2,3-BPG from it, which loosens oxygen | 
+3-phosphoglycerate = gPG3 | It becomes 2-phosphoglycerate, then loses water. | | 
+Phosphoenolpyruvate = gPEP | Its phosphate goes to ADP. | Pyruvate kinase | Missing in some families: haemolytic anaemia.
+Pyruvate = gPyr | To the mitochondrion with oxygen; to lactate without. | | Lactate rises in shock.
+ATP spent = gSpend | Two. | | 
+ATP earned = gEarn | Four. Net two. | | 
+NADH = gNadh | Two. | NAD+ must be won back, or the path stops | 
+Path = gPath | Ten steps, three of them one-way. | | 
+# krebs | Krebs cycle | #f0b04a | In the matrix. Burns the two carbons of acetyl-CoA.
+Acetyl-CoA = kIn | Comes in at the top. | From pyruvate, by pyruvate dehydrogenase, which needs thiamine | No thiamine: lactate rises. Give it before glucose in an alcoholic.
+Citrate = kCit | Four carbons + two. | Slows phosphofructokinase | 
+Isocitrate = kIso | Loses the first CO2. | Isocitrate dehydrogenase sets the pace | 
+Alpha-ketoglutarate = kaKG | Loses the second CO2. | Needs the same five cofactors as pyruvate dehydrogenase | Ammonia uses it up in liver failure.
+Succinyl-CoA = kSucCoA | Gives GTP. | Also starts haem | 
+Succinate = kSuc | Its enzyme is part of the electron chain: complex II. | | 
+Fumarate = kFum | Also comes from the urea cycle. | | 
+Malate = kMal | Can leave the mitochondrion to make glucose. | | 
+Oxaloacetate = kOAA | Meets the next acetyl-CoA. | When it is short, acetyl-CoA turns to ketones | 
+Carbon dioxide = kCO2 | Two in each turn. You breathe them out. | | 
+NADH = kNadh | Three. About 2.5 ATP each. | | 
+FADH2 = kFadh | One. About 1.5 ATP. | | 
+GTP = kGtp | One. | | 
+Cycle = kRing | About 10 ATP for each turn. | | 
+Turning dot = kTurn | One full turn. | Two turns for each glucose | 
+# chain | Electron transport | #ff5a4a | On the inner membrane. Oxygen is used here and nowhere else.
+Complex I = cI | Takes electrons from NADH. | Pumps 4 protons | Blocked by rotenone.
+Complex II = cII | Takes electrons from FADH2. Pumps nothing. | | 
+Complex III = cIII | Pumps 4. | | Blocked by antimycin.
+Complex IV = cIV | Hands electrons to oxygen. Pumps 2. | | Blocked by cyanide and carbon monoxide.
+Coenzyme Q = cQ | A greasy carrier inside the membrane. | | 
+Cytochrome c = cCyt | A small protein on the outer face. | | If it leaks out, the cell kills itself: apoptosis.
+ATP synthase, stalk = cSyn | Protons fall through it and turn it. | | Blocked by oligomycin.
+ATP synthase, head = cHead | Presses ADP and phosphate together. | About 4 protons for each ATP | 
+Protons = h* | A store of energy, like water behind a dam. | | Uncouplers make holes: heat instead of ATP. Brown fat does it on purpose.
+Electrons = e* | Fall from carrier to carrier. | | 
+Water = cWater | Oxygen + electrons + protons. | | 
+Inner membrane = cMem | Tight to protons. | | 
+@ dna solo
+# helix | Double helix | #4f94d6 | 3.4 nm for each turn of about ten pairs.
+First strand = dA | Sugar and phosphate outside. | Read 5' to 3' | 
+Second strand = dB | Runs the other way. | | 
+A-T pairs = dAT | Two hydrogen bonds. | A = T, G = C (Chargaff) | 
+G-C pairs = dGC | Three bonds, so harder to melt. | Tm rises with GC | 
+# transcribe | Transcription | #f0833a | Copying a gene into RNA, in the nucleus.
+Coding strand = tTop | Reads like the RNA, with T for U. | | 
+Template strand = tLow | The one that is copied. | Read 3' to 5' | 
+RNA polymerase II = tPol | Opens the bubble and builds RNA 5' to 3'. | No primer needed | Blocked by the toxin of the death cap mushroom.
+Messenger RNA = tRna | Introns are cut out before it leaves. | | Errors here cause some beta-thalassaemias.
+Promoter = tProm | Where the enzyme lands. | TATA box about 25 bases before the start | 
+Cap = tCap | Protects the front end. | Poly-A tail protects the other | 
+# translate | Translation | #8f7fd8 | On the ribosome, in the cytosol.
+Messenger RNA = rM | Read three letters at a time. | 64 codons, 20 amino acids | 
+Small subunit = rSmall | Reads the message. | 40S; 30S in bacteria | Gentamicin and tetracycline act on 30S.
+Large subunit = rLarge | Joins the amino acids. | 60S; 50S in bacteria | Erythromycin and chloramphenicol act on 50S.
+P site = rP | Holds the growing chain. | | 
+A site = rA | The newcomer lands here. | | 
+E site = rE | The empty tRNA leaves. | | 
+Protein chain = rChain | Grows from the amino end. | | 
+New amino acid = rNew | Joins next. | Its tRNA was loaded at the cost of 2 high-energy bonds | 
+Start codon = rAUG | AUG: methionine. | | 
+Stop codon = rStop | UAA, UAG, UGA. No tRNA fits. | | 
+@ drug solo
+# journey | What the body does to a drug | #ffe45a | Absorb, distribute, metabolise, excrete.
+Drug = jd* | Follow one tablet. | Css = dose rate / clearance; steady after about 4 to 5 half-lives | 
+Gut = jGut | Most is absorbed in the small bowel, for its area. | Weak acids cross best when not charged | Milk stops tetracycline.
+Portal vein = jPortal | Everything from the gut goes to the liver first. | | 
+Liver = jLiver | Changes the drug, sometimes before it reaches the blood at all. | First-pass effect; Phase I: CYP450. Phase II: joining | Rifampicin speeds it up: the pill may fail. Ketoconazole slows it.
+Heart = jHeart | Sends it everywhere in a minute. | Bioavailability F: 100 per cent by vein | 
+Blood = jBlood | Part of the drug rides on albumin and does nothing while it rides. | Vd = amount / concentration | 
+Brain = jBrain | Behind a tight barrier. | Only small, oily drugs pass | Older antihistamines pass, so they make you sleepy.
+Kidney = jKidney | Filters and pumps it out. | t1/2 = 0.693 Vd / CL | Weak kidneys: smaller or fewer doses. A prescriber sets them.
+Bladder = jBladder | Out. | Alkaline urine traps aspirin | 
+Body = skin | The outline, for place. | | 
+# receptor | Receptors | #5fae7b | Fit, and effect, are two different things.
+Receptor with agonist = rAgo | Switched on. | Efficacy: how big the effect. Potency: how little it takes | 
+Agonist = dAgo | Fits and turns. | Salbutamol, morphine | 
+Signal = signal | Second messengers inside. | | 
+Blocked receptor = rAnt | Occupied, silent. | | 
+Antagonist = dAnt | Fits but does not turn. | Competitive: more agonist wins, curve shifts right; Irreversible: the maximum falls | Naloxone against opioids.
+Natural messenger = dNat | Cannot get in. | | 
+Receptor with a second site = rAllo | Tuned from the side. | | 
+Allosteric helper = dAllo | Makes the natural messenger work better. | Benzodiazepines on the GABA-A receptor | 
+Membrane = mreceptor | Two layers of fat that keep the outside out. | | 
+# target | Four targets | #4f94d6 | Nearly every drug hits one of these.
+Channel = tChan | A gate for ions. | | 
+Channel blocker = tPlug | Shuts it. | Lidocaine: sodium. Amlodipine: calcium | 
+Enzyme = tEnz | A protein that speeds up one reaction. | | 
+Enzyme inhibitor = tInh | Sits in the active site. | Lisinopril: ACE. Atorvastatin: HMG-CoA reductase | Competitive: Km rises. Non-competitive: Vmax falls.
+Pump or carrier = tPump | Moves ions or molecules across, some at the cost of ATP. | | 
+Pump inhibitor = tPpi | Stops it. | Omeprazole: proton pump. Furosemide: Na-K-2Cl | 
+G-protein receptor = tG | Crosses the membrane seven times. | About a third of all drugs act on these | 
+G protein = tGp | Carries the message on. | Gs raises cAMP, Gi lowers it, Gq raises calcium | 
+Membrane = mtarget | The border the drug must reach or cross. | | 
+@ digestion
+# top | Mouth to stomach | #e38f78 | Break it, wet it, acid it.
+Mouth = mouth | Chewing makes more surface. | | 
+Teeth = teeth | 32 in the adult. | | 
+Salivary glands = saliva | Amylase starts on starch. | About 1 to 1.5 litres a day | 
+Oesophagus = gullet | Pushes food by waves. It works even upside down. | | 
+Stomach = stomach | Acid at pH 1 to 3, and pepsin for protein. | Parietal cells: acid, intrinsic factor. Chief cells: pepsinogen; Gastrin, histamine and vagus switch acid on | H. pylori and painkillers cause ulcers.
+Pylorus = pylorus | Lets out a spoonful at a time. | | Too tight in some babies: vomiting that shoots out at about 4 weeks.
+# help | Helpers | #5fae7b | They pour into the duodenum.
+Liver = liver | Makes bile. | | 
+Gallbladder = gall | Stores it. | Squeezed by cholecystokinin | 
+Bile duct = bile | Bile breaks fat into small drops. | It is a soap, not an enzyme | Blocked: yellow eyes, pale stool, dark urine.
+Pancreas = pancreas | Lipase, amylase, trypsin and bicarbonate. | Secretin calls for bicarbonate | If its enzymes wake up early they digest the pancreas itself.
+# small | Small bowel | #e0a184 | Nearly all absorption happens here.
+Duodenum = duodenum | Mixing. | Iron | 
+Jejunum = jejunum | Sugars, amino acids, fats. | Glucose comes in with sodium: that is why oral rehydration works | 
+Ileum = ileum | Vitamin B12 and bile salts. | | 
+Protein = food* | Pepsin, trypsin, then to amino acids. | | 
+Starch = sugar* | Amylase, then maltase, sucrase, lactase. | | No lactase: milk gives gas and loose stool.
+Fat = fat* | Drops, then micelles, then chylomicrons into lymph. | Carries vitamins A, D, E, K | 
+# large | Large bowel | #b26f58 | Water back, waste out.
+Ileocaecal valve = valve | One way. | | 
+Colon = colon | Takes back about a litre a day. | Bacteria make vitamin K and gas | 
+Appendix = appendix | A blind tube at the start of the colon. | | Pain moves from the navel to the lower right.
+Rectum = rectum | Stretch gives the urge. | Inner sphincter is not under your control, the outer one is | 
+@ homeo solo
+# glucose | Blood sugar | #ffc53d | Normal fasting: about 3.9 to 5.5 mmol/L.
+Set point = glucoseSet | Where it should be. | | 
+Too high = glucoseHi | After a meal. | | 
+Insulin = glucoseA | From beta cells. Opens muscle and fat to glucose, by GLUT4. | Stores it as glycogen | Type 1 diabetes: none made. Type 2: cells do not listen.
+Down = glucoseDown | Back to normal in about two hours. | | 
+Too low = glucoseLo | After fasting or running. | | Sweating, shaking, confusion: give sugar.
+Glucagon = glucoseB | From alpha cells. Tells the liver to let glucose go. | Adrenaline and cortisol help | 
+Up = glucoseUp | From glycogen first, then new glucose. | | 
+Now = glucoseDot | It never sits still. | | 
+# heat | Temperature | #ff6a4a | About 37 degrees C, held by the hypothalamus.
+Set point = heatSet | Fever moves this up. | Prostaglandin E2 does it; paracetamol stops it | 
+Too hot = heatHi | Hot day, hard work or fever breaking. | | 
+Sweat and open skin vessels = heatA | Lose heat. | 1 litre of sweat takes away about 2400 kJ | In damp air sweat does not dry: heat stroke.
+Down = heatDown | Back towards 37. | | 
+Too cold = heatLo | Cold air or wet clothes. | | 
+Shivering and shut skin vessels = heatB | Make and keep heat. | | Newborns cannot shiver. They burn brown fat. Keep them skin to skin.
+Up = heatUp | Back towards 37. | | 
+Now = heatDot | The temperature at this moment. | | 
+# pressure | Blood pressure | #b98be0 | MAP = cardiac output x resistance.
+Set point = pressureSet | What the brainstem defends. | It resets upwards in long hypertension | 
+Too high = pressureHi | Stretch in the carotid sinus and aortic arch. | Nerves IX and X | 
+Vagus slows the heart, vessels open = pressureA | Within a heartbeat. | | 
+Down = pressureDown | Pressure falls back. | | 
+Too low = pressureLo | Bleeding, or standing up fast. | | 
+Sympathetic nerves, renin, angiotensin = pressureB | Fast heart, tight vessels, kept salt. | Seconds, then minutes, then hours | ACE inhibitors act here.
+Up = pressureUp | Pressure climbs back. | | 
+Now = pressureDot | The pressure at this moment. | | 
+# calcium | Calcium | #eef1f5 | About 2.2 to 2.6 mmol/L in blood.
+Set point = calciumSet | Held within a narrow band. | | 
+Too high = calciumHi | Stones, bones, groans, moans. | | 
+Calcitonin = calciumA | From the thyroid. Weak in adults. | | 
+Down = calciumDown | Back into bone. | | 
+Too low = calciumLo | Twitching. | | Tap the cheek: Chvostek. Cuff the arm: Trousseau.
+Parathyroid hormone = calciumB | Takes calcium from bone, saves it in the kidney, switches on vitamin D. | It throws phosphate away | The glands can be lost in thyroid surgery.
+Up = calciumUp | Out of bone and back from the urine. | | 
+Now = calciumDot | The level at this moment. | | 
+# water | Water | #6fb7e6 | Plasma: about 285 to 295 mOsm/kg.
+Set point = waterSet | Measured by the hypothalamus. | | 
+Too dilute = waterHi | You drank a lot. | | 
+Less ADH = waterA | The collecting duct lets water go. | Urine down to 50 mOsm/kg | 
+Balance restored = waterDown | Extra water has gone. | | 
+Too concentrated = waterLo | Hot day, no water. | | 
+ADH and thirst = waterB | Water channels open in the collecting duct. | Aquaporin-2 | No ADH: litres of pale urine, diabetes insipidus.
+Balance restored again = waterUp | Water is held and drunk. | | 
+Now = waterDot | The level at this moment. | | 
+@ synapse
+# before | Before the gap | #e2b963 | An electric signal becomes a chemical one.
+Axon ending = axon | The end of one nerve cell. | | 
+Myelin = myelin | Insulation. The signal jumps between the gaps in it. | Up to about 120 m/s | Lost in multiple sclerosis and Guillain-Barre.
+Mitochondrion = mito | Pays for it all. | | 
+Vesicles = vesicle | Each holds thousands of molecules. | | Botulinum toxin stops them from emptying.
+Calcium channels = cachan | Open when the impulse arrives. | | Attacked in Lambert-Eaton syndrome.
+Reuptake pump = uptake | Takes the transmitter back. | | SSRIs block it for serotonin.
+# gap | In the gap | #fff27a | 20 to 40 nanometres wide.
+Transmitter = nt* | Crosses in less than a millisecond. | Acetylcholine, noradrenaline, dopamine, serotonin, GABA, glutamate | 
+Breakdown enzyme = enzyme | Acetylcholinesterase cuts acetylcholine. | | Organophosphate sprays block it: wet, weak, slow heart. Atropine and help fast.
+# after | After the gap | #4f94d6 | 
+Receptors = receptor | Open when two molecules bind, for the nicotinic type. | | Attacked in myasthenia gravis. Blocked by tubocurarine.
+Ions = ion* | Sodium in: excite. Chloride in: quieten. | | 
+Next cell = post | Adds up all its inputs, then fires or not. | | 
+@ nephron
+# filter | Filter | #e2483a | About a million in each kidney.
+Glomerulus = glom | A knot of capillaries that leaks on purpose. | GFR about 125 mL/min; Keeps back cells and most protein | Protein in the urine: the filter is damaged.
+Bowman's capsule = bowman | Catches the filtrate. | | 
+Vessel in = aff | Wider. | Prostaglandins open it | Painkillers of the ibuprofen kind close it.
+Vessel out = eff | Narrower, so pressure stays high. | Angiotensin II tightens it | ACE inhibitors open it.
+# back | Take back | #f0833a | Two thirds comes back at once.
+Proximal tubule = pct | All glucose and amino acids, two thirds of salt and water. | Glucose spills above about 10 mmol/L | 
+Descending limb = desc | Lets water out, not salt. | | 
+Ascending limb = asc | Lets salt out, not water. | Na-K-2Cl pump | Furosemide blocks it.
+Vasa recta = vasa | Loops of vessel that keep the depths salty. | | 
+Filtrate = filt* | From blood to urine. | | 
+# adjust | Adjust | #b98be0 | Hormones decide here.
+Distal tubule = dct | Sodium and calcium. | PTH saves calcium | Thiazides act here.
+Collecting duct = duct | Aldosterone: sodium in, potassium out. ADH: water in. | | Spironolactone blocks aldosterone.
+Juxtaglomerular cells = jga | Taste the salt and measure the stretch. | Make renin | 
+@ microbe solo
+# bacterium | Bacterium | #b98be0 | About 2 micrometres long. No nucleus.
+Capsule = bCap | A slimy coat that hides it from white cells. | | Pneumococcus, meningococcus.
+Cell wall = bWall | Peptidoglycan. Thick: Gram-positive, purple. Thin with an outer membrane: Gram-negative, pink. | | Penicillin stops it being built.
+Membrane = bMem | Makes the ATP too. | | 
+Cytoplasm = bCyt | Everything mixed together, no rooms. | | 
+Chromosome = bDna | One loop, bare. | | Ciprofloxacin stops it from being untangled.
+Plasmids = bPlas | Small extra loops. | | They pass resistance from one bacterium to another.
+Ribosomes = bRib | 70S. | | The target of many antibiotics.
+Flagella = bFlag | Turn like propellers. | | 
+Pili = bPili | For holding on and for sharing DNA. | | E. coli climbs the urinary tract with them.
+# virus | Virus with an envelope | #c9a24a | 100 nanometres: twenty times smaller than a bacterium.
+Envelope = vEnv | Stolen from the last cell. | | Soap breaks it. That is why hand washing works.
+Spikes = vSpike | The key to the next cell. | HIV: gp120 to CD4 | Vaccines teach the body to know these.
+Matrix = vMat | Joins envelope to capsid. | | 
+Capsid = vCaps | Protein box, twenty faces. | | 
+RNA = vRna | The only instructions. | | Antibiotics do nothing to a virus.
+Enzymes = vEnz | Reverse transcriptase, integrase, protease in HIV. | | Each is a drug target.
+# phage | Bacteriophage | #4f94d6 | A virus that hunts bacteria.
+Head = pHead | Holds the DNA. | | 
+DNA = pDna | Packed under great pressure. | | 
+Tail = pTail | Shrinks and drives the tube in. | | 
+Base plate = pPlate | Lands and locks. | | 
+Leg fibres = pLegs | Feel for the right host. | One phage, few hosts | Studied against resistant infections.
+Bacterial surface = pHost | It carries the marks that the legs know. | | 

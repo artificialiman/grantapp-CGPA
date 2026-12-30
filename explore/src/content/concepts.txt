@@ -1,0 +1,293 @@
+@ fluids solo
+# laminar | Laminar flow | #6fb7e6 | Honey, blood in small vessels, oil in thin pipes.
+Pipe = pTube | The wall holds the fluid still where they touch. | No-slip condition | 
+Fluid = la* | Moves in layers that do not mix. | Re = rho v D / mu, below about 2300 | 
+Speed profile = pCurve | A parabola: the middle moves at twice the average. | Hagen-Poiseuille: Q = pi dP r^4 / (8 mu L) | Halve the radius and flow falls 16 times. That is what a narrowed artery does.
+# turbulent | Turbulent flow | #fff27a | Rivers, water mains, the aorta at peak.
+Pipe = tTube | Roughness now matters. | | 
+Fluid = tu* | Every particle wanders. The average is steady. | Re above about 4000 | 
+Eddies = tEddy | Big whirls feed small ones until friction eats the smallest. | | 
+Thin layer at the wall = tSub | Still smooth, very thin. | Head loss = f (L/D) v^2 / 2g; f from the Moody chart | 
+# venturi | Venturi | #e2483a | Continuity and Bernoulli in one pipe.
+Tube = vTube | Narrow in the middle. | A1 v1 = A2 v2 | 
+Fluid = v0_*, v1_*, v2_*, v3_*, v4_* | Speeds up in the throat. | p + rho v^2/2 + rho g h is constant, with no friction | 
+Gauges = vGauge | Show the pressure by height. | | 
+High pressure = vHigh | Where it is wide and slow. The second is a little lower: friction. | | 
+Low pressure = vLow | Where it is fast. | Q = Cd A2 root(2 dP / rho (1 - (A2/A1)^2)) | Used to measure flow, and in carburettors and sprayers.
+# wake | Flow round a body | #f0833a | Why wires sing and chimneys sway.
+Cylinder = wCyl | A blunt shape. | Drag = 0.5 rho v^2 Cd A; Cd about 1.2 for a cylinder, 0.05 for a good wing shape | 
+Fluid = wk* | Cannot follow the sharp turn at the back. | | 
+Whirls = wVort | Break off from each side in turn. | f = St v / D, with St about 0.2 | Tall chimneys wear a spiral fin to break the rhythm.
+Stagnation point = wStag | The flow stops here. | p = p0 + rho v^2 / 2; A Pitot tube measures this | 
+# press | Hydraulic press | #f0b04a | Pascal: pressure passes to every part of a closed liquid.
+Small cylinder = hSmall | Where you push. | F1 / A1 = F2 / A2 | 
+Large cylinder = hBig | Where the load is lifted. | | 
+Oil = hOil | It hardly shrinks when squeezed. | | Air in it makes brakes spongy.
+Push = hIn | Small force, long stroke. | | 
+Load = hOut | Large force, short stroke. | Work in = work out, less friction | 
+@ aero solo
+# lift | Lift | #5fae7b | A wing at 5 degrees.
+Wing section = liftWing | Rounded in front, sharp behind. | | 
+Streamlines = liftL* | Close together means fast. | | 
+Air = liftD* | The air over the top arrives first. It does not wait for the air below. | | "Equal time" is a common wrong answer in exams.
+Lift = liftF | At right angles to the wind. | L = 0.5 rho v^2 S CL; CL grows about 0.1 for each degree | 
+Drag = dragF | Along the wind. | D = 0.5 rho v^2 S (CD0 + CL^2 / (pi e AR)) | 
+Suction = sucks | About two thirds of the lift comes from the low pressure on top. | Greatest near the front | 
+# stall | Stall | #e2483a | The same wing at 19 degrees.
+Wing section = stallWing | Tilted past its limit, about 15 degrees for most. | | 
+Streamlines = stallL* | Leave the surface. | | 
+Air = stallD* | It piles up and swirls behind the wing. | | 
+Separated air = stallEddy | Slow, whirling. | | 
+Separation point = stallSep | Moves forward as the angle grows. | | 
+Lift = stallF | Falls suddenly. | Vs = root(2W / (rho S CLmax)) | Cure: nose down first, then power.
+Drag = stallD | Jumps. | | 
+# tip | Wing tips | #6fb7e6 | The price of making lift with a wing that ends.
+Wing = tipWing | Longer and thinner wings leak less. | Aspect ratio = span^2 / area | 
+Tip whirls = tipVort | Strongest when heavy and slow. | | A small aircraft must wait minutes behind a large one.
+Downwash = tipDown | Tilts the lift backwards: induced drag. | | 
+Winglets = tipLets | Weaken the leak. | Save about 3 to 5 per cent of fuel | 
+# forces | Four forces | #f0b04a | Steady level flight.
+Aircraft = fPlane | In balance, so at steady speed. | | 
+Lift = fLift | From the wings. | L = W | 
+Weight = fWeight | Straight down, always. | | 
+Thrust = fThrust | From the engines. | T = D | 
+Drag = fDrag | From the air. | Least when parasite drag = induced drag | That speed gives the longest glide.
+@ stress solo
+# bend | Bending | #2f5fd0 | A beam with a load in the middle.
+Squeezed side = b0, b1, b2 | Blue: compression, on top. | sigma = M y / I | 
+Neutral layer = b3 | White: no stress. | | A small hole here costs little.
+Stretched side = b4, b5, b6 | Red: tension, below. | Most at the outer fibre, at mid-span | Concrete cracks here, so steel goes here.
+Neutral axis = bAxis | Passes through the centroid. | I = b d^3 / 12 for a rectangle | 
+Load = bLoad | In the middle. | M = P L / 4; deflection = P L^3 / (48 E I) | Double the depth: eight times stiffer.
+Supports = bSup | Hold the ends and let them turn. | Each carries half | 
+# twist | Torsion | #e2342a | A shaft fixed at one end.
+Skin of the shaft = t4, t5, t6 | Shear stress is greatest here. | tau = T r / J | 
+Core = te* | Does little. Look at the end: red outside, blue at the centre. | J = pi d^4 / 32 | So a tube is nearly as strong as a solid bar, for much less mass.
+Lines = tLines | Straight before twisting, spirals after. | Angle = T L / (G J) | 
+Torque = tMom | The twist put in at the free end. | Power = T x omega | 
+Wall = tWall | Fixed. | | A brittle shaft breaks along a 45 degree spiral; a ductile one breaks square. Try it with chalk.
+# pull | Tension test | #5fae7b | Pull a bar until it breaks and draw what happens.
+Bar = nBar | It thins in one place: the neck. | Stress = F / A; strain = change / length | 
+Pull = nPull | Slow and steady, by a machine that measures it. | | 
+Elastic part = nElastic | Let go, and it comes back. | E = stress / strain; steel 200 GPa, aluminium 70 | 
+Yield = nYield | It starts to flow. | About 250 MPa for mild steel | Design stays below this, with a factor of safety.
+Hardening = nHard | Stronger as it stretches. | Its top is the ultimate strength, about 400 MPa | 
+Necking = nNeck | One spot takes all the stretch, then breaks. | Cup and cone in ductile metal | 
+Axes = nAxes | Stress upwards, strain across. | Area under the curve = toughness | 
+# buckle | Buckling | #b98be0 | A slim column fails sideways, long before it is crushed.
+Pinned at both ends = kPin | Free to turn at both ends. Bends in one bow. | Pcr = pi^2 E I / (K L)^2, K = 1 | 
+Fixed at both ends = kFix | Four times as strong. | K = 0.5 | 
+Fixed below, free above = kFree | Four times weaker. | K = 2 | A flagpole, or a wall with no roof yet.
+Fixed below, pinned above = kHalf | About twice as strong. | K = 0.7 | 
+Loads = kLoads | Straight down the middle. | Strength of the metal is not in the formula, only stiffness | 
+Base = kBase | The ground. | | 
+# crack | Crack | #e2342a | Force lines crowd round the tip.
+Quiet zone = c0, c1, c2 | Blue: behind the crack, almost no stress. | | 
+Middle = c3, c4 | About the average stress. | | 
+Hot zone = c5, c6 | Red: at the tip. | K = Y sigma root(pi a) | It breaks at once when K reaches KIc.
+Crack tip = cTip | Infinitely sharp in theory; a little metal flows there in life. | | Drill a round hole at the tip to stop it.
+Pull = cPull | Across the crack. | | Square windows cracked the first Comet jets.
+# fatigue | Fatigue | #4f94d6 | Thousands of small loads do what one big one could not.
+Broken face = fgFace | Read it like a story. | | 
+Start = fgStart | A scratch, a corner, a hole. | | Polish and round the corners.
+Beach marks = fgBeach | One ring for each rest or change of load. | Paris law: da/dN = C (dK)^m | 
+Last break = fgFast | Rough: what was left could not carry the load. | Steel has a safe limit near half its strength; aluminium has none | 
+@ bridges solo
+# beam | Beam bridge | #f0833a | Up to about 60 m or so.
+Deck = beamDeck | Carries the traffic. | | 
+Girders = beamRib | Bend between the piers. | Moment grows with span squared | 
+Piers = beamPier | Take the load to the ground. | | 
+# truss | Truss bridge | #4f94d6 | Triangles cannot change shape.
+Pulled members = trussTen | Bottom chord and diagonals, in this Pratt type. | Method of joints: forces sum to zero at each | Thin is fine.
+Squeezed members = trussCom | Top chord and end posts. | | Must be stout, or they buckle.
+Verticals = trussVer | Mostly squeezed. | | 
+Deck = trussDeck | Hangs on the bottom joints. | | 
+Piers = trussPier | One at each end. | | 
+# arch | Arch bridge | #5fae7b | All squeeze: stone loves it.
+Arch = archRib | Carries the load by pushing along itself. | H = w L^2 / (8 h) | 
+Columns = archCol | Bring the deck load to the arch. | | 
+Abutments = archAbut | Must not move. | | If the ground gives, the arch falls.
+Push = archPush | Outwards as well as down. | | 
+Deck = archDeck | Level road over a curved arch. | | 
+# susp | Suspension bridge | #e2483a | The longest of all: over 2000 m.
+Main cables = suspCable | Hang in a parabola, in pure tension. | T max = H root(1 + 16 (sag/span)^2) | 
+Hangers = suspHang | Pass the deck load up to the cables. | | 
+Towers = suspTower | Squeezed. | | 
+Anchorages = suspAnch | Blocks that hold the cable ends. | | 
+Deck = suspDeck | Must be stiff and shaped for wind. | | Tacoma Narrows, 1940: wind twisted it to pieces.
+# stay | Cable-stayed bridge | #b98be0 | Cables straight from tower to deck.
+Cables = stayCable | Each holds one piece of the deck. | No anchor blocks needed: the deck is squeezed instead | Lekki-Ikoyi link bridge, Lagos.
+Tower = stayTower | Takes all the load down. | | 
+Deck = stayDeck | Built outwards from the tower, both sides at once. | | 
+@ orbitals solo
+# s | s orbitals | #4f94d6 | Where an electron is likely to be found.
+Nucleus = sNuc | Far smaller than drawn. | | 
+1s = s1 | A ball. | Holds 2 electrons, spins opposite (Pauli) | 
+2s = s2 | A larger ball with a node inside. | | 
+# p | p orbital | #e2483a | Three of them, along x, y and z.
+Nucleus = pNuc | At the centre, where the chance is nil. | | 
+Positive lobe = pPlus | The sign is of the wave, not of charge. | | 
+Negative lobe = pMinus | The other half of the wave. | | 
+Node = pNode | No chance of finding it here. | Fill singly first (Hund) | 
+# d | d orbital | #f0b04a | Five of them. The transition metals fill these.
+Nucleus = dNuc | At the crossing. | | 
+Positive lobes = dPlus | Two of the four. | | 
+Negative lobes = dMinus | The other two. | | They split in a ligand field: that is why copper salts are blue.
+# sp3 | sp3 hybrid | #f0833a | One s and three p, mixed into four equal ones.
+Nucleus = sp3Nuc | Carbon. | | 
+Four lobes = sp3L | As far apart as they can be. | 109.5 degrees; NH3 107, H2O 104.5 | 
+Hydrogens = sp3H | Methane. | | 
+# bond | Sigma and pi | #b98be0 | A double bond is one of each.
+Nuclei = bondNuc | Two carbon nuclei. | | 
+Sigma bond = bSigma | End to end. Free to turn. | | 
+Pi bond = bPi | Side by side, above and below. | Stops turning: hence cis and trans | 
+@ waterworks
+# clean | Take out the dirt | #8a6a4a | Big things first, small things last.
+Intake screen = intake | Stops leaves and rubbish. | | 
+Mixer = mix | Adds alum. | Al3+ cancels the charge that keeps clay apart | A jar test sets the dose.
+Flocculator = floc | Slow stirring lets clumps grow. | | Too fast breaks them.
+Settling tank = settle | Clumps sink. | Stokes: v = g (rs - r) d^2 / (18 mu); Overflow rate = Q / A | 
+Sludge = sludge | Scraped away. | | 
+# filter | Filter and disinfect | #e8d08a | 
+Filter box = filter | Holds the bed. | | 
+Sand = sand | Catches what did not sink. | Washed by sending water up | 
+Gravel = gravel | Holds up the sand. | | 
+Chlorine = chlorine | Kills germs and keeps on killing in the pipes. | 0.2 to 0.5 mg/L left at the tap (WHO) | Wait at least 30 minutes.
+Clear tank = clear | Gives chlorine its time. | | 
+# deliver | Store and send | #4f94d6 | 
+Water = water, wd* | From brown to clear. | | 
+Pump = pump | Lifts it. | | 
+Water tower = tower | Height gives pressure: 10 m is about 1 bar. | It fills at night and helps in the morning rush | 
+@ solar
+# make | Make | #5f94e0 | 
+Sun = sun | About 4 to 6 full hours a day in Nigeria, more in the north. | | 
+Panels = panels | Silicon frees electrons when light hits it. | Tilt = about your latitude, facing south in Nigeria; Energy = watts x sun hours x about 0.75 | Dust can steal a fifth. Shade on one cell chokes the string.
+Charge controller = controller | Matches panels to battery and stops overcharge. | MPPT gives up to 30 per cent more than PWM | 
+# store | Store | #5fae7b | 
+Batteries = batteries | For the night. | Size = daily use x days / depth of discharge | Tubular: use half. LFP: use 80 to 90 per cent.
+DC cables = dc | Thick, because current is large at low voltage. | Loss = I^2 R | A loose joint here starts fires.
+# use | Use | #ffc53d | 
+Inverter = inverter | DC to 230 V, 50 Hz. | Size for the start of the fridge or pump: up to 6 times its running power | 
+Distribution board = board | Breakers for each circuit. | | 
+AC wiring = ac | To the sockets and lamps. | | 
+Loads = loads | Fridge, light, screen. | | Change the bulbs first. It is cheaper than another panel.
+Earth rod = earth | Gives a fault somewhere safe to go. | Aim below about 5 to 10 ohms | 
+Current = el* | Follow it from the roof to the fridge. | P = V I | 
+# house | House | #a9553d | 
+House = house | Shown open. | | 
+Roof = roof | Must carry about 15 kg on each square metre, and the wind. | | 
+@ soil
+# layers | Soil profile | #a8623a | Read it from the top.
+O layer = oH | Leaves and rot. | | 
+A layer, topsoil = aH | Dark with humus. Most roots feed here. | | Losing 2 cm can cut a crop by a tenth or more.
+B layer, subsoil = bH | Clay and iron washed down. Red in the south of Nigeria. | | A plough pan here stops roots and water.
+C layer = cH | Broken parent rock. | | 
+Bedrock = bedrock | Solid rock. | | 
+Stones = stones | Bits of the parent rock. | | 
+Water table = wtable | Below it every gap is full. | Capillary rise is higher in clay than in sand | 
+# life | Plant and life | #5fae7b | 
+Maize plant = plant | Nigeria grows more of it than any other grain. | Needs N most, then K and P | Yellow V down the old leaves: nitrogen is short.
+Cob = cob | Fills in the last weeks: water matters most now. | | 
+Roots = roots | Drink through hairs near the tips. | | 
+Earthworm = worm | Digs drains and mixes humus. | | 
+@ network solo
+# path | The path of a click | #4f94d6 | 
+Your device = you | Asks for a page. | | 
+Router = router | Joins your home to the outside. | NAT: many devices, one address | Change its default password.
+Internet provider = isp | Carries you to the rest of the world. | | 
+Name server = dnsBox | Turns a name into a number. | DNS, port 53 | 
+Core routers = core* | Pass each packet to the next best hop. | BGP | If one dies, packets go round.
+Firewall = wall | Lets in only what the rules allow. | | 
+Server = server | Answers. | HTTPS, port 443 | 
+Packets = pk* | Pieces of about 1500 bytes. | TCP numbers them and asks again for lost ones | 
+Links = wires | Fibre, radio, copper. | | 
+# layers | Layers | #5fae7b | TCP/IP. Each talks to its twin on the other side.
+Application = app | HTTP, DNS, mail. | | 
+Transport = transport | TCP is careful, UDP is fast. | Ports | 
+Internet = inet | IP addresses and routing. | | 
+Link = link | Frames between neighbours. | MAC addresses, Wi-Fi, Ethernet | 
+Physical = physical | Light, volts, radio. | | 
+Wrapping = across | Down one side, across, up the other. | | 
+# defence | Defence in depth | #ffc53d | Confidentiality, integrity, availability.
+Rules and people = sPolicy | Training and policy. | | Most break-ins start with a message that tricks someone.
+Edge = sEdge | Firewall, mail filter. | | 
+Network = sNet | Split into zones. | | 
+Devices = sHost | Updates, antivirus, locked screens. | | 
+Applications = sApp | Checked input, least privilege. | | 
+Data = sData | Encrypted and backed up. | 3 copies, 2 kinds, 1 elsewhere | A backup nobody has tested is a hope.
+Attacks = sAttack | They need one gap. You need all the walls. | | 
+@ law solo
+# courts | Courts of Nigeria | #ffc53d | Under the 1999 Constitution.
+Supreme Court = supreme | The last word. | Section 230; Its decisions bind all others | 
+Court of Appeal = appeal | Hears appeals from the courts below. | Section 237 | 
+Federal High Court = fhc | Federal revenue, companies, admiralty and more. | Sections 249 and 251 | 
+State High Court = shc | The widest reach. FCT has its own. | Sections 255 and 270; section 272 for its powers | 
+National Industrial Court = nic | Work and trade unions. | Section 254A, added in 2010 | 
+Sharia and Customary Courts of Appeal = sharia | Personal law, in states that have them. | Sections 260 to 284 | 
+Magistrate and District Courts = magistrate | Where most cases begin. | | 
+Area and Customary Courts = customary | Local and personal matters. | | 
+Paths of appeal = appeals | One step at a time. | | 
+# contract | A contract stands on five legs | #4f94d6 | Take one away and it falls.
+Offer = offer | A clear promise to be bound. | A shop display is only an invitation: Pharmaceutical Society v Boots (1953) | 
+Acceptance = accept | Matches the offer exactly. | A change is a counter-offer: Hyde v Wrench (1840) | 
+Consideration = consider | Each side gives something. | Past consideration does not count | 
+Intention = intent | To be bound in law. | Family promises usually are not: Balfour v Balfour (1919) | 
+Capacity = capacity | Age, sound mind, a real company. | | 
+Contract = contract | Carlill v Carbolic Smoke Ball Co (1893) shows them all. | | 
+# tort | Negligence, step by step | #e2483a | Miss a step and the claim fails.
+Duty of care = duty | Owed to your neighbour. | Donoghue v Stevenson (1932) | 
+Breach = breach | Below what a reasonable person would do. | | 
+Causation = cause | But for the breach, would it have happened? | And not too remote: The Wagon Mound (1961) | 
+Damage = damage | Real loss. | | 
+Liability = liable | Then, and only then. | | 
+@ economy solo
+# circle | Circular flow | #fff27a | One person's spending is another's income.
+Households = homes | Sell work, buy goods. | | 
+Firms = firms | Buy work, sell goods. | | 
+Government = state | Taxes and spends. | | 
+Banks = banks | Turn saving into lending. | | 
+Rest of the world = abroad | Imports and exports. | | 
+Spending = spend | Money from homes to firms. | Y = C + I + G + (X - M) | 
+Income = income | Wages, rent, interest, profit. | | 
+Leakages = leaks | Saving, tax, imports. | S + T + M | 
+Injections = inject | Investment, government spending, exports. | I + G + X; Multiplier = 1 / (1 - MPC) in the simplest case | 
+# market | Supply and demand | #4f94d6 | 
+Axes = mAxes | Price up, quantity across. | | 
+Demand = demand | Slopes down. | | 
+Supply = supply | Slopes up. | | 
+Equilibrium = price | Where both sides are content. | | 
+Consumer surplus = surC | What buyers would have paid but did not have to. | | 
+Producer surplus = surP | What sellers got above the least they would take. | | 
+Supply after a shock = shift | Less at every price: a bad harvest, dearer fuel. | | 
+New equilibrium = newP | Dearer, and less is sold. | Elasticity = % change in quantity / % change in price | 
+@ insurance solo
+# pool | Pooling | #4f94d6 | Many pay a little, so that one is not ruined.
+People = people | Alike in risk, and not all hit at once. | Law of large numbers | 
+The unlucky one = unlucky | Nobody knows who. | | 
+Fund = pot | Held by the insurer. | Premium = expected loss + costs + margin | 
+Premiums = premium | Small and certain, in place of large and uncertain. | | In Nigeria: no premium, no cover.
+Claim = claim | Puts you back where you were, not better. | Indemnity | You must have an interest in the thing, and tell the whole truth.
+# layers | Who pays for a big loss | #f0833a | Read it from the ground up.
+Excess = excess | You pay the first slice. | It stops small claims and carelessness | 
+Insurer keeps = retain | Its retention. | | 
+Quota share = quota | A reinsurer takes a fixed share of every loss and premium. | | 
+Excess of loss = xol | A reinsurer pays only above a level. | | 
+Top layer = top | For catastrophes. | | 
+The loss = lossBar | Follow its height across. | | 
+@ microscope
+# optics | Optics | #e2483a | Light comes from below.
+Lamp = lamp | Dim it for clear things, brighten it for stained ones. | | 
+Condenser = condenser | Gathers light onto the slide. | Up for high power, lower for wet mounts | 
+Light path = beam | Lamp, condenser, slide, objective, eye. | | 
+Slide = slide | With a thin cover glass. | | 
+Objective in use = obj | Does most of the enlarging. | Total = objective x eyepiece; Resolution = 0.61 wavelength / NA | 100x needs oil: malaria parasites, Gram stain.
+Other objectives = objs | 4x, 10x, 40x. | Start low | 
+Eyepieces = eyes | Usually 10x. | | 
+# body | Body | #5fae7b | 
+Coarse focus = coarse | Only at low power. | | Used at 100x it breaks the slide.
+Fine focus = fine | For everything after that. | | 
+Stage = stage | Moves the slide. | | 
+Nosepiece = nose | Turn this, not the lenses. | | 
+Head = head | Prisms bend the light to your eyes. | | 
+Arm = arm | Carry it by this, with a hand under the base. | | 
+Base = base | Heavy, so it does not shake. | | 

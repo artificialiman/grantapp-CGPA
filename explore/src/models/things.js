@@ -1,8 +1,7 @@
 import { Matrix4, Color } from 'three';
 import { M, around, at, ball, box, cyl, join, lathe, layer, pipe, ring, rope, slab, smooth } from '../geo.js';
-import { BoxGeometry } from 'three';
+import { P, blades, inner, plain } from './kit.js';
 const S = Math.sin, C = Math.cos, PI = Math.PI, ST = '#aeb8c6', DK = '#6d7788', CU = '#c9743a', AL = '#c8ced6', IR = '#8b93a1', CO = '#b9b3a6';
-const P = (geo, color, o = {}) => ({ geo, color, mat: 'metal', ...o }), plain = { mat: 'plain' }, inner = { noCut: true };
 
 /* ---------------------------------------------------------------- four-stroke engine: crank along z, cut at z = 0 */
 const r = 0.4, L = 1.3, pin = 0.4 + L;
@@ -58,9 +57,6 @@ function engineTick(v, th) {
 }
 
 /* ---------------------------------------------------------------- turbofan, air flows along +x */
-function blades(n, x, r0, r1, chord, tw0, tw1, thick = 0.02) {
-	return around(n, 'x', () => { const g = new BoxGeometry(chord, r1 - r0, thick, 3, 8, 1), p = g.attributes.position; for (let i = 0; i < p.count; i++) { const k = p.getY(i) / (r1 - r0) + 0.5, a = tw0 + (tw1 - tw0) * k, u = p.getX(i) * (1 - 0.15 * k), w = p.getZ(i) * (1 - 0.6 * k) * (1 - Math.abs(p.getX(i) / chord) * 1.2) + 0.12 * chord * (0.25 - (p.getX(i) / chord) ** 2) * 4 * 0.6; p.setXYZ(i, u * C(a) - w * S(a), p.getY(i), u * S(a) + w * C(a)); } g.deleteAttribute('uv'); return at(smooth(g, 60), [x, (r0 + r1) / 2, 0]); });
-}
 function jet() {
 	const hub = (x0, r0, x1, r1) => lathe([[0.06, x0], [r0, x0], [r1, x1], [0.06, x1]], 'x'), range = (n, f) => join(Array.from({ length: n }, (_, i) => f(i)));
 	return {
