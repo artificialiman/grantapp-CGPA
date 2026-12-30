@@ -31,7 +31,7 @@ function home() {
 	if (!__PATH__) installButton(app.querySelector('.lead').parentElement.insertBefore(document.createElement('div'), app.querySelector('.chips')));
 	app.querySelector('.chips [aria-pressed=true]')?.scrollIntoView({ inline: 'center', block: 'nearest' }); tell('home');
 	app.querySelectorAll('[data-f]').forEach((b) => (b.onclick = () => { faculty = b.dataset.f; try { keep.set('explore-faculty', faculty); } catch { /* not kept */ } home(); }));
-	if (!__PATH__) onState((s) => { const p = app.querySelector('.saved'); if (!p) return; p.textContent = words(s, MODELS.length); for (const m of MODELS) (m.data ? kept(fileList(m)) : Promise.resolve(true)).then((y) => { if (y) app.querySelectorAll(`[data-size="${m.slug}"]`).forEach((t) => (t.textContent = 'Saved on this phone')); }); });
+	if (!__PATH__) onState((s) => { const p = app.querySelector('.saved'); if (!p) return; p.textContent = words(s, MODELS.length); app.querySelectorAll('.tile img').forEach((i) => { if (i.complete && !i.naturalWidth) i.src = i.src; }); for (const m of MODELS) (m.data ? kept(fileList(m)) : Promise.resolve(true)).then((y) => { if (y) app.querySelectorAll(`[data-size="${m.slug}"]`).forEach((t) => (t.textContent = 'Saved on this phone')); }); });
 }
 async function route() {
 	close?.(); close = null; if (!location.hash.slice(1)) first = false; const h = decodeURIComponent(location.hash.slice(1)), [slug, ...rest] = h.split('/'); if (slug === 'dept') { faculty = 'engineering'; home(); document.getElementById('d-' + rest[0])?.scrollIntoView({ block: 'start' }); return; } if (slug) tell('model'); if (slug === 'faculty') { faculty = FACULTIES.some((f) => f.id === rest[0]) ? rest[0] : ''; home(); scrollTo(0, 0); return; }

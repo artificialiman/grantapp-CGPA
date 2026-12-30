@@ -42,4 +42,4 @@ button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;bo
 .nt{position:absolute;left:0;top:0;pointer-events:none;font-size:.8rem;line-height:1.1;color:#c6cee6;white-space:nowrap;text-shadow:0 0 4px #0b1230,0 0 3px #0b1230}.nt.nn{color:var(--ink);font-weight:600;font-size:.86rem}
 .sl.live{display:block;right:.6rem;padding:.4rem .8rem .2rem;max-width:520px}.sl.live label{display:flex;justify-content:space-between;gap:1rem;font-size:.9rem;color:var(--soft)}.sl.live b{color:var(--gold);font-weight:600}.sl.live input{display:block;width:100%}
 .top{display:flex;align-items:center;justify-content:space-between;gap:1rem}.to-cgpa{color:var(--soft);font-size:.92rem;padding:.6rem 0}.install{margin:0 0 1.2rem}.install .pill{display:inline-block;background:var(--gold);color:#101735;border-color:var(--gold);font-weight:600;text-decoration:none}.install p{margin:.6rem 0 0;color:var(--soft);max-width:36rem}.install p:empty{display:none}
-.saved{margin:.5rem 0 0;font-size:.95rem}.saved:empty,[data-size]:empty{display:none}
+.saved{margin:0 0 1rem;font-size:.95rem}.saved:empty,[data-size]:empty{display:none}
