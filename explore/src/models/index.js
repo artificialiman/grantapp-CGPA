@@ -1,4 +1,4 @@
-// Which file holds which built model. Each file is downloaded only when one of its models is opened.
+// Which file holds which built model. On the web they are all inside the one code file (vite.config.js), so a model cannot be missing.
 const FILES = { things: () => import('./things.js'), machines: () => import('./machines.js'), systems: () => import('./systems.js'), processes: () => import('./processes.js'), concepts: () => import('./concepts.js'), money: () => import('./money.js') };
 export const IN = {
 	things: ['engine', 'jet', 'motor', 'column', 'frame', 'crystals', 'earth'], machines: ['turboprop', 'radial', 'ac', 'computer', 'harddrive', 'transformer', 'pump', 'gearbox'],

@@ -1,17 +1,32 @@
-// The app shell is saved on the first visit. A model is saved the first time it is opened, and opens after that with no network.
-const SHELL = 'explore-shell-1', DATA = 'explore-data-1';
+// Everything is saved on the first visit. The app (with the code of every built model in it) is saved when this worker installs,
+// or the install fails and the last whole release stays. The scans follow at once, when a page asks: {type: 'save-all'}.
+const SHELL = 'explore-shell-1', DATA = 'explore-data-1', SCANS = [];
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+/** Fetches one file, up to four times: a phone line drops often. */
+async function get(url, init) { let why; for (let i = 0; i < 4; i++) { try { const r = await fetch(url, init); if (r.ok) return r; why = new Error(`${url}: HTTP ${r.status}`); } catch (e) { why = e; } await wait(800 * (i + 1)); } throw why; }
+/** A few at a time, so a slow line is not asked for forty files at once. */
+async function each(list, job) { const q = [...list]; await Promise.all(Array.from({ length: 4 }, async () => { for (let f = q.shift(); f; f = q.shift()) await job(f); })); }
 self.addEventListener('install', (e) => e.waitUntil((async () => {
-	const c = await caches.open(SHELL), page = await fetch('./index.html', { cache: 'no-store' }) ; await c.put('./index.html', page);
-	const list = await (await fetch('./files.json', { cache: 'no-store' })).json();
-	for (const f of list) { try { const r = await fetch(f); if (r.ok) await c.put(f, r); } catch { /* fetched when it is needed */ } }
+	const c = await caches.open(SHELL), list = await (await get('./files.json', { cache: 'no-store' })).json();
+	await c.put('./index.html', await get('./index.html', { cache: 'no-store' })); await each(list, async (f) => c.put(f, await get(f)));
 	await self.skipWaiting();
 })()));
 self.addEventListener('activate', (e) => e.waitUntil((async () => {
 	for (const k of await caches.keys()) if (k.startsWith('explore-') && k !== SHELL && k !== DATA) await caches.delete(k); await self.clients.claim();
 })()));
+const tell = async (state) => { for (const c of await self.clients.matchAll({ includeUncontrolled: true })) c.postMessage({ explore: state }); };
+let saving = null;
+async function saveAll() {
+	const c = await caches.open(DATA), missing = []; for (const f of SCANS) if (!(await c.match(f, { ignoreVary: true }))) missing.push(f);
+	let saved = SCANS.length - missing.length, why = ''; const state = (over) => tell({ saved, total: SCANS.length, over, why }); await state(!missing.length);
+	if (!missing.length) return;
+	await each(missing, async (f) => { try { await c.put(f, await get(f)); saved++; await state(false); } catch (e) { why = e?.name === 'QuotaExceededError' ? 'space' : 'network'; } }); await state(true);
+}
+self.addEventListener('message', (e) => { if (e.data?.type === 'save-all') e.waitUntil((saving ||= saveAll().finally(() => (saving = null)))); });
 self.addEventListener('fetch', (e) => {
 	const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin) return;
-	if (e.request.mode === 'navigate') { e.respondWith((async () => { try { const r = await Promise.race([fetch(e.request), new Promise((_, n) => setTimeout(() => n(new Error('slow')), 5000))]); if (r.ok) { (await caches.open(SHELL)).put('./index.html', r.clone()); return r; } } catch { /* no network */ } return (await caches.match('./index.html', { ignoreVary: true })) || Response.error(); })()); return; }
+	// The page kept here changes only with its own release. A newer page kept beside older files would ask for files this phone does not have.
+	if (e.request.mode === 'navigate') { e.respondWith((async () => { try { const r = await Promise.race([fetch(e.request), new Promise((_, n) => setTimeout(() => n(new Error('slow')), 5000))]); if (r.ok) return r; } catch { /* no network */ } return (await caches.match('./index.html', { ignoreVary: true })) || Response.error(); })()); return; }
 	const kept = /\/(assets|m|t|fonts)\//.test(u.pathname); if (!kept && !/\.(webp|png|txt|webmanifest)$/.test(u.pathname)) return;
 	e.respondWith((async () => { const hit = await caches.match(e.request, { ignoreVary: true }); if (hit) return hit; const r = await fetch(e.request); if (r.ok) (await caches.open(u.pathname.includes('/m/') ? DATA : SHELL)).put(e.request, r.clone()).catch(() => {}); return r; })());
 });

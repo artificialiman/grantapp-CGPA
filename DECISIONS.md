@@ -297,3 +297,13 @@ is edited.
 - **Engineer Path** gets the same models from `explore/tools/path-app.mjs`.
 
 - **Engineer Path look (founder):** the models there match that app's theme, light and dark, not CGPA's navy.
+
+## 2026-12-29: Explore is called grantedsystems, and can be installed from its own screen
+
+- **Founder:** "grantapp explore... which should be called grantedsystems isnt allowing installs".
+- **Cause:** Chrome's own check found no fault in the manifest, icons or service worker. Nothing in the app offered the install, and the copy at getfirstclass.vercel.app/explore sits inside Grant App CGPA's scope, which phones treat as already installed.
+- **Now:** an "Install this app" button on the home screen. It opens the browser's install box where there is one, and gives the steps where there is not (iPhone, or a page opened inside WhatsApp). In the copy inside CGPA it opens the app's own address. It is hidden once installed.
+- **Address:** https://grantedsystems.vercel.app. https://grantapp-explore.vercel.app stays up on the same release, because progress is kept per address.
+- The folder is still `explore/`, and CGPA still serves its copy at `/explore`. Engineer Path is unchanged.
+- **Everything is saved on the first visit (founder):** "I NEED EVERYTHING LOADABLE AND OFFLINE ACCESSIBLE, I DONT CARE THE SIZE". Built models failed on a page left open across a release: their code was in files whose names change with each release. It is now one file. The worker installs whole or not at all, then saves every scan, and the home screen says how far it is. First Class saves the models too, after the lessons, on the first dashboard visit; this replaces "nothing is downloaded until a student opens it". A phone set to save data waits until one is opened.
+- **First Class** at https://getfirstclass.vercel.app is the official CGPA app and address (founder).

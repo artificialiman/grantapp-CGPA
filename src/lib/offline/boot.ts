@@ -51,11 +51,25 @@ export async function saveForDepartment(p: { courses: { packKey: string | null; 
 			await applyPlan(manifest, { download, remove: [], bytes: 0, exceedsCeiling: false, upToDate: false });
 		}
 		await saveLessons(p.lessons, essayFiles(p));
+		await saveModels();
 	} catch {
 		// Weak line or blocked storage. What was saved stays, and the next visit goes on from there.
 	} finally {
 		working = false;
 	}
+}
+
+/**
+ * The 3D models (/explore), last because they are the largest: about 8 MB, once. Their own worker saves them (explore/public/sw.js),
+ * so they open with no network even if the student has never opened one. A phone set to save data gets them when it first opens one.
+ */
+async function saveModels(): Promise<void> {
+	if (!('serviceWorker' in navigator) || (navigator as { connection?: { saveData?: boolean } }).connection?.saveData) return;
+	const reg = await navigator.serviceWorker.register('/explore/sw.js', { scope: '/explore/' });
+	const worker = reg.installing ?? reg.waiting ?? reg.active;
+	if (worker && worker.state !== 'activated')
+		await new Promise<void>((done, fail) => worker.addEventListener('statechange', () => (worker.state === 'activated' ? done() : worker.state === 'redundant' && fail(new Error('not saved')))));
+	reg.active?.postMessage({ type: 'save-all' });
 }
 
 // Shared with src/service-worker.ts, which answers from this cache.
