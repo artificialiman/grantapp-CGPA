@@ -11,5 +11,7 @@ const offline = { name: 'offline', closeBundle() {
 } };
 const sizes = Object.fromEntries(fs.readdirSync('public/m').map((f) => [f.replace('.bin', ''), fs.statSync('public/m/' + f).size]));
 export default defineConfig({ base: './', define: { __PATH__: false, __DATA__: JSON.stringify(DATA), __SIZES__: JSON.stringify(sizes) }, plugins: [offline], build: { target: 'es2020', assetsInlineLimit: 0, chunkSizeWarningLimit: 2000,
-	// One code file. In pieces, a page still open when a release went out asked for pieces the server no longer had, and the built models did not open.
-	rollupOptions: { output: { inlineDynamicImports: true } } } });
+	// Two code files: a small one that draws the first screen on a slow line, and one with every model in it. If the second has gone
+	// from the server because a release went out, src/main.js opens the new release by itself.
+	modulePreload: false, cssCodeSplit: false,
+	rollupOptions: { output: { manualChunks: (id) => (/node_modules|src\/(models\/|model\.js|viewer|bench|cad|drawing|geo|soft|load)/.test(id) ? 'models' : 'home') } } } });

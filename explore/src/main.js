@@ -33,10 +33,17 @@ function home() {
 	app.querySelectorAll('[data-f]').forEach((b) => (b.onclick = () => { faculty = b.dataset.f; try { keep.set('explore-faculty', faculty); } catch { /* not kept */ } home(); }));
 	if (!__PATH__) onState((s) => { const p = app.querySelector('.saved'); if (!p) return; p.textContent = words(s, MODELS.length); app.querySelectorAll('.tile img').forEach((i) => { if (i.complete && !i.naturalWidth) i.src = i.src; }); for (const m of MODELS) (m.data ? kept(fileList(m)) : Promise.resolve(true)).then((y) => { if (y) app.querySelectorAll(`[data-size="${m.slug}"]`).forEach((t) => (t.textContent = 'Saved on this phone')); }); });
 }
+/** Opens the newest release in place of a page whose files have gone from the server. Once, so a dead line does not loop. */
+async function heal() {
+	try { if (__PATH__ || !navigator.onLine || Date.now() - Number(sessionStorage.getItem('explore-heal') || 0) < 60000) return false; sessionStorage.setItem('explore-heal', String(Date.now())); } catch { return false; }
+	try { for (const k of await caches.keys()) if (k.startsWith('explore-shell-')) await caches.delete(k); for (const r of await navigator.serviceWorker.getRegistrations()) if (new URL(r.scope).pathname === new URL('./', location.href).pathname) await r.unregister(); } catch { /* storage blocked */ }
+	location.reload(); return true;
+}
+const wait = (text) => app.replaceChildren(el(`<p class="boot" role="status">${text}</p>`));
 async function route() {
 	close?.(); close = null; if (!location.hash.slice(1)) first = false; const h = decodeURIComponent(location.hash.slice(1)), [slug, ...rest] = h.split('/'); if (slug === 'dept') { faculty = 'engineering'; home(); document.getElementById('d-' + rest[0])?.scrollIntoView({ block: 'start' }); return; } if (slug) tell('model'); if (slug === 'faculty') { faculty = FACULTIES.some((f) => f.id === rest[0]) ? rest[0] : ''; home(); scrollTo(0, 0); return; }
-	try { if (slug === 'bench') close = (await import('./bench.js')).openBench(app, rest[0], leave); else if (MODELS.some((m) => m.slug === slug)) close = (await import('./model.js')).openModel(app, slug, rest.join('/'), leave); else home(); }
-	catch (e) { app.replaceChildren(el(`<p class="boot">This page did not open. <a href="">Try again</a> or <a href="#">see all models</a>.<br><small></small></p>`)); app.querySelector('small').textContent = String(e?.message || e); }
+	try { if (slug) wait('Opening the model'); if (slug === 'bench') close = (await import('./bench.js')).openBench(app, rest[0], leave); else if (MODELS.some((m) => m.slug === slug)) close = (await import('./model.js')).openModel(app, slug, rest.join('/'), leave); else home(); }
+	catch (e) { if (/import|module|fetch|Load/i.test(String(e?.message)) && (await heal())) return; app.replaceChildren(el(`<p class="boot">This page did not open. <a href="">Try again</a> or <a href="#">see all models</a>.<br><small></small></p>`)); app.querySelector('small').textContent = String(e?.message || e); }
 	scrollTo(0, 0);
 }
 addEventListener('hashchange', route); route();
