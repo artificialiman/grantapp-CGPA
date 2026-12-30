@@ -10,4 +10,4 @@ const offline = { name: 'offline', closeBundle() {
 	const sw = fs.readFileSync(d + 'sw.js', 'utf8'); fs.writeFileSync(d + 'sw.js', sw.replace('explore-shell-1', 'explore-shell-' + shell).replace('explore-data-1', DATA));
 } };
 const sizes = Object.fromEntries(fs.readdirSync('public/m').map((f) => [f.replace('.bin', ''), fs.statSync('public/m/' + f).size]));
-export default defineConfig({ base: './', define: { __DATA__: JSON.stringify(DATA), __SIZES__: JSON.stringify(sizes) }, plugins: [offline], build: { target: 'es2020', assetsInlineLimit: 0, chunkSizeWarningLimit: 1000 } });
+export default defineConfig({ base: './', define: { __PATH__: false, __DATA__: JSON.stringify(DATA), __SIZES__: JSON.stringify(sizes) }, plugins: [offline], build: { target: 'es2020', assetsInlineLimit: 0, chunkSizeWarningLimit: 1000 } });

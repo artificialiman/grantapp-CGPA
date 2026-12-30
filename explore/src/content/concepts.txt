@@ -260,6 +260,31 @@ Consumer surplus = surC | What buyers would have paid but did not have to. | |
 Producer surplus = surP | What sellers got above the least they would take. | | 
 Supply after a shock = shift | Less at every price: a bad harvest, dearer fuel. | | 
 New equilibrium = newP | Dearer, and less is sold. | Elasticity = % change in quantity / % change in price | 
+# limits | What can be made | #f0833a | A country with fixed land, people and tools.
+Frontier = front | The most of both. More of one means less of the other. | Opportunity cost = the slope | 
+Idle resources = waste | Unemployment, or closed factories. | | 
+Full use = best | On the line. | | 
+After growth = grown | More people, tools or knowledge. | | Machines made today push the line out tomorrow.
+Axes of the frontier = fAx | Food across, machines up. | | 
+# costs | A firm's costs | #e2483a | A small firm in a crowded market.
+Marginal cost = mc | The cost of one more. | Crosses both averages at their lowest | 
+Average cost = ac | Everything, shared over all units. | | 
+Average variable cost = avc | Without the fixed costs. | | Below this price, close today.
+Price line = mr | The firm must take the market price. | Marginal revenue | 
+Best output = maxp | Where marginal cost meets price. | MC = MR | 
+Profit = gain | Price above average cost, times quantity. | | It draws in rivals until it is gone.
+Axes of costs = oAx | Quantity across, naira up. | | 
+# cycle | Boom and slump | #5fae7b | Output never grows in a straight line.
+Trend = trend | What the economy could make with everything in normal use. | | 
+Actual output = actual | Real GDP. | | 
+Peaks = peak | Too much spending, prices rise. | | 
+Troughs = trough | Jobs are lost. | Recession: often two falling quarters in a row | 
+Axes of the cycle = yAx | Years across, output up. | | 
+# share | Who gets the income | #4f94d6 | The Lorenz curve.
+Perfect equality = equal | Any tenth of people has a tenth of income. | | 
+Lorenz curve = lorenz | The poorest half gets far less than half. | | 
+Gap = giniA | Its size gives the Gini coefficient. | Gini = gap / whole triangle; 0 is equal, 1 is one person has all | 
+Axes of income = zAx | People across, income up. | | 
 @ insurance solo
 # pool | Pooling | #4f94d6 | Many pay a little, so that one is not ruined.
 People = people | Alike in risk, and not all hit at once. | Law of large numbers | 
@@ -274,6 +299,16 @@ Quota share = quota | A reinsurer takes a fixed share of every loss and premium.
 Excess of loss = xol | A reinsurer pays only above a level. | | 
 Top layer = top | For catastrophes. | | 
 The loss = lossBar | Follow its height across. | | 
+# numbers | The law of large numbers | #fff27a | Why an insurer needs many customers.
+Expected claims = expect | One policy in a hundred, each year. | | 
+Likely range = band | Wide for a few policies, narrow for many. | Shrinks with the square root of the number | It fails when all are hit together, as in a flood.
+Your company = nNow | Drag the slider. | | 
+Axes of claims = nAx | Policies across, claims up. | | 
+# ratio | Is the insurer making money? | #e2483a | Three made-up companies.
+Claims = claims | The loss ratio. | Claims / premiums | 
+Costs = costsI | Commission, staff, offices: the expense ratio. | Costs / premiums | 
+Break-even line = hundred | Above it, insuring loses money. | Combined ratio = loss ratio + expense ratio | Some still profit by investing premiums before claims are paid.
+Axes of ratios = rAx | Companies across, share of premium up. | In Nigeria since the 2025 Act: at least ₦15 billion of capital for non-life, ₦10 billion for life, ₦35 billion for reinsurance | 
 @ microscope
 # optics | Optics | #e2483a | Light comes from below.
 Lamp = lamp | Dim it for clear things, brighten it for stained ones. | | 

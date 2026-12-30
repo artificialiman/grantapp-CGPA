@@ -285,3 +285,13 @@ is edited.
 - **Faculties:** the home screen is sorted Medicine, Nursing, Pharmacy, Engineering, Science, Law, Economics, Insurance, then by department. A model may stand under several. The dashboard card shows five for the student's department and opens the rest at the student's faculty.
 - **No gun or artillery.** A working weapon that comes apart, in an app that saves parts for printing, is too close to a design. Recoil damping is taught on the landing gear strut.
 - **Not checked** by a clinician, engineer, lawyer or economist. Court structure and insurance rules are Nigerian and need a second reader.
+
+## 2026-12-30: Money systems, with charts
+
+- **Founder:** brokerage, tax, fiscal and monetary systems, insurance, bitcoin, SWIFT, Interswitch, NIBSS and other financial systems, with their own charts.
+- **13 added** (67 in all): buying shares, tax, government budget, central bank, payments, bitcoin, bonds, options and forwards, company accounts, exchange rates, pension, trade finance, inside a bank. Economy gains cost curves, the production frontier, the business cycle and the Lorenz curve; Insurance gains the law of large numbers and the combined ratio.
+- **Charts have axis values, and 11 have a slider** that works out the answer (salary to tax, yield to price, inflation to what ₦1,000 buys). The sums are tested against published figures.
+- **Rates used, read on 30 December 2026:** income tax bands, VAT 7.5% and its 10/55/35 split, small company limits (Nigeria Tax Act 2025); share settlement T+1 since 1 June 2026 (SEC); policy rate 23%, corridor +0.5/-3, cash reserve 45% (CBN, 24 November 2026); Federation Account 52.68/26.72/20.60 with 13% derivation; pension 8% + 10%; insurer capital ₦15bn, ₦10bn, ₦35bn (2025 Act). Two of these have a replacement in draft: the revenue formula and the pension rate.
+- **Made-up numbers say so** on the picture.
+- Not advice, and not checked by an economist or accountant.
+- **Engineer Path** gets the same models from `explore/tools/path-app.mjs`.

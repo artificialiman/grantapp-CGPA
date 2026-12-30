@@ -1,0 +1,11 @@
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { bond, catchUp, coins, incomeTax, pot } from '../src/models/sums.js'; import { BUILD, LIVE, NOTES } from '../src/models/money.js'; import { BUILD as F } from '../src/models/concepts.js';
+const near = (a, b, e = 0.01) => assert.ok(Math.abs(a - b) <= e, `${a} is not ${b}`);
+test('income tax: the bands of the Nigeria Tax Act 2025', () => { near(incomeTax(8e5), 0); near(incomeTax(3e6), 33e4); near(incomeTax(15e6), 258e4); near(incomeTax(50e6), 33e4 + 162e4 + 273e4 + 575e4); near(incomeTax(60e6) - incomeTax(50e6), 25e5); });
+test('bond price', () => { near(bond(0.15, 0.15, 10), 100, 1e-9); near(bond(0.15, 0.2, 10), 79.04, 0.01); near(bond(0.1, 0, 5), 150, 1e-9); });
+test('attack: the table in the bitcoin paper', () => { near(catchUp(0.1, 1), 0.2045873, 1e-6); near(catchUp(0.1, 6), 0.0002428, 1e-6); near(catchUp(0.3, 5), 0.1773523, 1e-6); assert.equal(catchUp(0.5, 6), 1); });
+test('bitcoin supply', () => { near(coins(2012.91).made, 10.5, 1e-6); assert.equal(coins(2026).reward, 3.125); near(coins(2024.3).made, 19.6875, 1e-6); assert.ok(coins(2060).made < 21); });
+test('pension pot', () => { near(pot(1, 0, 35), 35); near(pot(1, 0.05, 2), 2.05, 1e-9); });
+test('netting adds up', () => { const D = [[900, 700], [650, 800], [500, 550]]; assert.equal(D.reduce((s, [a, b]) => s + a - b, 0), 0); });
+test('sliders: every one runs from end to end and moves only parts of its own scene', () => { for (const [slug, S] of Object.entries(LIVE)) { const g = (BUILD[slug] || F[slug])(), key = Object.fromEntries(Object.keys(g).map((k) => [k, { k }])); for (const [sys, L] of Object.entries(S)) { let n = 0; const v = { key, place: (p, m) => { n++; assert.equal(g[p.k].sys, sys, p.k); assert.ok(m.elements.every(Number.isFinite)); } }; for (let x = L.min; x <= L.max + 1e-9; x += L.step) { const r = L.run(v, x); assert.equal(r.length, 2); assert.ok(!/NaN|undefined|Infinity/.test(r.join(' ') + L.fmt(x)), slug + sys + x); } assert.ok(n > 0); } } });
+test('words on charts are numbers in place', () => { for (const S of Object.values(NOTES)) for (const N of Object.values(S)) for (const [t, x, y] of N) assert.ok(t && Number.isFinite(x) && Number.isFinite(y) && Math.abs(x) < 3 && Math.abs(y) < 2.4, t); });
