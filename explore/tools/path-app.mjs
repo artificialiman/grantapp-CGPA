@@ -10,7 +10,7 @@ if (css.includes('/fonts/') || /\bG,/.test(css)) throw new Error('a font of the 
 const block = 'M232 170H792a52 52 0 0 1 52 52V462a52 52 0 0 1-52 52H600a88 88 0 0 1-176 0H232a52 52 0 0 1-52-52V222a52 52 0 0 1 52-52zM232 538H402a112 112 0 0 0 220 0H792a52 52 0 0 1 52 52V802a52 52 0 0 1-52 52H232a52 52 0 0 1-52-52V590a52 52 0 0 1 52-52z';
 fs.copyFileSync(tmp + '/app.js', dir + '/app.js'); fs.writeFileSync(dir + '/app.css', css); 
 fs.writeFileSync(dir + '/pictures.js', 'self.__pic=' + JSON.stringify(Object.fromEntries(fs.readdirSync('tools/clear').map((f) => [f.replace('.webp', ''), 'data:image/webp;base64,' + fs.readFileSync('tools/clear/' + f).toString('base64')]))));
-for (const f of fs.readdirSync('public/m')) { const n = f.replace('.bin', ''); fs.writeFileSync(`${dir}/m/${n}.js`, `(self.__scan||={})["${n}"]="${fs.readFileSync('public/m/' + f).toString('base64')}"`); }
+for (const f of fs.readdirSync('public/m')) { const n = f.replace('.bin', ''); fs.writeFileSync(`${dir}/m/${n}.js`, `self.__scan=self.__scan||{};self.__scan["${n}"]="${fs.readFileSync('public/m/' + f).toString('base64')}"`); }
 fs.writeFileSync(out + '/models.html', `<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Models</title><meta name="claude:search" content="Three-dimensional models of engines, machines, structures, the body, money and more. Turn, cut and take apart, then be tested. Opens inside Engineer Path.">
