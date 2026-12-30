@@ -69,7 +69,7 @@ export class Viewer {
 	setExplode(k) { this.explode = k; const b = this.bounds(this.parts.filter((p) => p.on && p.a > 0.5)); if (!this.mid) this.mid = b.getCenter(new V3()); if (!k) this.mid = null; this.parts.forEach((p) => this.put(p)); }
 	/** cut: null, or {axis: 'x'|'y'|'z', at: 0..1}. The part of the model in front of the plane is taken away. */
 	setCut(cut) {
-		this.cut = cut; if (cut) { const b = this.bounds(this.parts.filter((p) => p.on)), a = cut.axis, n = new V3(); n[a] = -1; this.plane.set(n, b.min[a] + (b.max[a] - b.min[a]) * cut.at); }
+		this.cut = cut; if (cut) { const b = this.bounds(this.parts.filter((p) => p.on)), a = cut.axis, n = new V3(); if (cut.to !== undefined) { cut = this.cut = { axis: a, at: (cut.to - b.min[a]) / (b.max[a] - b.min[a]) }; } n[a] = -1; this.plane.set(n, b.min[a] + (b.max[a] - b.min[a]) * cut.at); }
 		for (const b of this.batches) { const n = cut && !b.noCut ? [this.plane] : []; if (b.material.clippingPlanes.length !== n.length) b.material.needsUpdate = true; b.material.clippingPlanes = n; } this.wake(3);
 	}
 	bounds(ps) { const b = new THREE.Box3(); for (const p of ps) b.union(p.box.clone().applyMatrix4(p.mat4)); if (b.isEmpty()) b.set(new V3(-1, -1, -1), new V3(1, 1, 1)); return b; }

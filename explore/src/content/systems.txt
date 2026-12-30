@@ -1,0 +1,250 @@
+@ rig
+# hoist | Hoisting | #e0b04a | Lifts and lowers hundreds of tonnes of pipe.
+Derrick = derrick | The tower that carries the load. | Tall, so that pipe is handled three joints at a time | Never stand under a moving load.
+Crown block = crown | Fixed pulleys at the top. | | 
+Travelling block = block | Moving pulleys that carry the hook. | Eight lines share the load: each takes an eighth, before friction | 
+Drilling line = line | Wire rope. | Cut and slipped after so many tonne-miles of work | 
+Drawworks = drawworks | The winch, with its brake. | Power = hook load x speed / efficiency | 
+# turn | Turning | #3f7fb8 | Weight and rotation make hole.
+Top drive = topdrive | A motor that turns the pipe from the top. | It replaced the kelly on most rigs | 
+Rotary table and slips = rotary | Slips grip the pipe while a joint is added. | | Keep hands clear.
+Drill pipe = pipe | Carries torque down and mud inside. | Kept in tension | A washout shows as a slow fall in pump pressure.
+Drill collars = collars | Thick, heavy pipe just above the bit. | They give the weight on bit, so that the thin pipe is not squeezed | 
+Drill bit = bit | Crushes or shears the rock. | Roller cone crushes; PDC shears | 
+Drill floor = floor | Where the crew works. | | 
+# mud | Mud | #d08a4a | It cools, lifts cuttings and holds back the well.
+Drilling mud = mud* | Water or oil with clay and barite. | Pressure in psi = 0.052 x weight in ppg x depth in feet | Too light: a kick. Too heavy: it breaks the rock and is lost.
+Mud pumps = mudpump | Three-piston pumps. | | 
+Standpipe and hose = standpipe | Take the mud up to the top drive. | | 
+Shale shaker = shaker | A shaking sieve that takes out the cuttings. | The geologist samples here | 
+Mud pits = pits | Tanks whose level is watched all day. | | Level rising with no reason: the well is flowing. Shut it in.
+# control | Well control | #e2483a | Mud is the first barrier. This is the second.
+Ram preventers = stack | Steel rams that close on the pipe, or cut it. | Pipe rams, blind rams, shear rams | Tested on a schedule, and the test is written down.
+Annular preventer = annular | A rubber ring that closes on anything. | Usually shut first | 
+Choke line = choke | Lets the kick out slowly while heavier mud goes in. | | 
+Wellhead = wellhead | Carries the casings and the preventers. | | 
+# well | The well | #b7c0cd | Drilled in steps, each lined before the next.
+Conductor = conductor | The first, widest pipe. | | 
+Casing = casing | Steel lining. | Its shoe is set in strong rock | 
+Cement = cement | Fills the gap behind the casing. | It stops gas from climbing outside the pipe | A poor cement job was one cause of the Macondo blowout.
+Open hole = hole | Not yet lined. | | 
+Soft rock = rock1 | Near the surface. | Fresh water is protected behind casing | 
+Shale = rock2 | The seal. | Swells in fresh water and can grip the pipe | 
+Reservoir = reservoir | The target. | | 
+@ knots solo
+# eight | Figure-eight | #e8a33a | A stopper knot. It looks like an 8 and is easy to check.
+Rope = eight | Goes round behind itself, then back through the first loop. | Strong, and does not slip out of a hole | Traced back through itself it makes the climber's tie-in.
+End = eightEnd | The free end. Leave a tail at least ten times the rope's thickness. | | 
+Standing part = eightStand | The side that takes the load. | | 
+# bowline | Bowline | #4f94d6 | A loop that does not slip and can be untied after a load.
+Rope = bow | Make an eye. The end comes up through it, round behind the standing part, and back down through the eye. | Keeps about 60 to 70 per cent of the strength of the rope | It can shake loose when slack. Do not trust it alone for a person.
+The eye = bowEye | The small loop that grips. | Wrong way round, the knot falls apart | 
+End = bowEnd | Finishes inside the big loop. | | 
+Standing part = bowStand | To the load. | | 
+# reef | Reef knot | #e2483a | Right over left, then left over right.
+First rope = reefA | A bend that holds the other. | Both ends of it leave on the same side | 
+Second rope = reefB | The same, the other way. | Lies flat | For bandages and parcels. Never to join ropes that carry a load.
+# clove | Clove hitch | #8a6a4a | Two turns round a post, with both ends caught under the crossing.
+Rope = cloveRope | Quick to tie and to adjust. | Starts most scaffold lashings | It can roll or slip. Add two half hitches.
+Post = post | It holds only while the post is there. | | 
+@ harness
+# wear | What you wear | #e2483a | Pull, buckle, check, and have someone else check.
+Shoulder straps = shoulder | Over both shoulders and down the front. | Webbing 40 to 45 mm wide | A cut, burn or paint on the webbing: take it out of use.
+Chest strap = chest | Stops the shoulder straps from sliding off. | At mid-chest height | Too high, it can press the neck in a fall.
+Leg loops = legs | Carry much of the force. | Snug: a flat hand fits, a fist does not | 
+Seat strap = seat | Spreads the force under the seat. | | 
+Helmet = helmet | With a chin strap when working at height. | | 
+Worker = body | Hanging still in a harness is dangerous within minutes. | Blood pools in the legs | Plan the rescue before the work starts.
+# catch | What catches you | #ffc53d | Anchor, body support, connector: the ABC.
+Back D-ring = dring | Between the shoulder blades. The only place for fall arrest on most harnesses. | Keeps the body upright | 
+Front ring = front | For ladders and rescue, if the maker says so. | | 
+Energy absorber = absorber | Folded webbing whose stitches tear one by one. | Keeps the force under 6 kN (EN 355) | If it has opened, throw it away.
+Lanyard = lanyard | Up to 2 m. | Space needed below = lanyard + absorber stretch + your height + 1 m; often about 6 m | 
+Hook = hook | Locks by itself. | | Never hook two together.
+Anchor = anchor | Strong steel overhead. | At least 12 kN in Europe, 22 kN for each person under US rules | The higher the anchor, the shorter the fall. Never a handrail or pipe.
+@ ai
+# input | Words to numbers | #6fb7e6 | The network never sees letters.
+Tokens = tokens | Text cut into pieces, often parts of words. | Each has a number from a fixed list of tens or hundreds of thousands | Rare languages need more tokens for the same sentence, so they cost more.
+Embeddings = embed | Each token becomes a list of numbers. | Words of like meaning get like lists; Likeness = cosine of the angle | 
+Position = position | Marks the order, or "dog bites man" equals "man bites dog". | Many models rotate the vectors by an angle that grows with place | 
+# attend | Attention | #ffc53d | Each word looks back at the others and takes what it needs.
+Query, key, value = qkv | What I seek, what I offer, what I carry. | Attention = softmax(Q K^T / root d) V | 
+Attention links = link* | Thick means more weight. The last word leans most on the third. | Weights add up to 1; Work grows with the square of the length | A text model cannot look ahead: later words are masked.
+Mixed result = mix | Each word now carries some of the others. | Many heads run side by side, each finding its own pattern | 
+# think | Feed-forward | #f0833a | Most of the numbers live here.
+Neurons = neurons | Add up inputs, then bend the result. | y = f(w x + b); The bend is what lets it learn curves | 
+Weights = weights | The lines. Learning means changing these. | Large models have billions | 
+Residual path = residual | Carries the input past the block and adds it back. | It lets very deep networks learn | 
+More layers = layers | The same block again, dozens of times. | Early ones catch form, later ones meaning, roughly | 
+# output | The next word | #8b97b4 | A guess with odds.
+Scores = scores | Softmax turns raw scores into chances. | p = e^(z/T) / sum; Low T: safe. High T: bold | 
+Chosen word = choice | One is picked and added to the text. Then it all runs again. | | It picks what is likely, not what is true. Check facts.
+# train | Training | #e2483a | How the weights came to be.
+Loss = loss | How surprised it was by the real next word. | Loss = -log p | 
+Gradient = gradient | Goes back down and tells each weight which way to move. | w = w - rate x gradient; Chain rule | Training happens before you use it. It does not learn from your chat by itself.
+@ syseng solo
+# vee | V-model | #4f94d6 | Down the left you break it up. Up the right you prove it.
+Needs = needs | What the people involved want, in their words. | | 
+Requirements = reqs | "The system shall..." Each one can be tested. | One idea, one number, one test | "User friendly" is not a requirement.
+Architecture = arch | Which part does what, and how they join. | | Most trouble starts where parts meet.
+Detailed design = design | Drawings, code, part numbers. | | 
+Build = build | Make it. | | 
+Unit test = unit | Does each part meet its design? | | 
+Integration = integrate | Do the parts work together? | Join a few at a time | Join all at once and you cannot tell what broke.
+Verification = verify | Did we build it right? | Test, analysis, inspection, demonstration | 
+Validation = validate | Did we build the right thing? | Asked of the user, not the drawing | 
+Trace links = trace | Each test on the right answers a line on the left. | | No link: not needed, or not tested.
+Path = veePath | Going back is allowed. Going back late is expensive. | | 
+# loop | Feedback | #ffc53d | Measure, compare, correct.
+Set point = ref | What you want. | | 
+Comparator = compare | Error = set point - measured. | | 
+Controller = control | Turns the error into a command. | PID: u = Kp e + Ki integral e + Kd de/dt | Too much gain: it hunts up and down.
+Actuator = actuate | Valve, motor, heater. | It has limits | 
+Plant = plant | The thing being controlled. | | 
+Sensor = sensor | Closes the loop. | Closed loop = G / (1 + G H) | A sensor that lies is worse than none.
+Disturbance = disturb | What you did not ask for: wind, load, an open door. | | 
+Signals = signals | One way each. | Delay in the loop makes it unstable | 
+Return path = returns | Without it the loop is open. | | 
+# rel | Reliability | #5fae7b | What is the chance that it still works?
+Series A = serA | All must work. | R = Ra Rb Rc; Three at 0.9 give 0.73 | A chain is weaker than its weakest link.
+Series B = serB | The second in the chain. | | 
+Series C = serC | The third. | | 
+Parallel A = parA | Either is enough. | R = 1 - (1 - Ra)(1 - Rb); Two at 0.9 give 0.99 | 
+Parallel B = parB | The spare. | Only helps if one cause cannot kill both | Two pumps on one power line are one pump.
+Voting unit 1 = two1 | Two out of three must agree. | R = 3R^2 - 2R^3; At 0.9: 0.972 | Used in aircraft and reactors.
+Voting unit 2 = two2 | The second. | | 
+Voting unit 3 = two3 | The third. | | 
+Voter = voter | Takes the majority. | It must be simpler than what it judges | 
+Paths = wires | Trace from left to right. If you can get across, it works. | | 
+# tree | Breaking it down | #b98be0 | System, subsystem, component, part.
+System = sos | The whole, with a purpose. | It does what no single part can | 
+Subsystem, left = sub-1.9 | One team, one budget of mass, power and money. | | 
+Subsystem, middle = sub0 | Margins are held at this level. | | 
+Subsystem, right = sub1.9 | It meets the others at written interfaces. | | 
+Components = comps | Bought or built. | | 
+Parts = parts | Nuts, chips, lines of code. | | 
+Lines = lines | Each link passes a requirement down and a result up. | | 
+# n2 | Interfaces (N2 chart) | #5fae7b | Parts on the diagonal. Marks show what passes between them.
+Parts = diag | One box each. | n parts can have n(n - 1) interfaces | Ten parts: ninety.
+Feeding forward = forward | Above the diagonal: output to a later part. | | 
+Feeding back = back | Below the diagonal: a loop. | | Many red marks: these parts should be designed by one team.
+Grid = grid | Read along a row for outputs, down a column for inputs. | | 
+@ satellite
+# power | Power | #5f94e0 | No sun, no satellite.
+Solar panels = wings | About 1361 watts of sunlight on each square metre near Earth. | They turn to face the sun | 
+Solar cells = cells | Three layers, each for its own colours. | About 30 per cent efficient | Radiation ages them.
+Drive = drive | Turns the wings and passes the current through a sliding ring. | | 
+Battery = battery | Carries it through the shadow. | In low orbit: 35 minutes of dark in each 95 | 
+# point | Pointing | #dfe4ea | There is nothing to push against, so it turns by turning something inside.
+Reaction wheels = wheels | Speed one up and the body turns the other way. | Angular momentum is kept; four wheels, three needed | When they reach top speed, thrusters must unload them.
+Star tracker = tracker | Photographs stars and knows where it points. | Better than a hundredth of a degree | 
+Thrusters = thrusters | Change the orbit and unload the wheels. | dv = ve ln(m0 / m1) | 
+Fuel tank = tank | When it is empty, the mission is over. | | Some is kept to leave the orbit at the end.
+# work | Work and talk | #e2483a | What it is there for.
+Camera = camera | The payload. | Ground detail = height x wavelength x 1.22 / aperture | 
+Computer = computer | Three of them vote, or one restarts itself. | Radiation can flip a bit | 
+Radio = radio | Sends and receives. | | 
+Dish = dish | Narrows the beam. | Power received falls with distance squared | 
+# body | Body and heat | #e8c24a | Sun on one side, minus 100 on the other.
+Frame = bus | Honeycomb aluminium. | The hardest ride is the launch, not space | 
+Gold foil = foil | Many thin layers that stop heat by radiation. | | 
+Radiator = radiator | The only way to lose heat is to shine it away. | P = e sigma A T^4 | 
+@ wind
+# rotor | Rotor | #eef1f5 | Slow and strong.
+Blades = blades | Wings that fly in a circle. | Power = 0.5 rho A v^3 Cp; Cp can never pass 0.593 (Betz) | Twice the wind gives eight times the power.
+Hub = hub | Holds the blades. | | 
+Pitch bearings = pitch | Turn the blades out of a strong wind. | Rated at about 12 m/s, stops at 25 | This is the main brake.
+# drive | Drive train | #e0b04a | From 15 turns a minute to 1500.
+Main shaft = mainShaft | Large torque, low speed. | | 
+Main bearing = mainBearing | Carries the rotor. | | 
+Gearbox = gears | About 1 to 100. | Planet stage, then parallel stages | The costliest repair. Some turbines have none.
+Fast shaft = fastShaft | Low torque, high speed. | | 
+Parking brake = brake | Holds it for repairs. | On the fast shaft, where torque is small | 
+Generator = generator | Makes the electricity. | | 
+Converter = converter | Gives the grid a steady 50 Hz from a changing speed. | | 
+Cable = cable | Down the tower. It twists as the head turns. | After a few turns it untwists itself | 
+# house | Head and tower | #f0833a | Height buys wind.
+Yaw drive = yaw | Turns the head into the wind. | | 
+Wind vane = vane | Tells it where the wind is. | | 
+Bedplate = bed | Carries it all. | | 
+Nacelle = nacelle | The cover. | | 
+Tower = tower | Taller is windier. | v2 / v1 = (h2 / h1)^a, with a about 0.14 | 
+@ robot
+# arm | Arm | #f0833a | Six joints: three to reach a place, three to face it.
+Base = base | Bolted down. | | 
+Waist = waist | Joint 1. | | 
+Shoulder joint = j2 | Joint 2. Carries the most load. | | 
+Upper arm = upper | Link between joints 2 and 3. | | 
+Elbow joint = j3 | Joint 3. | | 
+Forearm = fore | Holds joint 4, which rolls it. | | 
+Wrist = wrist | Joints 5 and 6. | When two axes line up the arm loses a direction: a singularity | 
+Gripper = grip | The tool. | Friction must beat weight: 2 mu N > m (g + a) | 
+Load = load | Payload counts the gripper too. | | 
+# drive | Drive | #4f94d6 | Small fast motors, large slow joints.
+Servo motors = motors | Each knows its own angle. | | 
+Reducer = reducer | About 100 to 1, with almost no play. | | Play here moves the tool by millimetres.
+Controller = cabinet | Solves the joint angles for the place you want. | Inverse kinematics can have several answers | 
+Cable = cable | Power and signals. | | 
+Light curtain = fence | Cross it and the arm stops. | | Lock off before you step inside.
+@ ev
+# store | Battery | #5fae7b | A third of the mass of the car.
+Battery cells = cells | Thousands of them in modules. | Lithium moves from one side to the other and back; LFP lasts longer, NMC goes further | Best kept between 20 and 80 per cent.
+Battery case = pack | Flat and low, so the car is steady. | | A dent under the car can be serious.
+Charge port = port | AC at home, DC at a fast charger. | | 
+On-board charger = charger | Turns AC into DC. | DC charging goes round it, so it is faster | 
+12 V battery = aux | Lights, locks and computers. | | If it is flat, the car will not wake.
+High-voltage cables = hv | Always orange. | 400 or 800 V | Never touch. Trained people only.
+# go | Drive | #4f94d6 | One gear.
+Inverter = inverter | Turns DC into three-phase AC, thousands of times a second. | | 
+Motor = motor | Full torque from standstill. | Over 90 per cent efficient; petrol engine 25 to 35 | 
+Reduction gear = gear | About 9 to 1. | | 
+Drive shafts = shafts | To the wheels. | | 
+Wheels = wheel* | Low rolling resistance. | Force = Crr m g + 0.5 rho Cd A v^2 + m g sin a | 
+# stop | Stop and steer | #e2483a | The motor brakes first.
+Brake discs = discs | Used little, so they rust. | The motor returns some of the energy to the battery | 
+Calipers = calipers | Squeeze the discs. | | 
+Steering = steer | Rack and pinion with an electric helper. | | 
+Cooling loop = cooling | Keeps cells near 25 to 35 degrees C. | | Heat is what ages a battery in Nigeria.
+Body = shell | Shape matters most at speed. | | 
+@ landing
+# strut | Shock strut | #d9903a | A gas spring and an oil damper in one leg.
+Outer cylinder = cylinder | Fixed to the aircraft. | | 
+Sliding piston = piston | Moves up on landing. | | Its bright length on the ground tells you if the gas is low.
+Nitrogen = gas | The spring. | p V^n is constant: it gets stiffer as it is squeezed | Nitrogen, not air: oil and oxygen under pressure can explode.
+Oil above = oilTop | Pushed through the hole on landing. | | 
+Oil below = oilLow | Fills the piston. | | 
+Orifice = orifice | The small hole. | Force grows with speed squared: F = 0.5 rho A^3 v^2 / (Cd Ao)^2 | This turns the landing into heat, so the aircraft does not bounce.
+Metering pin = pin | A shaped rod that changes the size of the hole along the stroke. | Keeps the force nearly even | The same idea softens the recoil of heavy machines and the stop of a lift.
+Seals = seals | Keep oil in. | | A wet strut is a leaking strut.
+Upper torque link = linkTop | Stops the piston from turning. | | 
+Lower torque link = linkLow | Folds as the strut closes. | | 
+# wheel | Wheels and brakes | #c9603a | All the speed has to go somewhere.
+Axle = axle | Carries two wheels. | | 
+Tyres = tyres | About 14 bar, filled with nitrogen. | They start from rest: that is the puff of smoke | 
+Rims = rims | Two halves bolted together, with plugs that melt before a hot tyre bursts. | | Stand clear of the side of a hot wheel.
+Brake stack = brakes | Carbon discs, some turning, some fixed. | Energy = half m v squared | 
+# fold | Folding | #7fa9dc | It must lock down, and be sure of it.
+Drag brace = brace | A folding strut that holds the leg against drag. | | 
+Lock = lock | Past the straight line it cannot fold by itself. | Springs pull it over | Three green lights: all locked.
+Retraction actuator = actuator | Hydraulic. | It can fall and lock by its own weight if the pressure is lost | 
+@ cell
+# control | Control | #8f6fc8 | Where the plans are kept.
+Nuclear envelope = envelope | Two membranes with pores. | RNA goes out, proteins come in | 
+Chromatin = chromatin | DNA wound on histones. | Two metres of it in each cell | Loose is active, tight is silent.
+Nucleolus = nucleolus | Makes ribosomes. | | Large in cancer cells.
+# make | Making and packing | #4f94d6 | A factory line, from plan to parcel.
+Ribosomes = ribosomes | Read RNA and build protein. | 80S here, 70S in bacteria | That difference lets antibiotics hit bacteria and spare you.
+Rough endoplasmic reticulum = rough | Folds proteins that will leave the cell. | Large in plasma cells and pancreas | 
+Smooth endoplasmic reticulum = smooth | Makes lipids and steroids, clears drugs, stores calcium. | Large in liver and adrenal | Grows with regular alcohol or phenobarbital: other drugs are cleared faster.
+Golgi apparatus = golgi | Finishes, sorts and labels. | Adds mannose-6-phosphate to send enzymes to lysosomes | No label: I-cell disease.
+Vesicles = vesicles | Parcels. | | 
+# energy | Energy and waste | #e2583a | Fuel in, waste out.
+Mitochondria = mitochondria | Make most of the ATP. | Own DNA, all from the mother | Defects strike muscle and nerve first.
+Cristae = cristae | Folds that hold the electron transport chain. | More folds, more ATP | 
+Lysosomes = lysosomes | Acid bags of enzymes, pH about 5. | | One enzyme missing: storage disease, such as Tay-Sachs.
+Peroxisomes = peroxisome | Break very long fats, make and destroy hydrogen peroxide. | | 
+# shape | Shape and border | #e8b48a | What holds it and what lets things through.
+Cell membrane = membrane | Two layers of phospholipid with proteins. | Small and oily passes; charged needs a channel | 
+Cytosol = cytosol | Thick with protein. Glycolysis happens here. | | 
+Centrosome = centrosome | Two centrioles. Pulls chromosomes apart. | 9 triplets | 
+Cytoskeleton = skeleton | Microtubules, filaments. Rails and ropes. | | Vincristine and paclitaxel stop the microtubules, and so stop division.

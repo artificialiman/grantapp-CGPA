@@ -1,6 +1,6 @@
 import { Viewer } from './viewer.js';
 import { loadFile } from './load.js';
-import { MODELS, files } from './content/models.js';
+import { FACULTIES, MODELS, files } from './content/models.js';
 import { size } from './size.js';
 import { CONTENT } from './content/all.js';
 import { base, matches } from './content/parse.js';
@@ -32,6 +32,7 @@ export function openModel(app, slug, want, leave) {
 		loaded.set(id, job); job.catch(() => loaded.delete(id)); return job;
 	}
 	function own(ps) { for (const s of S) { const mine = ps.filter((p) => p.sys === s.id); if (mine.length) for (const i of s.items) { const set = new Set(matches(i, mine.map((p) => p.name))); for (const p of mine) if (set.has(p.name)) (p.items ||= []).push(i); } } }
+	const eye = () => m.views?.[sys] || m.view;
 	const partsOf = (i) => v.parts.filter((p) => p.items?.includes(i));
 	const sysOf = (i) => S.find((s) => s.items.includes(i));
 
@@ -39,20 +40,20 @@ export function openModel(app, slug, want, leave) {
 		try {
 			if (m.data) { if (!body) await Promise.all(S.map((s) => need(s.id))); }
 			else {
-				load.textContent = 'Building the model…'; await new Promise((r) => setTimeout(r, 30)); const { BUILD, TICK } = await import('./models/things.js'), g = BUILD[slug](), { Matrix4, Euler, Quaternion, Vector3 } = await import('three'); tick = TICK[slug];
+				load.textContent = 'Building the model…'; await new Promise((r) => setTimeout(r, 30)); const { BUILD, TICK } = await (await import('./models/index.js')).load(slug), g = BUILD[slug](), { Matrix4, Euler, Quaternion, Vector3 } = await import('three'); tick = TICK[slug];
 				const ps = Object.entries(g).map(([key, p]) => { const s = S.find((x) => (p.sys ? x.id === p.sys : x.items.some((i) => matches(i, [key]).length))); return { ...p, key, name: key, sys: s?.id || 'rest' }; });
 				own(ps); v.add(ps); for (const p of ps) { v.key[p.key] = p; if (p.place) v.place(p, new Matrix4().compose(new Vector3(...p.place[0]), new Quaternion().setFromEuler(new Euler(...(p.place[1] || [0, 0, 0]).map((d) => (d * Math.PI) / 180))), new Vector3(1, 1, 1))); } load.textContent = '';
 			}
-			if (dead) return; $('#play').hidden = !tick; if (tick) readout = tick.run(v, t);
+			if (dead) return; $('#play').hidden = !tick; if (tick) readout = tick.run(v, t, sys || S[0].id);
 			const [s0, i0] = (want || '').split('/'); await focus(S.find((s) => s.id === s0)?.id || (body || C.solo ? m.first || S[0].id : null), true); if (i0) { const i = all.find((x) => x.id === want); if (i) pick(i); }
-			if (m.cut && !v.cut) cutOn(m.cut);
+			if (m.cut && !v.cut) cutOn(m.cut); if (m.names) $('#names').click();
 		} catch (e) { load.innerHTML = `This model did not load. Check the network, then <button>try again</button>. Your other models still open.<br><small>${esc(e?.message || e)}</small>`; load.querySelector('button').onclick = () => start(); }
 	}
 	/** Shows one system (or all of them) and fits it to the screen. */
 	async function focus(id, quick) {
 		sys = id; item = null; only = false; quizOff(); bar(); draw();
 		if (id && m.data) await need(id); if (body) { need('integumentary').then(paint, () => {}); }
-		if (dead || sys !== id) return; v.explode && apart(0); paint(); const on = v.parts.filter((p) => p.state === 'on'), near = m.near && !id ? on.filter((p) => p.sys === m.near) : [], ps = near.length ? near : on; v.look(ps, m.view, quick, near.length ? 1.25 : 1.06); const c = m.cuts ? m.cuts[id] : v.cut; if (c) cutOn(c); else if (v.cut) { v.setCut(null); press('cut', false); slider(''); } bar(); draw();
+		if (dead || sys !== id) return; v.explode && apart(0); paint(); const on = v.parts.filter((p) => p.state === 'on'), near = m.near && !id ? on.filter((p) => p.sys === m.near) : [], ps = near.length ? near : on; v.look(ps, eye(), quick, near.length ? 1.25 : tick ? 1.16 : 1.06); const c = m.cuts ? m.cuts[id] : v.cut; if (c) cutOn(c); else if (v.cut) { v.setCut(null); press('cut', false); slider(''); } bar(); draw();
 	}
 	function paint() {
 		const mine = item ? new Set(partsOf(item)) : null;
@@ -83,14 +84,14 @@ export function openModel(app, slug, want, leave) {
 		const wide = matchMedia('(min-width:900px)').matches;
 		if (quiz) return drawQuiz(); const s = S.find((x) => x.id === sys);
 		if (item) {
-			const L = list().includes(item) ? list() : sysOf(item).items, k = L.indexOf(item), T = [['What it is', item.what], ['Facts', item.facts.length && item.facts], [m.group.startsWith('Med') ? 'In the clinic' : 'In practice', item.use]].filter((x) => x[1]), side = part && part.name !== part.key ? part.name : part?.name; tab = Math.min(tab, T.length - 1);
+			const L = list().includes(item) ? list() : sysOf(item).items, k = L.indexOf(item), T = [['What it is', item.what], ['Facts', item.facts.length && item.facts], [(m.scan || FACULTIES.filter((f) => ['medicine', 'nursing', 'pharmacy'].includes(f.id)).some((f) => f.depts.some((d) => d.slugs.includes(slug))) && !['orbitals', 'reaction', 'microscope'].includes(slug)) ? 'In the clinic' : 'In practice', item.use]].filter((x) => x[1]), side = part && part.name !== part.key ? part.name : part?.name; tab = Math.min(tab, T.length - 1);
 			sheet.innerHTML = `<div class="hd"><h2>${esc(item.name)}<small>${side && m.data ? esc(side) : esc(sysOf(item).name)}, ${k + 1} of ${L.length}</small></h2>${ib('only', 'only', 'Show this part alone', only)}${ib('prev', 'prev', 'Previous part')}${ib('next', 'next', 'Next part')}</div>${wide ? '' : `<div class="tabs" role="tablist">${T.map((x, j) => `<button role="tab" aria-selected="${j === tab}" data-t="${j}">${x[0]}</button>`).join('')}</div>`}
 				<div class="bd">${wide ? T.map((x) => `<h3>${x[0]}</h3>${text(x[1])}`).join('') : text(T[tab][1])}<div class="row"><button class="pill" id="up">${icon('list')} ${esc(s ? s.name : 'All parts')}</button><button class="pill go" id="test">Test me</button><a class="pill" href="${WA}" target="_blank" rel="noopener">Get 1-on-1 tutorial</a></div></div>`;
 			const go = (d) => pick(L[(k + d + L.length) % L.length]); $('#prev').onclick = () => go(-1); $('#next').onclick = () => go(1); $('#only').onclick = () => { only = !only; paint(); draw(part); }; $('#up').onclick = () => { item = null; only = false; paint(); draw(); };
 			sheet.querySelectorAll('[data-t]').forEach((b) => (b.onclick = () => { tab = +b.dataset.t; draw(part); }));
 		} else {
 			const about = loose ? `${S.find((x) => x.id === loose.sys)?.name || 'Outline'}. This part is in the scan, but it is not on the list to master.` : s ? s.about : m.sub + '. Tap a part, or choose a system below.';
-			sheet.innerHTML = `<div class="hd"><h2>${esc(loose ? (m.data ? loose.name : 'Part') : s ? s.name : m.title)}</h2></div><div class="bd"><p class="soft">${esc(about)}</p><div class="row" style="margin:0 0 .8rem"><button class="pill go" id="test">Test me</button><button class="pill" id="tour">Go through them</button></div>
+			sheet.innerHTML = `<div class="hd"><h2>${esc(loose ? (m.data ? loose.name : 'Part') : s ? s.name : m.title)}</h2></div><div class="bd"><p id="ro"></p><p class="soft">${esc(about)}</p><div class="row" style="margin:0 0 .8rem"><button class="pill go" id="test">Test me</button><button class="pill" id="tour">Go through them</button></div>
 				${body ? '<input class="find" type="search" placeholder="Find any part of the body" aria-label="Find any part of the body">' : ''}<ul class="list">${list().map(pill).join('')}</ul>${body ? `<p class="soft" style="margin:.9rem 0 .4rem">Show with it</p><div class="row" style="margin:0">${S.filter((x) => x.id !== sys).map((x) => `<button class="pill" data-a="${x.id}" aria-pressed="${also.has(x.id)}" ${also.has(x.id) ? 'style="border-color:var(--gold)"' : ''}>${x.name}</button>`).join('')}</div>` : ''}</div>`;
 			$('#tour').onclick = () => pick(list()[0]); const f = $('.find'); if (f) f.oninput = () => { const q = f.value.trim().toLowerCase(), hit = q ? all.filter((i) => (i.name + ' ' + i.match.join(' ')).toLowerCase().includes(q)) : list(); $('.list').innerHTML = hit.length ? hit.map(pill).join('') : '<li class="soft">No part has that name. Try one word, such as “radial”.</li>'; wire(); };
 			sheet.querySelectorAll('[data-a]').forEach((b) => (b.onclick = async () => { const a = b.dataset.a; also.has(a) ? also.delete(a) : also.add(a); draw(); try { await need(a); } catch { load.textContent = 'That system did not load. Check the network.'; also.delete(a); } paint(); draw(); }));
@@ -98,7 +99,7 @@ export function openModel(app, slug, want, leave) {
 		wire(); const tb = $('#test'); if (tb) tb.onclick = begin; saying();
 	}
 	const wire = () => sheet.querySelectorAll('[data-i]').forEach((b) => (b.onclick = () => pick(all.find((i) => i.id === b.dataset.i))));
-	function saying() { if (quiz) return; say.className = 'say'; say.innerHTML = tick && running && !item ? `<b>${readout[0]}</b><span>${readout[1]}</span>` : ''; }
+	function saying() { if (quiz) return; say.className = 'say'; say.innerHTML = tick && running && !item ? `<b>${readout[0]}</b><span>${readout[1]}</span>` : ''; const ro = $('#ro'); if (ro) ro.textContent = tick && running ? readout[1] : ''; }
 
 	/* ---- the test: tap the part, or name it ---- */
 	const mix = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((x) => x[1]);
@@ -107,7 +108,7 @@ export function openModel(app, slug, want, leave) {
 	const seen = (i) => { const ps = partsOf(i); return ps.some((p) => { const s = v.screen(p); return v.pick(s.x + view.getBoundingClientRect().left, s.y + view.getBoundingClientRect().top) === p; }); };
 	function ask() {
 		const i = quiz.q[quiz.n]; quiz.said = null; paint(); if (!i) { drawQuiz(); return; }
-		quiz.mode = quiz.n % 2 || (!body && !seen(i)) ? 'name' : 'find'; if (quiz.mode === 'name') { for (const p of partsOf(i)) v.paint(p, 'pick'); if (body) v.look(partsOf(i), null, false, 3); const near = sysOf(i).items.filter((x) => x !== i); quiz.opts = mix([i, ...mix(near.length > 2 ? near : all.filter((x) => x !== i)).slice(0, 3)]); } else v.look(v.parts.filter((p) => p.state === 'on'), m.view, false, 1.08); drawQuiz();
+		quiz.mode = quiz.n % 2 || (!body && !seen(i)) ? 'name' : 'find'; if (quiz.mode === 'name') { for (const p of partsOf(i)) v.paint(p, 'pick'); if (body) v.look(partsOf(i), null, false, 3); const near = sysOf(i).items.filter((x) => x !== i); quiz.opts = mix([i, ...mix(near.length > 2 ? near : all.filter((x) => x !== i)).slice(0, 3)]); } else v.look(v.parts.filter((p) => p.state === 'on'), eye(), false, 1.08); drawQuiz();
 	}
 	function result(ok, i) { quiz.said = ok; if (ok) { quiz.right++; mark(slug, i.id); } else quiz.wrong.push(i); for (const p of partsOf(i)) v.paint(p, 'good'); if (!ok && quiz.mode === 'find') v.look(partsOf(i), null, false, 3); bar(); drawQuiz(); }
 	function answer(p) { if (!p || !quiz || quiz.mode !== 'find' || quiz.said !== null) return; const i = quiz.q[quiz.n], ok = !!p.items?.includes(i); if (!ok) { v.paint(p, 'bad'); quiz.hit = p.items?.[0]?.name || p.name; } result(ok, i); }
@@ -123,16 +124,16 @@ export function openModel(app, slug, want, leave) {
 	/* ---- tools ---- */
 	const press = (id, on) => $('#' + id).setAttribute('aria-pressed', on), slider = (html) => { $('.sl')?.remove(); if (html) { const s = el(html); view.append(s); return s; } };
 	function cutOn(c) {
-		press('cut', true); press('apart', false); if (v.explode) v.setExplode(0); v.setCut(c); const s = slider(`<div class="sl"><span class="seg">${[['z', 'Front'], ['x', 'Side'], ['y', 'Top']].map(([a, n]) => `<button data-x="${a}" aria-pressed="${a === c.axis}">${n}</button>`).join('')}</span><input type="range" min="0" max="1" step=".005" value="${c.at}" aria-label="Where to cut"></div>`);
+		press('cut', true); press('apart', false); if (v.explode) v.setExplode(0); v.setCut(c); c = v.cut; const s = slider(`<div class="sl"><span class="seg">${[['z', 'Front'], ['x', 'Side'], ['y', 'Top']].map(([a, n]) => `<button data-x="${a}" aria-pressed="${a === c.axis}">${n}</button>`).join('')}</span><input type="range" min="0" max="1" step=".005" value="${c.at}" aria-label="Where to cut"></div>`);
 		s.querySelector('input').oninput = (e) => v.setCut({ ...v.cut, at: +e.target.value }); s.querySelectorAll('[data-x]').forEach((b) => (b.onclick = () => cutOn({ axis: b.dataset.x, at: 0.5 })));
 	}
 	function apart(k) { if (v.cut) { v.setCut(null); press('cut', false); } press('apart', k > 0); if (!k) { v.setExplode(0); slider(''); return; } const s = slider(`<div class="sl"><span>Apart</span><input type="range" min="0" max="1" step=".01" value="${k}" aria-label="How far apart"></div>`); v.setExplode(k); s.querySelector('input').oninput = (e) => v.setExplode(+e.target.value); if (!body) v.look(v.parts.filter((p) => p.state !== 'off'), null, false, 1.05); }
-	$('#back').onclick = leave; $('#reset').onclick = () => { if (v.explode) apart(0); if (v.cut && !m.cut) { v.setCut(null); press('cut', false); slider(''); } v.look(v.parts.filter((p) => p.state !== 'faint' && p.state !== 'off' && (!m.near || sys || p.sys === m.near)), m.view); };
+	$('#back').onclick = leave; $('#reset').onclick = () => { if (v.explode) apart(0); if (v.cut && !m.cut) { v.setCut(null); press('cut', false); slider(''); } v.look(v.parts.filter((p) => p.state !== 'faint' && p.state !== 'off' && (!m.near || sys || p.sys === m.near)), eye()); };
 	$('#cut').onclick = () => { if (v.cut) { v.setCut(null); press('cut', false); slider(''); } else cutOn({ axis: 'z', at: 0.5 }); };
 	$('#apart').onclick = () => apart(v.explode ? 0 : 0.6); $('#names').onclick = () => { names = !names; press('names', names); v.wake(); drawn(); };
 	$('#ghost').onclick = () => { ghost = !ghost; press('ghost', ghost); paint(); }; if (C.solo) $('#ghost').hidden = true;
 	$('#play').onclick = () => { running = !running; press('play', running); $('#play').innerHTML = icon(running ? 'pause' : 'play'); saying(); };
-	function step() { const now = performance.now(), dt = Math.min(0.05, (now - last) / 1000); last = now; if (!tick || !running || document.hidden) return false; t += dt * tick.rate; const r = tick.run(v, t); if (r[0] !== readout[0]) { readout = r; saying(); } return true; }
+	function step() { const now = performance.now(), dt = Math.min(0.05, (now - last) / 1000); last = now; if (!tick || !running || document.hidden) return false; t += dt * tick.rate; const r = tick.run(v, t, sys || S[0].id); if (r[0] !== readout[0]) { readout = r; saying(); } return true; }
 	/** Names on the picture: the chosen part, or up to a dozen, in two columns with a line to each. */
 	function drawn() {
 		const W = view.clientWidth, H = view.clientHeight, svg = $('.lines'); for (const x of tags) x.remove(); tags = []; svg.innerHTML = ''; if (quiz) return;

@@ -90,8 +90,8 @@ const { MODELS, exploreFor } = await import('../src/lib/content/explore.ts');
 const { CATALOG } = await import('../src/lib/catalog.ts');
 const shelf = (await import('node:fs')).readFileSync(new URL('../explore/src/content/models.js', import.meta.url), 'utf8');
 
-test('3D models: every link opens a model that exists, and the clinical and engineering departments all have some', () => {
+test('3D models: every link opens a model that exists, and every department has some', () => {
 	for (const m of MODELS) assert.ok(m.slug === 'bench' || shelf.includes(`slug: '${m.slug}'`), m.slug);
-	for (const f of CATALOG.filter((x) => ['engineering', 'medicine', 'nursing', 'pharmacy'].includes(x.slug))) for (const d of f.departments) assert.ok(exploreFor(d.slug).length > 2, d.slug);
+	for (const f of CATALOG.filter((x) => x.slug !== 'general-studies')) for (const d of f.departments) assert.ok(exploreFor(d.slug).length >= 1, d.slug);
 	assert.match(reply('3d model of the heart', null, places('https://chat.whatsapp.com/x', false)).cards[0].href, /#heart$/);
 });

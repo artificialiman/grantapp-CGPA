@@ -277,3 +277,11 @@ is edited.
 - **Not checked** by a clinician, engineer or geologist. Not tried on a real phone.
 - Progress is on the phone only and is not in Results. The two addresses keep separate progress.
 - **Data:** each tile shows its size before it is opened. Directions of surfaces are worked out on the phone, not sent.
+
+## 2026-12-30: Explore grows to 54 models, sorted by faculty
+
+- **Founder:** as many systems as possible, with processes and principles as well as machines, sorted by faculty.
+- **41 added,** all built from code, so each costs about 10 KB to open. Machines (turboprop, radial engine, air conditioner, computer, hard drive, transformer, pump, gearbox, drilling rig, wind turbine, robot arm, electric car, satellite, landing gear), safety (knots, harness), ideas (inside an AI model, systems engineering, networks, fluids, aerodynamics, stress and failure, bridges, orbitals), processes (reactions, energy pathways, DNA to protein, drug action, digestion, homeostasis, synapse, nephron, cell, bacteria and viruses), site systems (water treatment, solar home, soil), and Law, Economics and Insurance.
+- **Faculties:** the home screen is sorted Medicine, Nursing, Pharmacy, Engineering, Science, Law, Economics, Insurance, then by department. A model may stand under several. The dashboard card shows five for the student's department and opens the rest at the student's faculty.
+- **No gun or artillery.** A working weapon that comes apart, in an app that saves parts for printing, is too close to a design. Recoil damping is taught on the landing gear strut.
+- **Not checked** by a clinician, engineer, lawyer or economist. Court structure and insurance rules are Nigerian and need a second reader.

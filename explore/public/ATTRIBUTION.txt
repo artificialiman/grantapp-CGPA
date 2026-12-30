@@ -13,6 +13,6 @@ Both were taken in the form prepared by github.com/ashemag/human-atlas (units, a
 Changed by Grant App: fewer triangles, positions and directions rounded, packed by system, some parts moved to another
 system, hair left out, colours and teaching text added. The makers of the data do not endorse this app.
 
-The engine, jet, motor, column, frame, crystals and landforms are drawn by Grant App. They are teaching models, not to scale.
+Every other model is drawn by Grant App. They are teaching models, not to scale.
 
 Software: three.js, three-mesh-bvh, three-bvh-csg, meshoptimizer (MIT). Fonts: EB Garamond, Source Sans 3 (OFL).
