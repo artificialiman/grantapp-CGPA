@@ -7,6 +7,7 @@ import { el } from './ui.js';
 import { files } from './content/models.js';
 import { kept, size } from './size.js';
 import { installButton } from './install.js';
+import { onState, saveAll, words } from './offline.js';
 const app = document.getElementById('app'); let faculty = __PATH__ ? 'engineering' : ''; try { faculty = keep.get('explore-faculty') ?? faculty; } catch { /* storage blocked */ }
 const pic = (n) => (__PATH__ ? self.__pic?.[n] || '' : `./t/${n}.webp`); let close = null, first = location.hash.length > 1;
 // inside the CGPA app the way back is its dashboard; a model opened from there goes straight back to it
@@ -20,17 +21,17 @@ const tell = (at) => { if (__PATH__) parent.postMessage({ models: at }, '*'); };
 if (__PATH__) addEventListener('message', (e) => { if (e.source !== parent) return; const d = e.data || {}; if (d.back) location.hash = ''; else if (typeof d.dept === 'string') location.hash = 'dept/' + d.dept; });
 function home() {
 	document.title = 'grantedsystems'; const n = (m) => CONTENT[m.slug].systems.reduce((s, x) => s + x.items.length, 0);
-	const tile = (m) => `<a class="tile" href="#${m.slug}"><img src="${pic(m.slug)}" alt="" loading="lazy" width="320" height="320"><div><b>${m.title}</b><small>${m.sub}</small><small class="n">${count(m.slug)} of ${n(m)} mastered</small><small data-size="${m.slug}">${__PATH__ ? '' : m.data ? size(fileList(m)) + (m.slug === 'body' ? ' to start' : '') : 'No extra download'}</small></div></a>`;
+	const tile = (m) => `<a class="tile" href="#${m.slug}"><img src="${pic(m.slug)}" alt="" loading="lazy" width="320" height="320"><div><b>${m.title}</b><small>${m.sub}</small><small class="n">${count(m.slug)} of ${n(m)} mastered</small><small data-size="${m.slug}">${__PATH__ ? '' : m.data ? size(fileList(m)) + (m.slug === 'body' ? ' to start' : '') : ''}</small></div></a>`;
 	const bench = `<a class="tile" href="#bench"><img src="${pic('bench')}" alt="" loading="lazy" width="320" height="320"><div><b>CAD practice</b><small>Read the drawing, build the part, ${__PATH__ ? 'check it' : 'save it as STL'}</small></div></a>`, by = Object.fromEntries(MODELS.map((m) => [m.slug, m]));
 	const F = __PATH__ ? [...FACULTIES].sort((a, b) => (b.id === 'engineering') - (a.id === 'engineering')) : FACULTIES, show = F.filter((f) => !faculty || f.id === faculty), items = MODELS.reduce((s, m) => s + n(m), 0);
-	app.replaceChildren(el(`<main class="home">${__PATH__ ? (alone ? '<a class="back" href="index.html">Back to your path</a>' : '') : `<div class="top"><a class="brand" href="#"><img src="./cap.webp" alt="">grantedsystems</a><a class="to-cgpa" href="${HOME}">Grant App CGPA</a></div>`}<h1>Take it apart</h1><p class="lead">${MODELS.length} models, ${items} parts to master. Turn one, cut it, pull it apart, then let it test you.</p>
+	app.replaceChildren(el(`<main class="home">${__PATH__ ? (alone ? '<a class="back" href="index.html">Back to your path</a>' : '') : `<div class="top"><a class="brand" href="#"><img src="./cap.webp" alt="">grantedsystems</a><a class="to-cgpa" href="${HOME}">First Class</a></div>`}<h1>Take it apart</h1><p class="lead">${MODELS.length} models, ${items} parts to master. Turn one, cut it, pull it apart, then let it test you.</p>${__PATH__ ? '' : '<p class="saved" role="status"></p>'}
 		<div class="chips" role="group" aria-label="Faculty"><button class="pill" data-f="" aria-pressed="${!faculty}">All</button>${F.map((f) => `<button class="pill" data-f="${f.id}" aria-pressed="${f.id === faculty}">${f.name}</button>`).join('')}</div>
 		${show.map((f) => `<h2>${f.name}</h2>${f.depts.map((d) => `${f.depts.length > 1 ? `<h3 id="d-${d.id || 'all'}">${d.name}</h3>` : ''}<div class="grid">${d.slugs.map((s) => (s === 'bench' ? bench : tile(by[s]))).join('')}</div>`).join('')}`).join('')}
 		<p class="credit">Body, heart and brain: BodyParts3D, © The Database Center for Life Science, CC BY 4.0. Pelvis, kidney and knee: Human Reference Atlas female organ set, HuBMAP, CC BY 4.0. Both were changed for this app. <a href="${__PATH__ ? 'https://grantedsystems.vercel.app/ATTRIBUTION.txt' : './ATTRIBUTION.txt'}" target="_blank" rel="noopener">Full credits</a>. For study only: not for treating anyone, climbing, rigging, wiring, investing or giving legal advice.</p></main>`));
 	if (!__PATH__) installButton(app.querySelector('.lead').parentElement.insertBefore(document.createElement('div'), app.querySelector('.chips')));
 	app.querySelector('.chips [aria-pressed=true]')?.scrollIntoView({ inline: 'center', block: 'nearest' }); tell('home');
 	app.querySelectorAll('[data-f]').forEach((b) => (b.onclick = () => { faculty = b.dataset.f; try { keep.set('explore-faculty', faculty); } catch { /* not kept */ } home(); }));
-	if (!__PATH__) for (const m of MODELS) if (m.data) kept(fileList(m)).then((y) => { if (y) app.querySelectorAll(`[data-size="${m.slug}"]`).forEach((t) => (t.textContent = 'Saved on this phone')); });
+	if (!__PATH__) onState((s) => { const p = app.querySelector('.saved'); if (!p) return; p.textContent = words(s, MODELS.length); for (const m of MODELS) (m.data ? kept(fileList(m)) : Promise.resolve(true)).then((y) => { if (y) app.querySelectorAll(`[data-size="${m.slug}"]`).forEach((t) => (t.textContent = 'Saved on this phone')); }); });
 }
 async function route() {
 	close?.(); close = null; if (!location.hash.slice(1)) first = false; const h = decodeURIComponent(location.hash.slice(1)), [slug, ...rest] = h.split('/'); if (slug === 'dept') { faculty = 'engineering'; home(); document.getElementById('d-' + rest[0])?.scrollIntoView({ block: 'start' }); return; } if (slug) tell('model'); if (slug === 'faculty') { faculty = FACULTIES.some((f) => f.id === rest[0]) ? rest[0] : ''; home(); scrollTo(0, 0); return; }
@@ -39,4 +40,4 @@ async function route() {
 	scrollTo(0, 0);
 }
 addEventListener('hashchange', route); route();
-if (!__PATH__ && 'serviceWorker' in navigator && import.meta.env.PROD) navigator.serviceWorker.register('./sw.js').catch(() => {});
+saveAll();
