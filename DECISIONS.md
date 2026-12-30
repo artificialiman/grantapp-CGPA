@@ -290,7 +290,7 @@ is edited.
 
 - **Founder:** brokerage, tax, fiscal and monetary systems, insurance, bitcoin, SWIFT, Interswitch, NIBSS and other financial systems, with their own charts.
 - **13 added** (67 in all): buying shares, tax, government budget, central bank, payments, bitcoin, bonds, options and forwards, company accounts, exchange rates, pension, trade finance, inside a bank. Economy gains cost curves, the production frontier, the business cycle and the Lorenz curve; Insurance gains the law of large numbers and the combined ratio.
-- **Charts have axis values, and 11 have a slider** that works out the answer (salary to tax, yield to price, inflation to what ₦1,000 buys). The sums are tested against published figures.
+- **Charts have axis values, and 15 have a slider** that works out the answer (salary to tax, yield to price, inflation to what ₦1,000 buys). The sums are tested against published figures.
 - **Rates used, read on 30 December 2026:** income tax bands, VAT 7.5% and its 10/55/35 split, small company limits (Nigeria Tax Act 2025); share settlement T+1 since 1 June 2026 (SEC); policy rate 23%, corridor +0.5/-3, cash reserve 45% (CBN, 24 November 2026); Federation Account 52.68/26.72/20.60 with 13% derivation; pension 8% + 10%; insurer capital ₦15bn, ₦10bn, ₦35bn (2025 Act). Two of these have a replacement in draft: the revenue formula and the pension rate.
 - **Made-up numbers say so** on the picture.
 - Not advice, and not checked by an economist or accountant.

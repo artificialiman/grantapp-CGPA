@@ -6,7 +6,7 @@ import { el } from './ui.js';
 import { files } from './content/models.js';
 import { kept, size } from './size.js';
 const app = document.getElementById('app'); let faculty = __PATH__ ? 'engineering' : ''; try { faculty = localStorage.getItem('explore-faculty') ?? faculty; } catch { /* storage blocked */ }
-const PIC = __PATH__ ? './models/t/' : './t/'; let close = null, first = location.hash.length > 1;
+const pic = (n) => (__PATH__ ? self.__pic?.[n] || '' : `./t/${n}.webp`); let close = null, first = location.hash.length > 1;
 // inside the CGPA app the way back is its dashboard; a model opened from there goes straight back to it
 const HOME = location.pathname.startsWith('/explore/') ? '/dashboard' : 'https://getfirstclass.vercel.app/dashboard';
 const leave = () => { if (first && location.pathname.startsWith('/explore/')) location.href = HOME; else location.hash = ''; };
@@ -16,8 +16,8 @@ const tell = (at) => { if (__PATH__) parent.postMessage({ models: at }, '*'); };
 if (__PATH__) addEventListener('message', (e) => { if (e.source !== parent) return; const d = e.data || {}; if (d.back) location.hash = ''; else if (typeof d.dept === 'string') location.hash = 'dept/' + d.dept; });
 function home() {
 	document.title = 'Grant App Explore'; const n = (m) => CONTENT[m.slug].systems.reduce((s, x) => s + x.items.length, 0);
-	const tile = (m) => `<a class="tile" href="#${m.slug}"><img src="${PIC}${m.slug}.webp" alt="" loading="lazy" width="320" height="320"><div><b>${m.title}</b><small>${m.sub}</small><small class="n">${count(m.slug)} of ${n(m)} mastered</small><small data-size="${m.slug}">${__PATH__ ? '' : m.data ? size(fileList(m)) + (m.slug === 'body' ? ' to start' : '') : 'No extra download'}</small></div></a>`;
-	const bench = `<a class="tile" href="#bench"><img src="${PIC}bench.webp" alt="" loading="lazy" width="320" height="320"><div><b>CAD practice</b><small>Read the drawing, build the part, ${__PATH__ ? 'check it' : 'save it as STL'}</small></div></a>`, by = Object.fromEntries(MODELS.map((m) => [m.slug, m]));
+	const tile = (m) => `<a class="tile" href="#${m.slug}"><img src="${pic(m.slug)}" alt="" loading="lazy" width="320" height="320"><div><b>${m.title}</b><small>${m.sub}</small><small class="n">${count(m.slug)} of ${n(m)} mastered</small><small data-size="${m.slug}">${__PATH__ ? '' : m.data ? size(fileList(m)) + (m.slug === 'body' ? ' to start' : '') : 'No extra download'}</small></div></a>`;
+	const bench = `<a class="tile" href="#bench"><img src="${pic('bench')}" alt="" loading="lazy" width="320" height="320"><div><b>CAD practice</b><small>Read the drawing, build the part, ${__PATH__ ? 'check it' : 'save it as STL'}</small></div></a>`, by = Object.fromEntries(MODELS.map((m) => [m.slug, m]));
 	const F = __PATH__ ? [...FACULTIES].sort((a, b) => (b.id === 'engineering') - (a.id === 'engineering')) : FACULTIES, show = F.filter((f) => !faculty || f.id === faculty), items = MODELS.reduce((s, m) => s + n(m), 0);
 	app.replaceChildren(el(`<main class="home">${__PATH__ ? '' : `<a class="brand" href="${HOME}"><img src="./cap.webp" alt="">Grant App CGPA</a>`}<h1>Take it apart</h1><p class="lead">${MODELS.length} models, ${items} parts to master. Turn one, cut it, pull it apart, then let it test you.</p>
 		<div class="chips" role="group" aria-label="Faculty"><button class="pill" data-f="" aria-pressed="${!faculty}">All</button>${F.map((f) => `<button class="pill" data-f="${f.id}" aria-pressed="${f.id === faculty}">${f.name}</button>`).join('')}</div>
