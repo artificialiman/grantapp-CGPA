@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "mph525",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "ImageJ is mainly a program for",
+      "options": [
+        {
+          "id": "a",
+          "text": "measuring and processing images"
+        },
+        {
+          "id": "b",
+          "text": "keeping accounts"
+        },
+        {
+          "id": "c",
+          "text": "writing letters"
+        },
+        {
+          "id": "d",
+          "text": "planning a treatment room"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It is free and in the public domain, and was written at the US National Institutes of Health.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The standard format for medical images and their patient data is",
+      "options": [
+        {
+          "id": "a",
+          "text": "MP3"
+        },
+        {
+          "id": "b",
+          "text": "DICOM"
+        },
+        {
+          "id": "c",
+          "text": "DOCX"
+        },
+        {
+          "id": "d",
+          "text": "JPEG"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The header holds the pixel size, the slice position and the machine settings.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "PCXMC estimates",
+      "options": [
+        {
+          "id": "a",
+          "text": "doses to organs from X-ray examinations"
+        },
+        {
+          "id": "b",
+          "text": "the strength of a magnet"
+        },
+        {
+          "id": "c",
+          "text": "blood flow"
+        },
+        {
+          "id": "d",
+          "text": "tumour growth"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It follows many random photon paths through a model of the body. This is the Monte Carlo method.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A CT voxel holds 1200 in the file, with slope 1 and intercept −1024. Its value in Hounsfield units is",
+      "options": [
+        {
+          "id": "a",
+          "text": "1200"
+        },
+        {
+          "id": "b",
+          "text": "−176"
+        },
+        {
+          "id": "c",
+          "text": "176"
+        },
+        {
+          "id": "d",
+          "text": "2224"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "HU = value × slope + intercept.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "A window of level 40 and width 400 shows as shades of grey the range",
+      "options": [
+        {
+          "id": "a",
+          "text": "40 to 400 HU"
+        },
+        {
+          "id": "b",
+          "text": "−160 to 240 HU"
+        },
+        {
+          "id": "c",
+          "text": "0 to 400 HU"
+        },
+        {
+          "id": "d",
+          "text": "−400 to 400 HU"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Level ± half the width. It suits soft tissue.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "A median filter is best for removing",
+      "options": [
+        {
+          "id": "a",
+          "text": "all edges"
+        },
+        {
+          "id": "b",
+          "text": "isolated bright and dark spots"
+        },
+        {
+          "id": "c",
+          "text": "blur"
+        },
+        {
+          "id": "d",
+          "text": "slow shading"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It keeps edges better than an average does.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Image segmentation means",
+      "options": [
+        {
+          "id": "a",
+          "text": "making a file smaller"
+        },
+        {
+          "id": "b",
+          "text": "printing slices"
+        },
+        {
+          "id": "c",
+          "text": "joining two images"
+        },
+        {
+          "id": "d",
+          "text": "marking which pixels belong to which structure"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The organ outlines used in planning are made in this way.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Lining up a CT and an MR image of the same patient is called",
+      "options": [
+        {
+          "id": "a",
+          "text": "reconstruction"
+        },
+        {
+          "id": "b",
+          "text": "windowing"
+        },
+        {
+          "id": "c",
+          "text": "registration"
+        },
+        {
+          "id": "d",
+          "text": "compression"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It lets the tumour seen on MR be drawn on the CT used for dose.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "In MATLAB, A(2,3) means the element in",
+      "options": [
+        {
+          "id": "a",
+          "text": "the 23rd place"
+        },
+        {
+          "id": "b",
+          "text": "the second of three arrays"
+        },
+        {
+          "id": "c",
+          "text": "row 2, column 3"
+        },
+        {
+          "id": "d",
+          "text": "row 3, column 2"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Counting starts at 1, not 0.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "A signal holds frequencies up to 100 Hz. It must be sampled at more than",
+      "options": [
+        {
+          "id": "a",
+          "text": "100 Hz"
+        },
+        {
+          "id": "b",
+          "text": "1000 Hz"
+        },
+        {
+          "id": "c",
+          "text": "50 Hz"
+        },
+        {
+          "id": "d",
+          "text": "200 Hz"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "This is the Nyquist rule. Slower sampling gives false low frequencies.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "A dose-volume histogram shows V20 = 30% for the lung. This means that",
+      "options": [
+        {
+          "id": "a",
+          "text": "30% of the lung gets at least 20 Gy"
+        },
+        {
+          "id": "b",
+          "text": "30 Gy is given in 20 parts"
+        },
+        {
+          "id": "c",
+          "text": "20% of the lung gets 30 Gy"
+        },
+        {
+          "id": "d",
+          "text": "the mean dose is 20 Gy"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It is one of the limits checked in a lung plan.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Before new planning software is used on patients it must be",
+      "options": [
+        {
+          "id": "a",
+          "text": "copied to every computer"
+        },
+        {
+          "id": "b",
+          "text": "used first on one patient"
+        },
+        {
+          "id": "c",
+          "text": "painted with a label"
+        },
+        {
+          "id": "d",
+          "text": "tested against measurements"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Tests in a phantom are written down and repeated after each update.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Contextual / rhetoric"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

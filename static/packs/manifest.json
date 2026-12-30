@@ -1,5 +1,5 @@
 {
-  "content_hash": "cd75568b69eba514e726705904bdbf63ec89c81cb18d370cc603a31800cbf7f7",
+  "content_hash": "9dc4213d7f207b118e26e57609b897dd850b8824e86f9b81eda8034d517483a0",
   "format": 1,
   "packs": [
     {
@@ -90,7 +90,7 @@
       "path": "packs/engineering/thermodynamics.89f0c556.json",
       "released_on": "2026-12-29",
       "sha256": "89f0c556957cd041d00dee9945ed984f53519242b74b069d006dc40e966b675b",
-      "starter": false
+      "starter": true
     },
     {
       "bytes": 5984,
@@ -180,7 +180,7 @@
       "path": "packs/general-studies/gst212.0c988f3e.json",
       "released_on": "2026-10-30",
       "sha256": "0c988f3e5d1ac54031441d19f36b953d9a16253683651cd1a0322a61eba61fb3",
-      "starter": false
+      "starter": true
     },
     {
       "bytes": 6057,
@@ -303,7 +303,7 @@
       "path": "packs/medicine/bio107.cbcde909.json",
       "released_on": "2026-10-30",
       "sha256": "cbcde909d52eeef2d830d75ec659f7ab6b26ae680ec6c7b0161c37ee03eb0efc",
-      "starter": false
+      "starter": true
     },
     {
       "bytes": 11852,
@@ -686,7 +686,7 @@
       "path": "packs/nursing/physiology-for-nursing.eea38d1f.json",
       "released_on": "2026-12-29",
       "sha256": "eea38d1fd4e688efd882d21677357c01de0a7d4014e22ebf9eabc651f829f70f",
-      "starter": false
+      "starter": true
     },
     {
       "bytes": 4312,
@@ -704,6 +704,96 @@
       "starter": true
     },
     {
+      "bytes": 5217,
+      "count": 12,
+      "course": "ana211",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1420,
+      "key": "science/ana211",
+      "path": "packs/science/ana211.938fc046.json",
+      "released_on": "2026-12-30",
+      "sha256": "938fc046cb6cbb080c3557f119d320cf910eb35e33dfdbdb2113904e4bc1d232",
+      "starter": true
+    },
+    {
+      "bytes": 5146,
+      "count": 12,
+      "course": "ana301",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1372,
+      "key": "science/ana301",
+      "path": "packs/science/ana301.e837d278.json",
+      "released_on": "2026-12-30",
+      "sha256": "e837d278783224404efd686806409c26acc3a3e141afb4c79a3e2ed86c48e3a8",
+      "starter": true
+    },
+    {
+      "bytes": 5661,
+      "count": 13,
+      "course": "bio101",
+      "departments": [
+        "*"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1704,
+      "key": "science/bio101",
+      "path": "packs/science/bio101.ee7d876d.json",
+      "released_on": "2026-12-30",
+      "sha256": "ee7d876dbc13015bc198accf8c1c9edf0f0dcc96613305ce0d41820b70e3c7f9",
+      "starter": true
+    },
+    {
+      "bytes": 5275,
+      "count": 12,
+      "course": "bio102",
+      "departments": [
+        "*"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1569,
+      "key": "science/bio102",
+      "path": "packs/science/bio102.29349cc0.json",
+      "released_on": "2026-12-30",
+      "sha256": "29349cc0a5dec6cde22afb507d25ff8e7ae6e0aa7a588710f5704d258bf80165",
+      "starter": true
+    },
+    {
+      "bytes": 4975,
+      "count": 12,
+      "course": "cos101",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1476,
+      "key": "science/cos101",
+      "path": "packs/science/cos101.1979e242.json",
+      "released_on": "2026-12-30",
+      "sha256": "1979e2426d986f85fe0f8ea6320be06f5998ffe39736c8b08177133b144f1611",
+      "starter": true
+    },
+    {
+      "bytes": 5140,
+      "count": 12,
+      "course": "cos201",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1558,
+      "key": "science/cos201",
+      "path": "packs/science/cos201.e5afe32a.json",
+      "released_on": "2026-12-30",
+      "sha256": "e5afe32a9aa039eb0f704f1c0d9a0d0aaedc7673928dcc1d802db7110e7ffa59",
+      "starter": true
+    },
+    {
       "bytes": 23435,
       "count": 47,
       "course": "fundamentals-of-nuclear-physics",
@@ -716,7 +806,7 @@
       "path": "packs/science/fundamentals-of-nuclear-physics.eb0e29aa.json",
       "released_on": "2026-10-30",
       "sha256": "eb0e29aad2b007b2222b35ebfa60322e15bdd92b80afea2e5f130f30793b3283",
-      "starter": true
+      "starter": false
     },
     {
       "bytes": 18683,
@@ -731,7 +821,7 @@
       "path": "packs/science/mcb101.ca4390ba.json",
       "released_on": "2026-10-30",
       "sha256": "ca4390ba8b7587f675423630f552212c793ec9f5b33fb20ad9a51faf14e98d33",
-      "starter": true
+      "starter": false
     },
     {
       "bytes": 17346,
@@ -746,7 +836,7 @@
       "path": "packs/science/mcb201.e67c3086.json",
       "released_on": "2026-10-30",
       "sha256": "e67c3086cdff4b1d8d5a9c64544070cadfa05981e9469e88678fe22abb2c0b96",
-      "starter": true
+      "starter": false
     },
     {
       "bytes": 17389,
@@ -761,7 +851,7 @@
       "path": "packs/science/mcb202.ab44af88.json",
       "released_on": "2026-10-30",
       "sha256": "ab44af88264f110fa0c3c715bf00f6ae6800efa13782a1c4b9876fbaa3791141",
-      "starter": true
+      "starter": false
     },
     {
       "bytes": 16080,
@@ -989,6 +1079,96 @@
       "starter": false
     },
     {
+      "bytes": 5501,
+      "count": 12,
+      "course": "mph323",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1740,
+      "key": "science/mph323",
+      "path": "packs/science/mph323.f899a5a9.json",
+      "released_on": "2026-12-30",
+      "sha256": "f899a5a91d6753283336dc877b01ec55cbb34507fd647821c3b5fcf988b05cb9",
+      "starter": false
+    },
+    {
+      "bytes": 5319,
+      "count": 12,
+      "course": "mph326",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1672,
+      "key": "science/mph326",
+      "path": "packs/science/mph326.9a854988.json",
+      "released_on": "2026-12-30",
+      "sha256": "9a854988bab24b0b0f9119b43a073059ab50c9d3ce54a8a0269f68a038e6f20a",
+      "starter": false
+    },
+    {
+      "bytes": 5467,
+      "count": 12,
+      "course": "mph525",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1741,
+      "key": "science/mph525",
+      "path": "packs/science/mph525.cd74c9d3.json",
+      "released_on": "2026-12-30",
+      "sha256": "cd74c9d341f63a38fc1e27835d1ccfb4166f0e60e94b15f079b6729ead19e272",
+      "starter": false
+    },
+    {
+      "bytes": 5245,
+      "count": 13,
+      "course": "mth101",
+      "departments": [
+        "*"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1443,
+      "key": "science/mth101",
+      "path": "packs/science/mth101.8bc7d976.json",
+      "released_on": "2026-12-30",
+      "sha256": "8bc7d976e2ff0241f3e2a45e7ae09b7cf801d6ab565feacbbe9a98558aa3fb5a",
+      "starter": false
+    },
+    {
+      "bytes": 5212,
+      "count": 13,
+      "course": "mth102",
+      "departments": [
+        "*"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1324,
+      "key": "science/mth102",
+      "path": "packs/science/mth102.ca8964ec.json",
+      "released_on": "2026-12-30",
+      "sha256": "ca8964ec5203a099b90d785b5b0bbda58aa95e8d585c9eabf2f072281d540681",
+      "starter": false
+    },
+    {
+      "bytes": 5029,
+      "count": 12,
+      "course": "mth202",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1442,
+      "key": "science/mth202",
+      "path": "packs/science/mth202.e9d16fbf.json",
+      "released_on": "2026-12-30",
+      "sha256": "e9d16fbfa92ff0284fae3b5ac2f4ca1c8996c19ef19a7e90bbafa5848ec78e20",
+      "starter": false
+    },
+    {
       "bytes": 20457,
       "count": 43,
       "course": "non-ionizing-radiation",
@@ -1016,6 +1196,366 @@
       "path": "packs/science/nuclear-application-in-medicine-industry-and-research.31deaedf.json",
       "released_on": "2026-10-30",
       "sha256": "31deaedf3bca1dfa6c00c058cab3f35832cd534c31de62ed0420c9a0d24eb2fd",
+      "starter": false
+    },
+    {
+      "bytes": 5544,
+      "count": 12,
+      "course": "phy101",
+      "departments": [
+        "*"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1701,
+      "key": "science/phy101",
+      "path": "packs/science/phy101.d911ac49.json",
+      "released_on": "2026-12-30",
+      "sha256": "d911ac49f5e3c3f61a74fba3c88740810df423b4af95c8996ba3cb64e229d2bf",
+      "starter": false
+    },
+    {
+      "bytes": 5800,
+      "count": 13,
+      "course": "phy102",
+      "departments": [
+        "*"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1689,
+      "key": "science/phy102",
+      "path": "packs/science/phy102.42930e20.json",
+      "released_on": "2026-12-30",
+      "sha256": "42930e203e32e85992a69c5b5b74785a417da98767c2b1898f8073d972a64cca",
+      "starter": false
+    },
+    {
+      "bytes": 5428,
+      "count": 12,
+      "course": "phy103",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1642,
+      "key": "science/phy103",
+      "path": "packs/science/phy103.b1d7a6be.json",
+      "released_on": "2026-12-30",
+      "sha256": "b1d7a6be4605c96f122371a81fcb1172610c1327f4cb327d9f01896d5357351b",
+      "starter": false
+    },
+    {
+      "bytes": 5657,
+      "count": 13,
+      "course": "phy104",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1678,
+      "key": "science/phy104",
+      "path": "packs/science/phy104.b0783a43.json",
+      "released_on": "2026-12-30",
+      "sha256": "b0783a4320ded82c85c5e838ef76cad4b521b4c55f4c55bc8930f80995260186",
+      "starter": false
+    },
+    {
+      "bytes": 5035,
+      "count": 11,
+      "course": "phy107",
+      "departments": [
+        "*"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1560,
+      "key": "science/phy107",
+      "path": "packs/science/phy107.f27ea0bb.json",
+      "released_on": "2026-12-30",
+      "sha256": "f27ea0bbc18ea88a2fff73509511238c9db3bdb08d8d20e8ded3f1746d595c2b",
+      "starter": false
+    },
+    {
+      "bytes": 4992,
+      "count": 11,
+      "course": "phy108",
+      "departments": [
+        "*"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1551,
+      "key": "science/phy108",
+      "path": "packs/science/phy108.66db4c09.json",
+      "released_on": "2026-12-30",
+      "sha256": "66db4c099ef3ad6c86f6985b08fe8daf398be8cc26668a026de32c8f365e0e27",
+      "starter": false
+    },
+    {
+      "bytes": 5230,
+      "count": 12,
+      "course": "phy201",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1513,
+      "key": "science/phy201",
+      "path": "packs/science/phy201.3bc3af49.json",
+      "released_on": "2026-12-30",
+      "sha256": "3bc3af490fd42a82cde73a77328837f58626e9988050116565e31b9ca5221d61",
+      "starter": false
+    },
+    {
+      "bytes": 5300,
+      "count": 12,
+      "course": "phy206",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1590,
+      "key": "science/phy206",
+      "path": "packs/science/phy206.4fde4689.json",
+      "released_on": "2026-12-30",
+      "sha256": "4fde4689c9ff4c797aaf6c685fd5bff734679fe2e42000a067638d9e2429ef83",
+      "starter": false
+    },
+    {
+      "bytes": 4898,
+      "count": 11,
+      "course": "phy207",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1554,
+      "key": "science/phy207",
+      "path": "packs/science/phy207.006cb75d.json",
+      "released_on": "2026-12-30",
+      "sha256": "006cb75d11a6fb2d4c3c91f5ef03bd8e508c9cc4c78ba72aa39ba1901c4d3b0e",
+      "starter": false
+    },
+    {
+      "bytes": 4694,
+      "count": 11,
+      "course": "phy208",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1469,
+      "key": "science/phy208",
+      "path": "packs/science/phy208.05785930.json",
+      "released_on": "2026-12-30",
+      "sha256": "05785930401e4e910d8cea43db4c39adf689ec654b99e1eff21b89b1c0e48d6a",
+      "starter": false
+    },
+    {
+      "bytes": 5019,
+      "count": 12,
+      "course": "phy211",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1449,
+      "key": "science/phy211",
+      "path": "packs/science/phy211.94ccdb91.json",
+      "released_on": "2026-12-30",
+      "sha256": "94ccdb91bb08ec835f47435fb1bc97faf3cb8182c3ac5e2f95a9ca7face41499",
+      "starter": false
+    },
+    {
+      "bytes": 5309,
+      "count": 12,
+      "course": "phy213",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1556,
+      "key": "science/phy213",
+      "path": "packs/science/phy213.eae68243.json",
+      "released_on": "2026-12-30",
+      "sha256": "eae6824385380c5da49f8a383dcd6c86fe43a1f9b8db0d16d79afc4d941dcb73",
+      "starter": false
+    },
+    {
+      "bytes": 5297,
+      "count": 12,
+      "course": "phy214",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1568,
+      "key": "science/phy214",
+      "path": "packs/science/phy214.016ea13d.json",
+      "released_on": "2026-12-30",
+      "sha256": "016ea13dcb49cace0c4e44978c21fb43f99270783663736a55b3d3ff5ef21492",
+      "starter": false
+    },
+    {
+      "bytes": 5243,
+      "count": 12,
+      "course": "phy301",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1546,
+      "key": "science/phy301",
+      "path": "packs/science/phy301.25eccf10.json",
+      "released_on": "2026-12-30",
+      "sha256": "25eccf10566e3f4484f2fbaaf30a3270b1c4a7eb515485725eed0f690f4b1a03",
+      "starter": false
+    },
+    {
+      "bytes": 5030,
+      "count": 12,
+      "course": "phy303",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1483,
+      "key": "science/phy303",
+      "path": "packs/science/phy303.8f827efb.json",
+      "released_on": "2026-12-30",
+      "sha256": "8f827efbb3610a394703d3e1e1f1e5113e7111c619e74d384e50c495442ce2d3",
+      "starter": false
+    },
+    {
+      "bytes": 5318,
+      "count": 12,
+      "course": "phy304",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1603,
+      "key": "science/phy304",
+      "path": "packs/science/phy304.7759e7f7.json",
+      "released_on": "2026-12-30",
+      "sha256": "7759e7f770a5023bf6a0e483da73641052f16c48b7a5ea8e84a1719b38fc1fdc",
+      "starter": false
+    },
+    {
+      "bytes": 4979,
+      "count": 12,
+      "course": "phy305",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1480,
+      "key": "science/phy305",
+      "path": "packs/science/phy305.4f3bf7e8.json",
+      "released_on": "2026-12-30",
+      "sha256": "4f3bf7e8b9a7a64028aabcfbcbe35b78789e3afb8c2fdf68637f4fa0a2d8e88c",
+      "starter": false
+    },
+    {
+      "bytes": 5092,
+      "count": 12,
+      "course": "phy306",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1478,
+      "key": "science/phy306",
+      "path": "packs/science/phy306.5e72b8c2.json",
+      "released_on": "2026-12-30",
+      "sha256": "5e72b8c271b6fcac4636d9b0d61cbf7bade381f8e8e21ab9c46691b089a0be93",
+      "starter": false
+    },
+    {
+      "bytes": 5227,
+      "count": 12,
+      "course": "phy325",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1546,
+      "key": "science/phy325",
+      "path": "packs/science/phy325.f1b8e186.json",
+      "released_on": "2026-12-30",
+      "sha256": "f1b8e186876aad3daadf8a27b25bf0b9d18abe5786c42580160fedf82e8b940f",
+      "starter": false
+    },
+    {
+      "bytes": 5185,
+      "count": 12,
+      "course": "phy401",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1498,
+      "key": "science/phy401",
+      "path": "packs/science/phy401.8e23e000.json",
+      "released_on": "2026-12-30",
+      "sha256": "8e23e0005ab01d4dda0c97adc778f1abce9b3b90f6ac1f4d12242bc258376519",
+      "starter": false
+    },
+    {
+      "bytes": 5027,
+      "count": 12,
+      "course": "phy403",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1409,
+      "key": "science/phy403",
+      "path": "packs/science/phy403.ffc7cb24.json",
+      "released_on": "2026-12-30",
+      "sha256": "ffc7cb2419217fa3a3dea16a7a6675a1282e76b51e24bccc58ffdecea7b232d4",
+      "starter": false
+    },
+    {
+      "bytes": 5238,
+      "count": 12,
+      "course": "phy514",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1585,
+      "key": "science/phy514",
+      "path": "packs/science/phy514.850bf07a.json",
+      "released_on": "2026-12-30",
+      "sha256": "850bf07ac53c5aa4efdba156c89fcf3f941e748bf1d30415e98ad860d36cf9f5",
+      "starter": false
+    },
+    {
+      "bytes": 5320,
+      "count": 12,
+      "course": "phy518",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1575,
+      "key": "science/phy518",
+      "path": "packs/science/phy518.991c16f2.json",
+      "released_on": "2026-12-30",
+      "sha256": "991c16f2d8102370575b96bcea73a6715b28b474909aaea2026cff0b96946a41",
+      "starter": false
+    },
+    {
+      "bytes": 5456,
+      "count": 12,
+      "course": "phy530",
+      "departments": [
+        "medical-physics"
+      ],
+      "faculty": "science",
+      "gz_bytes": 1679,
+      "key": "science/phy530",
+      "path": "packs/science/phy530.a6b99a41.json",
+      "released_on": "2026-12-30",
+      "sha256": "a6b99a41d21e1d178253721cec37ea167a5137e5372dbffb98fe37b49432bfad",
       "starter": false
     },
     {
@@ -1139,12 +1679,12 @@
       "starter": false
     }
   ],
-  "release": "2026-12-29",
+  "release": "2026-12-30",
   "totals": {
-    "packs": 75,
-    "questions": 1998,
-    "starter_gz_bytes": 69008,
-    "starter_packs": 25,
-    "starter_questions": 505
+    "packs": 111,
+    "questions": 2431,
+    "starter_gz_bytes": 69322,
+    "starter_packs": 31,
+    "starter_questions": 504
   }
 }

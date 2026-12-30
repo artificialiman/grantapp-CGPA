@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "cos101",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The part of a computer that carries out instructions is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "hard disk"
+        },
+        {
+          "id": "b",
+          "text": "processor"
+        },
+        {
+          "id": "c",
+          "text": "monitor"
+        },
+        {
+          "id": "d",
+          "text": "power supply"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It fetches, decodes and executes.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Memory that loses its contents when power goes off is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a flash drive"
+        },
+        {
+          "id": "b",
+          "text": "RAM"
+        },
+        {
+          "id": "c",
+          "text": "a hard disk"
+        },
+        {
+          "id": "d",
+          "text": "ROM"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It holds the programs and data in use.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The binary number 10110 in decimal is",
+      "options": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "26"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "44"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The ones stand for 16, 4 and 2, and 16 + 4 + 2 = 22.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The decimal number 45 in binary is",
+      "options": [
+        {
+          "id": "a",
+          "text": "110101"
+        },
+        {
+          "id": "b",
+          "text": "100101"
+        },
+        {
+          "id": "c",
+          "text": "101011"
+        },
+        {
+          "id": "d",
+          "text": "101101"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "32 + 8 + 4 + 1 = 45.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "One byte can hold how many different values?",
+      "options": [
+        {
+          "id": "a",
+          "text": "1024"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "255"
+        },
+        {
+          "id": "d",
+          "text": "256"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "2⁸ = 256. The largest value is 255, because counting starts at 0.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "A CT image of 512 × 512 pixels with 2 bytes for each pixel needs",
+      "options": [
+        {
+          "id": "a",
+          "text": "512 bytes"
+        },
+        {
+          "id": "b",
+          "text": "256 KiB"
+        },
+        {
+          "id": "c",
+          "text": "512 KiB"
+        },
+        {
+          "id": "d",
+          "text": "1 MiB"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "512 × 512 × 2 = 524 288 bytes, and 1 KiB is 1024 bytes.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "System software is best shown by",
+      "options": [
+        {
+          "id": "a",
+          "text": "a treatment planning program"
+        },
+        {
+          "id": "b",
+          "text": "an operating system"
+        },
+        {
+          "id": "c",
+          "text": "a word processor"
+        },
+        {
+          "id": "d",
+          "text": "a web browser"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The other three are applications that run on top of it.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "A diamond in a flowchart stands for",
+      "options": [
+        {
+          "id": "a",
+          "text": "input or output"
+        },
+        {
+          "id": "b",
+          "text": "the start"
+        },
+        {
+          "id": "c",
+          "text": "a decision"
+        },
+        {
+          "id": "d",
+          "text": "a process"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "A rectangle is a process, and a slanted box is input or output.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "A program that turns a whole high-level program into machine code before it runs is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a text editor"
+        },
+        {
+          "id": "b",
+          "text": "an interpreter"
+        },
+        {
+          "id": "c",
+          "text": "a compiler"
+        },
+        {
+          "id": "d",
+          "text": "a debugger"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "An interpreter works line by line while the program runs.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The address 192.168.1.10 is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a file path"
+        },
+        {
+          "id": "b",
+          "text": "a web address"
+        },
+        {
+          "id": "c",
+          "text": "an e-mail address"
+        },
+        {
+          "id": "d",
+          "text": "an IP address"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Each of its four numbers lies between 0 and 255.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The strongest protection of patient files on a stolen laptop is",
+      "options": [
+        {
+          "id": "a",
+          "text": "encryption of the disk"
+        },
+        {
+          "id": "b",
+          "text": "a screen saver"
+        },
+        {
+          "id": "c",
+          "text": "a hidden folder"
+        },
+        {
+          "id": "d",
+          "text": "a longer file name"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Without the key the disk is unreadable, even in another computer.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "A mail that asks you to confirm your bank password through a link is an example of",
+      "options": [
+        {
+          "id": "a",
+          "text": "phishing"
+        },
+        {
+          "id": "b",
+          "text": "a backup"
+        },
+        {
+          "id": "c",
+          "text": "a firewall"
+        },
+        {
+          "id": "d",
+          "text": "compression"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "No bank asks for a password by mail.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Contextual / rhetoric"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

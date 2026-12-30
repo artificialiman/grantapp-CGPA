@@ -8,3 +8,26 @@ Radiobiology||Radiation effects on cells, DNA damage, cell survival curves, tiss
 Physics of Diagnostic Radiology||X-ray production, attenuation, image formation, contrast, CT, ultrasound and MRI principles.|NUM LOG SPA|CLN LAB DAT
 Physics of Therapeutic Radiology||Radiotherapy beams, depth dose, treatment planning, brachytherapy and quality assurance.|NUM CRT DET|CLN HSE DAT
 Medical Instrumentation||Biosensors, ECG and EEG amplifiers, imaging equipment, electrical safety and calibration.|MEC NUM|LAB DES HSE
+Systemic and Functional Anatomy||Bones, joints, muscles, nervous, sensory, cardiovascular, respiratory, digestive and urogenital systems with their functions.|MEM SPA|CLN LAB
+Elementary Modern Physics||Relativity, photons, matter waves, the Bohr atom, uncertainty, X-rays and radioactivity.|NUM LOG|LAB
+Energy and Environment||Energy sources, conversion and efficiency, greenhouse effect, renewable energy and pollution.|NUM CRT|HSE DAT
+Experimental Physics III||Errors, graphs, mechanics and optics experiments.|DET NUM|LAB DAT
+Experimental Physics IV||Atomic constants, optics, circuits and counting experiments.|DET NUM|LAB DAT
+Workshop Practice||Safety, hand tools, machines, joining, materials and electronic parts.|MEC DET|MFG HSE
+Classical Physics I||Particle dynamics, central forces, rotating frames, rigid bodies and gyroscopes.|NUM LOG|RES
+Classical Physics II (Electrodynamics)||Potentials, gauge invariance, waves, radiation and scattering.|NUM LOG|RES
+Analytical Mechanics I||Lagrange's and Hamilton's equations, conservation laws and collisions.|NUM LOG|RES
+Electromagnetism||Maxwell's equations, boundary conditions, induction, alternating current and energy flow.|NUM LOG SPA|DES
+Electromagnetic Waves and Optics||Waves, interference, diffraction, polarisation, interferometers and lasers.|NUM SPA|LAB DES
+Quantum Physics||Wave functions, Schrodinger's equation, wells, tunnelling, the oscillator and hydrogen.|NUM LOG|RES
+Statistical and Thermal Physics||Entropy, partition functions, quantum statistics and black body radiation.|NUM LOG|DAT RES
+Introduction to Special Theory of Relativity||Lorentz transformation, time dilation, length contraction, four-vectors and relativistic energy.|NUM LOG|RES
+Medical Physics Practical||Quality tests of X-ray, CT, ultrasound and MRI units, and radiation measurement.|DET MEC|LAB CLN HSE
+Medical Imaging||X-ray, CT, emission tomography, ultrasound and MRI, with reconstruction and target volumes.|SPA NUM|CLN DAT
+Quantum Mechanics I||State vectors, operators, angular momentum, spin and approximate methods.|LOG NUM|RES
+Mathematical Methods in Physics I||Vector calculus, linear algebra, special functions, Fourier and Laplace transforms.|NUM LOG|DAT RES
+Industrial Training (SIWES)||A 24-week placement with a logbook, report and seminar.|DET CRT|CLN COM ETH
+Biophysics I||Membranes, transport, nerve signals, enzyme kinetics and biomolecules.|NUM MEM|LAB RES
+Atomic and Molecular Spectroscopy||Atomic and molecular spectra, X-ray diffraction, NMR, ESR and the Mossbauer effect.|NUM LOG|LAB DAT
+Medical Nuclear Physics||Radionuclide production, tracers, interactions, reactors, protection and dosimeters.|NUM MEM|CLN LAB HSE
+Applications Software and Programming for Medical Physics||Medical image files, processing, segmentation, dose software and short scripts.|LOG DET|PRG DAT

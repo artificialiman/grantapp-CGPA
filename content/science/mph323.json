@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "mph323",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "In a test of the X-ray tube, the half-value layer of aluminium is a check of",
+      "options": [
+        {
+          "id": "a",
+          "text": "film speed"
+        },
+        {
+          "id": "b",
+          "text": "beam quality"
+        },
+        {
+          "id": "c",
+          "text": "tube current"
+        },
+        {
+          "id": "d",
+          "text": "room size"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Too low a value means too many soft X-rays, which only add dose to the skin.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "A beam gives 8.0 mGy with no filter and 4.0 mGy behind 3.0 mm of aluminium. Its half-value layer is",
+      "options": [
+        {
+          "id": "a",
+          "text": "3.0 mm"
+        },
+        {
+          "id": "b",
+          "text": "6.0 mm"
+        },
+        {
+          "id": "c",
+          "text": "1.5 mm"
+        },
+        {
+          "id": "d",
+          "text": "4.0 mm"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It is the thickness that halves the reading.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The dose rate is 40 μGy/h at 1 m from a small source. At 2 m it is",
+      "options": [
+        {
+          "id": "a",
+          "text": "80 μGy/h"
+        },
+        {
+          "id": "b",
+          "text": "20 μGy/h"
+        },
+        {
+          "id": "c",
+          "text": "10 μGy/h"
+        },
+        {
+          "id": "d",
+          "text": "5 μGy/h"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The inverse square law.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Raising the tube current-time product (mAs) from 10 to 20 at the same kV makes the exposure",
+      "options": [
+        {
+          "id": "a",
+          "text": "four times as great"
+        },
+        {
+          "id": "b",
+          "text": "the same"
+        },
+        {
+          "id": "c",
+          "text": "half as great"
+        },
+        {
+          "id": "d",
+          "text": "twice as great"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It is in direct proportion. The kV has a stronger effect.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "In a water phantom, the CT number of water should be close to",
+      "options": [
+        {
+          "id": "a",
+          "text": "100 HU"
+        },
+        {
+          "id": "b",
+          "text": "1000 HU"
+        },
+        {
+          "id": "c",
+          "text": "0 HU"
+        },
+        {
+          "id": "d",
+          "text": "−1000 HU"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Air is −1000 HU. Daily tests check that water stays within a few units.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Before entering the MRI magnet room, a person must remove",
+      "options": [
+        {
+          "id": "a",
+          "text": "cotton clothes"
+        },
+        {
+          "id": "b",
+          "text": "paper"
+        },
+        {
+          "id": "c",
+          "text": "glasses with plastic frames"
+        },
+        {
+          "id": "d",
+          "text": "all loose magnetic metal"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The magnet is on at all times, even when no scan is running.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "In ultrasound, gel is used between the probe and the skin to",
+      "options": [
+        {
+          "id": "a",
+          "text": "remove the air between them"
+        },
+        {
+          "id": "b",
+          "text": "colour the image"
+        },
+        {
+          "id": "c",
+          "text": "kill germs"
+        },
+        {
+          "id": "d",
+          "text": "cool the skin"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Air reflects almost all of the sound.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "An echo returns after 65 μs. With c = 1540 m/s, the reflector lies at about",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 cm"
+        },
+        {
+          "id": "b",
+          "text": "5 cm"
+        },
+        {
+          "id": "c",
+          "text": "1 cm"
+        },
+        {
+          "id": "d",
+          "text": "2.5 cm"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Depth is ct/2, because the sound goes there and back.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "An ionisation chamber reading must be corrected for",
+      "options": [
+        {
+          "id": "a",
+          "text": "air temperature and pressure"
+        },
+        {
+          "id": "b",
+          "text": "time of day"
+        },
+        {
+          "id": "c",
+          "text": "cable length only"
+        },
+        {
+          "id": "d",
+          "text": "colour of the wall"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The mass of air in an open chamber changes with the weather.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "A Geiger counter must be used on the flat part of its curve because there the count rate",
+      "options": [
+        {
+          "id": "a",
+          "text": "is zero"
+        },
+        {
+          "id": "b",
+          "text": "changes little with the voltage"
+        },
+        {
+          "id": "c",
+          "text": "is highest possible"
+        },
+        {
+          "id": "d",
+          "text": "does not depend on the source"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "This part is the plateau.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The survey meter best suited to finding a small spill of technetium-99m is a",
+      "options": [
+        {
+          "id": "a",
+          "text": "sound level meter"
+        },
+        {
+          "id": "b",
+          "text": "personal film badge"
+        },
+        {
+          "id": "c",
+          "text": "thermometer"
+        },
+        {
+          "id": "d",
+          "text": "contamination monitor with a thin window"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The spill is then covered, cleaned and measured again.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "A calibration certificate of a dose meter is kept because it shows",
+      "options": [
+        {
+          "id": "a",
+          "text": "the price"
+        },
+        {
+          "id": "b",
+          "text": "who bought the meter"
+        },
+        {
+          "id": "c",
+          "text": "the link to a national standard"
+        },
+        {
+          "id": "d",
+          "text": "the model number only"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The chain leads to a standards laboratory. In Africa, several countries have one supported by the IAEA and WHO.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Contextual / rhetoric"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

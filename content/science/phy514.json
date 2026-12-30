@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy514",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The resting potential of a typical nerve cell is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "−700 mV"
+        },
+        {
+          "id": "b",
+          "text": "0 mV"
+        },
+        {
+          "id": "c",
+          "text": "+70 mV"
+        },
+        {
+          "id": "d",
+          "text": "−70 mV"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The inside is negative compared with the outside.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The equilibrium potential of potassium at 37 °C with 5 mM outside and 140 mM inside is about (61.5 mV × log₁₀)",
+      "options": [
+        {
+          "id": "a",
+          "text": "−70 mV"
+        },
+        {
+          "id": "b",
+          "text": "−89 mV"
+        },
+        {
+          "id": "c",
+          "text": "−61 mV"
+        },
+        {
+          "id": "d",
+          "text": "+89 mV"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "61.5 × log(5/140) = 61.5 × (−1.447).",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The rising part of an action potential is due to",
+      "options": [
+        {
+          "id": "a",
+          "text": "sodium ions entering"
+        },
+        {
+          "id": "b",
+          "text": "potassium ions leaving"
+        },
+        {
+          "id": "c",
+          "text": "chloride entering"
+        },
+        {
+          "id": "d",
+          "text": "calcium leaving"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Potassium leaving brings it down again.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Myelin makes nerve signals faster because",
+      "options": [
+        {
+          "id": "a",
+          "text": "it adds sodium"
+        },
+        {
+          "id": "b",
+          "text": "the impulse jumps between nodes"
+        },
+        {
+          "id": "c",
+          "text": "it cools the nerve"
+        },
+        {
+          "id": "d",
+          "text": "it makes the axon thinner"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "This is saltatory conduction.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Fick's law says that diffusion flow is proportional to the",
+      "options": [
+        {
+          "id": "a",
+          "text": "time squared"
+        },
+        {
+          "id": "b",
+          "text": "membrane colour"
+        },
+        {
+          "id": "c",
+          "text": "temperature only"
+        },
+        {
+          "id": "d",
+          "text": "concentration gradient"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "For a membrane: P × area × difference.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The time to diffuse a distance x varies as",
+      "options": [
+        {
+          "id": "a",
+          "text": "√x"
+        },
+        {
+          "id": "b",
+          "text": "x"
+        },
+        {
+          "id": "c",
+          "text": "1/x"
+        },
+        {
+          "id": "d",
+          "text": "x²"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Diffusion serves a cell well but not a limb, so we need blood flow.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "In Michaelis-Menten kinetics, when [S] = Kₘ the rate is",
+      "options": [
+        {
+          "id": "a",
+          "text": "twice Vmax"
+        },
+        {
+          "id": "b",
+          "text": "zero"
+        },
+        {
+          "id": "c",
+          "text": "half of Vmax"
+        },
+        {
+          "id": "d",
+          "text": "Vmax"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "v = Vmax[S]/(Kₘ + [S]).",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "A competitive inhibitor changes",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vmax but not Kₘ"
+        },
+        {
+          "id": "b",
+          "text": "neither"
+        },
+        {
+          "id": "c",
+          "text": "Kₘ but not Vmax"
+        },
+        {
+          "id": "d",
+          "text": "the pH only"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Enough substrate can push it aside.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The bonds that join the two strands of DNA are",
+      "options": [
+        {
+          "id": "a",
+          "text": "hydrogen bonds"
+        },
+        {
+          "id": "b",
+          "text": "metallic bonds"
+        },
+        {
+          "id": "c",
+          "text": "covalent bonds"
+        },
+        {
+          "id": "d",
+          "text": "ionic bonds"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "G and C have three and A and T two, so DNA rich in G and C melts at a higher temperature.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The biological cell membrane is mainly",
+      "options": [
+        {
+          "id": "a",
+          "text": "a sheet of cellulose"
+        },
+        {
+          "id": "b",
+          "text": "DNA in water"
+        },
+        {
+          "id": "c",
+          "text": "a double layer of phospholipid with proteins in it"
+        },
+        {
+          "id": "d",
+          "text": "a single layer of protein"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Its capacitance is about 1 μF for each cm².",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The direct effect of radiation on a cell is",
+      "options": [
+        {
+          "id": "a",
+          "text": "infection"
+        },
+        {
+          "id": "b",
+          "text": "ionisation in the DNA itself"
+        },
+        {
+          "id": "c",
+          "text": "damage through water radicals"
+        },
+        {
+          "id": "d",
+          "text": "heating of the cell"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "With X-rays about two thirds of the damage is indirect, through hydroxyl radicals.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Energy may pass without light from one dye molecule to another nearby. The rate falls with distance as",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/r⁶"
+        },
+        {
+          "id": "b",
+          "text": "e^r"
+        },
+        {
+          "id": "c",
+          "text": "1/r²"
+        },
+        {
+          "id": "d",
+          "text": "1/r"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "This is Förster transfer. It serves as a ruler of 1 to 10 nm.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    }
+  ]
+}

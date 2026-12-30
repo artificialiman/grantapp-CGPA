@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy213",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "A force is conservative if the work it does",
+      "options": [
+        {
+          "id": "a",
+          "text": "depends only on the end points"
+        },
+        {
+          "id": "b",
+          "text": "is always zero"
+        },
+        {
+          "id": "c",
+          "text": "is always positive"
+        },
+        {
+          "id": "d",
+          "text": "depends on the path"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Gravity is an example and friction is not.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The force from the potential energy U(x) = ½kx² is",
+      "options": [
+        {
+          "id": "a",
+          "text": "kx"
+        },
+        {
+          "id": "b",
+          "text": "½kx"
+        },
+        {
+          "id": "c",
+          "text": "−kx"
+        },
+        {
+          "id": "d",
+          "text": "−½kx²"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Force is minus the slope of the potential energy: F = −dU/dx = −kx.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Under any central force, the quantity always conserved is",
+      "options": [
+        {
+          "id": "a",
+          "text": "angular momentum"
+        },
+        {
+          "id": "b",
+          "text": "speed"
+        },
+        {
+          "id": "c",
+          "text": "kinetic energy"
+        },
+        {
+          "id": "d",
+          "text": "linear momentum"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The force has no moment about the centre, so the motion stays in one plane.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Kepler's second law, equal areas in equal times, follows from the conservation of",
+      "options": [
+        {
+          "id": "a",
+          "text": "angular momentum"
+        },
+        {
+          "id": "b",
+          "text": "energy"
+        },
+        {
+          "id": "c",
+          "text": "mass"
+        },
+        {
+          "id": "d",
+          "text": "linear momentum"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The rate of sweeping area is dA/dt = L/2m, constant when L is constant.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "A planet in an elliptical orbit moves fastest",
+      "options": [
+        {
+          "id": "a",
+          "text": "when it is farthest"
+        },
+        {
+          "id": "b",
+          "text": "everywhere the same"
+        },
+        {
+          "id": "c",
+          "text": "at the ends of the short axis"
+        },
+        {
+          "id": "d",
+          "text": "when it is nearest the Sun"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Lower potential energy there means more kinetic energy.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "A satellite's total energy in a circular orbit of radius r is",
+      "options": [
+        {
+          "id": "a",
+          "text": "GMm/2r"
+        },
+        {
+          "id": "b",
+          "text": "−GMm/r"
+        },
+        {
+          "id": "c",
+          "text": "−GMm/2r"
+        },
+        {
+          "id": "d",
+          "text": "zero"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Kinetic energy is GMm/2r and potential energy is −GMm/r.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The Coriolis force on a moving body appears because",
+      "options": [
+        {
+          "id": "a",
+          "text": "gravity changes with height"
+        },
+        {
+          "id": "b",
+          "text": "air resists it"
+        },
+        {
+          "id": "c",
+          "text": "the body has charge"
+        },
+        {
+          "id": "d",
+          "text": "the observer's frame rotates"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It is 2mv × ω and is zero for a body at rest in the frame.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "A rod of mass M and length L has moment of inertia about its end of",
+      "options": [
+        {
+          "id": "a",
+          "text": "ML²/2"
+        },
+        {
+          "id": "b",
+          "text": "ML²/12"
+        },
+        {
+          "id": "c",
+          "text": "ML²"
+        },
+        {
+          "id": "d",
+          "text": "ML²/3"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "About the centre it is ML²/12. Add M(L/2)².",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The gyroscope does not fall over at once because the torque of its weight",
+      "options": [
+        {
+          "id": "a",
+          "text": "is zero"
+        },
+        {
+          "id": "b",
+          "text": "changes the direction of its angular momentum"
+        },
+        {
+          "id": "c",
+          "text": "stops its spin"
+        },
+        {
+          "id": "d",
+          "text": "is cancelled by friction"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The axis moves round slowly. This is precession.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The rate of precession of a top of spin angular momentum L is",
+      "options": [
+        {
+          "id": "a",
+          "text": "MgrL"
+        },
+        {
+          "id": "b",
+          "text": "Mgr/L"
+        },
+        {
+          "id": "c",
+          "text": "Mg/L"
+        },
+        {
+          "id": "d",
+          "text": "L/Mgr"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Protons in a magnet precess by the same kind of rule, which is the basis of MRI.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Two equal masses collide elastically head-on, with one at rest. After the collision they",
+      "options": [
+        {
+          "id": "a",
+          "text": "both stop"
+        },
+        {
+          "id": "b",
+          "text": "bounce back equally"
+        },
+        {
+          "id": "c",
+          "text": "exchange velocities"
+        },
+        {
+          "id": "d",
+          "text": "move on together"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Both momentum and kinetic energy are kept.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "A rocket gains speed because",
+      "options": [
+        {
+          "id": "a",
+          "text": "its weight falls to zero"
+        },
+        {
+          "id": "b",
+          "text": "gases are pushed out backward"
+        },
+        {
+          "id": "c",
+          "text": "its fuel is hot"
+        },
+        {
+          "id": "d",
+          "text": "the air pushes it"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It works in empty space. Δv = u ln(m₀/m).",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

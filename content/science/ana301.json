@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "ana301",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The central nervous system is made of the",
+      "options": [
+        {
+          "id": "a",
+          "text": "cord and its nerves"
+        },
+        {
+          "id": "b",
+          "text": "spinal nerves and ganglia"
+        },
+        {
+          "id": "c",
+          "text": "brain and cranial nerves"
+        },
+        {
+          "id": "d",
+          "text": "brain and spinal cord"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The nerves and ganglia are the peripheral part.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The number of pairs of spinal nerves is",
+      "options": [
+        {
+          "id": "a",
+          "text": "31"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "33"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "8 cervical, 12 thoracic, 5 lumbar, 5 sacral and 1 coccygeal. The 12 pairs are cranial.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "In the adult, the spinal cord usually ends at about vertebra",
+      "options": [
+        {
+          "id": "a",
+          "text": "S2"
+        },
+        {
+          "id": "b",
+          "text": "L1 to L2"
+        },
+        {
+          "id": "c",
+          "text": "T10"
+        },
+        {
+          "id": "d",
+          "text": "L5"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "A lumbar puncture is done below this, at L3/L4 or L4/L5.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Dorsal roots of spinal nerves carry fibres that are",
+      "options": [
+        {
+          "id": "a",
+          "text": "sensory"
+        },
+        {
+          "id": "b",
+          "text": "motor"
+        },
+        {
+          "id": "c",
+          "text": "mixed"
+        },
+        {
+          "id": "d",
+          "text": "autonomic motor only"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Ventral roots are motor.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The lobe that receives visual signals first is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "frontal lobe"
+        },
+        {
+          "id": "b",
+          "text": "parietal lobe"
+        },
+        {
+          "id": "c",
+          "text": "occipital lobe"
+        },
+        {
+          "id": "d",
+          "text": "temporal lobe"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The area lies round the calcarine sulcus.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Control of heartbeat and breathing lies mainly in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "frontal lobe"
+        },
+        {
+          "id": "b",
+          "text": "cerebellum"
+        },
+        {
+          "id": "c",
+          "text": "medulla oblongata"
+        },
+        {
+          "id": "d",
+          "text": "thalamus"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Pressure on it is rapidly dangerous.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Damage to one side of the cerebellum gives poor coordination on the",
+      "options": [
+        {
+          "id": "a",
+          "text": "same side of the body"
+        },
+        {
+          "id": "b",
+          "text": "face only"
+        },
+        {
+          "id": "c",
+          "text": "opposite side"
+        },
+        {
+          "id": "d",
+          "text": "arms only"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Its pathways cross twice.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Almost all sensory signals, except smell, pass on their way to the cortex through the",
+      "options": [
+        {
+          "id": "a",
+          "text": "hypothalamus"
+        },
+        {
+          "id": "b",
+          "text": "pons"
+        },
+        {
+          "id": "c",
+          "text": "hippocampus"
+        },
+        {
+          "id": "d",
+          "text": "thalamus"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It is part of the diencephalon.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Parkinson's disease follows loss of cells in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "cerebellar cortex"
+        },
+        {
+          "id": "b",
+          "text": "medulla"
+        },
+        {
+          "id": "c",
+          "text": "hippocampus"
+        },
+        {
+          "id": "d",
+          "text": "substantia nigra"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "These cells send dopamine to the basal ganglia.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The brain and spinal cord develop from the",
+      "options": [
+        {
+          "id": "a",
+          "text": "mesoderm"
+        },
+        {
+          "id": "b",
+          "text": "neural tube"
+        },
+        {
+          "id": "c",
+          "text": "neural crest"
+        },
+        {
+          "id": "d",
+          "text": "notochord"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The crest gives ganglia and other cells. Failure to close the lower tube gives spina bifida.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The middle cerebral artery supplies most of the",
+      "options": [
+        {
+          "id": "a",
+          "text": "brainstem"
+        },
+        {
+          "id": "b",
+          "text": "outer side of the cerebral hemisphere"
+        },
+        {
+          "id": "c",
+          "text": "cerebellum"
+        },
+        {
+          "id": "d",
+          "text": "occipital pole"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The face and arm areas lie there, so these are often weak after a stroke.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Cerebrospinal fluid is made mainly by the",
+      "options": [
+        {
+          "id": "a",
+          "text": "arachnoid villi"
+        },
+        {
+          "id": "b",
+          "text": "dura mater"
+        },
+        {
+          "id": "c",
+          "text": "choroid plexus"
+        },
+        {
+          "id": "d",
+          "text": "pituitary gland"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The villi take it back into the venous blood.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

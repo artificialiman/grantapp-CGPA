@@ -1,0 +1,361 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy108",
+  "department_slugs": [
+    "*"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "An ammeter is connected in series because its resistance is",
+      "options": [
+        {
+          "id": "a",
+          "text": "very low"
+        },
+        {
+          "id": "b",
+          "text": "not important"
+        },
+        {
+          "id": "c",
+          "text": "very high"
+        },
+        {
+          "id": "d",
+          "text": "equal to the load"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Connected in parallel it would short the circuit and could burn out.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "In a metre bridge the balance point is at 40 cm with an unknown X in the left gap and 6 Ω in the right gap. X is",
+      "options": [
+        {
+          "id": "a",
+          "text": "15 Ω"
+        },
+        {
+          "id": "b",
+          "text": "4 Ω"
+        },
+        {
+          "id": "c",
+          "text": "9 Ω"
+        },
+        {
+          "id": "d",
+          "text": "2.4 Ω"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "At balance the resistances are as the lengths: X/6 = 40/60, so X = 4 Ω.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The slope of V against I for a wire at a steady temperature gives its",
+      "options": [
+        {
+          "id": "a",
+          "text": "resistance"
+        },
+        {
+          "id": "b",
+          "text": "power"
+        },
+        {
+          "id": "c",
+          "text": "conductance"
+        },
+        {
+          "id": "d",
+          "text": "resistivity"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Conductance is the slope of I against V.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A potentiometer compares e.m.f.s accurately because at balance",
+      "options": [
+        {
+          "id": "a",
+          "text": "the wire has no resistance"
+        },
+        {
+          "id": "b",
+          "text": "the driver cell is off"
+        },
+        {
+          "id": "c",
+          "text": "no current is drawn from the cell"
+        },
+        {
+          "id": "d",
+          "text": "the cell is short-circuited"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The true e.m.f. is read, not the lower terminal voltage.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "For a cell, V is plotted against I and the line meets the V axis at 1.5 V with slope −0.4 V/A. The internal resistance is",
+      "options": [
+        {
+          "id": "a",
+          "text": "3.75 Ω"
+        },
+        {
+          "id": "b",
+          "text": "0.6 Ω"
+        },
+        {
+          "id": "c",
+          "text": "1.5 Ω"
+        },
+        {
+          "id": "d",
+          "text": "0.4 Ω"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "V = E − Ir, so the slope is −r and the intercept is E.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Light goes from air to glass with i = 45° and r = 28°. The refractive index is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "1.61"
+        },
+        {
+          "id": "b",
+          "text": "1.33"
+        },
+        {
+          "id": "c",
+          "text": "1.51"
+        },
+        {
+          "id": "d",
+          "text": "0.66"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "sin 45°/sin 28° = 0.707/0.469.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "A converging lens forms a sharp image of a far-off building on a screen. The distance from lens to screen is about its",
+      "options": [
+        {
+          "id": "a",
+          "text": "radius of curvature"
+        },
+        {
+          "id": "b",
+          "text": "power"
+        },
+        {
+          "id": "c",
+          "text": "diameter"
+        },
+        {
+          "id": "d",
+          "text": "focal length"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Rays from far away arrive parallel and meet at the focus.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The graph of 1/v against 1/u for a converging lens has an intercept of",
+      "options": [
+        {
+          "id": "a",
+          "text": "f"
+        },
+        {
+          "id": "b",
+          "text": "1/f"
+        },
+        {
+          "id": "c",
+          "text": "2f"
+        },
+        {
+          "id": "d",
+          "text": "−1/f"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "1/v = 1/f − 1/u, with real distances taken as positive.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "In the resonance tube, the first two resonances are at 16.0 cm and 50.0 cm for a 500 Hz fork. The speed of sound is",
+      "options": [
+        {
+          "id": "a",
+          "text": "170 m/s"
+        },
+        {
+          "id": "b",
+          "text": "340 m/s"
+        },
+        {
+          "id": "c",
+          "text": "500 m/s"
+        },
+        {
+          "id": "d",
+          "text": "320 m/s"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Half a wavelength is 34.0 cm, so λ = 0.68 m and v = 500 × 0.68.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Using the difference between two resonances removes the",
+      "options": [
+        {
+          "id": "a",
+          "text": "end correction"
+        },
+        {
+          "id": "b",
+          "text": "frequency of the fork"
+        },
+        {
+          "id": "c",
+          "text": "loudness"
+        },
+        {
+          "id": "d",
+          "text": "effect of temperature"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The same end correction is in both lengths.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Hot water cools from 80 °C faster at the start than later because its",
+      "options": [
+        {
+          "id": "a",
+          "text": "heat capacity is smaller"
+        },
+        {
+          "id": "b",
+          "text": "mass is greater"
+        },
+        {
+          "id": "c",
+          "text": "excess temperature is greater"
+        },
+        {
+          "id": "d",
+          "text": "volume is greater"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "This is Newton's law of cooling.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

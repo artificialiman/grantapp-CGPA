@@ -227,13 +227,13 @@
     },
     {
      "slug": "medical-physics",
-     "courses": 31,
+     "courses": 60,
      "by_year": {
-      "1": 17,
-      "2": 2,
-      "3": 2,
-      "4": 10,
-      "5": 0,
+      "1": 19,
+      "2": 12,
+      "3": 11,
+      "4": 8,
+      "5": 10,
       "6": 0
      }
     }
@@ -855,6 +855,7 @@
     "civil-engineering",
     "electrical-and-electronic-engineering",
     "mechanical-engineering",
+    "medical-physics",
     "metallurgical-and-materials-engineering",
     "petroleum-engineering"
    ]
@@ -870,6 +871,7 @@
     "civil-engineering",
     "electrical-and-electronic-engineering",
     "mechanical-engineering",
+    "medical-physics",
     "metallurgical-and-materials-engineering",
     "petroleum-engineering"
    ]
@@ -1351,6 +1353,20 @@
    ]
   },
   {
+   "name": "Research Project",
+   "years": [
+    4,
+    5
+   ],
+   "departments": [
+    "biochemistry",
+    "insurance",
+    "medical-laboratory-science",
+    "medical-physics",
+    "microbiology"
+   ]
+  },
+  {
    "name": "Final Year Project I",
    "years": [
     4,
@@ -1377,16 +1393,16 @@
    ]
   },
   {
-   "name": "Research Project",
+   "name": "Neuroanatomy",
    "years": [
-    4,
-    5
+    2,
+    3
    ],
    "departments": [
-    "biochemistry",
-    "insurance",
-    "medical-laboratory-science",
-    "microbiology"
+    "human-medicine",
+    "medical-physics",
+    "nursing-science",
+    "pharmacy"
    ]
   },
   {
@@ -1424,15 +1440,14 @@
    ]
   },
   {
-   "name": "Neuroanatomy",
+   "name": "Computer Programming I",
    "years": [
-    2,
-    3
+    2
    ],
    "departments": [
-    "human-medicine",
-    "nursing-science",
-    "pharmacy"
+    "computer-science",
+    "cybersecurity",
+    "medical-physics"
    ]
   },
   {
@@ -1537,7 +1552,7 @@
    ]
   },
   {
-   "name": "Computer Programming I",
+   "name": "Computer Programming II",
    "years": [
     2
    ],
@@ -1547,13 +1562,13 @@
    ]
   },
   {
-   "name": "Computer Programming II",
+   "name": "Elementary Differential Equations",
    "years": [
     2
    ],
    "departments": [
     "computer-science",
-    "cybersecurity"
+    "medical-physics"
    ]
   },
   {

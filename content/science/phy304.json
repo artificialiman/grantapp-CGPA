@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy304",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "In a plane electromagnetic wave in space, E and B are",
+      "options": [
+        {
+          "id": "a",
+          "text": "parallel to each other"
+        },
+        {
+          "id": "b",
+          "text": "at right angles to each other and to the direction of travel"
+        },
+        {
+          "id": "c",
+          "text": "out of phase by 90°"
+        },
+        {
+          "id": "d",
+          "text": "along the direction of travel"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "They rise and fall together, with E = cB.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Two sources give steady interference only if they are",
+      "options": [
+        {
+          "id": "a",
+          "text": "of different colours"
+        },
+        {
+          "id": "b",
+          "text": "far apart"
+        },
+        {
+          "id": "c",
+          "text": "bright"
+        },
+        {
+          "id": "d",
+          "text": "coherent"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "They must keep a constant phase difference.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "In Young's experiment d = 0.5 mm, D = 1 m and λ = 600 nm. The fringe spacing is",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.12 mm"
+        },
+        {
+          "id": "b",
+          "text": "0.3 mm"
+        },
+        {
+          "id": "c",
+          "text": "1.2 mm"
+        },
+        {
+          "id": "d",
+          "text": "3 mm"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Spacing = λD/d = 600 × 10⁻⁹ × 1/(0.5 × 10⁻³) = 1.2 × 10⁻³ m.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A single slit of width a has its first dark band at",
+      "options": [
+        {
+          "id": "a",
+          "text": "sin θ = a/λ"
+        },
+        {
+          "id": "b",
+          "text": "sin θ = λ/a"
+        },
+        {
+          "id": "c",
+          "text": "sin θ = λ/2a"
+        },
+        {
+          "id": "d",
+          "text": "sin θ = 2λ/a"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "A narrower slit spreads the light more.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Unpolarised light passes one polariser. The intensity left is",
+      "options": [
+        {
+          "id": "a",
+          "text": "one quarter"
+        },
+        {
+          "id": "b",
+          "text": "zero"
+        },
+        {
+          "id": "c",
+          "text": "one half"
+        },
+        {
+          "id": "d",
+          "text": "all"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "A second one at angle θ passes cos²θ of that.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The second polariser is set at 60° to the first. The final part of the first intensity is",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/2"
+        },
+        {
+          "id": "b",
+          "text": "1/4"
+        },
+        {
+          "id": "c",
+          "text": "3/8"
+        },
+        {
+          "id": "d",
+          "text": "1/8"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The first passes ½ and the second cos² 60° = ¼, so ½ × ¼ = 1/8.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "At Brewster's angle the reflected light is",
+      "options": [
+        {
+          "id": "a",
+          "text": "circular"
+        },
+        {
+          "id": "b",
+          "text": "brighter"
+        },
+        {
+          "id": "c",
+          "text": "fully polarised"
+        },
+        {
+          "id": "d",
+          "text": "absent"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "tan θ = n₂/n₁, which is 56.3° for glass of 1.5.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "In a Michelson interferometer a mirror is moved by 0.03 mm and 100 fringes pass. The wavelength is",
+      "options": [
+        {
+          "id": "a",
+          "text": "600 nm"
+        },
+        {
+          "id": "b",
+          "text": "60 nm"
+        },
+        {
+          "id": "c",
+          "text": "300 nm"
+        },
+        {
+          "id": "d",
+          "text": "1200 nm"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "2d = Nλ, because the light goes there and back.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "A Fabry-Perot etalon gives very sharp fringes because of",
+      "options": [
+        {
+          "id": "a",
+          "text": "one beam split in two"
+        },
+        {
+          "id": "b",
+          "text": "white light"
+        },
+        {
+          "id": "c",
+          "text": "a single slit"
+        },
+        {
+          "id": "d",
+          "text": "many reflected beams that interfere"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Higher reflectivity gives sharper fringes.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Laser action needs",
+      "options": [
+        {
+          "id": "a",
+          "text": "more atoms in the upper level than in the lower"
+        },
+        {
+          "id": "b",
+          "text": "no mirrors at all"
+        },
+        {
+          "id": "c",
+          "text": "a very hot gas"
+        },
+        {
+          "id": "d",
+          "text": "equal numbers in both levels"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "This is population inversion. The mirrors send light through the medium many times.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Two points can just be told apart when the centre of one pattern falls on the",
+      "options": [
+        {
+          "id": "a",
+          "text": "first dark ring of the other"
+        },
+        {
+          "id": "b",
+          "text": "edge of the lens"
+        },
+        {
+          "id": "c",
+          "text": "centre of the other"
+        },
+        {
+          "id": "d",
+          "text": "second bright ring"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "This is Rayleigh's rule: θ = 1.22λ/D.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "A thin oil film shows colours because of",
+      "options": [
+        {
+          "id": "a",
+          "text": "dyes in the oil"
+        },
+        {
+          "id": "b",
+          "text": "interference from its two surfaces"
+        },
+        {
+          "id": "c",
+          "text": "total reflection"
+        },
+        {
+          "id": "d",
+          "text": "dispersion"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The colour at each place depends on the thickness there.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

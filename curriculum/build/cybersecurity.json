@@ -917,7 +917,8 @@
     }
    ],
    "shared_with": [
-    "computer-science"
+    "computer-science",
+    "medical-physics"
    ],
    "general_name": "Introduction to Programming I",
    "summary": "Variables, control structures, functions, arrays and structured programming in a high-level language.",

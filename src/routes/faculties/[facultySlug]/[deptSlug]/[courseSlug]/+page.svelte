@@ -72,6 +72,16 @@
 		<p class="lead">There is no objective test for this course yet. Past questions sent to the group are used to write one.</p>
 	{/if}
 
+	{#if data.materials.length}
+		<h2>Free books and slides</h2>
+		<ul class="free">
+			{#each data.materials as m (m.href)}
+				<li><a href={m.href} target="_blank" rel="noopener noreferrer">{m.title}</a><span>{m.by}{m.note ? `, ${m.note}` : ''}; {m.terms}</span></li>
+			{/each}
+		</ul>
+		<p class="origin">These open on the publisher's own site and need a connection.</p>
+	{/if}
+
 	{#if status?.id}
 		<h2>My record</h2>
 		{#if status.enrolled}
@@ -88,6 +98,9 @@
 	.do { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1rem; }
 	h2 { font-size: 1.4rem; margin: 1.75rem 0 0.6rem; }
 	p a { text-decoration: underline; text-underline-offset: 3px; }
+	.free { list-style: none; padding: 0; margin: 0 0 0.6rem; display: grid; gap: 0.75rem; }
+	.free a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+	.free span { display: block; font-size: 0.9rem; opacity: 0.8; }
 	.more { margin-top: 0.9rem; }
 	.bad { color: var(--red); margin-top: 0.5rem; }
 </style>

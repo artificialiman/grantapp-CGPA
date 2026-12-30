@@ -309,3 +309,14 @@ is edited.
 - **First Class** at https://getfirstclass.vercel.app is the official CGPA app and address (founder).
 - **"systems is still not loading" (founder):** a phone holding an older release's page asked for code files the server no longer had, and stopped there. Now such a request gets `explore/public/rescue.js`, which clears the old page and opens the new release; the release before the current one also stays on the phone. The code is in two files, so the first screen needs about 85 KB in place of 450 KB, and the models file is saved with the app.
 - **Logo (founder):** grantedsystems has its own mark, no longer First Class's cap: a G in the family's cream and navy that holds a graduation cap in exploded view, its gold plate forming the crossbar. Drawn by `explore/tools/brand/mark.py`.
+
+## 2026-12-30: Medical Physics follows the national table
+
+- **Founder:** "add the course medical physics to cgpa, populate it with the appropriate content while you source for actual materials".
+- **Source found:** NUC CCMAS, Sciences (2023), B.Sc. Medical Physics, pages 446 to 481. It is a five-year degree. This replaces the provisional list and settles the two flags above (postgraduate source, no year 2 or 3).
+- **Added:** 30 courses (migration 0030), 433 questions in 36 banks (0031; eight of the banks are year-1 ones shared by every Science department), 28 lessons with a marked essay each. Both migrations are applied to the live database.
+- **Moved, not removed:** the ten earlier courses. Fundamentals of Nuclear Physics stands for PHY 510 and Radiobiology for MPH 529 (year 5). The other eight are electives, because the national table does not list them and leaves 30% of the programme to each university.
+- **Kept:** year-1 chemistry, which the national table does not have, under the founder's rule for all Science departments.
+- **Fault in the source:** PHY 510 is titled Nuclear and Particle Physics I, but the contents printed under it are modern optics. The title is followed.
+- **Not read in the source:** the topic lists of MTH 202, PHY 301 and PHY 305; those three were written from the usual content of such courses.
+- **Free books and slides:** `src/lib/content/materials.ts` puts links on the course page (IAEA, OpenStax, MIT OpenCourseWare, National Open University). Links only, with publisher and terms; nothing is copied into the app.

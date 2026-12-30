@@ -1,0 +1,425 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "mth101",
+  "department_slugs": [
+    "*"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "If A = {1, 2, 3, 4} and B = {3, 4, 5}, then A ∩ B is",
+      "options": [
+        {
+          "id": "a",
+          "text": "{3, 4}"
+        },
+        {
+          "id": "b",
+          "text": "{1, 2, 3, 4, 5}"
+        },
+        {
+          "id": "c",
+          "text": "{5}"
+        },
+        {
+          "id": "d",
+          "text": "{1, 2}"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The intersection holds only what is in both sets. The union would be {1, 2, 3, 4, 5}.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "A set with 5 elements has how many subsets?",
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "31"
+        },
+        {
+          "id": "c",
+          "text": "25"
+        },
+        {
+          "id": "d",
+          "text": "32"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The number is 2ⁿ, so 2⁵ = 32. It is 31 only if the set itself or the empty set is left out.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "In a class of 40, 25 offer physics, 20 offer chemistry and 5 offer neither. Those who offer both are",
+      "options": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "45"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "40 − 5 = 35 offer at least one. 25 + 20 − 35 = 10.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The roots of x² − 5x + 6 = 0 are",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 and 6"
+        },
+        {
+          "id": "b",
+          "text": "−2 and −3"
+        },
+        {
+          "id": "c",
+          "text": "2 and 3"
+        },
+        {
+          "id": "d",
+          "text": "−1 and 6"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The factors are (x − 2)(x − 3). Their sum is 5 and their product 6.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The equation x² + kx + 9 = 0 has equal roots when k is",
+      "options": [
+        {
+          "id": "a",
+          "text": "±36"
+        },
+        {
+          "id": "b",
+          "text": "±6"
+        },
+        {
+          "id": "c",
+          "text": "±9"
+        },
+        {
+          "id": "d",
+          "text": "±3"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Equal roots need k² − 4(9) = 0, so k² = 36.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The sum of the first 20 terms of 3, 7, 11, … is",
+      "options": [
+        {
+          "id": "a",
+          "text": "820"
+        },
+        {
+          "id": "b",
+          "text": "800"
+        },
+        {
+          "id": "c",
+          "text": "79"
+        },
+        {
+          "id": "d",
+          "text": "1640"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "S = 20/2 × [2(3) + 19(4)] = 10 × 82 = 820. The 20th term alone is 79.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The sum to infinity of 8 + 4 + 2 + … is",
+      "options": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "32"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "S = a/(1 − r) = 8/(1 − 0.5) = 16.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The coefficient of x² in (1 + 3x)⁴ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "108"
+        },
+        {
+          "id": "c",
+          "text": "54"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It is ⁴C₂ × 3² = 6 × 9 = 54.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "If z = 3 + 4i, then the modulus of z is",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "25"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The modulus is √(3² + 4²) = 5.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The product (2 + i)(2 − i) equals",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 − i"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "4 + i"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "A number times its conjugate is a² + b² = 4 + 1.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "By De Moivre's theorem, (cos θ + i sin θ)³ equals",
+      "options": [
+        {
+          "id": "a",
+          "text": "cos³θ + i sin³θ"
+        },
+        {
+          "id": "b",
+          "text": "cos 3θ + i sin 3θ"
+        },
+        {
+          "id": "c",
+          "text": "cos θ³ + i sin θ³"
+        },
+        {
+          "id": "d",
+          "text": "3 cos θ + 3i sin θ"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The power multiplies the angle.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The value of sin 75° is",
+      "options": [
+        {
+          "id": "a",
+          "text": "(√6 + √2)/4"
+        },
+        {
+          "id": "b",
+          "text": "√3/2"
+        },
+        {
+          "id": "c",
+          "text": "(√3 + 1)/2"
+        },
+        {
+          "id": "d",
+          "text": "(√6 − √2)/4"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "sin(45° + 30°) = (√2/2)(√3/2) + (√2/2)(1/2).",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "In mathematical induction, the step from n = k to n = k + 1 assumes that the statement",
+      "options": [
+        {
+          "id": "a",
+          "text": "is false for n = k"
+        },
+        {
+          "id": "b",
+          "text": "is true for every n"
+        },
+        {
+          "id": "c",
+          "text": "needs no first case"
+        },
+        {
+          "id": "d",
+          "text": "is true for n = k"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The first case must also be shown, or the chain has no start.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

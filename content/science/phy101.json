@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy101",
+  "department_slugs": [
+    "*"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The dimensions of the gravitational constant G are",
+      "options": [
+        {
+          "id": "a",
+          "text": "MLT⁻²"
+        },
+        {
+          "id": "b",
+          "text": "M⁻²L³T⁻¹"
+        },
+        {
+          "id": "c",
+          "text": "M⁻¹L³T⁻²"
+        },
+        {
+          "id": "d",
+          "text": "ML²T⁻²"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "From F = Gm₁m₂/r², G = Fr²/m², so MLT⁻² × L² ÷ M².",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "A ball is thrown at 20 m/s at 30° above level ground (g = 10 m/s²). Its time of flight is",
+      "options": [
+        {
+          "id": "a",
+          "text": "2.0 s"
+        },
+        {
+          "id": "b",
+          "text": "3.5 s"
+        },
+        {
+          "id": "c",
+          "text": "4.0 s"
+        },
+        {
+          "id": "d",
+          "text": "1.0 s"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "T = 2u sin θ/g = 2(20)(0.5)/10. It rises for 1.0 s and falls for 1.0 s.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "At the top of its path, a projectile has",
+      "options": [
+        {
+          "id": "a",
+          "text": "horizontal velocity only"
+        },
+        {
+          "id": "b",
+          "text": "vertical velocity only"
+        },
+        {
+          "id": "c",
+          "text": "no acceleration"
+        },
+        {
+          "id": "d",
+          "text": "no velocity"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Gravity still acts there, so its acceleration is g downward.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A 2 kg box on a rough floor (μ = 0.3) is pulled by 10 N (g = 10 m/s²). Its acceleration is",
+      "options": [
+        {
+          "id": "a",
+          "text": "3 m/s²"
+        },
+        {
+          "id": "b",
+          "text": "0.2 m/s²"
+        },
+        {
+          "id": "c",
+          "text": "5 m/s²"
+        },
+        {
+          "id": "d",
+          "text": "2 m/s²"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Friction is 0.3 × 20 = 6 N. The net force is 4 N on 2 kg.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "A 1200 kg car goes round a level bend of radius 50 m at 10 m/s. The force needed towards the centre is",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 000 N"
+        },
+        {
+          "id": "b",
+          "text": "240 N"
+        },
+        {
+          "id": "c",
+          "text": "600 N"
+        },
+        {
+          "id": "d",
+          "text": "2400 N"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "F = mv²/r = 1200 × 100/50.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The work done by the force towards the centre in uniform circular motion is",
+      "options": [
+        {
+          "id": "a",
+          "text": "2πrF"
+        },
+        {
+          "id": "b",
+          "text": "zero"
+        },
+        {
+          "id": "c",
+          "text": "mv²"
+        },
+        {
+          "id": "d",
+          "text": "half of mv²"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The force is always at a right angle to the motion.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "A 0.5 kg ball at 6 m/s hits a wall and returns at 4 m/s. The size of its change in momentum is",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 kg m/s"
+        },
+        {
+          "id": "b",
+          "text": "2 kg m/s"
+        },
+        {
+          "id": "c",
+          "text": "1 kg m/s"
+        },
+        {
+          "id": "d",
+          "text": "10 kg m/s"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Direction counts: 0.5 × (6 + 4) = 5.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "In a perfectly inelastic collision",
+      "options": [
+        {
+          "id": "a",
+          "text": "momentum is lost"
+        },
+        {
+          "id": "b",
+          "text": "both bodies must stop"
+        },
+        {
+          "id": "c",
+          "text": "the bodies move on together"
+        },
+        {
+          "id": "d",
+          "text": "kinetic energy is conserved"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Momentum is conserved. Some kinetic energy becomes heat and shape change.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "A solid cylinder (I = ½MR²) rolls without slipping from rest down a height h. Its speed at the bottom is",
+      "options": [
+        {
+          "id": "a",
+          "text": "√(2gh)"
+        },
+        {
+          "id": "b",
+          "text": "√(gh)"
+        },
+        {
+          "id": "c",
+          "text": "√(4gh/3)"
+        },
+        {
+          "id": "d",
+          "text": "√(10gh/7)"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Mgh = ½Mv² + ½(½MR²)(v/R)² = ¾Mv². The value 10/7 belongs to a solid sphere.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 4,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "A skater pulls in her arms and spins faster because her",
+      "options": [
+        {
+          "id": "a",
+          "text": "kinetic energy stays the same"
+        },
+        {
+          "id": "b",
+          "text": "angular momentum stays the same"
+        },
+        {
+          "id": "c",
+          "text": "moment of inertia rises"
+        },
+        {
+          "id": "d",
+          "text": "mass falls"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "With no outside torque, Iω is constant. Her kinetic energy rises, from the work of her muscles.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "At a height equal to the Earth's radius above the surface, g is",
+      "options": [
+        {
+          "id": "a",
+          "text": "zero"
+        },
+        {
+          "id": "b",
+          "text": "half of its surface value"
+        },
+        {
+          "id": "c",
+          "text": "the same as at the surface"
+        },
+        {
+          "id": "d",
+          "text": "one quarter of its surface value"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The distance from the centre doubles, and g falls as 1/r².",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Kepler's third law says that the square of the period of a planet is proportional to the",
+      "options": [
+        {
+          "id": "a",
+          "text": "mass of the planet"
+        },
+        {
+          "id": "b",
+          "text": "cube of its mean distance"
+        },
+        {
+          "id": "c",
+          "text": "square of its mean distance"
+        },
+        {
+          "id": "d",
+          "text": "speed of the planet"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "T² ∝ r³ follows from gravity supplying the force towards the centre.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

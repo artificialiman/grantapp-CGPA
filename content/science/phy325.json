@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy325",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The Michelson-Morley experiment found",
+      "options": [
+        {
+          "id": "a",
+          "text": "the size of the electron"
+        },
+        {
+          "id": "b",
+          "text": "that light has mass"
+        },
+        {
+          "id": "c",
+          "text": "no motion of the Earth through an ether"
+        },
+        {
+          "id": "d",
+          "text": "that light is slower in summer"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The expected fringe shift did not appear.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The two postulates of special relativity are that physical laws are the same in all inertial frames and that",
+      "options": [
+        {
+          "id": "a",
+          "text": "the speed of light in space is the same for all"
+        },
+        {
+          "id": "b",
+          "text": "nothing has energy at rest"
+        },
+        {
+          "id": "c",
+          "text": "mass is constant"
+        },
+        {
+          "id": "d",
+          "text": "time is absolute"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The rest follows from these two.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A clock moves at 0.8c. While it shows 3 s, the clocks at rest show",
+      "options": [
+        {
+          "id": "a",
+          "text": "1.8 s"
+        },
+        {
+          "id": "b",
+          "text": "5 s"
+        },
+        {
+          "id": "c",
+          "text": "3.75 s"
+        },
+        {
+          "id": "d",
+          "text": "3 s"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "γ = 1/√(1 − 0.64) = 1/0.6 = 1.67, and 3 s × 1.67 = 5 s.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A 10 m rod moves along its length at 0.6c. Its measured length is",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 m"
+        },
+        {
+          "id": "b",
+          "text": "6 m"
+        },
+        {
+          "id": "c",
+          "text": "8 m"
+        },
+        {
+          "id": "d",
+          "text": "12.5 m"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The moving length is L₀/γ, with 1/γ = √(1 − 0.36) = 0.8.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Muons made high in the air reach the ground because",
+      "options": [
+        {
+          "id": "a",
+          "text": "they move faster than light"
+        },
+        {
+          "id": "b",
+          "text": "they do not decay"
+        },
+        {
+          "id": "c",
+          "text": "the air holds them up"
+        },
+        {
+          "id": "d",
+          "text": "their decay is slowed as we see it"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "In their own frame, it is the air that is thinner.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Two bodies move towards each other, each at 0.5c. The speed of one as seen from the other is",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.5c"
+        },
+        {
+          "id": "b",
+          "text": "0.75c"
+        },
+        {
+          "id": "c",
+          "text": "c"
+        },
+        {
+          "id": "d",
+          "text": "0.8c"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "(0.5 + 0.5)/(1 + 0.25).",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The quantity that is the same in every inertial frame is",
+      "options": [
+        {
+          "id": "a",
+          "text": "t"
+        },
+        {
+          "id": "b",
+          "text": "x"
+        },
+        {
+          "id": "c",
+          "text": "x/t for a car"
+        },
+        {
+          "id": "d",
+          "text": "c²t² − x²"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It is the spacetime interval.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Energy and momentum are joined by",
+      "options": [
+        {
+          "id": "a",
+          "text": "E = ½pc"
+        },
+        {
+          "id": "b",
+          "text": "E² = p²c² + m²c⁴"
+        },
+        {
+          "id": "c",
+          "text": "E² = p²c² − m²c⁴"
+        },
+        {
+          "id": "d",
+          "text": "E = pc + mc²"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "For a photon m = 0, so E = pc.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "A proton (rest energy 938 MeV) is given 200 MeV for therapy. Its Lorentz factor is",
+      "options": [
+        {
+          "id": "a",
+          "text": "1.02"
+        },
+        {
+          "id": "b",
+          "text": "0.21"
+        },
+        {
+          "id": "c",
+          "text": "1.21"
+        },
+        {
+          "id": "d",
+          "text": "4.69"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "(938 + 200)/938. Its speed is about 0.57c.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "An electron of kinetic energy 0.511 MeV has a speed of about",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.87c"
+        },
+        {
+          "id": "b",
+          "text": "c"
+        },
+        {
+          "id": "c",
+          "text": "0.50c"
+        },
+        {
+          "id": "d",
+          "text": "0.71c"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "γ = 2, so β = √(1 − 1/4).",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Events at the same time in one frame but at different places are, in a moving frame,",
+      "options": [
+        {
+          "id": "a",
+          "text": "generally not at the same time"
+        },
+        {
+          "id": "b",
+          "text": "impossible"
+        },
+        {
+          "id": "c",
+          "text": "always at the same time"
+        },
+        {
+          "id": "d",
+          "text": "in the same place"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The order of cause and effect is never changed.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "A body with mass cannot reach the speed of light because",
+      "options": [
+        {
+          "id": "a",
+          "text": "light pushes it back"
+        },
+        {
+          "id": "b",
+          "text": "the energy needed grows without limit"
+        },
+        {
+          "id": "c",
+          "text": "its charge rises"
+        },
+        {
+          "id": "d",
+          "text": "friction stops it"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "γ goes to infinity as v goes to c.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

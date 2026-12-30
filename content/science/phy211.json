@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy211",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Before a machine is cleaned or repaired, the first step is to",
+      "options": [
+        {
+          "id": "a",
+          "text": "oil the parts"
+        },
+        {
+          "id": "b",
+          "text": "wear gloves"
+        },
+        {
+          "id": "c",
+          "text": "call a helper"
+        },
+        {
+          "id": "d",
+          "text": "switch off and isolate the supply"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "A lock or tag stops another person from switching it on.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "A fire on live electrical equipment is fought with",
+      "options": [
+        {
+          "id": "a",
+          "text": "foam"
+        },
+        {
+          "id": "b",
+          "text": "a wet blanket"
+        },
+        {
+          "id": "c",
+          "text": "water"
+        },
+        {
+          "id": "d",
+          "text": "a carbon dioxide extinguisher"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Water and foam conduct.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The tool used to cut an internal thread is a",
+      "options": [
+        {
+          "id": "a",
+          "text": "die"
+        },
+        {
+          "id": "b",
+          "text": "reamer"
+        },
+        {
+          "id": "c",
+          "text": "tap"
+        },
+        {
+          "id": "d",
+          "text": "file"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "A die cuts the thread on the outside of a rod.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A reamer is used to",
+      "options": [
+        {
+          "id": "a",
+          "text": "finish a hole to an exact size"
+        },
+        {
+          "id": "b",
+          "text": "start a hole"
+        },
+        {
+          "id": "c",
+          "text": "cut a thread"
+        },
+        {
+          "id": "d",
+          "text": "mark a line"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The hole is first drilled slightly too small.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Lathe work is best described as",
+      "options": [
+        {
+          "id": "a",
+          "text": "the work is pressed into a die"
+        },
+        {
+          "id": "b",
+          "text": "both stay fixed"
+        },
+        {
+          "id": "c",
+          "text": "the workpiece turns while the tool moves"
+        },
+        {
+          "id": "d",
+          "text": "the tool turns while the work is fixed"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "In milling it is the cutter that turns.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Solder joins metals without melting them because it",
+      "options": [
+        {
+          "id": "a",
+          "text": "reacts with air"
+        },
+        {
+          "id": "b",
+          "text": "is harder than copper"
+        },
+        {
+          "id": "c",
+          "text": "is a glue"
+        },
+        {
+          "id": "d",
+          "text": "has a lower melting point than the metals"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "In welding the parts themselves melt.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Lead is used to shield X-rays because of its",
+      "options": [
+        {
+          "id": "a",
+          "text": "shine"
+        },
+        {
+          "id": "b",
+          "text": "high density and atomic number"
+        },
+        {
+          "id": "c",
+          "text": "low cost and softness"
+        },
+        {
+          "id": "d",
+          "text": "low melting point"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Its many electrons absorb photons well.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Heating steel and quenching it in water makes it",
+      "options": [
+        {
+          "id": "a",
+          "text": "harder but more brittle"
+        },
+        {
+          "id": "b",
+          "text": "rust-proof"
+        },
+        {
+          "id": "c",
+          "text": "lighter"
+        },
+        {
+          "id": "d",
+          "text": "softer"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Tempering then takes away part of the brittleness.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "A multimeter that measures resistance must be used with the circuit",
+      "options": [
+        {
+          "id": "a",
+          "text": "switched off"
+        },
+        {
+          "id": "b",
+          "text": "switched on"
+        },
+        {
+          "id": "c",
+          "text": "earthed twice"
+        },
+        {
+          "id": "d",
+          "text": "under load"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The meter sends its own small current.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "A resistor marked brown, black, red has a value of",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 kΩ"
+        },
+        {
+          "id": "b",
+          "text": "1 kΩ"
+        },
+        {
+          "id": "c",
+          "text": "102 Ω"
+        },
+        {
+          "id": "d",
+          "text": "100 Ω"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "1, 0, then two zeros.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Which part passes current mostly in one direction?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Capacitor"
+        },
+        {
+          "id": "b",
+          "text": "Diode"
+        },
+        {
+          "id": "c",
+          "text": "Inductor"
+        },
+        {
+          "id": "d",
+          "text": "Resistor"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Rectifiers are built from it.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "A plastic that can be softened again by heat is a",
+      "options": [
+        {
+          "id": "a",
+          "text": "thermosetting plastic"
+        },
+        {
+          "id": "b",
+          "text": "rubber"
+        },
+        {
+          "id": "c",
+          "text": "thermoplastic"
+        },
+        {
+          "id": "d",
+          "text": "ceramic"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Bakelite sets once and only chars when reheated.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

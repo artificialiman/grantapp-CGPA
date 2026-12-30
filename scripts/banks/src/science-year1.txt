@@ -1,0 +1,146 @@
+@science/mth101 *
+If A = {1, 2, 3, 4} and B = {3, 4, 5}, then A ∩ B is | {3, 4} | {1, 2, 3, 4, 5} | {1, 2} | {5} | The intersection holds only what is in both sets. The union would be {1, 2, 3, 4, 5}. | L E 1
+A set with 5 elements has how many subsets? | 32 | 25 | 10 | 31 | The number is 2ⁿ, so 2⁵ = 32. It is 31 only if the set itself or the empty set is left out. | M M 2
+In a class of 40, 25 offer physics, 20 offer chemistry and 5 offer neither. Those who offer both are | 10 | 5 | 15 | 45 | 40 − 5 = 35 offer at least one. 25 + 20 − 35 = 10. | M M 2
+The roots of x² − 5x + 6 = 0 are | 2 and 3 | −2 and −3 | 1 and 6 | −1 and 6 | The factors are (x − 2)(x − 3). Their sum is 5 and their product 6. | M M 1
+The equation x² + kx + 9 = 0 has equal roots when k is | ±6 | ±3 | ±9 | ±36 | Equal roots need k² − 4(9) = 0, so k² = 36. | M M 2
+The sum of the first 20 terms of 3, 7, 11, … is | 820 | 79 | 800 | 1640 | S = 20/2 × [2(3) + 19(4)] = 10 × 82 = 820. The 20th term alone is 79. | M M 2
+The sum to infinity of 8 + 4 + 2 + … is | 16 | 14 | 8 | 32 | S = a/(1 − r) = 8/(1 − 0.5) = 16. | M M 2
+The coefficient of x² in (1 + 3x)⁴ is | 54 | 18 | 12 | 108 | It is ⁴C₂ × 3² = 6 × 9 = 54. | M M 3
+If z = 3 + 4i, then the modulus of z is | 5 | 7 | 25 | 1 | The modulus is √(3² + 4²) = 5. | M M 1
+The product (2 + i)(2 − i) equals | 5 | 3 | 4 − i | 4 + i | A number times its conjugate is a² + b² = 4 + 1. | M M 1
+By De Moivre's theorem, (cos θ + i sin θ)³ equals | cos 3θ + i sin 3θ | cos³θ + i sin³θ | 3 cos θ + 3i sin θ | cos θ³ + i sin θ³ | The power multiplies the angle. | L M 2
+The value of sin 75° is | (√6 + √2)/4 | (√6 − √2)/4 | (√3 + 1)/2 | √3/2 | sin(45° + 30°) = (√2/2)(√3/2) + (√2/2)(1/2). | M M 3
+In mathematical induction, the step from n = k to n = k + 1 assumes that the statement | is true for n = k | is false for n = k | is true for every n | needs no first case | The first case must also be shown, or the chain has no start. | L M 2
+@science/mth102 *
+The limit of (sin x)/x as x tends to 0, with x in radians, is | 1 | 0 | infinity | undefined | This standard limit is what makes the derivative of sin x equal to cos x. | L M 1
+The limit of (x² − 9)/(x − 3) as x tends to 3 is | 6 | 0 | 3 | undefined | Cancel (x − 3) to get x + 3, which tends to 6. The function has no value at 3, but the limit exists. | M M 2
+The derivative of x³ ln x is | 3x² ln x + x² | 3x² ln x | 3x²/x | x² ln x + 3x² | Use the product rule: 3x² ln x + x³(1/x). | M M 2
+The derivative of sin(5x²) is | 10x cos(5x²) | cos(5x²) | 5 cos(5x²) | −10x cos(5x²) | Multiply by the derivative of the inside, 10x. | M M 2
+The slope of the curve y = x² − 4x at x = 3 is | 2 | −3 | 6 | −4 | dy/dx = 2x − 4 = 2. The value of y there is −3. | M M 1
+The curve y = x³ − 3x has a local maximum at x equal to | −1 | 1 | 0 | 3 | dy/dx = 3x² − 3 = 0 at ±1. The second derivative 6x is negative at −1. | M M 3
+A stone thrown up has height h = 20t − 5t² metres. Its greatest height is | 20 m | 40 m | 10 m | 15 m | dh/dt = 20 − 10t = 0 at t = 2 s, so h = 40 − 20 = 20 m. | M M 2
+The integral of 1/x with respect to x is | ln |x| + c | −1/x² + c | x⁰ + c | 1/x² + c | The power rule fails when the power is −1. | L M 1
+The value of the integral of 3x² from 1 to 2 is | 7 | 8 | 9 | 12 | [x³] from 1 to 2 is 8 − 1. | M M 1
+The integral of x eˣ dx is | eˣ(x − 1) + c | eˣ(x + 1) + c | x²eˣ/2 + c | x eˣ + c | By parts: x eˣ − ∫eˣ dx. | M M 3
+The area between y = x and y = x² from 0 to 1 is | 1/6 | 1/2 | 1/3 | 5/6 | ∫(x − x²) dx = 1/2 − 1/3. | M M 2
+The volume made by turning y = √x, from x = 0 to 4, about the x-axis is | 8π | 16π | 4π | 2π | V = π∫y² dx = π∫x dx = π(16/2) = 8π. | M M 3
+A function that is differentiable at a point must there be | continuous | increasing | a maximum | equal to zero | The reverse is not true: the modulus of x is continuous at 0 but has no derivative there. | L M 2
+@science/phy101 *
+The dimensions of the gravitational constant G are | M⁻¹L³T⁻² | ML²T⁻² | MLT⁻² | M⁻²L³T⁻¹ | From F = Gm₁m₂/r², G = Fr²/m², so MLT⁻² × L² ÷ M². | M M 2
+A ball is thrown at 20 m/s at 30° above level ground (g = 10 m/s²). Its time of flight is | 2.0 s | 4.0 s | 1.0 s | 3.5 s | T = 2u sin θ/g = 2(20)(0.5)/10. It rises for 1.0 s and falls for 1.0 s. | M M 2
+At the top of its path, a projectile has | horizontal velocity only | no velocity | no acceleration | vertical velocity only | Gravity still acts there, so its acceleration is g downward. | L A 2
+A 2 kg box on a rough floor (μ = 0.3) is pulled by 10 N (g = 10 m/s²). Its acceleration is | 2 m/s² | 5 m/s² | 3 m/s² | 0.2 m/s² | Friction is 0.3 × 20 = 6 N. The net force is 4 N on 2 kg. | M M 2
+A 1200 kg car goes round a level bend of radius 50 m at 10 m/s. The force needed towards the centre is | 2400 N | 240 N | 12 000 N | 600 N | F = mv²/r = 1200 × 100/50. | M M 2
+The work done by the force towards the centre in uniform circular motion is | zero | mv² | 2πrF | half of mv² | The force is always at a right angle to the motion. | L A 2
+A 0.5 kg ball at 6 m/s hits a wall and returns at 4 m/s. The size of its change in momentum is | 5 kg m/s | 1 kg m/s | 2 kg m/s | 10 kg m/s | Direction counts: 0.5 × (6 + 4) = 5. | M M 2
+In a perfectly inelastic collision | the bodies move on together | kinetic energy is conserved | momentum is lost | both bodies must stop | Momentum is conserved. Some kinetic energy becomes heat and shape change. | L E 1
+A solid cylinder (I = ½MR²) rolls without slipping from rest down a height h. Its speed at the bottom is | √(4gh/3) | √(2gh) | √(gh) | √(10gh/7) | Mgh = ½Mv² + ½(½MR²)(v/R)² = ¾Mv². The value 10/7 belongs to a solid sphere. | M M 4
+A skater pulls in her arms and spins faster because her | angular momentum stays the same | moment of inertia rises | mass falls | kinetic energy stays the same | With no outside torque, Iω is constant. Her kinetic energy rises, from the work of her muscles. | L A 2
+At a height equal to the Earth's radius above the surface, g is | one quarter of its surface value | half of its surface value | zero | the same as at the surface | The distance from the centre doubles, and g falls as 1/r². | M M 2
+Kepler's third law says that the square of the period of a planet is proportional to the | cube of its mean distance | square of its mean distance | mass of the planet | speed of the planet | T² ∝ r³ follows from gravity supplying the force towards the centre. | C E 1
+@science/phy102 *
+Two charges repel with force F. When the distance between them is doubled the force becomes | F/4 | F/2 | 2F | 4F | Coulomb's law is an inverse square law. | M M 1
+The electric field inside a charged hollow conductor at rest is | zero | greatest at the centre | the same as at the surface | σ/ε₀ | The charge sits on the outer surface. The potential inside is constant, not zero. | L A 2
+By Gauss's law, the electric flux out of a closed surface depends only on the | charge inside it | shape of the surface | charge outside it | area of the surface | Outward flux is Φ = Q/ε₀, where Q is the charge inside the surface only. | L E 1
+A 4 μF capacitor is charged to 100 V. The energy it stores is | 0.02 J | 0.04 J | 0.2 J | 2 × 10⁻⁴ J | ½CV² = ½ × 4 × 10⁻⁶ × 10⁴. | M M 2
+Two capacitors, 3 μF and 6 μF, in series have a combined value of | 2 μF | 9 μF | 4.5 μF | 0.5 μF | 1/3 + 1/6 = 1/2. Series is always less than the smaller one. | M M 1
+A wire is stretched to twice its length with its volume unchanged. Its resistance becomes | 4 times as large | twice as large | half as large | unchanged | Length doubles and area halves, so ρL/A is four times. | M M 3
+A cell of e.m.f. 12 V and internal resistance 1 Ω drives a 5 Ω resistor. The voltage across the resistor is | 10 V | 12 V | 2 V | 6 V | I = 12/6 = 2 A, and V = 2 × 5. | M M 2
+Kirchhoff's loop rule expresses the conservation of | energy | charge | momentum | mass | The junction rule expresses the conservation of charge. | L E 1
+An electron enters a uniform magnetic field at a right angle to it. Its path is a | circle | straight line | parabola | helix | The force is always at a right angle to the velocity. It is a helix when the velocity also has a part along the field. | L A 2
+The magnetic field 2 cm from a long wire that carries 10 A is (μ₀ = 4π × 10⁻⁷ H/m) | 1 × 10⁻⁴ T | 1 × 10⁻⁶ T | 2 × 10⁻⁴ T | 5 × 10⁻⁵ T | B = μ₀I/2πr = 2 × 10⁻⁷ × 10/0.02. | M M 2
+Lenz's law says that an induced current flows so as to | oppose the change that causes it | add to the change that causes it | keep the flux at zero | raise the resistance | It is the conservation of energy at work. | L E 1
+A 50-turn coil has its flux changed from 0.04 Wb to 0 in 0.1 s. The average induced e.m.f. is | 20 V | 0.4 V | 2 V | 200 V | N × ΔΦ/Δt = 50 × 0.04/0.1. | M M 2
+A transformer cannot work on steady direct current because | the flux does not change | the core melts at once | the turns ratio becomes one | direct current has no magnetic field | An induced e.m.f. needs a changing flux. | L A 1
+@science/phy107 *
+A student measures the period of a pendulum by timing 20 swings and dividing by 20. This mainly reduces | the effect of reaction time | the zero error of the clock | air resistance | the mass of the bob | The same reaction error is shared over 20 swings. | P P 1
+Vernier calipers read 2.34 cm, and 0.02 cm when the jaws are closed. The correct length is | 2.32 cm | 2.36 cm | 2.34 cm | 2.30 cm | A positive zero error is subtracted. | M P 2
+A graph of T² against L for a simple pendulum is a straight line of slope | 4π²/g | g/4π² | 2π/√g | √(L/g) | Squaring the period gives T² = 4π²L/g, so 4π²/g multiplies L. | M M 2
+In that experiment the slope is 4.03 s²/m. The value of g is | 9.80 m/s² | 9.18 m/s² | 40.3 m/s² | 4.03 m/s² | g = 4π²/slope = 39.48/4.03. | M M 2
+The length and width of a plate are measured with errors of 1% and 2%. The greatest error in its area is about | 3% | 2% | 1.5% | 0.5% | For a product, percentage errors add. | S M 2
+A micrometer screw gauge is best for measuring the | diameter of a thin wire | length of a table | depth of a beaker | inside diameter of a pipe | It reads to 0.01 mm. The vernier has jaws for inside diameters. | P P 1
+Parallax error is avoided by | reading with the eye directly in front of the mark | taking one careful reading only | using a longer rule | subtracting the zero error | Seen from the side, the mark lines up with the wrong number. | P P 1
+The intercept of a line on the vertical axis is its value when | x = 0 | y = 0 | the slope is zero | x = 1 | Check that the axis starts from zero before you read it off. | L A 1
+For the best straight line through plotted points, a student should | leave points balanced on both sides of the line | join each point to the next | pass through the first and last points only | force it through the origin | Forcing the origin hides a zero error. | P A 1
+The result 9.7 ± 0.2 m/s² agrees with 9.81 because | the accepted value lies inside the range | the two numbers are both near 10 | 0.2 is smaller than 9.7 | the error is random | The range is 9.5 to 9.9. | S E 2
+In the experiment on moments, the metre rule is balanced on its own first to find its | centre of gravity | mass | length | density | Its weight then has no moment about that point. | P P 2
+@science/phy108 *
+An ammeter is connected in series because its resistance is | very low | very high | equal to the load | not important | Connected in parallel it would short the circuit and could burn out. | P P 1
+In a metre bridge the balance point is at 40 cm with an unknown X in the left gap and 6 Ω in the right gap. X is | 4 Ω | 9 Ω | 2.4 Ω | 15 Ω | At balance the resistances are as the lengths: X/6 = 40/60, so X = 4 Ω. | M M 2
+The slope of V against I for a wire at a steady temperature gives its | resistance | resistivity | power | conductance | Conductance is the slope of I against V. | L A 1
+A potentiometer compares e.m.f.s accurately because at balance | no current is drawn from the cell | the wire has no resistance | the cell is short-circuited | the driver cell is off | The true e.m.f. is read, not the lower terminal voltage. | L P 2
+For a cell, V is plotted against I and the line meets the V axis at 1.5 V with slope −0.4 V/A. The internal resistance is | 0.4 Ω | 1.5 Ω | 3.75 Ω | 0.6 Ω | V = E − Ir, so the slope is −r and the intercept is E. | M A 2
+Light goes from air to glass with i = 45° and r = 28°. The refractive index is about | 1.51 | 1.61 | 0.66 | 1.33 | sin 45°/sin 28° = 0.707/0.469. | M M 2
+A converging lens forms a sharp image of a far-off building on a screen. The distance from lens to screen is about its | focal length | radius of curvature | diameter | power | Rays from far away arrive parallel and meet at the focus. | P P 1
+The graph of 1/v against 1/u for a converging lens has an intercept of | 1/f | f | 2f | −1/f | 1/v = 1/f − 1/u, with real distances taken as positive. | M A 2
+In the resonance tube, the first two resonances are at 16.0 cm and 50.0 cm for a 500 Hz fork. The speed of sound is | 340 m/s | 320 m/s | 170 m/s | 500 m/s | Half a wavelength is 34.0 cm, so λ = 0.68 m and v = 500 × 0.68. | M M 3
+Using the difference between two resonances removes the | end correction | effect of temperature | frequency of the fork | loudness | The same end correction is in both lengths. | L P 2
+Hot water cools from 80 °C faster at the start than later because its | excess temperature is greater | mass is greater | heat capacity is smaller | volume is greater | This is Newton's law of cooling. | L E 1
+@science/bio101 *
+The organelle that makes most of the ATP in an animal cell is the | mitochondrion | ribosome | lysosome | Golgi body | Its folded inner membrane holds the electron transport chain. | C E 1
+A feature of plant cells that is absent from animal cells is the | cellulose cell wall | cell membrane | ribosome | nucleus | Large permanent vacuoles and chloroplasts are others. | C E 1
+Which cell has no membrane round its genetic material? | Bacterial cell | Liver cell | Yeast cell | Leaf cell | Bacteria are prokaryotes. Yeast is a eukaryote. | C E 1
+Red blood cells placed in distilled water will | swell and burst | shrink | stay the same | divide | Water enters by osmosis. In strong salt solution they shrink. | L E 1
+Active transport differs from diffusion because it | uses energy to move substances up a gradient | works only in plants | needs no membrane protein | moves only water | The sodium-potassium pump moves 3 Na⁺ out and 2 K⁺ in for each ATP. | L E 2
+A human cell has 46 chromosomes. After meiosis each daughter cell has | 23 | 46 | 92 | 12 | Meiosis halves the number. Mitosis keeps it at 46. | M E 1
+Crossing over takes place in | prophase I of meiosis | metaphase of mitosis | anaphase II of meiosis | interphase | Paired chromosomes exchange parts, which gives new mixtures of genes. | C E 2
+Two carriers of sickle cell trait (AS × AS) have a child. The chance that the child has SS is | 1 in 4 | 1 in 2 | 3 in 4 | 1 in 8 | The cross gives AA : AS : SS = 1 : 2 : 1, for every pregnancy afresh. | S M 2
+A man of blood group AB cannot be the father of a child of group | O | A | B | AB | He gives either A or B to every child. | L E 2
+In a DNA molecule 30% of the bases are adenine. The percentage of guanine is | 20% | 30% | 40% | 70% | A = T = 30%, which leaves 40% shared equally by G and C. | M M 2
+The first-named part of a scientific name, as in Homo sapiens, is the | genus | species | family | order | It takes a capital letter. Both words are set in italics. | C E 1
+In a food chain, the energy passed from one level to the next is about | 10% | 50% | 90% | 1% | Most is lost as heat, in movement and in waste, so chains are short. | S E 1
+Natural selection acts directly on the | phenotype of individuals | genes not expressed | habits learned in life | whole ecosystem | Those with helpful features leave more young, so their genes become more common. | L E 3
+@science/bio102 *
+Viruses are not usually counted as living cells because they | reproduce only inside a host cell | have no genetic material | are too large | contain ribosomes | They hold DNA or RNA in a protein coat. | L E 1
+The cell wall of fungi is made mainly of | chitin | cellulose | peptidoglycan | lignin | Peptidoglycan is in bacteria and cellulose in plants. | C E 1
+Mosses need water for fertilisation because | their sperm swim to the egg | their seeds must float | they have no chlorophyll | their spores are too heavy | Seed plants escaped this need with pollen. | L E 2
+Vascular tissue is absent in | mosses | ferns | pines | maize | This is one reason why mosses stay small. | C E 1
+A flower with parts in threes and leaves with parallel veins belongs to a | monocotyledon | dicotyledon | gymnosperm | fern | Maize, rice and oil palm are examples. | C A 1
+Water moves up tall plants mainly because of | transpiration pull | root hair growth | phloem loading | active transport in the xylem | Water columns hold together by cohesion as leaves lose vapour. | L E 2
+The light-dependent reactions of photosynthesis take place in the | thylakoid membranes | stroma | cytoplasm | mitochondria | They make ATP, NADPH and oxygen. The stroma holds the Calvin cycle. | C E 2
+An animal with jointed legs and a hard outer skeleton is | an arthropod | a mollusc | an annelid | an echinoderm | Insects, spiders and crabs are examples. | C E 1
+Which vertebrates have a heart with four full chambers? | Birds and mammals | Fishes and amphibians | Amphibians and birds | Fishes and mammals | Fresh and used blood do not mix, which supports a warm, active body. | C E 2
+The part of the human nephron where most water and salt are taken back is the | proximal convoluted tubule | Bowman's capsule | collecting duct | ureter | About two thirds is taken back there. | C E 2
+Insulin lowers blood glucose mainly by | making cells take it up and store it as glycogen | breaking down glycogen | raising glucagon | stopping digestion | Glucagon does the opposite between meals. | L E 2
+The gap between two nerve cells is crossed by | chemical messengers | the action potential itself | blood | myelin | Vesicles release a transmitter that binds to the next cell. | C E 1
+@science/cos101 medical-physics
+The part of a computer that carries out instructions is the | processor | hard disk | monitor | power supply | It fetches, decodes and executes. | C E 1
+Memory that loses its contents when power goes off is | RAM | ROM | a flash drive | a hard disk | It holds the programs and data in use. | C E 1
+The binary number 10110 in decimal is | 22 | 26 | 20 | 44 | The ones stand for 16, 4 and 2, and 16 + 4 + 2 = 22. | M M 1
+The decimal number 45 in binary is | 101101 | 110101 | 101011 | 100101 | 32 + 8 + 4 + 1 = 45. | M M 2
+One byte can hold how many different values? | 256 | 8 | 255 | 1024 | 2⁸ = 256. The largest value is 255, because counting starts at 0. | M M 1
+A CT image of 512 × 512 pixels with 2 bytes for each pixel needs | 512 KiB | 256 KiB | 1 MiB | 512 bytes | 512 × 512 × 2 = 524 288 bytes, and 1 KiB is 1024 bytes. | M M 3
+System software is best shown by | an operating system | a word processor | a web browser | a treatment planning program | The other three are applications that run on top of it. | L E 1
+A diamond in a flowchart stands for | a decision | a process | input or output | the start | A rectangle is a process, and a slanted box is input or output. | C A 1
+A program that turns a whole high-level program into machine code before it runs is | a compiler | an interpreter | a text editor | a debugger | An interpreter works line by line while the program runs. | L E 1
+The address 192.168.1.10 is | an IP address | a web address | an e-mail address | a file path | Each of its four numbers lies between 0 and 255. | C E 1
+The strongest protection of patient files on a stolen laptop is | encryption of the disk | a screen saver | a hidden folder | a longer file name | Without the key the disk is unreadable, even in another computer. | P P 2
+A mail that asks you to confirm your bank password through a link is an example of | phishing | a backup | a firewall | compression | No bank asks for a password by mail. | P C 1
+@science/phy103 medical-physics
+Young's modulus is the ratio of | tensile stress to tensile strain | force to extension | shear stress to shear strain | pressure to volume strain | Force over extension is the stiffness of one piece, not a property of the material. | C E 1
+A wire 2 m long and 1 mm² in area stretches 1 mm under 100 N. Its Young's modulus is | 2 × 10¹¹ Pa | 2 × 10⁸ Pa | 5 × 10¹⁰ Pa | 1 × 10⁸ Pa | Stress is 10⁸ Pa and strain is 5 × 10⁻⁴. This is the value for steel. | M M 2
+Water flows at 2 m/s in a pipe that narrows to half its diameter. The speed there is | 8 m/s | 4 m/s | 1 m/s | 16 m/s | The area becomes one quarter, and area × speed is constant. | M M 2
+Poiseuille's law says that flow through a tube varies with the radius to the power | 4 | 2 | 1 | 3 | A vessel narrowed to half its radius carries one sixteenth of the flow at the same pressure. | M E 2
+A mercury drop does not wet glass because its | cohesion is greater than its adhesion to glass | density is less than that of glass | viscosity is zero | surface tension is zero | Its angle of contact is greater than 90°. | L A 2
+The excess pressure inside a soap bubble of radius r and surface tension γ is | 4γ/r | 2γ/r | γ/r | 4γr | A bubble has two surfaces. A drop has one, so it is 2γ/r. Small air sacs would collapse without surfactant for this reason. | M M 3
+An ideal gas at 27 °C and 1 atm is heated at constant volume to 327 °C. Its pressure becomes | 2 atm | 12.1 atm | 0.5 atm | 1.5 atm | Use kelvin: 600/300 = 2. | M M 2
+The average kinetic energy of a gas molecule depends only on its | absolute temperature | pressure | mass | volume | It is (3/2)kT, so heavy molecules move more slowly at the same temperature. | L E 2
+In an adiabatic change | no heat enters or leaves | the temperature is constant | no work is done | the pressure is constant | Work done by the gas comes from its internal energy, so it cools. | C E 1
+The greatest efficiency of an engine working between 600 K and 300 K is | 50% | 100% | 33% | 67% | The Carnot limit is 1 − Tc/Th = 1 − 300/600 = 0.5. | M M 2
+The heat needed to melt 0.2 kg of ice at 0 °C (L = 3.34 × 10⁵ J/kg) is | 6.68 × 10⁴ J | 1.67 × 10⁶ J | 840 J | 3.34 × 10⁵ J | Q = mL. The temperature does not change while it melts. | M M 1
+Heat reaches us from the Sun by | radiation | conduction | convection | evaporation | It needs no material between. | C E 1
+@science/phy104 medical-physics
+For simple harmonic motion, acceleration is always | towards the centre and proportional to displacement | constant | in the direction of motion | greatest at the centre | a = −ω²x. It is zero at the centre, where speed is greatest. | L E 1
+A mass of 0.25 kg on a spring of 100 N/m oscillates with a period of about | 0.31 s | 0.05 s | 3.1 s | 20 s | T = 2π√(m/k) = 2π × 0.05. | M M 2
+A wave of frequency 5 MHz travels in soft tissue at 1540 m/s. Its wavelength is | 0.31 mm | 3.1 mm | 0.31 cm | 7.7 mm | λ = v/f. Shorter waves show finer detail but are absorbed sooner. | M M 2
+When a wave passes from one medium to another, its | frequency stays the same | wavelength stays the same | speed stays the same | amplitude stays the same | The source sets the frequency. Speed and wavelength change together. | L E 1
+An increase of 20 dB in sound level means that the intensity is multiplied by | 100 | 20 | 2 | 10 | Each 10 dB is a factor of 10. | M M 2
+A siren moves towards you. The pitch you hear is | higher than its true pitch | lower than its true pitch | its true pitch | falling to zero | The waves are bunched up. Blood flow is measured with the same effect. | L A 1
+Two forks of 256 Hz and 260 Hz are sounded together. The beats heard each second are | 4 | 258 | 516 | 2 | The beat frequency is the difference. | M M 1
+Light in glass (n = 1.5) has a speed of | 2 × 10⁸ m/s | 4.5 × 10⁸ m/s | 3 × 10⁸ m/s | 1.5 × 10⁸ m/s | Speed in a medium is c/n = 3 × 10⁸/1.5 = 2 × 10⁸ m/s. | M M 1
+Light is guided along an optical fibre by | total internal reflection | diffraction | polarisation | dispersion | The core has the higher refractive index. An endoscope works this way. | L A 1
+An object 30 cm from a converging lens of focal length 20 cm has its image at | 60 cm | 12 cm | 50 cm | 10 cm | 1/v = 1/20 − 1/30 = 1/60. The image is real and twice as large. | M M 2
+A short-sighted eye is corrected with a | diverging lens | converging lens | cylindrical lens only | plane sheet of glass | Its image falls in front of the retina. | P E 1
+In Young's experiment, fringe spacing grows when the | slits are brought closer together | screen is brought nearer | wavelength is made shorter | light is made brighter | The spacing is λD/d, so a smaller d gives wider fringes. | L M 2
+Polarisation shows that light is a | transverse wave | longitudinal wave | stream of charges | mechanical wave | Sound in air cannot be polarised. | L E 1

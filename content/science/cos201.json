@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "cos201",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "In Java, a class is best described as",
+      "options": [
+        {
+          "id": "a",
+          "text": "a value stored in memory"
+        },
+        {
+          "id": "b",
+          "text": "a file of data"
+        },
+        {
+          "id": "c",
+          "text": "a loop"
+        },
+        {
+          "id": "d",
+          "text": "a plan from which objects are made"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "An object is one item built from the plan, with its own values.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Which loop always runs its body at least once?",
+      "options": [
+        {
+          "id": "a",
+          "text": "do … while"
+        },
+        {
+          "id": "b",
+          "text": "while"
+        },
+        {
+          "id": "c",
+          "text": "for"
+        },
+        {
+          "id": "d",
+          "text": "for each"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Its test comes after the body.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "After int x = 7 / 2; in Java, x holds",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "3.5"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Dividing two integers drops the fraction.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "An array is declared as int[] a = new int[5]. Its last valid index is",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Counting starts at 0. Using a[5] stops the program with an error.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "A method that calls itself must have",
+      "options": [
+        {
+          "id": "a",
+          "text": "no parameters"
+        },
+        {
+          "id": "b",
+          "text": "a loop inside it"
+        },
+        {
+          "id": "c",
+          "text": "a static variable"
+        },
+        {
+          "id": "d",
+          "text": "a case that stops the calls"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Without it the call stack fills and the program fails.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The factorial method f(n) = n × f(n − 1), with f(0) = 1, gives f(4) as",
+      "options": [
+        {
+          "id": "a",
+          "text": "24"
+        },
+        {
+          "id": "b",
+          "text": "120"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The calls unwind as 4 × 3 × 2 × 1 × f(0), and f(0) = 1.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Binary search needs a list that is",
+      "options": [
+        {
+          "id": "a",
+          "text": "of whole numbers only"
+        },
+        {
+          "id": "b",
+          "text": "without repeats"
+        },
+        {
+          "id": "c",
+          "text": "sorted"
+        },
+        {
+          "id": "d",
+          "text": "short"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It throws away half of the list at every step because it knows the order.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The most comparisons that binary search needs in a sorted list of 1000 items is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "100"
+        },
+        {
+          "id": "b",
+          "text": "1000"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "500"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Each step halves the list, and 2¹⁰ = 1024 is just above 1000.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Bubble sort works by",
+      "options": [
+        {
+          "id": "a",
+          "text": "joining sorted halves"
+        },
+        {
+          "id": "b",
+          "text": "swapping neighbours that are out of order"
+        },
+        {
+          "id": "c",
+          "text": "halving the list"
+        },
+        {
+          "id": "d",
+          "text": "picking a pivot"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Each pass moves the largest remaining item to its place.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Keeping fields private and giving methods to reach them is called",
+      "options": [
+        {
+          "id": "a",
+          "text": "recursion"
+        },
+        {
+          "id": "b",
+          "text": "encapsulation"
+        },
+        {
+          "id": "c",
+          "text": "inheritance"
+        },
+        {
+          "id": "d",
+          "text": "overloading"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The class can then refuse a bad value, such as a negative dose.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Contextual / rhetoric"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "class Scan extends Image means that Scan",
+      "options": [
+        {
+          "id": "a",
+          "text": "is a copy with no changes"
+        },
+        {
+          "id": "b",
+          "text": "inherits the features of Image"
+        },
+        {
+          "id": "c",
+          "text": "contains one Image"
+        },
+        {
+          "id": "d",
+          "text": "cannot add methods"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "This is inheritance. The child may add methods or replace some.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The same method name works differently for objects of different classes. This is",
+      "options": [
+        {
+          "id": "a",
+          "text": "polymorphism"
+        },
+        {
+          "id": "b",
+          "text": "compilation"
+        },
+        {
+          "id": "c",
+          "text": "iteration"
+        },
+        {
+          "id": "d",
+          "text": "casting"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The version that runs is chosen by the object.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

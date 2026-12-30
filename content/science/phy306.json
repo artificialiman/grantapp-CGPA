@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy306",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Boltzmann's relation for the entropy is",
+      "options": [
+        {
+          "id": "a",
+          "text": "S = k ln W"
+        },
+        {
+          "id": "b",
+          "text": "S = kT"
+        },
+        {
+          "id": "c",
+          "text": "S = kW²"
+        },
+        {
+          "id": "d",
+          "text": "S = W/k"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "W is the number of microscopic arrangements.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The partition function is the sum over states of",
+      "options": [
+        {
+          "id": "a",
+          "text": "e^(E/kT)"
+        },
+        {
+          "id": "b",
+          "text": "E/kT"
+        },
+        {
+          "id": "c",
+          "text": "kT/E"
+        },
+        {
+          "id": "d",
+          "text": "e^(−E/kT)"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Energy, entropy and free energy all follow from it.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Two states differ in energy by kT. The ratio of upper to lower population is",
+      "options": [
+        {
+          "id": "a",
+          "text": "2.72"
+        },
+        {
+          "id": "b",
+          "text": "0.50"
+        },
+        {
+          "id": "c",
+          "text": "0.37"
+        },
+        {
+          "id": "d",
+          "text": "0.63"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The Boltzmann factor is e^(−kT/kT) = e⁻¹ = 0.37.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Particles that obey the Pauli principle follow",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bose-Einstein statistics"
+        },
+        {
+          "id": "b",
+          "text": "Fermi-Dirac statistics"
+        },
+        {
+          "id": "c",
+          "text": "no statistics"
+        },
+        {
+          "id": "d",
+          "text": "Maxwell-Boltzmann statistics only"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Electrons, protons and neutrons are examples.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "At absolute zero, electrons in a metal fill the levels up to the",
+      "options": [
+        {
+          "id": "a",
+          "text": "band gap"
+        },
+        {
+          "id": "b",
+          "text": "work function"
+        },
+        {
+          "id": "c",
+          "text": "Fermi energy"
+        },
+        {
+          "id": "d",
+          "text": "thermal energy kT"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It is a few electronvolts, far above kT at room temperature.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Photons are",
+      "options": [
+        {
+          "id": "a",
+          "text": "classical particles"
+        },
+        {
+          "id": "b",
+          "text": "fermions"
+        },
+        {
+          "id": "c",
+          "text": "charged"
+        },
+        {
+          "id": "d",
+          "text": "bosons"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Any number may share one state.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The power given out by a black body varies with absolute temperature to the power",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "This is Stefan's law, σT⁴.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Skin at 310 K gives out most strongly near (Wien's constant 2.9 × 10⁻³ m K)",
+      "options": [
+        {
+          "id": "a",
+          "text": "9.4 μm"
+        },
+        {
+          "id": "b",
+          "text": "500 nm"
+        },
+        {
+          "id": "c",
+          "text": "94 μm"
+        },
+        {
+          "id": "d",
+          "text": "0.94 μm"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "2.9 × 10⁻³/310. Thermal cameras work in this band.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The heat capacity at constant volume of one mole of a monatomic ideal gas is",
+      "options": [
+        {
+          "id": "a",
+          "text": "(3/2)R"
+        },
+        {
+          "id": "b",
+          "text": "3R"
+        },
+        {
+          "id": "c",
+          "text": "R"
+        },
+        {
+          "id": "d",
+          "text": "(5/2)R"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Three directions of motion with ½R each.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The classical theory of black body radiation failed at",
+      "options": [
+        {
+          "id": "a",
+          "text": "long wavelengths"
+        },
+        {
+          "id": "b",
+          "text": "short wavelengths"
+        },
+        {
+          "id": "c",
+          "text": "low temperature only"
+        },
+        {
+          "id": "d",
+          "text": "all wavelengths"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It predicted endless energy there. Planck's quanta removed the fault.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "In Bose-Einstein condensation, a large share of the particles",
+      "options": [
+        {
+          "id": "a",
+          "text": "breaks up"
+        },
+        {
+          "id": "b",
+          "text": "falls into the lowest state"
+        },
+        {
+          "id": "c",
+          "text": "moves faster"
+        },
+        {
+          "id": "d",
+          "text": "becomes charged"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It appears below a certain very low temperature.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "In free expansion of an ideal gas into a vacuum, its entropy",
+      "options": [
+        {
+          "id": "a",
+          "text": "falls"
+        },
+        {
+          "id": "b",
+          "text": "stays the same"
+        },
+        {
+          "id": "c",
+          "text": "becomes zero"
+        },
+        {
+          "id": "d",
+          "text": "rises"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The temperature does not change, but there are more places to be.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

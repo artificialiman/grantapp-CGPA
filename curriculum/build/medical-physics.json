@@ -2,9 +2,17 @@
  "department_slug": "medical-physics",
  "faculty_slug": "sciences",
  "faculty_name": "Sciences",
- "source": "NO undergraduate Medical Physics course list was found in any source read (UNN, Ritman, Khairun, FUMHSF and NUC pages searched 2026-10-30). Year 1 is the standard NUC CCMAS 100-level science core (GST plus science-year1) and is an ASSUMPTION for this programme, not a confirmed Medical Physics table. Years 2-4 are unresearched. The ten year-4 rows are the subject areas in the UNN Department of Physics and Astronomy Medical Physics list (physicsandastronomy.unn.edu.ng/?p=272), which carries PHY 620 to PHY 629 and is therefore a postgraduate (600-level) list; they are placed at year 4 with no code so the app has something to teach, and are DERIVED, not a verified B.Sc. structure.",
- "complete_years": [],
- "supersedes_placeholders": [],
+ "source": "NUC Core Curriculum and Minimum Academic Standards (CCMAS), Sciences, 2023, B.Sc. Medical Physics, printed pages 446 to 481 (copy read: https://ijbcoe.edu.ng/IJBCOE4/studmat/CCMAS-Sciences-2023.pdf). Five years, 150 units by UTME and 120 by direct entry. The national table has no chemistry in year 1; it is kept under the founder rule that every science department takes the CHM/PHY/MTH/BIO year-1 courses. PHY 510 is printed \"Nuclear and Particle Physics I\" but the contents under it are those of modern optics; the title is followed here. \"Fundamentals of Nuclear Physics\" stands for PHY 510 and \"Radiobiology\" for MPH 529. The electives are Grant App's additions (each university fills 30% of the programme itself) and come from the subject list of the UNN Department of Physics and Astronomy.",
+ "complete_years": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "supersedes_placeholders": [
+  "the provisional list of 2026-10-30"
+ ],
  "courses": [
   {
    "year": 1,
@@ -1085,6 +1093,98 @@
   },
   {
    "year": 1,
+   "code": "PHY103",
+   "name": "General Physics III",
+   "kind": "core",
+   "slug": "phy103",
+   "known_codes": "PHY103 (2), PHY113",
+   "aliases": [
+    {
+     "code": "PHY103",
+     "units": 2,
+     "source": "abe.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "PHY113",
+     "units": null,
+     "source": "ceet.mouau.edu.ng"
+    },
+    {
+     "code": "PHY103",
+     "units": 2,
+     "source": "eee.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "PHY103",
+     "units": 2,
+     "source": "mme.engineering.unilorin.edu.ng"
+    }
+   ],
+   "shared_with": [
+    "agricultural-and-bioresources-engineering",
+    "chemical-engineering",
+    "civil-engineering",
+    "electrical-and-electronic-engineering",
+    "mechanical-engineering",
+    "metallurgical-and-materials-engineering",
+    "petroleum-engineering"
+   ],
+   "general_name": "Introductory Heat, Thermodynamics, Waves and Optics",
+   "summary": "Temperature, heat transfer, gas laws, laws of thermodynamics, oscillations, wave motion, sound, light and optical instruments.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Data analysis",
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "PHY104",
+   "name": "General Physics IV",
+   "kind": "core",
+   "slug": "phy104",
+   "known_codes": "PHY104 (2), PHY124",
+   "aliases": [
+    {
+     "code": "PHY104",
+     "units": 2,
+     "source": "abe.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "PHY124",
+     "units": null,
+     "source": "ceet.mouau.edu.ng"
+    },
+    {
+     "code": "PHY104",
+     "units": 2,
+     "source": "mme.engineering.unilorin.edu.ng"
+    }
+   ],
+   "shared_with": [
+    "agricultural-and-bioresources-engineering",
+    "chemical-engineering",
+    "civil-engineering",
+    "electrical-and-electronic-engineering",
+    "mechanical-engineering",
+    "metallurgical-and-materials-engineering",
+    "petroleum-engineering"
+   ],
+   "general_name": "Introductory Modern Physics and Electronics",
+   "summary": "Atomic structure, quantum ideas, radioactivity, nuclear physics, relativity basics and introductory semiconductor electronics.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Data analysis"
+   ]
+  },
+  {
+   "year": 1,
    "code": "PHY107",
    "name": "General Practical Physics I",
    "kind": "core",
@@ -1255,6 +1355,64 @@
     "Laboratory technique",
     "Data analysis",
     "Professional communication"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "ANA211",
+   "name": "Systemic and Functional Anatomy",
+   "kind": "core",
+   "slug": "ana211",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Systemic and Functional Anatomy",
+   "summary": "Bones, joints, muscles, nervous, sensory, cardiovascular, respiratory, digestive and urogenital systems with their functions.",
+   "psychometric": [
+    "Memory and recall",
+    "Spatial reasoning"
+   ],
+   "industrial": [
+    "Clinical practice",
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "COS201",
+   "name": "Computer Programming I",
+   "kind": "core",
+   "slug": "cos201",
+   "known_codes": "COS201 (3), CSC201 (3)",
+   "aliases": [
+    {
+     "code": "COS201",
+     "units": 3,
+     "source": "computing.ui.edu.ng"
+    },
+    {
+     "code": "COS201",
+     "units": null,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "CSC201",
+     "units": 3,
+     "source": "khairun.edu.ng"
+    }
+   ],
+   "shared_with": [
+    "computer-science",
+    "cybersecurity"
+   ],
+   "general_name": "Introduction to Programming I",
+   "summary": "Variables, control structures, functions, arrays and structured programming in a high-level language.",
+   "psychometric": [
+    "Abstract and logical reasoning",
+    "Attention to detail"
+   ],
+   "industrial": [
+    "Programming"
    ]
   },
   {
@@ -1436,6 +1594,200 @@
    ]
   },
   {
+   "year": 2,
+   "code": "MTH202",
+   "name": "Elementary Differential Equations",
+   "kind": "core",
+   "slug": "mth202",
+   "known_codes": "MTH202 (2)",
+   "aliases": [
+    {
+     "code": "MTH202",
+     "units": 2,
+     "source": "computing.ui.edu.ng"
+    }
+   ],
+   "shared_with": [
+    "computer-science"
+   ],
+   "general_name": "Elementary Differential Equations",
+   "summary": "First- and second-order ordinary differential equations and Laplace transforms.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Data analysis"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PHY201",
+   "name": "Elementary Modern Physics",
+   "kind": "core",
+   "slug": "phy201",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Elementary Modern Physics",
+   "summary": "Relativity, photons, matter waves, the Bohr atom, uncertainty, X-rays and radioactivity.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PHY206",
+   "name": "Energy and Environment",
+   "kind": "core",
+   "slug": "phy206",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Energy and Environment",
+   "summary": "Energy sources, conversion and efficiency, greenhouse effect, renewable energy and pollution.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Critical judgement"
+   ],
+   "industrial": [
+    "Safety and regulatory compliance",
+    "Data analysis"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PHY207",
+   "name": "Experimental Physics III",
+   "kind": "core",
+   "slug": "phy207",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Experimental Physics III",
+   "summary": "Errors, graphs, mechanics and optics experiments.",
+   "psychometric": [
+    "Attention to detail",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Data analysis"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PHY208",
+   "name": "Experimental Physics IV",
+   "kind": "core",
+   "slug": "phy208",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Experimental Physics IV",
+   "summary": "Atomic constants, optics, circuits and counting experiments.",
+   "psychometric": [
+    "Attention to detail",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Data analysis"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PHY211",
+   "name": "Workshop Practice",
+   "kind": "core",
+   "slug": "phy211",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Workshop Practice",
+   "summary": "Safety, hand tools, machines, joining, materials and electronic parts.",
+   "psychometric": [
+    "Mechanical reasoning",
+    "Attention to detail"
+   ],
+   "industrial": [
+    "Workshop and manufacturing",
+    "Safety and regulatory compliance"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PHY213",
+   "name": "Classical Physics I",
+   "kind": "core",
+   "slug": "phy213",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Classical Physics I",
+   "summary": "Particle dynamics, central forces, rotating frames, rigid bodies and gyroscopes.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Research method"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PHY214",
+   "name": "Classical Physics II (Electrodynamics)",
+   "kind": "core",
+   "slug": "phy214",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Classical Physics II (Electrodynamics)",
+   "summary": "Potentials, gauge invariance, waves, radiation and scattering.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Research method"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "ANA301",
+   "name": "Neuroanatomy",
+   "kind": "core",
+   "slug": "ana301",
+   "known_codes": "ANA202",
+   "aliases": [
+    {
+     "code": "ANA202",
+     "units": null,
+     "source": "nuc.edu.ng"
+    }
+   ],
+   "shared_with": [
+    "human-medicine",
+    "nursing-science",
+    "pharmacy"
+   ],
+   "general_name": "Neuroanatomy: Central and Peripheral Nervous System",
+   "summary": "Brain, spinal cord, cranial and peripheral nerves, tracts and functional localisation with clinical correlations.",
+   "psychometric": [
+    "Memory and recall",
+    "Spatial reasoning",
+    "Attention to detail"
+   ],
+   "industrial": [
+    "Clinical practice"
+   ]
+  },
+  {
    "year": 3,
    "code": "ENT312",
    "name": "Venture Creation",
@@ -1594,31 +1946,234 @@
    ]
   },
   {
-   "year": 4,
-   "code": null,
-   "name": "Fundamentals of Nuclear Physics",
+   "year": 3,
+   "code": "MPH323",
+   "name": "Medical Physics Practical",
    "kind": "core",
-   "slug": "fundamentals-of-nuclear-physics",
+   "slug": "mph323",
    "known_codes": "",
    "aliases": [],
    "shared_with": [],
-   "general_name": "Fundamentals of Nuclear Physics",
-   "summary": "Nuclear structure, radioactive decay, half-life, binding energy and nuclear reactions.",
+   "general_name": "Medical Physics Practical",
+   "summary": "Quality tests of X-ray, CT, ultrasound and MRI units, and radiation measurement.",
    "psychometric": [
-    "Numerical reasoning",
-    "Abstract and logical reasoning",
-    "Memory and recall"
+    "Attention to detail",
+    "Mechanical reasoning"
    ],
    "industrial": [
     "Laboratory technique",
+    "Clinical practice",
+    "Safety and regulatory compliance"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "MPH326",
+   "name": "Medical Imaging",
+   "kind": "core",
+   "slug": "mph326",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Medical Imaging",
+   "summary": "X-ray, CT, emission tomography, ultrasound and MRI, with reconstruction and target volumes.",
+   "psychometric": [
+    "Spatial reasoning",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice",
     "Data analysis"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHY301",
+   "name": "Analytical Mechanics I",
+   "kind": "core",
+   "slug": "phy301",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Analytical Mechanics I",
+   "summary": "Lagrange's and Hamilton's equations, conservation laws and collisions.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Research method"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHY303",
+   "name": "Electromagnetism",
+   "kind": "core",
+   "slug": "phy303",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Electromagnetism",
+   "summary": "Maxwell's equations, boundary conditions, induction, alternating current and energy flow.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning",
+    "Spatial reasoning"
+   ],
+   "industrial": [
+    "Engineering and systems design"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHY304",
+   "name": "Electromagnetic Waves and Optics",
+   "kind": "core",
+   "slug": "phy304",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Electromagnetic Waves and Optics",
+   "summary": "Waves, interference, diffraction, polarisation, interferometers and lasers.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Spatial reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Engineering and systems design"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHY305",
+   "name": "Quantum Physics",
+   "kind": "core",
+   "slug": "phy305",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Quantum Physics",
+   "summary": "Wave functions, Schrodinger's equation, wells, tunnelling, the oscillator and hydrogen.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Research method"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHY306",
+   "name": "Statistical and Thermal Physics",
+   "kind": "core",
+   "slug": "phy306",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Statistical and Thermal Physics",
+   "summary": "Entropy, partition functions, quantum statistics and black body radiation.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Data analysis",
+    "Research method"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHY325",
+   "name": "Introduction to Special Theory of Relativity",
+   "kind": "core",
+   "slug": "phy325",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Introduction to Special Theory of Relativity",
+   "summary": "Lorentz transformation, time dilation, length contraction, four-vectors and relativistic energy.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Research method"
+   ]
+  },
+  {
+   "year": 4,
+   "code": "PHY401",
+   "name": "Quantum Mechanics I",
+   "kind": "core",
+   "slug": "phy401",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Quantum Mechanics I",
+   "summary": "State vectors, operators, angular momentum, spin and approximate methods.",
+   "psychometric": [
+    "Abstract and logical reasoning",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Research method"
+   ]
+  },
+  {
+   "year": 4,
+   "code": "PHY403",
+   "name": "Mathematical Methods in Physics I",
+   "kind": "core",
+   "slug": "phy403",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Mathematical Methods in Physics I",
+   "summary": "Vector calculus, linear algebra, special functions, Fourier and Laplace transforms.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Data analysis",
+    "Research method"
+   ]
+  },
+  {
+   "year": 4,
+   "code": "PHY499",
+   "name": "Industrial Training (SIWES)",
+   "kind": "core",
+   "slug": "phy499",
+   "known_codes": "CSC299 (3)",
+   "aliases": [
+    {
+     "code": "CSC299",
+     "units": 3,
+     "source": "khairun.edu.ng"
+    }
+   ],
+   "shared_with": [],
+   "general_name": "Industrial Training (SIWES)",
+   "summary": "A 24-week placement with a logbook, report and seminar.",
+   "psychometric": [
+    "Attention to detail",
+    "Critical judgement"
+   ],
+   "industrial": [
+    "Clinical practice",
+    "Professional communication",
+    "Professional ethics and law"
    ]
   },
   {
    "year": 4,
    "code": null,
    "name": "Medical Instrumentation",
-   "kind": "core",
+   "kind": "elective",
    "slug": "medical-instrumentation",
    "known_codes": "",
    "aliases": [],
@@ -1639,7 +2194,7 @@
    "year": 4,
    "code": null,
    "name": "Non-Ionizing Radiation",
-   "kind": "core",
+   "kind": "elective",
    "slug": "non-ionizing-radiation",
    "known_codes": "",
    "aliases": [],
@@ -1658,73 +2213,8 @@
   {
    "year": 4,
    "code": null,
-   "name": "Nuclear Application in Medicine, Industry and Research",
-   "kind": "core",
-   "slug": "nuclear-application-in-medicine-industry-and-research",
-   "known_codes": "",
-   "aliases": [],
-   "shared_with": [],
-   "general_name": "Nuclear Application in Medicine, Industry and Research",
-   "summary": "Radioisotopes in nuclear medicine, tracers, sterilisation, gauging and dating.",
-   "psychometric": [
-    "Verbal reasoning",
-    "Memory and recall"
-   ],
-   "industrial": [
-    "Clinical practice",
-    "Laboratory technique",
-    "Safety and regulatory compliance"
-   ]
-  },
-  {
-   "year": 4,
-   "code": null,
-   "name": "Physics of Diagnostic Radiology",
-   "kind": "core",
-   "slug": "physics-of-diagnostic-radiology",
-   "known_codes": "",
-   "aliases": [],
-   "shared_with": [],
-   "general_name": "Physics of Diagnostic Radiology",
-   "summary": "X-ray production, attenuation, image formation, contrast, CT, ultrasound and MRI principles.",
-   "psychometric": [
-    "Numerical reasoning",
-    "Abstract and logical reasoning",
-    "Spatial reasoning"
-   ],
-   "industrial": [
-    "Clinical practice",
-    "Laboratory technique",
-    "Data analysis"
-   ]
-  },
-  {
-   "year": 4,
-   "code": null,
-   "name": "Physics of Therapeutic Radiology",
-   "kind": "core",
-   "slug": "physics-of-therapeutic-radiology",
-   "known_codes": "",
-   "aliases": [],
-   "shared_with": [],
-   "general_name": "Physics of Therapeutic Radiology",
-   "summary": "Radiotherapy beams, depth dose, treatment planning, brachytherapy and quality assurance.",
-   "psychometric": [
-    "Numerical reasoning",
-    "Critical judgement",
-    "Attention to detail"
-   ],
-   "industrial": [
-    "Clinical practice",
-    "Safety and regulatory compliance",
-    "Data analysis"
-   ]
-  },
-  {
-   "year": 4,
-   "code": null,
    "name": "Physiology and Anatomy for Medical Physics",
-   "kind": "core",
+   "kind": "elective",
    "slug": "physiology-and-anatomy-for-medical-physics",
    "known_codes": "",
    "aliases": [],
@@ -1743,7 +2233,7 @@
    "year": 4,
    "code": null,
    "name": "Radiation Detection and Dosimetry",
-   "kind": "core",
+   "kind": "elective",
    "slug": "radiation-detection-and-dosimetry",
    "known_codes": "",
    "aliases": [],
@@ -1765,7 +2255,7 @@
    "year": 4,
    "code": null,
    "name": "Radiation Protection",
-   "kind": "core",
+   "kind": "elective",
    "slug": "radiation-protection",
    "known_codes": "",
    "aliases": [],
@@ -1784,7 +2274,157 @@
    ]
   },
   {
-   "year": 4,
+   "year": 5,
+   "code": null,
+   "name": "Fundamentals of Nuclear Physics",
+   "kind": "core",
+   "slug": "fundamentals-of-nuclear-physics",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Fundamentals of Nuclear Physics",
+   "summary": "Nuclear structure, radioactive decay, half-life, binding energy and nuclear reactions.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning",
+    "Memory and recall"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Data analysis"
+   ]
+  },
+  {
+   "year": 5,
+   "code": "MPH525",
+   "name": "Applications Software and Programming for Medical Physics",
+   "kind": "core",
+   "slug": "mph525",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Applications Software and Programming for Medical Physics",
+   "summary": "Medical image files, processing, segmentation, dose software and short scripts.",
+   "psychometric": [
+    "Abstract and logical reasoning",
+    "Attention to detail"
+   ],
+   "industrial": [
+    "Programming",
+    "Data analysis"
+   ]
+  },
+  {
+   "year": 5,
+   "code": "MPH555",
+   "name": "Research Project",
+   "kind": "core",
+   "slug": "mph555",
+   "known_codes": "ACS412 (6), BCH406 (6), MCB499, MLS504",
+   "aliases": [
+    {
+     "code": "ACS412",
+     "units": 6,
+     "source": "dominionuniversity.edu.ng"
+    },
+    {
+     "code": "BCH406",
+     "units": 6,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "MLS504",
+     "units": null,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "MCB499",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    }
+   ],
+   "shared_with": [
+    "biochemistry",
+    "insurance",
+    "medical-laboratory-science",
+    "microbiology"
+   ],
+   "general_name": "Undergraduate Research Project",
+   "summary": "Independent supervised research with data collection, analysis, thesis and defence.",
+   "psychometric": [
+    "Critical judgement",
+    "Abstract and logical reasoning",
+    "Attention to detail"
+   ],
+   "industrial": [
+    "Research method",
+    "Data analysis",
+    "Professional communication"
+   ]
+  },
+  {
+   "year": 5,
+   "code": "PHY514",
+   "name": "Biophysics I",
+   "kind": "core",
+   "slug": "phy514",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Biophysics I",
+   "summary": "Membranes, transport, nerve signals, enzyme kinetics and biomolecules.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Memory and recall"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Research method"
+   ]
+  },
+  {
+   "year": 5,
+   "code": "PHY518",
+   "name": "Atomic and Molecular Spectroscopy",
+   "kind": "core",
+   "slug": "phy518",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Atomic and Molecular Spectroscopy",
+   "summary": "Atomic and molecular spectra, X-ray diffraction, NMR, ESR and the Mossbauer effect.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Data analysis"
+   ]
+  },
+  {
+   "year": 5,
+   "code": "PHY530",
+   "name": "Medical Nuclear Physics",
+   "kind": "core",
+   "slug": "phy530",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Medical Nuclear Physics",
+   "summary": "Radionuclide production, tracers, interactions, reactors, protection and dosimeters.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Memory and recall"
+   ],
+   "industrial": [
+    "Clinical practice",
+    "Laboratory technique",
+    "Safety and regulatory compliance"
+   ]
+  },
+  {
+   "year": 5,
    "code": null,
    "name": "Radiobiology",
    "kind": "core",
@@ -1801,6 +2441,71 @@
    "industrial": [
     "Clinical practice",
     "Research method"
+   ]
+  },
+  {
+   "year": 5,
+   "code": null,
+   "name": "Nuclear Application in Medicine, Industry and Research",
+   "kind": "elective",
+   "slug": "nuclear-application-in-medicine-industry-and-research",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Nuclear Application in Medicine, Industry and Research",
+   "summary": "Radioisotopes in nuclear medicine, tracers, sterilisation, gauging and dating.",
+   "psychometric": [
+    "Verbal reasoning",
+    "Memory and recall"
+   ],
+   "industrial": [
+    "Clinical practice",
+    "Laboratory technique",
+    "Safety and regulatory compliance"
+   ]
+  },
+  {
+   "year": 5,
+   "code": null,
+   "name": "Physics of Diagnostic Radiology",
+   "kind": "elective",
+   "slug": "physics-of-diagnostic-radiology",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Physics of Diagnostic Radiology",
+   "summary": "X-ray production, attenuation, image formation, contrast, CT, ultrasound and MRI principles.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning",
+    "Spatial reasoning"
+   ],
+   "industrial": [
+    "Clinical practice",
+    "Laboratory technique",
+    "Data analysis"
+   ]
+  },
+  {
+   "year": 5,
+   "code": null,
+   "name": "Physics of Therapeutic Radiology",
+   "kind": "elective",
+   "slug": "physics-of-therapeutic-radiology",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Physics of Therapeutic Radiology",
+   "summary": "Radiotherapy beams, depth dose, treatment planning, brachytherapy and quality assurance.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Critical judgement",
+    "Attention to detail"
+   ],
+   "industrial": [
+    "Clinical practice",
+    "Safety and regulatory compliance",
+    "Data analysis"
    ]
   }
  ]

@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy214",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The magnetic field can always be written as the curl of a vector potential because",
+      "options": [
+        {
+          "id": "a",
+          "text": "div B = 0"
+        },
+        {
+          "id": "b",
+          "text": "B is constant"
+        },
+        {
+          "id": "c",
+          "text": "div E = 0"
+        },
+        {
+          "id": "d",
+          "text": "curl B = 0"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It expresses the absence of single magnetic poles.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "A gauge change A → A + ∇χ, φ → φ − ∂χ/∂t leaves unchanged",
+      "options": [
+        {
+          "id": "a",
+          "text": "the potentials"
+        },
+        {
+          "id": "b",
+          "text": "the fields E and B"
+        },
+        {
+          "id": "c",
+          "text": "the charge only"
+        },
+        {
+          "id": "d",
+          "text": "the function χ"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The curl of a gradient is zero.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "In a region with no charge the electrostatic potential obeys",
+      "options": [
+        {
+          "id": "a",
+          "text": "Laplace's equation"
+        },
+        {
+          "id": "b",
+          "text": "the diffusion equation"
+        },
+        {
+          "id": "c",
+          "text": "Poisson's equation with a source"
+        },
+        {
+          "id": "d",
+          "text": "the wave equation"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "∇²V = 0. With charge it is ∇²V = −ρ/ε₀.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The term that Maxwell added to Ampère's law is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "magnetic charge"
+        },
+        {
+          "id": "b",
+          "text": "eddy current"
+        },
+        {
+          "id": "c",
+          "text": "conduction current"
+        },
+        {
+          "id": "d",
+          "text": "displacement current"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It is ε₀∂E/∂t, and it makes waves possible.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The speed of electromagnetic waves in empty space equals",
+      "options": [
+        {
+          "id": "a",
+          "text": "√(μ₀ε₀)"
+        },
+        {
+          "id": "b",
+          "text": "1/√(μ₀ε₀)"
+        },
+        {
+          "id": "c",
+          "text": "√(μ₀/ε₀)"
+        },
+        {
+          "id": "d",
+          "text": "μ₀ε₀"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "√(μ₀/ε₀) is the impedance of space, 377 Ω.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "A charge gives out electromagnetic radiation when it",
+      "options": [
+        {
+          "id": "a",
+          "text": "is at rest"
+        },
+        {
+          "id": "b",
+          "text": "moves at a steady velocity"
+        },
+        {
+          "id": "c",
+          "text": "accelerates"
+        },
+        {
+          "id": "d",
+          "text": "is neutral"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The power goes as the square of the acceleration.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Electrons stopped suddenly in a metal target give X-rays called",
+      "options": [
+        {
+          "id": "a",
+          "text": "thermal radiation"
+        },
+        {
+          "id": "b",
+          "text": "Cherenkov light"
+        },
+        {
+          "id": "c",
+          "text": "bremsstrahlung"
+        },
+        {
+          "id": "d",
+          "text": "Rayleigh radiation"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The name means braking radiation.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Rayleigh scattering varies with wavelength as",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/λ⁴"
+        },
+        {
+          "id": "b",
+          "text": "λ⁴"
+        },
+        {
+          "id": "c",
+          "text": "1/λ²"
+        },
+        {
+          "id": "d",
+          "text": "1/λ"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Blue is scattered about 5 times as much as red, so the sky is blue.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Thomson scattering is the scattering of low-energy radiation by",
+      "options": [
+        {
+          "id": "a",
+          "text": "neutrons"
+        },
+        {
+          "id": "b",
+          "text": "free electrons"
+        },
+        {
+          "id": "c",
+          "text": "nuclei only"
+        },
+        {
+          "id": "d",
+          "text": "dust"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It does not change the wavelength. At higher energy it becomes Compton scattering.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The retarded potential at a point uses the charge as it was",
+      "options": [
+        {
+          "id": "a",
+          "text": "at a later time"
+        },
+        {
+          "id": "b",
+          "text": "averaged over all time"
+        },
+        {
+          "id": "c",
+          "text": "at the present time"
+        },
+        {
+          "id": "d",
+          "text": "at an earlier time r/c before"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "News of a change travels at the speed of light.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "A far-off small antenna sends no power along",
+      "options": [
+        {
+          "id": "a",
+          "text": "the ground"
+        },
+        {
+          "id": "b",
+          "text": "any direction"
+        },
+        {
+          "id": "c",
+          "text": "its own axis"
+        },
+        {
+          "id": "d",
+          "text": "its middle plane"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The pattern goes as sin²θ from the axis.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Which quantity is the same for all observers in steady relative motion?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Magnetic field"
+        },
+        {
+          "id": "b",
+          "text": "Current density"
+        },
+        {
+          "id": "c",
+          "text": "Electric field"
+        },
+        {
+          "id": "d",
+          "text": "Electric charge"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Fields mix into one another, but charge does not change.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

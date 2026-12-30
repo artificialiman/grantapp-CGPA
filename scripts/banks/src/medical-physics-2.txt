@@ -1,0 +1,128 @@
+@science/cos201 medical-physics
+In Java, a class is best described as | a plan from which objects are made | a value stored in memory | a loop | a file of data | An object is one item built from the plan, with its own values. | L E 1
+Which loop always runs its body at least once? | do … while | while | for | for each | Its test comes after the body. | C P 1
+After int x = 7 / 2; in Java, x holds | 3 | 3.5 | 4 | 0 | Dividing two integers drops the fraction. | L P 2
+An array is declared as int[] a = new int[5]. Its last valid index is | 4 | 5 | 6 | 1 | Counting starts at 0. Using a[5] stops the program with an error. | C P 1
+A method that calls itself must have | a case that stops the calls | a loop inside it | no parameters | a static variable | Without it the call stack fills and the program fails. | L P 2
+The factorial method f(n) = n × f(n − 1), with f(0) = 1, gives f(4) as | 24 | 10 | 12 | 120 | The calls unwind as 4 × 3 × 2 × 1 × f(0), and f(0) = 1. | M P 1
+Binary search needs a list that is | sorted | short | of whole numbers only | without repeats | It throws away half of the list at every step because it knows the order. | L P 1
+The most comparisons that binary search needs in a sorted list of 1000 items is about | 10 | 1000 | 500 | 100 | Each step halves the list, and 2¹⁰ = 1024 is just above 1000. | M M 2
+Bubble sort works by | swapping neighbours that are out of order | picking a pivot | halving the list | joining sorted halves | Each pass moves the largest remaining item to its place. | C P 1
+Keeping fields private and giving methods to reach them is called | encapsulation | inheritance | recursion | overloading | The class can then refuse a bad value, such as a negative dose. | L C 2
+class Scan extends Image means that Scan | inherits the features of Image | contains one Image | is a copy with no changes | cannot add methods | This is inheritance. The child may add methods or replace some. | L P 2
+The same method name works differently for objects of different classes. This is | polymorphism | compilation | iteration | casting | The version that runs is chosen by the object. | C E 2
+@science/mth202 medical-physics
+The order of the equation y″ + 3(y′)⁴ = x is | 2 | 4 | 1 | 3 | Order is the highest derivative. The fourth power sits on a lower derivative and does not count. | C E 1
+The solution of dy/dx = ky with y(0) = y₀ is | y = y₀eᵏˣ | y = y₀ + kx | y = kxy₀ | y = y₀xᵏ | Separate to get dy/y = k dx. With k negative it is radioactive decay. | M M 1
+The integrating factor of dy/dx + 2y = x is | e²ˣ | e⁻²ˣ | x² | 2x | It is e raised to ∫2 dx. | M M 2
+The equation M dx + N dy = 0 is exact when | ∂M/∂y = ∂N/∂x | ∂M/∂x = ∂N/∂y | M = N | M + N = 0 | It is then the total differential of one function. | L M 2
+The general solution of y″ − 5y′ + 6y = 0 is | Ae²ˣ + Be³ˣ | Ae⁻²ˣ + Be⁻³ˣ | (A + Bx)e²ˣ | A cos 2x + B sin 3x | m² − 5m + 6 = 0 gives m = 2 and 3. | M M 2
+The general solution of y″ + 9y = 0 is | A cos 3x + B sin 3x | Ae³ˣ + Be⁻³ˣ | A cos 9x + B sin 9x | (A + Bx)e³ˣ | m² = −9, so m = ±3i. This is simple harmonic motion. | M M 2
+When the auxiliary equation has the repeated root m = 4, the general solution is | (A + Bx)e⁴ˣ | Ae⁴ˣ + Be⁴ˣ | Ae⁴ˣ + Be⁻⁴ˣ | A cos 4x + B sin 4x | A second, independent solution is needed, and x e⁴ˣ supplies it. | L M 2
+A trial particular integral for y″ + y = 3e²ˣ is | Ce²ˣ | Cx e²ˣ | C cos 2x | Cx² | Putting it in gives 4C + C = 3, so C = 3/5. | M M 2
+A substance halves every 6 hours. The fraction left after 24 hours is | 1/16 | 1/4 | 1/8 | 1/12 | Four half-lives give (1/2)⁴. | M M 1
+A body cools by dT/dt = −k(T − 25). As time goes on its temperature tends to | 25 | 0 | k | minus infinity | The rate becomes zero only at T = 25. | L M 1
+The Laplace transform of eᵃᵗ is | 1/(s − a) | 1/(s + a) | a/s | s/(s² + a²) | It holds for s greater than a. | M M 2
+In a damped oscillator y″ + 2by′ + ω²y = 0, critical damping needs | b = ω | b = 0 | b < ω | b = 2ω | The roots −b ± √(b² − ω²) are then equal, and the body returns fastest without swinging. | M M 3
+@science/ana211 medical-physics
+A person in the anatomical position stands with palms | facing forward | facing backward | facing the thighs | on the hips | Directions such as medial and anterior are always named from this position. | C E 1
+The plane that divides the body into left and right parts is the | sagittal plane | coronal plane | transverse plane | oblique plane | Axial CT slices lie in the transverse plane. | C A 1
+The wrist is described as being … to the elbow. | distal | proximal | superior | medial | Distal means farther from the trunk along a limb. | C E 1
+The shoulder joint is a | ball and socket joint | hinge joint | pivot joint | fixed joint | It moves in all directions and so is easily dislocated. | C E 1
+The normal number of cervical vertebrae is | 7 | 12 | 5 | 8 | There are 7 cervical, 12 thoracic and 5 lumbar vertebrae, but 8 pairs of cervical nerves. | C E 1
+Muscle that is striated and works without conscious control is | cardiac muscle | skeletal muscle | smooth muscle | voluntary muscle | Skeletal muscle is striated and voluntary. Smooth muscle has no stripes. | C E 1
+Blood returning from the body enters the heart at the | right atrium | left atrium | right ventricle | left ventricle | It then goes to the right ventricle and the lungs. | C E 1
+The wall of the left ventricle is the thickest because it | pumps against the pressure of the whole body | holds more blood | receives blood first | has no valve | The lungs offer far less resistance. | L E 2
+The main muscle of breathing is the | diaphragm | pectoralis major | trapezius | rectus abdominis | It flattens when it contracts. The phrenic nerve, C3 to C5, supplies it. | C E 1
+On a chest radiograph, the right half of the diaphragm is usually higher because of the | liver | stomach | spleen | right kidney | It lies just under it. | L A 2
+The part of the eye that holds the light-sensitive cells is the | retina | cornea | lens | iris | Rods work in dim light and cones see colour. | C E 1
+The structure that carries urine from the kidney to the bladder is the | ureter | urethra | renal pelvis | vas deferens | The urethra carries it from the bladder to the outside. | C E 1
+@science/phy201 medical-physics
+A particle moves at 0.6c. Its Lorentz factor is | 1.25 | 1.67 | 0.8 | 1.36 | 1/√(1 − 0.36) = 1/0.8. | M M 2
+The rest energy of an electron is about | 0.511 MeV | 938 MeV | 13.6 eV | 1.02 MeV | 1.02 MeV is the least energy for making an electron and a positron. | C E 1
+Light of 250 nm falls on a metal of work function 3.0 eV (hc = 1240 eV nm). The greatest energy of the electrons is | 1.96 eV | 4.96 eV | 7.96 eV | 3.0 eV | The photon has 1240/250 = 4.96 eV. | M M 2
+In the photoelectric effect, brighter light of the same colour gives | more electrons each second | faster electrons | a lower work function | a longer delay | The energy of each electron depends on the frequency. | L E 1
+In Compton scattering, the scattered photon has | a longer wavelength | a shorter wavelength | the same wavelength | a higher speed | It gives energy to the electron. The shift at 90° is 0.00243 nm. | L E 2
+The de Broglie wavelength of a particle is | h/p | hp | p/h | h/E | Electron microscopes use the short wavelength of fast electrons. | C E 1
+An electron is sped up through 100 V. Its wavelength is about | 0.123 nm | 1.23 nm | 12.3 nm | 0.0123 nm | For an electron λ = 1.226/√V nm, and √100 = 10. | M M 3
+In the Bohr model of hydrogen the energy of the level n = 2 is | −3.4 eV | −13.6 eV | −6.8 eV | −1.51 eV | The levels are Eₙ = −13.6/n² eV, and 13.6/4 = 3.4. | M M 1
+The photon given out when hydrogen falls from n = 3 to n = 2 has energy | 1.89 eV | 3.4 eV | 12.1 eV | 10.2 eV | 3.40 − 1.51. It is the red line at 656 nm. | M M 2
+The uncertainty principle says that | position and momentum cannot both be exact together | instruments always have faults | energy is never conserved | electrons have no mass | The limit is Δx Δp ≥ ħ/2, and better tools do not remove it. | L E 2
+An X-ray tube works at 80 kV. The shortest wavelength it gives is about | 0.0155 nm | 0.155 nm | 1.55 nm | 0.080 nm | All the energy goes to one photon: λ = 1240/80 000 nm. | M M 2
+Characteristic X-rays are produced when | an outer electron fills a gap in an inner shell | an electron is slowed by a nucleus | a nucleus decays | a photon is scattered | Slowing gives the continuous part, called bremsstrahlung. | L E 2
+@science/phy206 medical-physics
+Which of these is a non-renewable source of energy? | Natural gas | Wind | Sunlight | Falling water | It took millions of years to form. | C E 1
+The greenhouse effect works because gases such as carbon dioxide | absorb the infrared given out by the Earth | block sunlight from coming in | destroy ozone | reflect sound | Sunlight passes in. Part of the heat going out is held back. | L E 1
+A petrol engine turns 30 MJ of 100 MJ of fuel energy into work. Its efficiency is | 30% | 70% | 3.3% | 130% | The other 70 MJ leaves as heat. | M M 1
+The power in a wind is proportional to its speed raised to the power | 3 | 1 | 2 | 4 | A wind twice as fast carries eight times the power, so the site matters most. | M E 2
+Water falls 50 m at 20 m³/s through a turbine of 90% efficiency (g = 9.8 m/s²). The output is about | 8.8 MW | 9.8 MW | 0.88 MW | 88 MW | ρQgh = 1000 × 20 × 9.8 × 50 = 9.8 MW, then × 0.9. | M M 3
+A panel of 2 m² and 18% efficiency in sunlight of 1000 W/m² gives | 360 W | 180 W | 2000 W | 36 W | Power = efficiency × sunlight × area = 0.18 × 1000 × 2 = 360 W. | M M 1
+In nuclear fission the energy comes from | the mass lost when a heavy nucleus splits | burning uranium in air | electrons changing shells | joining light nuclei | Joining light nuclei is fusion, as in the Sun. | L E 1
+The rods that absorb neutrons in a reactor are the | control rods | fuel rods | moderator rods | coolant tubes | The moderator slows neutrons. It does not remove them. | C E 1
+Thermal pollution of a river harms fish mainly because warm water | holds less dissolved oxygen | is more salty | is acidic | blocks light | Power stations return cooling water at a higher temperature. | L E 2
+Tides are caused mainly by | the gravity of the Moon | wind | the heat of the Sun | earthquakes | The Sun's gravity adds a smaller part. | C E 1
+Burning biofuel is called nearly carbon-neutral because | the plant took in that carbon dioxide while growing | it gives no carbon dioxide | it gives no heat | its smoke has no soot | Fuel used in farming and transport still adds some. | L E 2
+Acid rain is caused mainly by | sulphur dioxide and nitrogen oxides | carbon monoxide | methane | ozone | They come from coal, oil and hot engines and form strong acids in cloud water. | C E 1
+@science/phy207 medical-physics
+A graph is drawn to find a constant. The slope should be read from | two points far apart on the line | two plotted readings close together | the first and last readings | the origin only | A wide triangle makes the reading error small. | P P 1
+Five readings are 2.0, 2.1, 1.9, 2.0 and 2.0 s. The mean is | 2.0 s | 2.1 s | 1.9 s | 10.0 s | The sum of the readings is 10.0 s, and 10.0/5 = 2.0 s. | S M 1
+The error in the mean of n repeated readings falls in proportion to | 1/√n | 1/n | n | 1/n² | Four times as many readings halve it. | S M 2
+Density is found from m = 50.0 ± 0.5 g and V = 20.0 ± 0.4 cm³. The largest percentage error is | 3% | 2% | 1% | 0.9% | For a quotient the largest errors add: 0.5/50 + 0.4/20 = 1% + 2%. | S M 2
+To make y = axⁿ a straight line, plot | log y against log x | y against x | log y against x | y against 1/x | log y = n log x + log a, so the slope is n. | L M 2
+A block just slides when a board is tilted to 30°. The coefficient of static friction is | 0.58 | 0.50 | 0.87 | 1.73 | At the point of sliding mg sin θ = μmg cos θ, so μ = tan 30° = 0.58. | M M 2
+A flywheel's moment of inertia is found by a falling mass. The energy lost by the mass goes into | motion of both bodies and work against friction | heat only | motion of the flywheel only | sound | Leaving out friction makes the result too large. | L P 2
+The period of a compound pendulum is least when the distance from the pivot to the centre of mass equals the | radius of gyration | full length | half length | thickness | At that distance T = 2π√(2k/g). | L M 3
+Refractive index is found from the angle of minimum deviation D of a 60° prism. For D = 40° it is | 1.53 | 1.33 | 1.45 | 1.29 | sin 50°/sin 30° = 0.766/0.5. | M M 3
+A systematic error is one that | shifts every reading the same way | changes at random | goes away on averaging | is always small | A zero error is an example. Repeating does not reveal it. | L E 1
+A reading that lies far from all others should first be | checked and repeated | left out without a note | averaged in silently | changed to fit | The report must say what was done with it. | P C 1
+@science/phy208 medical-physics
+The charge-to-mass ratio of the electron is found by | bending a beam in known fields | weighing electrons | heating a wire | counting photons | The radius of the path gives e/m = 2V/B²r². | L P 2
+In Millikan's experiment, all charges measured were | whole multiples of one value | equal | zero | negative only | The value is 1.6 × 10⁻¹⁹ C. | L E 1
+A plot of stopping voltage against frequency for a metal has slope | h/e | h | e/h | work function | The line meets the frequency axis at the threshold. | M A 2
+A capacitor discharges through a resistor. After one time constant, the voltage left is about | 37% | 63% | 50% | 10% | V = V₀e^(−t/RC), and at t = RC this is e⁻¹ = 0.368 of the start. | M M 1
+R = 100 kΩ and C = 10 μF. The time constant is | 1 s | 10 s | 0.1 s | 100 s | RC = 10⁵ Ω × 10⁻⁵ F = 1 s, the time to fall to 37%. | M M 1
+In the ln V against t graph of a discharge the slope is | −1/RC | RC | −RC | 1/R | ln V = ln V₀ − t/RC. | M A 2
+A diffraction grating has 500 lines per mm. Its spacing is | 2 × 10⁻⁶ m | 5 × 10⁻⁴ m | 2 × 10⁻³ m | 5 × 10⁻⁶ m | The spacing is 1 mm divided by 500, which is 0.002 mm. | M M 1
+With that grating, light of 600 nm gives its first order at about | 17.5° | 30° | 36.9° | 3° | sin θ = 600 × 10⁻⁹/2 × 10⁻⁶ = 0.30. | M M 2
+A counter gives 400 counts in one minute. The likely statistical error is about | 20 | 40 | 200 | 4 | It is √400, which is 5%. | S M 2
+Background counts are measured so that they can be | subtracted from each reading | added to each reading | used in place of the source | ignored | Rocks, cosmic rays and the building all add counts. | P P 1
+The Newton's rings pattern is dark at the centre by reflected light because | one reflection reverses the phase | no light reaches it | glass absorbs it | the gap there is large | The gap is zero, but reflection at the denser glass adds half a wavelength. | L A 3
+@science/phy211 medical-physics
+Before a machine is cleaned or repaired, the first step is to | switch off and isolate the supply | wear gloves | oil the parts | call a helper | A lock or tag stops another person from switching it on. | P P 1
+A fire on live electrical equipment is fought with | a carbon dioxide extinguisher | water | foam | a wet blanket | Water and foam conduct. | P P 1
+The tool used to cut an internal thread is a | tap | die | reamer | file | A die cuts the thread on the outside of a rod. | C E 1
+A reamer is used to | finish a hole to an exact size | start a hole | cut a thread | mark a line | The hole is first drilled slightly too small. | C P 2
+Lathe work is best described as | the workpiece turns while the tool moves | the tool turns while the work is fixed | both stay fixed | the work is pressed into a die | In milling it is the cutter that turns. | L A 1
+Solder joins metals without melting them because it | has a lower melting point than the metals | is a glue | reacts with air | is harder than copper | In welding the parts themselves melt. | L E 1
+Lead is used to shield X-rays because of its | high density and atomic number | low cost and softness | shine | low melting point | Its many electrons absorb photons well. | L E 1
+Heating steel and quenching it in water makes it | harder but more brittle | softer | lighter | rust-proof | Tempering then takes away part of the brittleness. | L E 2
+A multimeter that measures resistance must be used with the circuit | switched off | switched on | under load | earthed twice | The meter sends its own small current. | P P 1
+A resistor marked brown, black, red has a value of | 1 kΩ | 102 Ω | 100 Ω | 10 kΩ | 1, 0, then two zeros. | C P 1
+Which part passes current mostly in one direction? | Diode | Resistor | Capacitor | Inductor | Rectifiers are built from it. | C E 1
+A plastic that can be softened again by heat is a | thermoplastic | thermosetting plastic | ceramic | rubber | Bakelite sets once and only chars when reheated. | C E 1
+@science/phy213 medical-physics
+A force is conservative if the work it does | depends only on the end points | depends on the path | is always positive | is always zero | Gravity is an example and friction is not. | L E 1
+The force from the potential energy U(x) = ½kx² is | −kx | kx | ½kx | −½kx² | Force is minus the slope of the potential energy: F = −dU/dx = −kx. | M M 1
+Under any central force, the quantity always conserved is | angular momentum | linear momentum | speed | kinetic energy | The force has no moment about the centre, so the motion stays in one plane. | L E 2
+Kepler's second law, equal areas in equal times, follows from the conservation of | angular momentum | energy | mass | linear momentum | The rate of sweeping area is dA/dt = L/2m, constant when L is constant. | L E 2
+A planet in an elliptical orbit moves fastest | when it is nearest the Sun | when it is farthest | at the ends of the short axis | everywhere the same | Lower potential energy there means more kinetic energy. | L A 1
+A satellite's total energy in a circular orbit of radius r is | −GMm/2r | −GMm/r | GMm/2r | zero | Kinetic energy is GMm/2r and potential energy is −GMm/r. | M M 3
+The Coriolis force on a moving body appears because | the observer's frame rotates | gravity changes with height | air resists it | the body has charge | It is 2mv × ω and is zero for a body at rest in the frame. | L E 2
+A rod of mass M and length L has moment of inertia about its end of | ML²/3 | ML²/12 | ML²/2 | ML² | About the centre it is ML²/12. Add M(L/2)². | M M 2
+The gyroscope does not fall over at once because the torque of its weight | changes the direction of its angular momentum | is zero | is cancelled by friction | stops its spin | The axis moves round slowly. This is precession. | L A 3
+The rate of precession of a top of spin angular momentum L is | Mgr/L | L/Mgr | MgrL | Mg/L | Protons in a magnet precess by the same kind of rule, which is the basis of MRI. | M M 3
+Two equal masses collide elastically head-on, with one at rest. After the collision they | exchange velocities | move on together | both stop | bounce back equally | Both momentum and kinetic energy are kept. | L M 2
+A rocket gains speed because | gases are pushed out backward | the air pushes it | its weight falls to zero | its fuel is hot | It works in empty space. Δv = u ln(m₀/m). | L E 1
+@science/phy214 medical-physics
+The magnetic field can always be written as the curl of a vector potential because | div B = 0 | curl B = 0 | div E = 0 | B is constant | It expresses the absence of single magnetic poles. | L M 2
+A gauge change A → A + ∇χ, φ → φ − ∂χ/∂t leaves unchanged | the fields E and B | the potentials | the charge only | the function χ | The curl of a gradient is zero. | L M 3
+In a region with no charge the electrostatic potential obeys | Laplace's equation | Poisson's equation with a source | the wave equation | the diffusion equation | ∇²V = 0. With charge it is ∇²V = −ρ/ε₀. | C E 1
+The term that Maxwell added to Ampère's law is the | displacement current | conduction current | eddy current | magnetic charge | It is ε₀∂E/∂t, and it makes waves possible. | C E 1
+The speed of electromagnetic waves in empty space equals | 1/√(μ₀ε₀) | √(μ₀ε₀) | μ₀ε₀ | √(μ₀/ε₀) | √(μ₀/ε₀) is the impedance of space, 377 Ω. | M M 2
+A charge gives out electromagnetic radiation when it | accelerates | moves at a steady velocity | is at rest | is neutral | The power goes as the square of the acceleration. | L E 1
+Electrons stopped suddenly in a metal target give X-rays called | bremsstrahlung | Rayleigh radiation | thermal radiation | Cherenkov light | The name means braking radiation. | C E 1
+Rayleigh scattering varies with wavelength as | 1/λ⁴ | 1/λ² | λ⁴ | 1/λ | Blue is scattered about 5 times as much as red, so the sky is blue. | M E 2
+Thomson scattering is the scattering of low-energy radiation by | free electrons | nuclei only | dust | neutrons | It does not change the wavelength. At higher energy it becomes Compton scattering. | C E 2
+The retarded potential at a point uses the charge as it was | at an earlier time r/c before | at the present time | at a later time | averaged over all time | News of a change travels at the speed of light. | L M 3
+A far-off small antenna sends no power along | its own axis | its middle plane | any direction | the ground | The pattern goes as sin²θ from the axis. | L A 3
+Which quantity is the same for all observers in steady relative motion? | Electric charge | Electric field | Magnetic field | Current density | Fields mix into one another, but charge does not change. | L E 2

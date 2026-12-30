@@ -1,0 +1,361 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy107",
+  "department_slugs": [
+    "*"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "A student measures the period of a pendulum by timing 20 swings and dividing by 20. This mainly reduces",
+      "options": [
+        {
+          "id": "a",
+          "text": "the zero error of the clock"
+        },
+        {
+          "id": "b",
+          "text": "air resistance"
+        },
+        {
+          "id": "c",
+          "text": "the effect of reaction time"
+        },
+        {
+          "id": "d",
+          "text": "the mass of the bob"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The same reaction error is shared over 20 swings.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Vernier calipers read 2.34 cm, and 0.02 cm when the jaws are closed. The correct length is",
+      "options": [
+        {
+          "id": "a",
+          "text": "2.30 cm"
+        },
+        {
+          "id": "b",
+          "text": "2.32 cm"
+        },
+        {
+          "id": "c",
+          "text": "2.34 cm"
+        },
+        {
+          "id": "d",
+          "text": "2.36 cm"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "A positive zero error is subtracted.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A graph of T² against L for a simple pendulum is a straight line of slope",
+      "options": [
+        {
+          "id": "a",
+          "text": "2π/√g"
+        },
+        {
+          "id": "b",
+          "text": "4π²/g"
+        },
+        {
+          "id": "c",
+          "text": "g/4π²"
+        },
+        {
+          "id": "d",
+          "text": "√(L/g)"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Squaring the period gives T² = 4π²L/g, so 4π²/g multiplies L.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "In that experiment the slope is 4.03 s²/m. The value of g is",
+      "options": [
+        {
+          "id": "a",
+          "text": "9.80 m/s²"
+        },
+        {
+          "id": "b",
+          "text": "4.03 m/s²"
+        },
+        {
+          "id": "c",
+          "text": "9.18 m/s²"
+        },
+        {
+          "id": "d",
+          "text": "40.3 m/s²"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "g = 4π²/slope = 39.48/4.03.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The length and width of a plate are measured with errors of 1% and 2%. The greatest error in its area is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.5%"
+        },
+        {
+          "id": "b",
+          "text": "1.5%"
+        },
+        {
+          "id": "c",
+          "text": "2%"
+        },
+        {
+          "id": "d",
+          "text": "3%"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "For a product, percentage errors add.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "A micrometer screw gauge is best for measuring the",
+      "options": [
+        {
+          "id": "a",
+          "text": "length of a table"
+        },
+        {
+          "id": "b",
+          "text": "depth of a beaker"
+        },
+        {
+          "id": "c",
+          "text": "inside diameter of a pipe"
+        },
+        {
+          "id": "d",
+          "text": "diameter of a thin wire"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It reads to 0.01 mm. The vernier has jaws for inside diameters.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Parallax error is avoided by",
+      "options": [
+        {
+          "id": "a",
+          "text": "reading with the eye directly in front of the mark"
+        },
+        {
+          "id": "b",
+          "text": "subtracting the zero error"
+        },
+        {
+          "id": "c",
+          "text": "using a longer rule"
+        },
+        {
+          "id": "d",
+          "text": "taking one careful reading only"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Seen from the side, the mark lines up with the wrong number.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The intercept of a line on the vertical axis is its value when",
+      "options": [
+        {
+          "id": "a",
+          "text": "x = 1"
+        },
+        {
+          "id": "b",
+          "text": "y = 0"
+        },
+        {
+          "id": "c",
+          "text": "x = 0"
+        },
+        {
+          "id": "d",
+          "text": "the slope is zero"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Check that the axis starts from zero before you read it off.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "For the best straight line through plotted points, a student should",
+      "options": [
+        {
+          "id": "a",
+          "text": "force it through the origin"
+        },
+        {
+          "id": "b",
+          "text": "pass through the first and last points only"
+        },
+        {
+          "id": "c",
+          "text": "leave points balanced on both sides of the line"
+        },
+        {
+          "id": "d",
+          "text": "join each point to the next"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Forcing the origin hides a zero error.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The result 9.7 ± 0.2 m/s² agrees with 9.81 because",
+      "options": [
+        {
+          "id": "a",
+          "text": "the accepted value lies inside the range"
+        },
+        {
+          "id": "b",
+          "text": "0.2 is smaller than 9.7"
+        },
+        {
+          "id": "c",
+          "text": "the two numbers are both near 10"
+        },
+        {
+          "id": "d",
+          "text": "the error is random"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The range is 9.5 to 9.9.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "In the experiment on moments, the metre rule is balanced on its own first to find its",
+      "options": [
+        {
+          "id": "a",
+          "text": "mass"
+        },
+        {
+          "id": "b",
+          "text": "centre of gravity"
+        },
+        {
+          "id": "c",
+          "text": "density"
+        },
+        {
+          "id": "d",
+          "text": "length"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Its weight then has no moment about that point.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}
