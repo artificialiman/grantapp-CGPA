@@ -30,5 +30,6 @@ self.addEventListener('fetch', (e) => {
 	// The page kept here changes only with its own release. A newer page kept beside older files would ask for files this phone does not have.
 	if (e.request.mode === 'navigate') { e.respondWith((async () => { try { const r = await Promise.race([fetch(e.request), new Promise((_, n) => setTimeout(() => n(new Error('slow')), 5000))]); if (r.ok) return r; } catch { /* no network */ } return (await (await caches.open(SHELL)).match('./index.html', { ignoreVary: true })) || Response.error(); })()); return; }
 	const kept = /\/(assets|m|t|fonts)\//.test(u.pathname); if (!kept && !/\.(webp|png|txt|webmanifest)$/.test(u.pathname)) return;
-	e.respondWith((async () => { const hit = await caches.match(e.request, { ignoreVary: true }); if (hit) return hit; const r = await fetch(e.request); if (r.ok) (await caches.open(u.pathname.includes('/m/') ? DATA : SHELL)).put(e.request, r.clone()).catch(() => {}); return r; })());
+	// this release first: the one kept before it has files of the same name, such as the icons
+	e.respondWith((async () => { const hit = (await (await caches.open(SHELL)).match(e.request, { ignoreVary: true })) || (await caches.match(e.request, { ignoreVary: true })); if (hit) return hit; const r = await fetch(e.request); if (r.ok) (await caches.open(u.pathname.includes('/m/') ? DATA : SHELL)).put(e.request, r.clone()).catch(() => {}); return r; })());
 });

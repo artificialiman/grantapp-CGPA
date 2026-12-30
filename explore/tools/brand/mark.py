@@ -29,5 +29,5 @@ def svg(tile='round',k=1.0):
 if __name__ == '__main__':
     import os, sys
     out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'public'); png = lambda n, t, k, z: cairosvg.svg2png(bytestring=svg(t, k).encode(), write_to=os.path.join(out, n), output_width=z, output_height=z)
-    png('icon-512.png', 'round', 1, 512); png('icon-192.png', 'round', 1, 192); png('icon-maskable-512.png', 'full', .8, 512); png('mark.png', 'none', 1.25, 320)
+    png('granted-512.png', 'round', 1, 512); png('granted-192.png', 'round', 1, 192); png('granted-touch.png', 'full', 1, 180); png('granted-maskable-512.png', 'full', .8, 512); png('mark.png', 'none', 1.25, 320)
     Image.open(os.path.join(out, 'mark.png')).save(os.path.join(out, 'mark.webp'), quality=92); os.remove(os.path.join(out, 'mark.png'))

@@ -320,3 +320,5 @@ is edited.
 - **Fault in the source:** PHY 510 is titled Nuclear and Particle Physics I, but the contents printed under it are modern optics. The title is followed.
 - **Not read in the source:** the topic lists of MTH 202, PHY 301 and PHY 305; those three were written from the usual content of such courses.
 - **Free books and slides:** `src/lib/content/materials.ts` puts links on the course page (IAEA, OpenStax, MIT OpenCourseWare, National Open University). Links only, with publisher and terms; nothing is copied into the app.
+
+- **Control centre (founder):** a message sent from https://grantappai.online/admin shows at the top of First Class and grantedsystems. Its server is the `hub` function in the shared Supabase project (source in grantapp-shell).
