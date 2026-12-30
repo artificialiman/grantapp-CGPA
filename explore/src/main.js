@@ -2,10 +2,11 @@ import './style.css';
 import { FACULTIES, MODELS } from './content/models.js';
 import { CONTENT } from './content/all.js';
 import { count } from './save.js';
+import { keep } from './keep.js';
 import { el } from './ui.js';
 import { files } from './content/models.js';
 import { kept, size } from './size.js';
-const app = document.getElementById('app'); let faculty = __PATH__ ? 'engineering' : ''; try { faculty = localStorage.getItem('explore-faculty') ?? faculty; } catch { /* storage blocked */ }
+const app = document.getElementById('app'); let faculty = __PATH__ ? 'engineering' : ''; try { faculty = keep.get('explore-faculty') ?? faculty; } catch { /* storage blocked */ }
 const pic = (n) => (__PATH__ ? self.__pic?.[n] || '' : `./t/${n}.webp`); let close = null, first = location.hash.length > 1;
 // inside the CGPA app the way back is its dashboard; a model opened from there goes straight back to it
 const HOME = location.pathname.startsWith('/explore/') ? '/dashboard' : 'https://getfirstclass.vercel.app/dashboard';
@@ -26,7 +27,7 @@ function home() {
 		${show.map((f) => `<h2>${f.name}</h2>${f.depts.map((d) => `${f.depts.length > 1 ? `<h3 id="d-${d.id || 'all'}">${d.name}</h3>` : ''}<div class="grid">${d.slugs.map((s) => (s === 'bench' ? bench : tile(by[s]))).join('')}</div>`).join('')}`).join('')}
 		<p class="credit">Body, heart and brain: BodyParts3D, © The Database Center for Life Science, CC BY 4.0. Pelvis, kidney and knee: Human Reference Atlas female organ set, HuBMAP, CC BY 4.0. Both were changed for this app. <a href="${__PATH__ ? 'https://grantapp-explore.vercel.app/ATTRIBUTION.txt' : './ATTRIBUTION.txt'}" target="_blank" rel="noopener">Full credits</a>. For study only: not for treating anyone, climbing, rigging, wiring, investing or giving legal advice.</p></main>`));
 	app.querySelector('.chips [aria-pressed=true]')?.scrollIntoView({ inline: 'center', block: 'nearest' }); tell('home');
-	app.querySelectorAll('[data-f]').forEach((b) => (b.onclick = () => { faculty = b.dataset.f; try { localStorage.setItem('explore-faculty', faculty); } catch { /* not kept */ } home(); }));
+	app.querySelectorAll('[data-f]').forEach((b) => (b.onclick = () => { faculty = b.dataset.f; try { keep.set('explore-faculty', faculty); } catch { /* not kept */ } home(); }));
 	if (!__PATH__) for (const m of MODELS) if (m.data) kept(fileList(m)).then((y) => { if (y) app.querySelectorAll(`[data-size="${m.slug}"]`).forEach((t) => (t.textContent = 'Saved on this phone')); });
 }
 async function route() {
