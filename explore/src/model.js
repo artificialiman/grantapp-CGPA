@@ -12,7 +12,7 @@ export function openModel(app, slug, want, leave) {
 	const m = MODELS.find((x) => x.slug === slug), C = CONTENT[slug], S = C.systems, all = S.flatMap((s) => s.items), body = slug === 'body';
 	const root = el(`<div class="m"><header class="top">${ib('back', 'back', 'All models')}<h1>${m.title}</h1><span class="sp"></span><span class="pg" id="pg"></span></header>
 		<section class="view" aria-label="3D model. Drag to turn, pinch or scroll to zoom, tap a part to name it."><svg class="lines"></svg><div class="say"></div><p class="load"></p>
-		<div class="tools">${ib('reset', 'reset', 'Reset the view')}${ib('play', 'pause', 'Run or stop', true)}${ib('cut', 'cut', 'Cut it open', false)}${ib('apart', 'open', 'Take it apart', false)}${ib('names', 'tag', 'Show names', false)}${ib('ghost', 'ghost', 'Show the other systems faintly', true)}</div>${__PATH__ ? '' : '<img class="mark" src="./cap.webp" alt="">'}</section>
+		<div class="tools">${ib('reset', 'reset', 'Reset the view')}${ib('play', 'pause', 'Run or stop', true)}${ib('cut', 'cut', 'Cut it open', false)}${ib('apart', 'open', 'Take it apart', false)}${ib('names', 'tag', 'Show names', false)}${ib('ghost', 'ghost', 'Show the other systems faintly', true)}</div>${__PATH__ ? '' : '<img class="mark" src="./mark.webp" alt="">'}</section>
 		<nav class="strip" aria-label="Systems"></nav><section class="sheet" aria-live="polite"></section></div>`);
 	app.replaceChildren(root); document.title = `${m.title} | ${__PATH__ ? 'Engineer Path' : 'grantedsystems'}`;
 	const $ = (q) => root.querySelector(q), view = $('.view'), sheet = $('.sheet'), say = $('.say'), strip = $('.strip'), load = $('.load'), loaded = new Map();
