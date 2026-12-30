@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha305",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Benzodiazepines increase the action of GABA by making the chloride channel",
+      "options": [
+        {
+          "id": "a",
+          "text": "become permeable to sodium"
+        },
+        {
+          "id": "b",
+          "text": "close"
+        },
+        {
+          "id": "c",
+          "text": "open more often"
+        },
+        {
+          "id": "d",
+          "text": "stay open longer"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Barbiturates increase the duration of opening.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The antidote for benzodiazepine overdose is",
+      "options": [
+        {
+          "id": "a",
+          "text": "flumazenil"
+        },
+        {
+          "id": "b",
+          "text": "acetylcysteine"
+        },
+        {
+          "id": "c",
+          "text": "naloxone"
+        },
+        {
+          "id": "d",
+          "text": "atropine"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It is used with care because it can precipitate seizures.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Ethosuximide is the drug of choice for",
+      "options": [
+        {
+          "id": "a",
+          "text": "tonic-clonic seizures"
+        },
+        {
+          "id": "b",
+          "text": "status epilepticus"
+        },
+        {
+          "id": "c",
+          "text": "focal seizures"
+        },
+        {
+          "id": "d",
+          "text": "absence seizures"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It blocks T-type calcium channels in the thalamus.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Phenytoin and carbamazepine act mainly by blocking",
+      "options": [
+        {
+          "id": "a",
+          "text": "dopamine receptors"
+        },
+        {
+          "id": "b",
+          "text": "voltage-gated sodium channels"
+        },
+        {
+          "id": "c",
+          "text": "GABA receptors"
+        },
+        {
+          "id": "d",
+          "text": "calcium channels"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "They prevent rapid repetitive firing.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The drug given first in status epilepticus is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a benzodiazepine such as diazepam or lorazepam"
+        },
+        {
+          "id": "b",
+          "text": "phenytoin"
+        },
+        {
+          "id": "c",
+          "text": "phenobarbital"
+        },
+        {
+          "id": "d",
+          "text": "valproate"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "A longer-acting drug follows once seizures stop.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Morphine produces analgesia by acting at the",
+      "options": [
+        {
+          "id": "a",
+          "text": "NMDA receptor"
+        },
+        {
+          "id": "b",
+          "text": "mu opioid receptor"
+        },
+        {
+          "id": "c",
+          "text": "muscarinic receptor"
+        },
+        {
+          "id": "d",
+          "text": "GABA-A receptor"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Naloxone reverses it.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The adverse effect of morphine that does not lessen with continued use is",
+      "options": [
+        {
+          "id": "a",
+          "text": "sedation"
+        },
+        {
+          "id": "b",
+          "text": "nausea"
+        },
+        {
+          "id": "c",
+          "text": "constipation"
+        },
+        {
+          "id": "d",
+          "text": "respiratory depression"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Tolerance develops to the others.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Older antipsychotic drugs such as haloperidol cause stiffness and tremor because they block",
+      "options": [
+        {
+          "id": "a",
+          "text": "histamine receptors"
+        },
+        {
+          "id": "b",
+          "text": "dopamine D2 receptors"
+        },
+        {
+          "id": "c",
+          "text": "GABA receptors"
+        },
+        {
+          "id": "d",
+          "text": "serotonin receptors"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The effect is on the extrapyramidal pathways.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Selective serotonin reuptake inhibitors take two to four weeks to lift mood because",
+      "options": [
+        {
+          "id": "a",
+          "text": "absorption is slow"
+        },
+        {
+          "id": "b",
+          "text": "the dose must be increased"
+        },
+        {
+          "id": "c",
+          "text": "they must accumulate in fat"
+        },
+        {
+          "id": "d",
+          "text": "receptor adaptation takes that long, though reuptake is blocked at once"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Patients must be warned, or they stop the drug.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The danger of combining a benzodiazepine with alcohol or an opioid is",
+      "options": [
+        {
+          "id": "a",
+          "text": "kidney failure"
+        },
+        {
+          "id": "b",
+          "text": "liver failure"
+        },
+        {
+          "id": "c",
+          "text": "respiratory depression"
+        },
+        {
+          "id": "d",
+          "text": "hypertension"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "This combination is a common cause of death in overdose.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Valproate is avoided in pregnancy where possible because it",
+      "options": [
+        {
+          "id": "a",
+          "text": "harms the developing fetus"
+        },
+        {
+          "id": "b",
+          "text": "cannot be absorbed"
+        },
+        {
+          "id": "c",
+          "text": "causes hypertension"
+        },
+        {
+          "id": "d",
+          "text": "is ineffective"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It causes neural tube defects and developmental problems.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Caffeine acts as a central stimulant mainly by blocking",
+      "options": [
+        {
+          "id": "a",
+          "text": "sodium channels"
+        },
+        {
+          "id": "b",
+          "text": "GABA receptors"
+        },
+        {
+          "id": "c",
+          "text": "dopamine reuptake"
+        },
+        {
+          "id": "d",
+          "text": "adenosine receptors"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Amphetamine instead releases dopamine and noradrenaline.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

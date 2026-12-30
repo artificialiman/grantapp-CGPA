@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pio214",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The pacemaker of the normal heart is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "sinoatrial node"
+        },
+        {
+          "id": "b",
+          "text": "Purkinje network"
+        },
+        {
+          "id": "c",
+          "text": "atrioventricular node"
+        },
+        {
+          "id": "d",
+          "text": "bundle of His"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It sets the rate at about 60 to 100 a minute at rest.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "With a heart rate of 70 a minute and a stroke volume of 70 mL, cardiac output is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "49 L/min"
+        },
+        {
+          "id": "b",
+          "text": "4.9 L/min"
+        },
+        {
+          "id": "c",
+          "text": "1.4 L/min"
+        },
+        {
+          "id": "d",
+          "text": "0.49 L/min"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Output equals rate times stroke volume.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The QRS complex of the ECG represents",
+      "options": [
+        {
+          "id": "a",
+          "text": "repolarisation of the ventricles"
+        },
+        {
+          "id": "b",
+          "text": "depolarisation of the atria"
+        },
+        {
+          "id": "c",
+          "text": "depolarisation of the ventricles"
+        },
+        {
+          "id": "d",
+          "text": "atrial contraction alone"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The T wave is ventricular repolarisation.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "For a blood pressure of 120/80 mmHg the mean arterial pressure is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "93 mmHg"
+        },
+        {
+          "id": "b",
+          "text": "100 mmHg"
+        },
+        {
+          "id": "c",
+          "text": "120 mmHg"
+        },
+        {
+          "id": "d",
+          "text": "80 mmHg"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Diastolic plus one third of the pulse pressure.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Starling's law of the heart states that within limits the force of contraction",
+      "options": [
+        {
+          "id": "a",
+          "text": "is independent of filling"
+        },
+        {
+          "id": "b",
+          "text": "falls as filling rises"
+        },
+        {
+          "id": "c",
+          "text": "depends only on heart rate"
+        },
+        {
+          "id": "d",
+          "text": "increases as the heart is filled more"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Greater stretch improves the overlap of the filaments.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Baroreceptors that act within seconds to correct a fall in blood pressure are found in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "adrenal medulla"
+        },
+        {
+          "id": "b",
+          "text": "carotid sinus and aortic arch"
+        },
+        {
+          "id": "c",
+          "text": "lungs"
+        },
+        {
+          "id": "d",
+          "text": "kidney"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The renin system acts over minutes to days.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Surfactant in the alveoli acts to",
+      "options": [
+        {
+          "id": "a",
+          "text": "fight infection"
+        },
+        {
+          "id": "b",
+          "text": "increase surface tension"
+        },
+        {
+          "id": "c",
+          "text": "lower surface tension and keep small alveoli open"
+        },
+        {
+          "id": "d",
+          "text": "carry oxygen"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Without it the small alveoli would empty into the large.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Most carbon dioxide is carried in the blood as",
+      "options": [
+        {
+          "id": "a",
+          "text": "dissolved gas"
+        },
+        {
+          "id": "b",
+          "text": "carbaminohaemoglobin"
+        },
+        {
+          "id": "c",
+          "text": "bicarbonate"
+        },
+        {
+          "id": "d",
+          "text": "carbonic acid"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The reaction is catalysed by carbonic anhydrase in the red cell.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "A shift of the oxygen dissociation curve to the right is caused by",
+      "options": [
+        {
+          "id": "a",
+          "text": "a fall in 2,3-BPG"
+        },
+        {
+          "id": "b",
+          "text": "alkalosis"
+        },
+        {
+          "id": "c",
+          "text": "a fall in temperature"
+        },
+        {
+          "id": "d",
+          "text": "a rise in temperature, acid and carbon dioxide"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It helps tissues to take up more oxygen.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The main chemical drive to breathe in a healthy person is",
+      "options": [
+        {
+          "id": "a",
+          "text": "blood pressure"
+        },
+        {
+          "id": "b",
+          "text": "carbon dioxide, acting through pH at the central chemoreceptors"
+        },
+        {
+          "id": "c",
+          "text": "nitrogen"
+        },
+        {
+          "id": "d",
+          "text": "oxygen at the carotid body"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Oxygen becomes the main drive only in chronic lung disease.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Air flows into the lungs during inspiration because the pressure inside the chest",
+      "options": [
+        {
+          "id": "a",
+          "text": "becomes zero"
+        },
+        {
+          "id": "b",
+          "text": "rises above atmospheric"
+        },
+        {
+          "id": "c",
+          "text": "stays the same"
+        },
+        {
+          "id": "d",
+          "text": "falls below atmospheric pressure"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The diaphragm descends and the rib cage expands.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The proportion of oxygen carried bound to haemoglobin rather than dissolved is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "98%"
+        },
+        {
+          "id": "b",
+          "text": "25%"
+        },
+        {
+          "id": "c",
+          "text": "60%"
+        },
+        {
+          "id": "d",
+          "text": "50%"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Only a small amount is dissolved in plasma.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

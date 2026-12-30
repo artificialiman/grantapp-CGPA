@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pio212",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The normal glomerular filtration rate in an adult is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "12 mL a minute"
+        },
+        {
+          "id": "b",
+          "text": "1250 mL a minute"
+        },
+        {
+          "id": "c",
+          "text": "125 mL a minute"
+        },
+        {
+          "id": "d",
+          "text": "500 mL a minute"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "That is about 180 litres filtered a day, nearly all of it reabsorbed.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "With U = 60 mg/mL, V = 2 mL/min and P = 1 mg/mL, the clearance is",
+      "options": [
+        {
+          "id": "a",
+          "text": "30 mL/min"
+        },
+        {
+          "id": "b",
+          "text": "120 mL/min"
+        },
+        {
+          "id": "c",
+          "text": "240 mL/min"
+        },
+        {
+          "id": "d",
+          "text": "60 mL/min"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Clearance = UV divided by P.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Furosemide acts on the",
+      "options": [
+        {
+          "id": "a",
+          "text": "collecting duct"
+        },
+        {
+          "id": "b",
+          "text": "proximal tubule"
+        },
+        {
+          "id": "c",
+          "text": "thick ascending limb of the loop of Henle"
+        },
+        {
+          "id": "d",
+          "text": "glomerulus"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It blocks the sodium-potassium-two-chloride carrier.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Spironolactone is described as potassium-sparing because it",
+      "options": [
+        {
+          "id": "a",
+          "text": "increases filtration"
+        },
+        {
+          "id": "b",
+          "text": "blocks the action of aldosterone"
+        },
+        {
+          "id": "c",
+          "text": "blocks the sodium pump"
+        },
+        {
+          "id": "d",
+          "text": "acts on the loop"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Amiloride blocks the sodium channel directly.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Glucose appears in the urine in diabetes mellitus when",
+      "options": [
+        {
+          "id": "a",
+          "text": "aldosterone falls"
+        },
+        {
+          "id": "b",
+          "text": "the glomerulus is damaged"
+        },
+        {
+          "id": "c",
+          "text": "the filtered load exceeds the capacity of the carriers"
+        },
+        {
+          "id": "d",
+          "text": "the loop stops working"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The threshold is near 10 mmol/L of plasma glucose.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Antidiuretic hormone concentrates the urine by inserting",
+      "options": [
+        {
+          "id": "a",
+          "text": "water channels in the collecting duct"
+        },
+        {
+          "id": "b",
+          "text": "urea carriers in the proximal tubule"
+        },
+        {
+          "id": "c",
+          "text": "chloride channels in the glomerulus"
+        },
+        {
+          "id": "d",
+          "text": "sodium pumps in the loop"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The channels are aquaporin-2.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Total body water in an average adult man is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "45%"
+        },
+        {
+          "id": "b",
+          "text": "30%"
+        },
+        {
+          "id": "c",
+          "text": "80%"
+        },
+        {
+          "id": "d",
+          "text": "60% of body weight"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "About two thirds of it is inside the cells.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The osmolality at the tip of the renal medulla can reach about",
+      "options": [
+        {
+          "id": "a",
+          "text": "5000 mOsm/kg"
+        },
+        {
+          "id": "b",
+          "text": "1200 mOsm/kg"
+        },
+        {
+          "id": "c",
+          "text": "300 mOsm/kg"
+        },
+        {
+          "id": "d",
+          "text": "100 mOsm/kg"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The countercurrent multiplier builds this gradient.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The vasa recta prevent the medullary gradient from being washed away because they",
+      "options": [
+        {
+          "id": "a",
+          "text": "run in opposite directions and exchange solute both ways"
+        },
+        {
+          "id": "b",
+          "text": "flow very fast"
+        },
+        {
+          "id": "c",
+          "text": "are impermeable"
+        },
+        {
+          "id": "d",
+          "text": "carry no blood"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "This is countercurrent exchange.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "About two thirds of filtered sodium and water is reabsorbed in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "distal tubule"
+        },
+        {
+          "id": "b",
+          "text": "loop of Henle"
+        },
+        {
+          "id": "c",
+          "text": "collecting duct"
+        },
+        {
+          "id": "d",
+          "text": "proximal tubule"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Acetazolamide acts there.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Aldosterone acts on the collecting duct to",
+      "options": [
+        {
+          "id": "a",
+          "text": "retain sodium and lose potassium"
+        },
+        {
+          "id": "b",
+          "text": "retain both"
+        },
+        {
+          "id": "c",
+          "text": "lose sodium and retain potassium"
+        },
+        {
+          "id": "d",
+          "text": "lose both"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It is released in response to angiotensin II and high potassium.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Plasma makes up about what share of body weight in an adult",
+      "options": [
+        {
+          "id": "a",
+          "text": "20%"
+        },
+        {
+          "id": "b",
+          "text": "40%"
+        },
+        {
+          "id": "c",
+          "text": "1%"
+        },
+        {
+          "id": "d",
+          "text": "5%"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Extracellular fluid in total is about 20%.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

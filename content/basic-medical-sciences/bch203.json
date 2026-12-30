@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "bch203",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Benedict's reagent gives a brick-red precipitate with",
+      "options": [
+        {
+          "id": "a",
+          "text": "a free amino group"
+        },
+        {
+          "id": "b",
+          "text": "starch"
+        },
+        {
+          "id": "c",
+          "text": "protein"
+        },
+        {
+          "id": "d",
+          "text": "a reducing sugar"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Glucose and fructose give it; sucrose does not.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The violet colour of the biuret test is produced by",
+      "options": [
+        {
+          "id": "a",
+          "text": "peptide bonds"
+        },
+        {
+          "id": "b",
+          "text": "reducing sugars"
+        },
+        {
+          "id": "c",
+          "text": "free amino acids"
+        },
+        {
+          "id": "d",
+          "text": "starch"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Copper ions in alkali form a complex with the bonds.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "To make 100 mL of 0.1 M solution from a 2 M stock you take",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 mL"
+        },
+        {
+          "id": "b",
+          "text": "20 mL"
+        },
+        {
+          "id": "c",
+          "text": "2 mL"
+        },
+        {
+          "id": "d",
+          "text": "5 mL"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "C1V1 = C2V2 gives V1 = 0.1 x 100 / 2.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "In the Beer-Lambert law A = ecl, absorbance is proportional to",
+      "options": [
+        {
+          "id": "a",
+          "text": "volume of the cuvette"
+        },
+        {
+          "id": "b",
+          "text": "temperature"
+        },
+        {
+          "id": "c",
+          "text": "the wavelength only"
+        },
+        {
+          "id": "d",
+          "text": "concentration and path length"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The molar absorptivity is a constant for the substance.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "A buffer resists pH change best when the pH is",
+      "options": [
+        {
+          "id": "a",
+          "text": "exactly 7"
+        },
+        {
+          "id": "b",
+          "text": "far above its pKa"
+        },
+        {
+          "id": "c",
+          "text": "within about one unit of its pKa"
+        },
+        {
+          "id": "d",
+          "text": "far below its pKa"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "At the pKa the acid and base forms are equal.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Sucrose gives no colour with Benedict's reagent until it is",
+      "options": [
+        {
+          "id": "a",
+          "text": "filtered"
+        },
+        {
+          "id": "b",
+          "text": "boiled with acid first"
+        },
+        {
+          "id": "c",
+          "text": "diluted"
+        },
+        {
+          "id": "d",
+          "text": "cooled"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Hydrolysis releases glucose and fructose, which are reducing sugars.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Ninhydrin gives a purple colour with",
+      "options": [
+        {
+          "id": "a",
+          "text": "free amino groups"
+        },
+        {
+          "id": "b",
+          "text": "peptide bonds only"
+        },
+        {
+          "id": "c",
+          "text": "fatty acids"
+        },
+        {
+          "id": "d",
+          "text": "starch"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Proline gives a yellow colour instead.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "When diluting concentrated sulphuric acid you should add",
+      "options": [
+        {
+          "id": "a",
+          "text": "water to acid"
+        },
+        {
+          "id": "b",
+          "text": "acid to a dry flask"
+        },
+        {
+          "id": "c",
+          "text": "acid to water, slowly and with stirring"
+        },
+        {
+          "id": "d",
+          "text": "both at once"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The reaction gives out much heat and can spit.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Electrophoresis separates molecules mainly by",
+      "options": [
+        {
+          "id": "a",
+          "text": "charge and size"
+        },
+        {
+          "id": "b",
+          "text": "colour"
+        },
+        {
+          "id": "c",
+          "text": "solubility in fat"
+        },
+        {
+          "id": "d",
+          "text": "boiling point"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "An electric field drives them through a gel.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "A spectrophotometer is zeroed with a blank that contains",
+      "options": [
+        {
+          "id": "a",
+          "text": "the undiluted sample"
+        },
+        {
+          "id": "b",
+          "text": "everything except the substance being measured"
+        },
+        {
+          "id": "c",
+          "text": "distilled water only"
+        },
+        {
+          "id": "d",
+          "text": "air"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The blank removes the absorbance of the reagents.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Iodine solution gives a blue-black colour with",
+      "options": [
+        {
+          "id": "a",
+          "text": "lipid"
+        },
+        {
+          "id": "b",
+          "text": "protein"
+        },
+        {
+          "id": "c",
+          "text": "starch"
+        },
+        {
+          "id": "d",
+          "text": "glucose"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The colour disappears on heating and returns on cooling.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "A reading that falls above the highest standard on a calibration line should be",
+      "options": [
+        {
+          "id": "a",
+          "text": "multiplied by two"
+        },
+        {
+          "id": "b",
+          "text": "diluted and read again"
+        },
+        {
+          "id": "c",
+          "text": "ignored"
+        },
+        {
+          "id": "d",
+          "text": "reported as it is"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Outside the straight part of the line the result is unreliable.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

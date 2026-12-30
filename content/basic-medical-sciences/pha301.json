@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha301",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Affinity describes how tightly a drug",
+      "options": [
+        {
+          "id": "a",
+          "text": "is excreted"
+        },
+        {
+          "id": "b",
+          "text": "produces an effect"
+        },
+        {
+          "id": "c",
+          "text": "is absorbed"
+        },
+        {
+          "id": "d",
+          "text": "binds to its receptor"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Efficacy describes the effect produced once bound.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "A competitive antagonist shifts the agonist dose-response curve",
+      "options": [
+        {
+          "id": "a",
+          "text": "upwards"
+        },
+        {
+          "id": "b",
+          "text": "to the right with the maximum unchanged"
+        },
+        {
+          "id": "c",
+          "text": "to the left"
+        },
+        {
+          "id": "d",
+          "text": "downwards"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Enough agonist can overcome it.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Drug A has an EC50 of 1 nM and drug B of 100 nM with the same maximum. Drug A is",
+      "options": [
+        {
+          "id": "a",
+          "text": "less potent"
+        },
+        {
+          "id": "b",
+          "text": "100 times more potent"
+        },
+        {
+          "id": "c",
+          "text": "100 times more effective"
+        },
+        {
+          "id": "d",
+          "text": "equally potent"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Potency is read from the EC50, efficacy from the maximum.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A partial agonist differs from a full agonist in that it has",
+      "options": [
+        {
+          "id": "a",
+          "text": "lower efficacy"
+        },
+        {
+          "id": "b",
+          "text": "a different site of action"
+        },
+        {
+          "id": "c",
+          "text": "lower affinity"
+        },
+        {
+          "id": "d",
+          "text": "no affinity"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It cannot produce the maximal response even at saturating doses.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "A non-competitive antagonist changes the curve by",
+      "options": [
+        {
+          "id": "a",
+          "text": "lowering the maximum response"
+        },
+        {
+          "id": "b",
+          "text": "shifting it left"
+        },
+        {
+          "id": "c",
+          "text": "having no effect"
+        },
+        {
+          "id": "d",
+          "text": "shifting it right in parallel"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "More agonist does not restore the maximum.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The therapeutic index is calculated as",
+      "options": [
+        {
+          "id": "a",
+          "text": "LD50 times ED50"
+        },
+        {
+          "id": "b",
+          "text": "EC50 divided by K_D"
+        },
+        {
+          "id": "c",
+          "text": "TD50 divided by ED50"
+        },
+        {
+          "id": "d",
+          "text": "ED50 divided by TD50"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "A larger index means a safer drug.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Nicotinic receptors are an example of",
+      "options": [
+        {
+          "id": "a",
+          "text": "enzyme-linked receptors"
+        },
+        {
+          "id": "b",
+          "text": "nuclear receptors"
+        },
+        {
+          "id": "c",
+          "text": "ligand-gated ion channels"
+        },
+        {
+          "id": "d",
+          "text": "G protein-coupled receptors"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "They act within milliseconds.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Steroid hormone receptors act over hours because they",
+      "options": [
+        {
+          "id": "a",
+          "text": "are found in the blood"
+        },
+        {
+          "id": "b",
+          "text": "need ATP"
+        },
+        {
+          "id": "c",
+          "text": "are slow to bind"
+        },
+        {
+          "id": "d",
+          "text": "alter gene transcription"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Ion channel receptors act in milliseconds.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Digoxin and warfarin need their levels or effects monitored because they have a",
+      "options": [
+        {
+          "id": "a",
+          "text": "low bioavailability"
+        },
+        {
+          "id": "b",
+          "text": "high potency"
+        },
+        {
+          "id": "c",
+          "text": "long half-life only"
+        },
+        {
+          "id": "d",
+          "text": "narrow therapeutic index"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Small changes in dose can cause toxicity or failure.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The EC50 of a drug is the concentration producing",
+      "options": [
+        {
+          "id": "a",
+          "text": "the maximum response"
+        },
+        {
+          "id": "b",
+          "text": "a toxic response"
+        },
+        {
+          "id": "c",
+          "text": "half the maximum response"
+        },
+        {
+          "id": "d",
+          "text": "the threshold response"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It is read from the S-shaped log dose-response curve.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "An antagonist is a drug with",
+      "options": [
+        {
+          "id": "a",
+          "text": "efficacy but no affinity"
+        },
+        {
+          "id": "b",
+          "text": "affinity but no efficacy"
+        },
+        {
+          "id": "c",
+          "text": "both"
+        },
+        {
+          "id": "d",
+          "text": "neither"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It occupies the receptor without activating it.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "When the drug concentration equals the dissociation constant K_D, the fraction of receptors occupied is",
+      "options": [
+        {
+          "id": "a",
+          "text": "one half"
+        },
+        {
+          "id": "b",
+          "text": "all"
+        },
+        {
+          "id": "c",
+          "text": "none"
+        },
+        {
+          "id": "d",
+          "text": "one quarter"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "This follows from the occupancy equation.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

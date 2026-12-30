@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha202",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "A 1 in 1000 solution of adrenaline contains",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 mg in 10 mL"
+        },
+        {
+          "id": "b",
+          "text": "1 g in 1 mL"
+        },
+        {
+          "id": "c",
+          "text": "1 mg in 1 mL"
+        },
+        {
+          "id": "d",
+          "text": "10 mg in 1 mL"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "1 g in 1000 mL is the same as 1 mg in 1 mL.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "0.5 mL of a 1 in 1000 adrenaline solution contains",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.05 mg"
+        },
+        {
+          "id": "b",
+          "text": "1 mg"
+        },
+        {
+          "id": "c",
+          "text": "0.5 mg"
+        },
+        {
+          "id": "d",
+          "text": "5 mg"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Half of 1 mg, since a 1 in 1000 solution holds 1 mg in each millilitre.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A 1% solution contains",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 mg in 1 mL"
+        },
+        {
+          "id": "b",
+          "text": "1 g in 1 mL"
+        },
+        {
+          "id": "c",
+          "text": "100 mg in 1 mL"
+        },
+        {
+          "id": "d",
+          "text": "10 mg in 1 mL"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "1 g in 100 mL is 10 mg in 1 mL.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The physiological solution normally used for guinea pig ileum is",
+      "options": [
+        {
+          "id": "a",
+          "text": "50% glucose"
+        },
+        {
+          "id": "b",
+          "text": "Tyrode solution"
+        },
+        {
+          "id": "c",
+          "text": "distilled water"
+        },
+        {
+          "id": "d",
+          "text": "frog Ringer"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Krebs solution is also used for smooth muscle.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The tissue is washed between doses in an organ bath so that",
+      "options": [
+        {
+          "id": "a",
+          "text": "the recorder is reset"
+        },
+        {
+          "id": "b",
+          "text": "the tissue stays warm"
+        },
+        {
+          "id": "c",
+          "text": "the drug is diluted for disposal"
+        },
+        {
+          "id": "d",
+          "text": "each response starts from the same baseline"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Residual drug would add to the next dose.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "A dose-response curve is plotted with the dose on a",
+      "options": [
+        {
+          "id": "a",
+          "text": "reciprocal scale"
+        },
+        {
+          "id": "b",
+          "text": "square-root scale"
+        },
+        {
+          "id": "c",
+          "text": "linear scale"
+        },
+        {
+          "id": "d",
+          "text": "logarithmic scale"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The logarithm turns the hyperbola into an S-shaped curve.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "EC50 is read from the curve as the concentration giving",
+      "options": [
+        {
+          "id": "a",
+          "text": "twice the maximum"
+        },
+        {
+          "id": "b",
+          "text": "half the maximum response"
+        },
+        {
+          "id": "c",
+          "text": "the threshold response"
+        },
+        {
+          "id": "d",
+          "text": "the maximum response"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "A smaller EC50 means greater potency.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The temperature of the organ bath for mammalian smooth muscle is kept near",
+      "options": [
+        {
+          "id": "a",
+          "text": "37 degrees Celsius"
+        },
+        {
+          "id": "b",
+          "text": "4 degrees"
+        },
+        {
+          "id": "c",
+          "text": "45 degrees"
+        },
+        {
+          "id": "d",
+          "text": "25 degrees"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Air or oxygen is bubbled through at the same time.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Before any experiment on animals is started there must be",
+      "options": [
+        {
+          "id": "a",
+          "text": "approval from an ethics committee"
+        },
+        {
+          "id": "b",
+          "text": "a veterinary surgeon present at all times"
+        },
+        {
+          "id": "c",
+          "text": "a new building"
+        },
+        {
+          "id": "d",
+          "text": "a published paper"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The three Rs guide the design.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Every solution on the bench must be labelled with its name, strength and",
+      "options": [
+        {
+          "id": "a",
+          "text": "the price"
+        },
+        {
+          "id": "b",
+          "text": "date of preparation"
+        },
+        {
+          "id": "c",
+          "text": "the supplier's address"
+        },
+        {
+          "id": "d",
+          "text": "the student's phone number"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Unlabelled solutions are discarded.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Results in a practical should be recorded",
+      "options": [
+        {
+          "id": "a",
+          "text": "as they are obtained"
+        },
+        {
+          "id": "b",
+          "text": "after the calculation"
+        },
+        {
+          "id": "c",
+          "text": "from memory at the end"
+        },
+        {
+          "id": "d",
+          "text": "only if they look correct"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Writing later introduces error and is not acceptable practice.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "A 1 in 10 000 solution contains",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 mg in 1 mL"
+        },
+        {
+          "id": "b",
+          "text": "0.01 mg in 1 mL"
+        },
+        {
+          "id": "c",
+          "text": "0.1 mg in 1 mL"
+        },
+        {
+          "id": "d",
+          "text": "1 mg in 1 mL"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It is a tenfold dilution of 1 in 1000.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

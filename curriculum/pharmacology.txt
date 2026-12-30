@@ -1,0 +1,65 @@
+# dept: pharmacology
+# complete_years: 1,2,3,4
+# source: Years 1 to 3 are the course table published by the Federal University of Health Sciences, Ila-Orangun (B.Sc. Pharmacology, Faculty of Basic Medical Sciences, CCMAS, Senate-approved; https://fuhsi.edu.ng/academics/programmes/pharmacology/, read 30 December 2026). Four years; the page gives the graduation benchmark as 131 credit units by UTME and 102 by direct entry. That page prints no 400 level table, so year 4 is the national list in the NUC Benchmark Minimum Academic Standards for Basic Medical and Health Sciences, section 3.8 Pharmacology (https://nuc.edu.ng/wp-content/uploads/2015/09/Basic%20Med%20and%20Health%20Sc%20Draft%20BMAS.pdf). The NUC CCMAS volume for Basic Medical Sciences published in 2026 covers only Human Anatomy and Physiology, so it has no Pharmacology table. Course contents for the PHA courses are from the same BMAS section. Status letters C and R on the university's page are not defined there, so every course is recorded as core.
+# note: the BMAS table gives 3 units for PHA 409 and PHA 412 while their synopses say 2, and it codes the first 300 level autonomic course PCH 303 while the synopsis says PHA 303. The university's own 300 level list is followed where the two differ.
+1|BIO101|General Biology I|c
+1|BIO107|General Biology Practical I|c
+1|BMS101|Life-Saving Techniques|c
+1|CHM101|General Chemistry I|c
+1|CHM107|General Chemistry Practical I|c
+1|COS101|Introduction to Computer Science|c
+1|GST113|Fundamentals of Information Literacy and Library Use|c
+1|MTH101|Elementary Mathematics I|c
+1|PHY101|General Physics I|c
+1|PHY107|General Physics Practical I|c
+1|BIO102|General Biology II|c
+1|BIO108|General Biology Practical II|c
+1|CHM102|General Chemistry II|c
+1|CHM108|General Chemistry Practical II|c
+1|MTH102|Elementary Mathematics II|c
+1|PHA102|Pharmaceutical Inorganic Chemistry|c
+1|PHY102|General Physics II|c
+1|PHY108|General Physics Practical II|c
+2|ANA201|Anatomy of Upper and Lower Limbs|c
+2|BCH201|General Biochemistry I|c
+2|BCH203|General Biochemistry Practical I|c
+2|BIO201|Genetics I|c
+2|PCH203|Pharmaceutical Organic Chemistry|c
+2|PHA203|Introductory Pharmacology|c
+2|PIO201|Introductory Physiology and Blood|c
+2|PIO305|Neurophysiology I|c
+2|PMB201|Introduction to Pharmaceutical Microbiology|c
+2|ANA210|Neuroanatomy|c
+2|BIO208|Biostatistics|c
+2|PHA202|Introductory Pharmacology Practical|c
+2|PHA212|Student's Work Experience Programme (SWEP)|c
+2|PIO210|Endocrinology and Reproductive Physiology|c
+2|PIO212|Renal and Body Fluids Physiology|c
+2|PIO214|Introduction to Cardiovascular and Respiratory Physiology|c
+2|PIO216|Gastrointestinal Physiology|c
+2|PIO218|Introduction to Laboratory Physiology|c
+3|PHA301|General Principles of Pharmacology|c
+3|PHA303|Autonomic Pharmacology|c
+3|PHA305|Neuropharmacology (CNS Depressants and Stimulants)|c
+3|PHA307|Drug Discovery and Development|c
+3|PHA309|Toxicology|c
+3|PHA311|Research Methods, ICT Skills and Ethics in Pharmacology|c
+3|PHA313|Renal and GIT Pharmacology|c
+3|PHA315|Experimental Pharmacology I|c
+3|PHA317|Systemic and Cellular Pathology|c
+3|PHA302|Pharmacokinetics and Pharmacogenetics|c
+3|PHA306|Cardiovascular and Respiratory Pharmacology|c
+3|PHA308|Endocrine and Reproductive Pharmacology|c
+3|PHA310|Antiseptics and Disinfectants|c
+3|PHA312|Students' Industrial Work Experience|c
+3|PHA314|Introduction to Pharmacognosy and Phytochemistry|c
+4|PHA401|Chemotherapy of Microbial Diseases, Vaccines and Sera|c
+4|PHA402|Chemotherapy of Neoplastic Diseases|c
+4|PHA403|Immunopharmacology: Inflammation, Allergy and Anaphylaxis|c
+4|PHA404|Experimental Pharmacology II|c
+4|PHA405|Psychopharmacology|c
+4|PHA407|Seminars in Pharmacology|c
+4|PHA409|Breeding and Care of Laboratory Animals and Laboratory Management|c
+4|PHA406|Ethnopharmacology|c
+4|PHA408|Projects in Pharmacology|c
+4|PHA412|Quantitative Pharmacology|c

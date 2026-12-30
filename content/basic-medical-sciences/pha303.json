@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha303",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Atropine causes a dry mouth and a fast heart because it blocks",
+      "options": [
+        {
+          "id": "a",
+          "text": "beta-1 receptors"
+        },
+        {
+          "id": "b",
+          "text": "muscarinic receptors"
+        },
+        {
+          "id": "c",
+          "text": "nicotinic receptors"
+        },
+        {
+          "id": "d",
+          "text": "alpha-1 receptors"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "M3 at the glands and M2 at the heart.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Propranolol is avoided in a patient with asthma because it blocks",
+      "options": [
+        {
+          "id": "a",
+          "text": "alpha-1 receptors"
+        },
+        {
+          "id": "b",
+          "text": "beta-2 receptors in the bronchi"
+        },
+        {
+          "id": "c",
+          "text": "beta-1 receptors only"
+        },
+        {
+          "id": "d",
+          "text": "muscarinic receptors"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Blocking beta-2 allows the airways to narrow.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Salbutamol relieves asthma by acting as an agonist at",
+      "options": [
+        {
+          "id": "a",
+          "text": "muscarinic receptors"
+        },
+        {
+          "id": "b",
+          "text": "beta-1 receptors"
+        },
+        {
+          "id": "c",
+          "text": "beta-2 receptors"
+        },
+        {
+          "id": "d",
+          "text": "alpha-1 receptors"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Relaxation of bronchial smooth muscle follows.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Stimulation of alpha-1 receptors on blood vessels causes",
+      "options": [
+        {
+          "id": "a",
+          "text": "vasodilation"
+        },
+        {
+          "id": "b",
+          "text": "bronchodilation"
+        },
+        {
+          "id": "c",
+          "text": "vasoconstriction and a rise in blood pressure"
+        },
+        {
+          "id": "d",
+          "text": "a fall in heart rate"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Prazosin blocks these receptors and lowers pressure.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The transmitter released at the neuromuscular junction is",
+      "options": [
+        {
+          "id": "a",
+          "text": "noradrenaline"
+        },
+        {
+          "id": "b",
+          "text": "adrenaline"
+        },
+        {
+          "id": "c",
+          "text": "dopamine"
+        },
+        {
+          "id": "d",
+          "text": "acetylcholine"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It acts on nicotinic receptors on the end plate.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Neostigmine improves muscle power in myasthenia gravis by",
+      "options": [
+        {
+          "id": "a",
+          "text": "inhibiting cholinesterase"
+        },
+        {
+          "id": "b",
+          "text": "blocking calcium channels"
+        },
+        {
+          "id": "c",
+          "text": "releasing noradrenaline"
+        },
+        {
+          "id": "d",
+          "text": "blocking muscarinic receptors"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "More acetylcholine remains at the end plate.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Sweat glands are unusual because although sympathetic they use",
+      "options": [
+        {
+          "id": "a",
+          "text": "dopamine"
+        },
+        {
+          "id": "b",
+          "text": "adrenaline only"
+        },
+        {
+          "id": "c",
+          "text": "acetylcholine as transmitter"
+        },
+        {
+          "id": "d",
+          "text": "noradrenaline only"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "This is why atropine causes dry skin.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The first-line drug in organophosphate poisoning is",
+      "options": [
+        {
+          "id": "a",
+          "text": "atropine"
+        },
+        {
+          "id": "b",
+          "text": "naloxone"
+        },
+        {
+          "id": "c",
+          "text": "pralidoxime"
+        },
+        {
+          "id": "d",
+          "text": "adrenaline"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Pralidoxime is given after atropine to reactivate the enzyme.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Alpha-2 receptors on nerve endings act to",
+      "options": [
+        {
+          "id": "a",
+          "text": "increase its release"
+        },
+        {
+          "id": "b",
+          "text": "speed the heart"
+        },
+        {
+          "id": "c",
+          "text": "constrict vessels directly"
+        },
+        {
+          "id": "d",
+          "text": "reduce the release of noradrenaline"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Clonidine acts at these receptors.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Adrenaline is used in anaphylaxis because it acts at",
+      "options": [
+        {
+          "id": "a",
+          "text": "muscarinic receptors"
+        },
+        {
+          "id": "b",
+          "text": "alpha-1, beta-1 and beta-2 receptors together"
+        },
+        {
+          "id": "c",
+          "text": "alpha-1 only"
+        },
+        {
+          "id": "d",
+          "text": "beta-2 only"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It constricts vessels, supports the heart and opens the airway.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Stimulation of M2 receptors in the heart causes the rate to",
+      "options": [
+        {
+          "id": "a",
+          "text": "become irregular"
+        },
+        {
+          "id": "b",
+          "text": "rise"
+        },
+        {
+          "id": "c",
+          "text": "stay the same"
+        },
+        {
+          "id": "d",
+          "text": "slow"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The vagus acts here, and atropine blocks it.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The adrenal medulla is best described as a modified",
+      "options": [
+        {
+          "id": "a",
+          "text": "sympathetic ganglion"
+        },
+        {
+          "id": "b",
+          "text": "part of the kidney"
+        },
+        {
+          "id": "c",
+          "text": "parasympathetic ganglion"
+        },
+        {
+          "id": "d",
+          "text": "endocrine gland with no nerve supply"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It releases adrenaline into the blood.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

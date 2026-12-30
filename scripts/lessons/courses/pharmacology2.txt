@@ -1,0 +1,816 @@
+# General Principles of Pharmacology|Receptors, curves and the numbers that describe them|every later pharmacology course|fuhsi
+S A drug's effect is set by how tightly it binds and by how much it does once bound.
+## Two words
+t Word|Meaning
+r Affinity|how tightly a drug binds to its receptor
+r Efficacy|how much effect it produces once bound
+l An agonist has both. An antagonist has affinity but no efficacy.
+## The curve
+f E = \frac{E_{\max}[D]}{EC_{50} + [D]}
+l Plotted against the logarithm of the concentration, the curve is S-shaped. EC₅₀ is the concentration that gives half of the greatest effect.
+s A smaller EC₅₀ means a more potent drug. A larger E max means a more effective one. The two are not the same.
+## Antagonists
+t Type|Effect on the curve|Can more agonist overcome it?
+r Competitive|shifts right, same maximum|yes
+r Non-competitive|maximum falls|no
+f \text{Dose ratio} - 1 = \frac{[B]}{K_B}
+## Receptor families
+t Family|Example|Time to act
+r Ion channel|nicotinic|milliseconds
+r G protein-coupled|muscarinic, adrenoceptors|seconds
+r Enzyme-linked|insulin receptor|minutes
+r Nuclear|steroid receptors|hours
+## Safety
+f \text{Therapeutic index} = \frac{TD_{50}}{ED_{50}}
+l Digoxin and warfarin have a narrow index, so their blood levels are watched.
+## Questions
+q Drug A has EC₅₀ 1 nM and drug B 100 nM, with the same maximum. Which is more potent, and by how much?
+a A, by 100 times.
+q A blocker shifts the curve to the right without lowering the maximum. What kind is it?
+a A competitive, reversible antagonist.
+E 20|Explain affinity, efficacy and potency, and describe how competitive and non-competitive antagonists change a dose-response curve.
++ 4|Affinity|How strongly a drug binds, measured by the dissociation constant K_D. A low K_D means strong binding.
++ 4|Efficacy|What the drug does once bound. A full agonist gives the greatest effect, a partial agonist less, and an antagonist none.
++ 4|Potency|The dose needed for a given effect, read as EC₅₀. It depends on affinity and on how the drug reaches the receptor, not on efficacy alone.
++ 4|Competitive antagonism|The antagonist competes for the same site. The curve moves right in parallel and the maximum is unchanged, because enough agonist can displace it.
++ 4|Non-competitive antagonism|The antagonist binds elsewhere or binds irreversibly. The maximum falls, and more agonist does not restore it.
+# Autonomic Pharmacology|Two systems, four receptor families|cardiovascular and respiratory drugs|fuhsi
+S Almost every autonomic drug can be placed in one of four boxes: it copies or it blocks, at a cholinergic or at an adrenergic receptor.
+## The wiring
+l Sympathetic: short before the ganglion, long after it, and mostly noradrenaline at the target. Parasympathetic: long before, short after, and acetylcholine at the target.
+s Sweat glands are sympathetic but use acetylcholine. The adrenal medulla is a ganglion that releases adrenaline into the blood.
+## Cholinergic receptors
+t Receptor|Where|Effect when stimulated
+r M₁|stomach, brain|acid secretion
+r M₂|heart|slows the rate
+r M₃|smooth muscle, glands|contraction, secretion, small pupil
+r Nicotinic|ganglia, muscle end plate|transmission, contraction
+## Adrenoceptors
+t Receptor|Where|Effect
+r α₁|vessels|narrowing, pressure rises
+r α₂|nerve endings|less noradrenaline released
+r β₁|heart|faster and stronger
+r β₂|bronchi, uterus, vessels of muscle|relaxation
+## Drugs
+t Drug|What it does|Use
+r Atropine|blocks muscarinic receptors|slow heart, organophosphate poisoning
+r Neostigmine|blocks cholinesterase|myasthenia gravis
+r Salbutamol|β₂ agonist|asthma
+r Propranolol|blocks β₁ and β₂|angina, tremor; not for asthma
+r Prazosin|blocks α₁|high blood pressure, prostate
+## Poisoning
+l Too much cholinesterase inhibitor gives DUMBELS: diarrhoea, urination, miosis, bronchorrhoea, emesis, lacrimation, salivation. Atropine, then pralidoxime.
+## Questions
+q Why does atropine give a dry mouth and a fast heart?
+a It blocks M₃ at the glands and M₂ at the heart.
+q Why is propranolol avoided in asthma?
+a It blocks β₂ as well, so the bronchi narrow.
+E 20|Describe the effects of stimulating and blocking adrenoceptors, with one drug for each.
++ 4|α₁|Stimulation narrows vessels and raises blood pressure. Phenylephrine does this and clears a blocked nose. Prazosin blocks it and lowers pressure.
++ 4|α₂|These sit on nerve endings and reduce the release of noradrenaline. Clonidine acts here and lowers pressure through the brain.
++ 4|β₁|Stimulation makes the heart beat faster and harder and releases renin. Dobutamine acts here in shock. Atenolol blocks it in angina.
++ 4|β₂|Stimulation relaxes bronchi and the uterus. Salbutamol relieves asthma. Blocking it can cause bronchospasm.
++ 4|Non-selective drugs|Adrenaline acts at all four, so in anaphylaxis it narrows vessels, supports the heart and opens the airway. Propranolol blocks β₁ and β₂.
+# Neuropharmacology (CNS Depressants and Stimulants)|Drugs that slow or quicken the brain|psychopharmacology, anaesthesia|fuhsi
+S Most depressants raise the effect of GABA, and most stimulants raise the amount of dopamine or noradrenaline at the synapse.
+## GABA drugs
+t Group|How it acts|Note
+r Benzodiazepines|open the chloride channel more often|flumazenil reverses them
+r Barbiturates|hold the channel open longer|dangerous in overdose
+r Z-drugs|act at the same complex|for sleep
+s With alcohol or an opioid, breathing can stop. The combination is the common cause of death.
+## Antiepileptic drugs
+t Drug|Main action
+r Phenytoin, carbamazepine|block sodium channels
+r Valproate|several actions; raises GABA
+r Ethosuximide|blocks T-type calcium channels, for absence seizures
+l Valproate harms the unborn child and is avoided in pregnancy where there is any other choice.
+## Antidepressants and antipsychotics
+l SSRIs such as fluoxetine stop the reuptake of serotonin and take two to four weeks to work.
+l Older antipsychotics block D₂ receptors and can cause stiffness and tremor.
+## Pain and anaesthesia
+l Morphine acts at the µ receptor. Naloxone reverses it. Constipation does not wear off.
+l Induction is with propofol or ketamine; the state is kept with an inhaled agent such as halothane or isoflurane.
+## Stimulants
+l Caffeine blocks adenosine receptors. Amphetamine releases dopamine and noradrenaline.
+## Questions
+q A patient is drowsy after a benzodiazepine overdose. What drug reverses it?
+a Flumazenil, with care, since it may bring on seizures.
+q Why does a patient on an SSRI still feel low in the first week?
+a The receptors need two to four weeks to adapt, though the reuptake is blocked at once.
+E 20|Classify the drugs used to treat epilepsy by their mechanism, and name the seizure type each suits.
++ 4|Sodium channel blockers|Phenytoin, carbamazepine and lamotrigine hold the channel in its inactive state and stop fast repeated firing. They suit focal and tonic-clonic seizures.
++ 4|Calcium channel blockers|Ethosuximide blocks T-type channels in the thalamus. It is the choice for absence seizures.
++ 4|GABA enhancers|Benzodiazepines such as diazepam, and phenobarbital, raise chloride entry. Diazepam or lorazepam is used in status epilepticus.
++ 4|Several actions|Valproate blocks sodium channels, raises GABA and acts on calcium channels, so it covers most types. It is avoided in pregnancy.
++ 4|Principles|Begin with one drug and raise the dose slowly. Watch levels for phenytoin, whose kinetics saturate. Do not stop suddenly.
+# Drug Discovery and Development|From a molecule to a medicine|research methods, clinical pharmacology|fuhsi
+S A new medicine takes about ten to fifteen years, and nearly all candidates fail before they reach a patient.
+## Finding a lead
+l Sources: plants and microbes, screening of large libraries, and design from the shape of the target.
+l The lead is then improved: more potency, better absorption, less harm.
+## Before people
+t Study|Asks
+r In vitro|does it act on the target?
+r Animal pharmacology|does it work in a living body?
+r Toxicology|what harm, at what dose?
+r Pharmacokinetics|where does it go and how fast does it leave?
+## In people
+t Phase|Who|Number|Asks
+r I|healthy volunteers|20 to 100|is it safe? what does the body do to it?
+r II|patients|100 to 300|does it work? what dose?
+r III|patients|1000 or more|better than what we have?
+r IV|after approval|many|rare harms, long-term use
+s A controlled trial that is randomised and blinded is the strongest test, because it removes the choice of the doctor and the belief of the patient.
+## Rules
+l NAFDAC registers medicines in Nigeria. An ethics committee must approve a trial and each person gives informed consent.
+## Questions
+q Why are healthy volunteers used in phase I?
+a The aim is safety and handling by the body, so the illness is not needed and would add risk.
+q What does a placebo control remove?
+a The part of the response that comes from being treated rather than from the drug.
+E 20|Describe the stages of drug discovery and development from target to registration.
++ 4|Target and lead|A target is chosen and tested. Screening, natural products or design gives a lead compound, which is then improved by chemistry.
++ 4|Preclinical|Work in cells and animals shows the effect, the dose range, the kinetics and the toxicity, including effects on reproduction and genes.
++ 5|Clinical phases|Phase I tests safety and kinetics in volunteers. Phase II finds the dose and first evidence of benefit. Phase III compares it with standard treatment in large randomised trials.
++ 4|Approval and after|The file goes to the regulator, such as NAFDAC. Phase IV follows the medicine in ordinary use, where rare harms appear.
++ 3|Ethics|Approval by a committee, informed consent, the right to withdraw, and honest reporting of results, good or bad.
+# Toxicology|Dose makes the poison|forensic science, poison management|fuhsi
+S Any substance can harm at a high enough dose, so toxicology is about amount, route and time.
+## Numbers
+f \text{LD}_{50},\ \text{ED}_{50}, \qquad \text{Therapeutic index} = \frac{LD_{50}}{ED_{50}}
+l A large therapeutic index means a safer drug.
+## Kinds of exposure
+t Kind|Time
+r Acute|one dose or within a day
+r Subacute|about a month
+r Chronic|three months or more
+## Branches
+l Clinical toxicology treats the poisoned patient. Forensic toxicology answers legal questions. Environmental and industrial toxicology deal with exposure in air, water and workplaces.
+## Common poisons and their antidotes
+t Poison|Antidote
+r Paracetamol|acetylcysteine
+r Organophosphate|atropine, then pralidoxime
+r Opioid|naloxone
+r Iron|desferrioxamine
+r Cyanide|hydroxocobalamin or sodium thiosulphate
+r Methanol|ethanol or fomepizole
+## Managing poisoning
+s Treat the patient, not the poison: airway, breathing, circulation first.
+l Activated charcoal within an hour binds many poisons. It does not bind iron, lithium, alcohols or strong acids and alkalis.
+## Special harms
+l Teratogens harm the unborn child, as thalidomide did. Carcinogens cause cancer. Mutagens change DNA.
+## Questions
+q Why is ethanol given in methanol poisoning?
+a It competes for alcohol dehydrogenase, so less formic acid is formed.
+q Drug X has LD₅₀ 1000 mg/kg and ED₅₀ 10 mg/kg. Find the therapeutic index.
+a 100.
+E 20|Outline the management of a patient who has taken an overdose of paracetamol.
++ 4|First steps|Check airway, breathing and circulation. Take the history: how much, when, what else, and whether it was taken at once or over time.
++ 4|Investigations|Measure the plasma paracetamol level four hours or more after the dose, with liver enzymes, INR, creatinine and glucose.
++ 4|Decontamination|Activated charcoal helps within about an hour of a large dose. Making the patient vomit is not used.
++ 5|Antidote|Acetylcysteine restores glutathione and mops up NAPQI. It works best within 8 hours but is still given late, and at once when the dose is large or the time unknown.
++ 3|After|Watch liver function and clotting for days, and refer liver failure early. Treat any deliberate overdose as a mental health matter too.
+# Research Methods, ICT Skills and Ethics in Pharmacology|Asking a question you can answer|project work, drug development|fuhsi
+S A good study is one whose result would have been believed whichever way it came out.
+## From question to design
+l State the hypothesis, then choose the design that can refute it.
+t Design|Use
+r Randomised controlled trial|testing a treatment
+r Cohort|following exposed and unexposed over time
+r Case-control|a rare outcome, looking back
+r Cross-sectional|how common something is now
+## Sampling and error
+l Random sampling, enough numbers and a control group are what make a result believable.
+f \text{SEM} = \frac{s}{\sqrt{n}}
+l A p value under 0.05 means that a result this large would be uncommon by chance alone. It does not say the effect is large or important.
+## Tests
+t Compare|Test
+r Two means|t test
+r Three or more means|ANOVA
+r Proportions|chi-square
+## Tools and writing
+l Use a spreadsheet for data, a statistics package for tests, and a reference manager for citations. Back up in two places.
+l A paper goes: introduction, methods, results, discussion, references.
+## Ethics
+s Approval, informed consent, privacy, honest reporting, and the three Rs for animals: replace, reduce, refine.
+## Questions
+q Mean 20, SD 4, n = 16. Find the standard error.
+a 1.
+q Why randomise?
+a It spreads unknown differences evenly between the groups, so the comparison is fair.
+E 15|Describe the ethical principles that govern research involving human participants.
++ 3|Respect for persons|Each person decides freely after being told in plain language, and may withdraw at any time without penalty.
++ 3|Informed consent|It covers the purpose, the procedures, the risks, the benefits and the alternatives, and is recorded in writing.
++ 3|Beneficence|The risk is kept as low as possible, the benefit must justify it, and the study stops early if harm appears.
++ 3|Justice|Burden and benefit are shared fairly; no group is chosen only because it is easy to recruit.
++ 3|Oversight|An independent committee approves the protocol, privacy is protected, and results are published whether they are favourable or not.
+# Renal and GIT Pharmacology|Drugs for the kidney and the gut|renal physiology, gastrointestinal physiology|fuhsi
+S A diuretic works at one named place along the nephron, and its side effects follow from that place.
+## Diuretics
+t Drug|Site|Loses|Note
+r Furosemide|thick ascending limb|most salt and water|strongest; may harm hearing
+r Hydrochlorothiazide|distal tubule|less|raises calcium, uric acid and glucose
+r Spironolactone|collecting duct|little|keeps potassium; blocks aldosterone
+r Mannitol|osmotic, filtered|water|for raised pressure in the brain or eye
+s Furosemide and thiazides lose potassium. Spironolactone and amiloride keep it. Together they can balance.
+## Other renal drugs
+l ACE inhibitors slow kidney damage in diabetes but raise potassium and may cause a dry cough.
+## Acid and ulcer
+t Group|Example|Note
+r Antacid|magnesium trisilicate|fast, short
+r H₂ blocker|famotidine|moderate
+r Proton pump inhibitor|omeprazole|strongest; taken before food
+l An ulcer with Helicobacter pylori is treated with a proton pump inhibitor and two antibiotics.
+## Sickness and bowels
+t Problem|Drug|Receptor
+r Motion sickness|hyoscine, promethazine|muscarinic, H₁
+r Vomiting from chemotherapy|ondansetron|5-HT₃
+r Vomiting in pregnancy|promethazine first|H₁
+l Laxatives: bulking agents, osmotic agents such as lactulose, and stimulants such as bisacodyl.
+l Oral rehydration solution is the first treatment in diarrhoea. Loperamide is not given to young children or in bloody diarrhoea.
+## Questions
+q A patient on furosemide becomes weak with cramps. What should be checked?
+a Potassium. Low potassium is the common cause.
+q Why is omeprazole taken 30 minutes before food?
+a It blocks pumps that are active, and food activates them.
+E 20|Classify diuretics by their site of action and give one use and one adverse effect of each class.
++ 4|Carbonic anhydrase inhibitors|Acetazolamide acts in the proximal tubule. It is used for glaucoma and altitude sickness, and causes metabolic acidosis.
++ 4|Loop diuretics|Furosemide blocks the Na-K-2Cl carrier in the thick ascending limb. It is used in pulmonary oedema and heart failure. It causes low potassium and may harm hearing.
++ 4|Thiazides|Hydrochlorothiazide blocks the Na-Cl carrier in the distal tubule. It is used in hypertension. It causes low potassium, high uric acid and high glucose.
++ 4|Potassium-sparing|Spironolactone blocks aldosterone and amiloride blocks the sodium channel in the collecting duct. They are used with other diuretics, and can cause high potassium.
++ 4|Osmotic|Mannitol is filtered and holds water in the tubule. It is used for raised intracranial pressure, and can overload the circulation at first.
+# Experimental Pharmacology I|Measuring an effect on living tissue|practical pharmacology, bioassay|fuhsi
+S A bioassay compares an unknown with a standard on the same tissue, because the tissue itself is the measuring instrument.
+## Why a bioassay
+l It is used when a substance has no simple chemical test, or when the question is about activity rather than amount.
+## Designs
+t Design|Method
+r Matching|find the dose of unknown that gives the same response as a known dose of standard
+r Bracketing|place the unknown between two standard doses
+r Two and two|two doses of each, alternating, and compute
+## Tissues
+t Tissue|Shows
+r Guinea pig ileum|acetylcholine, histamine
+r Rat uterus|oxytocin
+r Frog rectus abdominis|acetylcholine
+r Rabbit aortic strip|adrenaline, noradrenaline
+## Rules of the bench
+l Keep temperature, oxygen, tension and contact time the same for every dose. Alternate standard and unknown to allow for the tissue tiring.
+## Reading the result
+l Plot response against the logarithm of the dose. Read the EC₅₀ at half of the greatest response.
+f pA_2 = -\log_{10}[B] \ \text{when the dose ratio is } 2
+## In the whole animal
+l Blood pressure in an anaesthetised rat shows the effect of adrenaline and of a blocker given before it.
+s Nothing is done to an animal without approval, anaesthesia where it is needed, and the smallest number that answers the question.
+## Questions
+q Why alternate standard and unknown doses?
+a The tissue changes with time. Alternating spreads that change over both.
+q A blocker makes four times as much agonist needed. What is the dose ratio?
+a 4.
+E 15|Describe how you would compare the potency of an unknown histamine solution with a standard on guinea pig ileum.
++ 3|Set-up|Mount the ileum in Tyrode solution at 37 °C with air, under light tension, and let it settle until the baseline is steady.
++ 3|Standard curve|Give rising doses of the standard with a fixed contact time and a wash between, until responses stop growing.
++ 3|Alternation|Give doses of the unknown between doses of the standard, in the same way, to allow for any change in the tissue.
++ 3|Matching|Find the dose of unknown that gives the same response as a known dose of standard.
++ 3|Calculation|Potency is the ratio of the standard dose to the unknown dose that match, from several pairs, with the mean and the scatter reported.
+# Systemic and Cellular Pathology|How disease shows itself in tissue|pharmacology of inflammation, chemotherapy|fuhsi
+S Every disease process ends in one of a few patterns, and a pathologist names the pattern.
+## Cell injury
+l Reversible injury: the cell swells and fat gathers. Irreversible injury: the membrane fails and the nucleus breaks up.
+t Death|Feature
+r Necrosis|unplanned; the cell bursts; inflammation follows
+r Apoptosis|planned; the cell shrinks; no inflammation
+## Inflammation
+l The five signs are redness, heat, swelling, pain and loss of function.
+l Acute: vessels widen and leak, and neutrophils arrive. Chronic: lymphocytes and macrophages, and granulomas in tuberculosis.
+## Repair and circulation
+l Healing by first intention leaves a thin scar. By second intention, the gap fills with granulation tissue.
+t Term|Meaning
+r Thrombus|a clot formed in a vessel in life
+r Embolus|something carried in the blood until it lodges
+r Infarct|tissue dead from lack of blood
+## Growths
+t Feature|Benign|Malignant
+r Growth|slow|fast
+r Edge|capsule|invades
+r Spread|none|to lymph nodes and blood
+l Carcinoma comes from epithelium, sarcoma from connective tissue, and lymphoma and leukaemia from blood-forming cells.
+## Questions
+q Why does apoptosis cause no inflammation?
+a The cell breaks into packets with the membrane intact, and macrophages remove them.
+q What marks a malignant tumour out from a benign one?
+a It invades surrounding tissue and spreads to other places.
+E 20|Compare acute and chronic inflammation, and explain how anti-inflammatory drugs act.
++ 4|Acute|It starts within minutes. Vessels widen and leak, so the part is red, hot and swollen, and neutrophils arrive first. It lasts hours to days.
++ 4|Chronic|It lasts weeks or longer, with lymphocytes, plasma cells and macrophages. Tissue is destroyed and repaired at the same time, with fibrosis and sometimes granulomas.
++ 4|Mediators|Histamine and bradykinin widen and leak early. Prostaglandins and leukotrienes from arachidonic acid cause pain, fever and the drawing in of cells. Cytokines keep it going.
++ 4|NSAIDs|They block cyclooxygenase, so fewer prostaglandins are made. Pain, fever and swelling fall, but so does protection of the stomach lining.
++ 4|Steroids|They act on genes to reduce phospholipase A₂ and many cytokines, so both pathways are reduced. They are strong but cause infection, high sugar and thin bones with long use.
+# Pharmacokinetics and Pharmacogenetics|Where the drug goes, and why people differ|dosing, therapeutic drug monitoring|fuhsi
+S Dose sets how much goes in. Clearance and volume set what is left and for how long.
+## The four steps
+t Step|Fact to hold
+r Absorption|bioavailability F is the fraction of the dose reaching the blood; F = 1 for an intravenous dose
+r Distribution|Vd = dose ÷ plasma concentration; a large Vd means the drug leaves the plasma
+r Metabolism|phase I changes the molecule, phase II attaches a group to make it water soluble
+r Excretion|mostly by the kidney, some in bile
+## Equations
+f t_{1/2} = \frac{0.693 \times V_d}{CL}
+f \text{Maintenance dose rate} = \frac{CL \times C_{ss}}{F}, \qquad \text{Loading dose} = \frac{V_d \times C_{target}}{F}
+l Steady state is reached after about 4 to 5 half-lives, whatever the dose.
+## Orders of kinetics
+l First order: a constant fraction leaves in each unit of time. Zero order: a constant amount does. Phenytoin, ethanol and aspirin in overdose move to zero order.
+## Why people differ
+t Cause|Example
+r Fast or slow acetylators|isoniazid; slow ones get neuropathy more often
+r CYP2D6|codeine needs it to become morphine; poor metabolisers get no relief
+r CYP2C9 and VKORC1|the warfarin dose
+r G6PD deficiency|haemolysis with primaquine, dapsone and some sulphonamides
+s Grapefruit juice blocks CYP3A4 in the gut and raises the level of several drugs.
+## Questions
+q A drug has a half-life of 6 hours. When is steady state reached?
+a After about 24 to 30 hours.
+q Vd = 50 L and the target concentration is 2 mg/L, by vein. Find the loading dose.
+a 100 mg.
+E 20|Define clearance, volume of distribution and half-life, and show how they are used to choose a dose.
++ 4|Clearance|The volume of plasma cleared of drug in unit time, in mL/min. It is the sum of renal, hepatic and other routes, and it sets the maintenance dose.
++ 4|Volume of distribution|The apparent volume that would hold the whole dose at the measured plasma concentration. A large value means the drug sits in tissues.
++ 4|Half-life|The time for the concentration to fall by half. It follows from the other two: t½ = 0.693 Vd ÷ CL. It sets the dosing interval and the time to steady state.
++ 4|Maintenance dose|Dose rate = CL × target concentration ÷ F. It replaces what is cleared, so the level stays steady.
++ 4|Loading dose|Loading dose = Vd × target concentration ÷ F. It fills the volume at once when waiting four or five half-lives would be unsafe, as with a severe infection.
+# Cardiovascular and Respiratory Pharmacology|Drugs for the heart, vessels and airways|cardiovascular physiology, emergency care|fuhsi
+S Blood pressure is output times resistance, so every antihypertensive drug lowers one of the two.
+## High blood pressure
+t Class|Example|Caution
+r Thiazide|hydrochlorothiazide|low potassium, high uric acid
+r ACE inhibitor|lisinopril|dry cough, high potassium; not in pregnancy
+r ARB|losartan|as above, without the cough
+r Calcium channel blocker|amlodipine, nifedipine|ankle swelling
+r Beta blocker|atenolol|not first choice alone; care in asthma
+## Heart failure and angina
+l ACE inhibitors, beta blockers and spironolactone lengthen life in heart failure. Digoxin relieves symptoms and controls the rate.
+l Angina: glyceryl trinitrate under the tongue for an attack; a beta blocker to prevent attacks.
+s Nitrate with sildenafil can cause a dangerous fall in pressure.
+## Rhythm and clotting
+l Vaughan Williams classes: I sodium blockers, II beta blockers, III potassium blockers such as amiodarone, IV calcium blockers.
+t Drug|Acts|Watched by
+r Heparin|at once|APTT
+r Warfarin|after days|INR
+r Aspirin, clopidogrel|on platelets|clinical
+## Asthma and the lungs
+l Salbutamol relieves. Inhaled steroids prevent. Spacers improve delivery. In acute severe asthma: oxygen, salbutamol by nebuliser, ipratropium and steroid.
+## Questions
+q Why is an ACE inhibitor avoided in pregnancy?
+a It harms the kidneys of the unborn child.
+q Which two drugs relieve an acute asthma attack by nebuliser?
+a Salbutamol and ipratropium.
+E 20|Describe the classes of drug used in hypertension, with their mechanism and one adverse effect of each.
++ 4|Diuretics|Thiazides lower sodium and, with time, lower resistance in vessels. They can cause low potassium, high uric acid and high blood glucose.
++ 4|ACE inhibitors and ARBs|They reduce angiotensin II, so vessels widen and less aldosterone is made. Cough with ACE inhibitors, high potassium, and harm to the unborn child.
++ 4|Calcium channel blockers|They reduce calcium entry into vascular smooth muscle, so vessels widen. Ankle swelling, flushing and headache.
++ 4|Beta blockers|They reduce heart rate and output and reduce renin. Tiredness, cold hands, and care in asthma and in diabetes.
++ 4|Choice|Treatment begins with one drug suited to the patient's age, race and other illnesses, and a second class is added rather than the dose raised to the maximum.
+# Endocrine and Reproductive Pharmacology|Replacing, blocking and controlling hormones|endocrinology, contraception|fuhsi
+S Endocrine treatment either gives back a hormone that is missing or blocks one that is in excess.
+## Diabetes
+t Drug|Action|Caution
+r Metformin|less glucose made by the liver; better sensitivity|not in poor kidney function
+r Sulphonylureas|release insulin|low blood sugar, weight gain
+r Insulin|replaces the hormone|low blood sugar
+l Insulin: rapid acting at meals, long acting for the background. Only soluble insulin is given into a vein.
+s Low blood sugar is treated at once with sugar by mouth, or glucose or glucagon if the person is not awake.
+## Thyroid
+l Levothyroxine replaces a missing hormone and is taken on an empty stomach. Carbimazole blocks the making of it; a sore throat may mean a low white cell count.
+## Steroids
+l Prednisolone and hydrocortisone are anti-inflammatory. They are reduced slowly, never stopped at once after long use.
+l Long use brings a moon face, thin skin, high sugar, thin bones and more infection.
+## Reproduction
+t Preparation|Use
+r Combined pill|prevents pregnancy by stopping ovulation
+r Progestogen only|where oestrogen is not advised, as in breast feeding
+r Oxytocin|starts or strengthens labour, and stops bleeding after birth
+r Magnesium sulphate|prevents and treats fits in eclampsia
+l Testosterone replaces, and finasteride blocks its conversion for prostate enlargement.
+## Questions
+q Why does a patient on long-term prednisolone need a steroid card?
+a Their own production is suppressed, and stopping suddenly or being ill can cause a crisis.
+q What is given first in eclampsia?
+a Magnesium sulphate.
+E 20|Describe insulin therapy in diabetes mellitus and the problems it brings.
++ 4|Why|Type 1 diabetes has no insulin of its own and must have it. Type 2 may need it when tablets, diet and exercise no longer hold the glucose down.
++ 4|Types|Rapid acting insulins cover meals and act within minutes. Intermediate and long acting insulins give a background through the day and night.
++ 4|Regimens|A basal-bolus plan copies the body most closely. Twice daily premixed insulin is simpler and suits a fixed routine.
++ 4|Delivery|It is injected under the skin of the abdomen, thigh or arm, with the site changed each time to avoid lumps. Only soluble insulin is given into a vein, in emergencies.
++ 4|Problems|Low blood sugar is the main danger and is treated at once with sugar. Others are weight gain, lumps at the sites, and the need to keep the insulin cool and in date.
+# Antiseptics and Disinfectants|Killing microbes outside the body|pharmaceutical microbiology, infection control|fuhsi
+S An antiseptic is used on living tissue. A disinfectant is used on surfaces and may be too harsh for skin.
+## Words
+t Word|Meaning
+r -cidal|kills
+r -static|stops growth
+r Sterilant|kills everything, spores included
+## How they act
+t Group|Action|Example
+r Alcohols|coagulate proteins|70% ethanol, hand rub
+r Halogens|oxidise|chlorine for water, iodine for skin
+r Phenols|damage the membrane|cresol for drains
+r Quaternary ammonium|dissolve the membrane|benzalkonium, in eye drops
+r Aldehydes|cross-link proteins|glutaraldehyde for endoscopes
+r Oxidising agents|oxidise|hydrogen peroxide
+s 70% ethanol kills better than absolute alcohol: water is needed to carry it into the cell.
+## What weakens them
+l Organic matter such as blood and pus, hard water, soap, low temperature and too short a contact time.
+## Choosing
+t Task|Usual choice
+r Hands|alcohol rub, or soap and water when visibly dirty
+r Skin before surgery|chlorhexidine in alcohol, or povidone-iodine
+r Floors and drains|hypochlorite or phenolic
+r Drinking water|chlorine
+r Instruments that enter tissue|sterilisation, not disinfection
+## Questions
+q Why clean a surface before disinfecting it?
+a Organic matter uses up and blocks the disinfectant.
+q Which is for living tissue, povidone-iodine or cresol?
+a Povidone-iodine. Cresol is for drains and surfaces.
+E 15|Define antiseptic and disinfectant and describe the factors that decide how well they work.
++ 3|Definitions|An antiseptic is applied to living tissue to prevent infection. A disinfectant is applied to objects and surfaces and may harm tissue.
++ 3|Concentration and time|Each agent has a working strength and a contact time. Too dilute, or wiped off too soon, and microbes survive.
++ 3|Organic matter and surface|Blood, pus and dirt use up the agent and shield microbes, so cleaning must come first. Rough or cracked surfaces are harder to disinfect.
++ 3|Microbes present|Spores and mycobacteria resist most agents. Enveloped viruses are easy to kill, and non-enveloped ones harder.
++ 3|Conditions|Temperature, pH, hard water, soaps and the stability of the solution all change the result, so solutions are made fresh and stored as directed.
+# Students' Industrial Work Experience|Months in a real laboratory|laboratory practice, professional ethics|fuhsi
+S The placement is where bench skills, safety and record keeping become habits.
+## Where students go
+l Hospital pharmacies and laboratories, NAFDAC and other regulators, drug makers, research institutes and university departments.
+## What is learned
+t Area|Skills
+r Technique|weighing, dilution, titration, chromatography, sterile work
+r Instruments|spectrophotometer, pH meter, centrifuge, HPLC
+r Quality|batch records, standard operating procedures, calibration
+r Safety|protective equipment, chemical and biological waste, spill drill
+## Standard operating procedures
+l An SOP sets out exactly how a task is done, so that the result does not depend on who did it.
+s Never change a method on your own. Ask, and record any change that is approved.
+## Conduct
+l Keep patient and company information private. Be on time. Admit a mistake at once: a hidden error can harm a patient.
+## What is assessed
+l The signed logbook, the supervisor's report, the written report and a seminar.
+## Questions
+q Why does a laboratory keep calibration records?
+a To show that an instrument was reading correctly when a result was produced.
+q A result looks wrong. What should the student do?
+a Report it and repeat the work under supervision, not alter the record.
+E 10|Explain what industrial training adds to a pharmacology degree and how a student should prepare.
++ 3|Skills|Daily practice with real samples, instruments and deadlines turns taught methods into habits that classes alone cannot give.
++ 3|Setting|The student sees quality systems, regulation and teamwork, and learns how a laboratory or factory is actually run.
++ 2|Preparation|Revise the methods, learn the safety rules of the place, and bring a logbook and the required protective equipment.
++ 2|Getting the most from it|Keep the logbook daily, ask questions, take on more as trust grows, and collect material for the final report and seminar.
+# Introduction to Pharmacognosy and Phytochemistry|Medicines from plants|ethnopharmacology, drug discovery|fuhsi
+S Most classes of medicine began with a plant, and the plant is still the source for some of them.
+## Words
+l Pharmacognosy studies drugs from natural sources. A crude drug is the dried part of the plant used in medicine.
+## Groups of compounds
+t Group|Test|Example
+r Alkaloids|Dragendorff, Mayer|morphine, quinine, atropine
+r Glycosides|Keller-Kiliani for cardiac ones|digoxin
+r Flavonoids|Shinoda|rutin
+r Tannins|iron(III) chloride, blue-black|in many barks
+r Saponins|froth test|in Quillaja
+r Terpenes and volatile oils|distillation|menthol, artemisinin
+## Famous examples
+t Plant|Drug|Use
+r Cinchona bark|quinine|malaria
+r Opium poppy|morphine|severe pain
+r Foxglove|digoxin|heart failure, atrial fibrillation
+r Artemisia annua|artemisinin|malaria
+r Rosy periwinkle|vincristine|cancer
+## Collection to extract
+l Collect at the right stage, dry it, powder it and extract with a suitable solvent by maceration, percolation or Soxhlet.
+## Standardisation
+s A herbal product is standardised against a marker compound, so that one batch matches another.
+## Questions
+q Which plant gives artemisinin, and what is it used for?
+a Artemisia annua, for malaria.
+q What does a froth that lasts in a shaken extract suggest?
+a Saponins.
+E 20|Describe how a plant used in traditional medicine is investigated for a new drug.
++ 4|Ethnobotanical survey|Record the plant, the part used, how it is prepared, the dose and the condition treated, with the healers' consent, and collect a voucher specimen for identification.
++ 4|Extraction and screening|Dry and powder the plant, extract with solvents of different polarity, and test each extract for the activity claimed, in cells or animals.
++ 4|Isolation|Separate the active extract by chromatography, guided by the test at each step, until a single compound is obtained.
++ 4|Identification|Find the structure with UV, infrared, NMR and mass spectrometry, and check its purity.
++ 4|Development and credit|Test the compound for potency, kinetics and toxicity, then follow the usual stages of development, and recognise the community whose knowledge led to it.
+# Chemotherapy of Microbial Diseases, Vaccines and Sera|Hitting the microbe and not the patient|microbiology, infectious diseases|fuhsi
+S An antimicrobial works because the microbe has a part or a pathway that the patient does not.
+## Where antibiotics act
+t Target|Group|Example
+r Cell wall|beta-lactams, glycopeptides|penicillin, ceftriaxone, vancomycin
+r Protein, 30S|aminoglycosides, tetracyclines|gentamicin, doxycycline
+r Protein, 50S|macrolides, chloramphenicol|erythromycin
+r DNA gyrase|quinolones|ciprofloxacin
+r Folate pathway|sulphonamides, trimethoprim|co-trimoxazole
+## Killing or stopping
+l Penicillins, aminoglycosides and quinolones kill. Tetracyclines, macrolides and sulphonamides stop growth.
+## Resistance
+s Resistance grows when a course is too short, the dose too low, or an antibiotic is used where it is not needed. Finish the course and use the narrowest drug that works.
+l Mechanisms: enzymes such as beta-lactamase, changed targets, pumps that throw the drug out, and less entry.
+## Antifungal, antiviral, TB and leprosy
+l Amphotericin B and the azoles act on ergosterol in the fungal membrane.
+l Acyclovir is activated by a viral enzyme, so it acts only in infected cells.
+l Tuberculosis: rifampicin, isoniazid, pyrazinamide and ethambutol for two months, then rifampicin and isoniazid for four. Leprosy: dapsone, rifampicin and clofazimine.
+## Vaccines and sera
+t Kind|What it is|Example
+r Live attenuated|weakened organism|measles, oral polio
+r Inactivated|killed organism|injected polio
+r Toxoid|altered toxin|tetanus
+r Subunit|part of the organism|hepatitis B
+r Serum, antitoxin|ready-made antibodies|tetanus and snake antivenom
+l A vaccine gives active immunity, which is slow but lasting. A serum gives passive immunity, which is immediate and short.
+## Questions
+q Why is rifampicin never given alone for tuberculosis?
+a Resistant organisms are selected quickly. Several drugs together prevent that.
+q A patient is bitten by a snake. Vaccine or antivenom?
+a Antivenom, which is ready-made antibody and acts at once.
+E 20|Classify antibacterial drugs by their mechanism of action and explain how resistance arises.
++ 4|Cell wall|Penicillins and cephalosporins block the enzymes that cross-link peptidoglycan, so the growing cell bursts. Vancomycin binds the wall precursor itself.
++ 4|Protein synthesis|Aminoglycosides and tetracyclines act on the 30S subunit, and macrolides and chloramphenicol on the 50S. The bacterial ribosome differs from the human one.
++ 4|Nucleic acids and folate|Quinolones block DNA gyrase. Rifampicin blocks bacterial RNA polymerase. Sulphonamides and trimethoprim block two steps of folate synthesis, which humans do not perform.
++ 4|Mechanisms of resistance|Enzymes destroy the drug, the target is altered, pumps remove it, or the wall keeps it out. Genes spread on plasmids between species.
++ 4|Preventing resistance|Treat only real bacterial infection, choose by culture where possible, use the right dose for the full course, and keep reserve drugs for serious cases.
+# Chemotherapy of Neoplastic Diseases|Drugs against cancer|cell biology, pathology|fuhsi
+S Anticancer drugs act on dividing cells, which is why they harm marrow, gut and hair as well as the tumour.
+## Classes
+t Class|Example|Action
+r Alkylating agents|cyclophosphamide|add alkyl groups to DNA and cross-link it
+r Antimetabolites|methotrexate, 5-fluorouracil|block the making of DNA parts
+r Antibiotics|doxorubicin, bleomycin|break DNA strands
+r Plant alkaloids|vincristine, paclitaxel|act on the spindle
+r Hormonal|tamoxifen|block the hormone the tumour needs
+## Why they are combined
+l Several drugs with different actions and different toxicities kill more cells and delay resistance.
+## Common harms
+t Harm|Note
+r Low blood counts|the usual dose-limiting problem
+r Nausea and vomiting|ondansetron with dexamethasone
+r Hair loss|returns after treatment
+r Mouth ulcers and diarrhoea|the gut lining divides fast
+l Specific harms: doxorubicin on the heart, bleomycin on the lungs, cisplatin on the kidneys and hearing, vincristine on nerves.
+s Methotrexate is rescued by folinic acid. Cyclophosphamide needs plenty of fluid, and mesna, to protect the bladder.
+## Handling
+l Cytotoxic drugs are prepared in a safety cabinet, with gloves and gown, and waste is kept apart.
+## Questions
+q Why does chemotherapy cause mouth ulcers and low blood counts?
+a These tissues divide quickly, like the tumour, so they are hit too.
+q What is given with high-dose methotrexate, and why?
+a Folinic acid, to rescue normal cells.
+E 20|Explain the principles of cancer chemotherapy and the basis of its main adverse effects.
++ 4|Cell kill|Each course kills a fraction of the cells present, not a fixed number, so repeated courses are needed and treatment starts when the tumour is small.
++ 4|Combination|Drugs with different mechanisms and different toxicities are combined at full dose, which raises cell kill and slows resistance.
++ 4|Cycles|Courses are spaced to let normal marrow recover while tumour cells recover more slowly. Counts are checked before each course.
++ 4|Shared toxicity|Marrow, gut lining, hair follicles and germ cells divide fast and are hit, giving low counts, infection, mouth ulcers, diarrhoea, hair loss and infertility.
++ 4|Specific toxicity|Doxorubicin harms the heart, bleomycin the lungs, cisplatin the kidneys and hearing, and vincristine the nerves. Doses are limited and organ function is monitored.
+# Immunopharmacology: Inflammation, Allergy and Anaphylaxis|Pain, swelling and the drugs that reduce them|pathology, emergency care|fuhsi
+S Arachidonic acid feeds two pathways, and most anti-inflammatory drugs act on one or both of them.
+## The pathways
+f \text{Membrane phospholipid} \xrightarrow{\text{phospholipase A}_2} \text{arachidonic acid}
+l Cyclooxygenase gives prostaglandins and thromboxane. Lipoxygenase gives leukotrienes.
+t Enzyme|Where|Blocked by
+r COX-1|stomach, platelets, kidney|aspirin, most NSAIDs
+r COX-2|at sites of inflammation|celecoxib and most NSAIDs
+## NSAIDs
+l They relieve pain, lower fever and reduce inflammation. Low-dose aspirin blocks platelet COX-1 for the life of the platelet.
+s They can cause stomach ulcers and bleeding, and harm the kidney when the patient is dehydrated. Aspirin is not given to children with fever, because of Reye's syndrome.
+## Steroids
+l They reduce phospholipase A₂ and many cytokines, so both pathways fall. They are strong, and with long use cause infection, high sugar, thin bones and suppression of the adrenal gland.
+## Allergy
+t Type|Mechanism|Example
+r I|IgE and mast cells|hay fever, anaphylaxis
+r II|antibody against cells|haemolytic reaction
+r III|immune complexes|serum sickness
+r IV|T cells, delayed|contact dermatitis, tuberculin test
+## Anaphylaxis
+s Adrenaline 0.5 mg of 1 in 1000 into the thigh muscle comes first, repeated after 5 minutes if needed. Then oxygen, fluids, an antihistamine and a steroid.
+## Gout
+l An attack: NSAID or colchicine. Between attacks: allopurinol, which blocks xanthine oxidase. Allopurinol is not started during an attack.
+## Questions
+q Why does an NSAID cause stomach pain?
+a Prostaglandins protect the lining, and COX-1 is blocked.
+q Why adrenaline first in anaphylaxis?
+a It narrows vessels, opens the airway, supports the heart and calms mast cells, within minutes.
+E 20|Describe the management of anaphylaxis and explain the pharmacology of each drug used.
++ 4|Recognition|Sudden swelling of the face and airway, wheeze, a fall in blood pressure and a rash after an allergen. It can kill within minutes.
++ 5|Adrenaline|0.5 mg of 1 in 1000 into the lateral thigh, repeated every 5 minutes as needed. α₁ narrows vessels and reduces swelling, β₁ supports the heart, β₂ opens the airway and reduces mediator release.
++ 3|Position and oxygen|Lay the patient flat with the legs raised unless breathing is hard, and give high-flow oxygen.
++ 3|Fluids|Large volumes of saline replace the plasma lost from leaking vessels.
++ 3|Second-line drugs|An antihistamine such as chlorphenamine and a steroid such as hydrocortisone help the rash and may reduce a late reaction, but neither is life-saving and neither replaces adrenaline.
++ 2|After|Observe for a late reaction, refer to an allergy clinic and supply an adrenaline auto-injector with training.
+# Experimental Pharmacology II|Testing a treatment in a whole animal|experimental pharmacology I, drug development|fuhsi
+S A whole animal shows what an isolated tissue cannot: absorption, distribution, behaviour and death.
+## Screening tests
+t Test|Measures
+r Hot plate and tail flick|pain relief acting through the brain and cord
+r Writhing test|pain relief at the periphery
+r Carrageenan paw oedema|anti-inflammatory effect
+r Open field and rotarod|activity and coordination
+## Finding the therapeutic index
+l ED₅₀ comes from the dose-effect curve and LD₅₀ from the dose-death curve, both read at 50%, and the index is their ratio.
+## Testing an antimicrobial
+l In vitro: the lowest concentration that stops growth, by broth dilution or by the width of the clear zone on a plate.
+l In vivo: infected animals are treated and survival compared with controls.
+## Design
+s Allot animals at random, keep the observer blind to the treatment, and include a positive and a negative control in every run.
+## Care of animals
+l Approval from the ethics committee first. Replace, reduce and refine. Anaesthesia where needed, and a planned humane end point.
+## Questions
+q Why is the observer kept blind?
+a Expectation changes what is seen and recorded.
+q What does a wide clear zone on an agar plate suggest?
+a The organism is sensitive to that antimicrobial.
+E 15|Describe how you would test a plant extract for anti-inflammatory activity in rats.
++ 3|Groups|Allot rats at random to a control given the vehicle, groups given two or three doses of the extract, and a group given a standard such as indomethacin.
++ 3|Method|Give the treatment, wait the set time, then inject carrageenan into the hind paw.
++ 3|Measurement|Measure paw volume before, and at hourly intervals for up to five hours, with a plethysmometer, by an observer who does not know the groups.
++ 3|Analysis|Calculate the percentage inhibition of swelling against the control at each time, and compare the groups by ANOVA.
++ 3|Conclusion and care|Report the dose-response relationship and compare it with the standard. State the ethical approval and the number of animals used.
+# Psychopharmacology|Drugs, mood and dependence|neuropharmacology, public health|fuhsi
+S A drug changes the mind by changing how much transmitter reaches a receptor, and dependence follows when the brain adapts to that change.
+## The blood-brain barrier
+l Tight junctions and efflux pumps keep most molecules out. A drug that acts on the brain is usually small and dissolves in fat.
+## Classes
+t Class|Example|Main action
+r Antipsychotic|haloperidol, risperidone|blocks D₂
+r Antidepressant|fluoxetine, amitriptyline|raises serotonin and noradrenaline
+r Mood stabiliser|lithium, valproate|several actions
+r Anxiolytic|diazepam|raises GABA
+r Stimulant|amphetamine, caffeine|more dopamine and noradrenaline; blocks adenosine
+l Lithium has a narrow margin, so its level is measured. Dehydration and diuretics raise it.
+## Dependence
+t Term|Meaning
+r Tolerance|more drug needed for the same effect
+r Dependence|the body needs the drug to feel normal
+r Withdrawal|symptoms when it stops
+r Addiction|use that continues despite harm
+s Alcohol and benzodiazepine withdrawal can cause fits and can kill. They are reduced gradually, under supervision.
+## Drugs of abuse in Nigeria
+l Alcohol, cannabis, codeine cough syrups, tramadol and solvents are the ones most often reported. Treatment combines medicine, counselling and family support.
+## Children and the old
+l Development and ageing change the response. Doses are lower, and anticholinergic drugs confuse older people.
+## Questions
+q Why is a patient on lithium told to keep drinking water?
+a Lithium is handled like sodium. Dehydration raises its level into the toxic range.
+q Why can stopping alcohol suddenly be dangerous?
+a Withdrawal can bring fits and delirium tremens, which can kill.
+E 20|Explain tolerance, dependence and withdrawal, and describe how a dependent patient is managed.
++ 4|Tolerance|Repeated use reduces the response, because receptors are lost or enzymes are induced, so a larger dose is needed for the same effect.
++ 4|Dependence|The brain adapts so that normal function needs the drug. Physical dependence shows as withdrawal; psychological dependence shows as craving.
++ 4|Withdrawal|The symptoms are usually opposite to the drug's effects: anxiety, tremor and fits after alcohol or benzodiazepines, aches and diarrhoea after opioids.
++ 4|Management|Assess the person and any other illness, then withdraw the drug gradually or substitute a longer-acting one. Alcohol and benzodiazepine withdrawal is supervised.
++ 4|After withdrawal|Counselling, support groups, family involvement and treatment of depression reduce relapse. Medicines such as naltrexone may help.
+# Ethnopharmacology|What communities already know|pharmacognosy, research ethics|fuhsi
+S Traditional medicine is a record of long use, and the task of ethnopharmacology is to test it rather than to assume it.
+## What it studies
+l How communities use plants, animals and minerals to treat illness, and whether those uses stand up to testing.
+## Nigerian examples
+t Plant|Local use
+r Azadirachta indica (neem, dogonyaro)|fever and malaria
+r Vernonia amygdalina (bitter leaf)|stomach complaints, sugar
+r Garcinia kola (bitter kola)|cough and chest complaints
+r Moringa oleifera|used widely as a supplement
+s Local use is a reason to investigate, not proof that something works or is safe.
+## From healer to laboratory
+l Record the plant, part, preparation, dose and condition. Collect a voucher specimen and have a botanist identify it. Then extract, screen, isolate and identify.
+## Herbal and orthodox medicine together
+l Risks: unknown dose, contamination with metals, batch-to-batch difference, and interactions. St John's wort induces enzymes and lowers the level of many drugs.
+## Rules and credit
+l NAFDAC lists herbal products in Nigeria. The Nagoya Protocol asks that benefits be shared with the community whose knowledge was used.
+## Questions
+q Why ask a patient about herbal remedies before surgery?
+a Some change clotting or interact with anaesthetic drugs.
+q What is a voucher specimen for?
+a So that another worker can confirm exactly which plant was studied.
+E 20|Discuss the place of traditional medicine in modern health care, with its benefits and its risks.
++ 4|Use|Much of the population uses traditional medicine first, because it is near, affordable and familiar, and because healers are trusted.
++ 4|Benefits|It is a source of leads for new drugs, as quinine, morphine and artemisinin show, and it provides care where services are thin.
++ 4|Risks|Doses are not standard, plants may be misidentified or contaminated with metals or orthodox drugs, and some are toxic to the liver or kidney.
++ 4|Interactions|Herbal products can change the effect of prescribed drugs, so patients should be asked about them without blame.
++ 4|Way forward|Identify and standardise the plants, test them properly, regulate the products, train both kinds of practitioner to refer, and share benefits with the source community.
+# Seminars in Pharmacology|Reading a paper and presenting it|research methods, project work|fuhsi
+S A seminar is judged by whether the audience could repeat your reasoning afterwards.
+## Reading a paper
+t Section|Ask
+r Introduction|what gap does it claim?
+r Methods|could another worker repeat this?
+r Results|do the figures support the claims?
+r Discussion|are the limits admitted?
+l Read the methods before the abstract's conclusions.
+## Judging the evidence
+l Check the sample size, the controls, the randomisation, the statistics used and any conflict of interest.
+s A p value under 0.05 is not the same as a difference that matters to a patient.
+## Preparing
+l One idea to a slide. Large type. Few words. A figure instead of a table where you can.
+l Rehearse aloud against the clock. Prepare the three questions you most fear.
+## Delivering
+l Face the audience, not the screen. Say what you do not know plainly. Credit every source.
+## Questions
+q Which section decides whether a study can be believed?
+a The methods.
+q What do you do with a question you cannot answer?
+a Say so, and offer to find out.
+E 10|Describe how you would prepare and deliver a seminar on a published pharmacology paper.
++ 3|Selection and reading|Choose a recent peer-reviewed paper on the topic, read the methods and results closely, and look up anything unfamiliar.
++ 3|Structure|Background and the gap, aim, methods, main results with figures, limitations, and what it means for practice or further work.
++ 2|Slides|Few words, large type, one message a slide, every figure labelled and credited.
++ 2|Delivery|Rehearse to time, speak to the audience, invite questions and answer honestly, saying when you do not know.
+# Projects in Pharmacology|Your own piece of work|research methods, seminars|fuhsi
+S A good project asks a narrow question that your time, bench and skills can actually answer.
+## Choosing
+l Narrow it until you can state the question in one sentence with a measurable outcome.
+l Ask whether the tissue, animals, chemicals and instruments are really available to you.
+## Proposal
+t Part|Content
+r Title and aim|the question in one line
+r Background|what is known, and the gap
+r Methods|design, groups, numbers, measurements, analysis
+r Ethics|approval, consent, animal care
+r Plan and budget|weeks and costs
+## Doing the work
+l Pilot the method first. Keep a dated logbook. Analyse as you go, not only at the end.
+## Writing up
+l Title, abstract, introduction, materials and methods, results, discussion, conclusion, references and appendices.
+s The results section reports what was found, including what did not work. Interpretation belongs in the discussion.
+## Honesty
+l Never remove an inconvenient result. Report the number of animals or samples used, and cite every source.
+## Questions
+q Why run a pilot?
+a It shows whether the method works in your hands before the main run uses up materials and time.
+q Where do unexpected results belong?
+a In the results, reported as they are, and discussed afterwards.
+E 15|Outline a research proposal for a pharmacology project.
++ 3|Title and objectives|A clear title with one general and two or three specific objectives, each measurable.
++ 3|Background|A short review that shows what is known and names the gap the project fills, with references.
++ 4|Methods|Design, materials, groups and numbers, the procedures, the outcome measured, and the statistical test chosen in advance.
++ 2|Ethics|Approval from the committee, consent where people are involved, and the three Rs where animals are.
++ 3|Plan and output|A week-by-week schedule, a budget, the expected results and the limits of the study.
+# Breeding and Care of Laboratory Animals and Laboratory Management|Animals, people and records|experimental pharmacology, ethics|fuhsi
+S Results from an animal are only as steady as the conditions it is kept in.
+## Housing
+t Condition|Usual setting
+r Temperature|20 to 26 °C
+r Humidity|about 40 to 70%
+r Light|12 hours light, 12 hours dark
+r Air|10 to 15 changes an hour
+l Cages are cleaned on a timetable, with clean bedding, food and water always available.
+## Common species
+t Species|Note
+r Mouse|small, cheap, many strains
+r Rat|large enough for blood samples and surgery
+r Guinea pig|needs vitamin C in its food; ileum used in bioassay
+r Rabbit|used for antibody production and for the aortic strip
+## Breeding
+l Keep records of matings and litters. Inbred strains are alike genetically, so results vary less.
+## Health and welfare
+s Quarantine new animals. Record and act on any sign of illness or pain, and keep to the humane end point agreed beforehand.
+## Managing the laboratory
+l Standard operating procedures, calibration records, a chemical inventory, labelled waste, and training records for every worker.
+## Questions
+q Why keep a 12-hour light cycle?
+a Hormones and behaviour follow the light. A changing cycle adds variation.
+q Why does a guinea pig need vitamin C in its food?
+a It cannot make it, so a shortage causes scurvy.
+E 15|Describe the housing and care of laboratory rats, and explain how poor conditions affect experimental results.
++ 4|Environment|Steady temperature, humidity, light cycle and ventilation, with cages that give room to move, nest and stand.
++ 3|Food and water|Clean food of a known formula and water at all times, with weight recorded so that loss is noticed early.
++ 3|Health|Quarantine new animals, watch daily for illness, keep records, and treat or end suffering under veterinary advice.
++ 3|Handling|Handle gently and regularly so the animals are used to it, with the least restraint that the task needs.
++ 2|Effect on results|Stress, infection, hunger and a disturbed light cycle change hormones, immunity and behaviour, which adds variation and can make a result meaningless.
+# Quantitative Pharmacology|Putting numbers on drug action|general principles, biostatistics|fuhsi
+S Occupancy theory explains the shape of a dose-response curve with one idea: effect follows the fraction of receptors occupied.
+## Occupancy
+f \frac{[DR]}{[R_T]} = \frac{[D]}{K_D + [D]}
+l When the drug concentration equals K_D, half the receptors are occupied.
+l Affinity is 1/K_D. Intrinsic activity is 1 for a full agonist, between 0 and 1 for a partial one, and 0 for an antagonist.
+## Spare receptors
+l A full effect can occur with only part of the receptors occupied, so EC₅₀ may be well below K_D.
+## Antagonism
+f \text{Dose ratio} = 1 + \frac{[B]}{K_B}, \qquad pA_2 = -\log_{10} K_B
+l A Schild plot of log(dose ratio − 1) against log[B] gives a straight line of slope 1 for simple competitive antagonism.
+## Desensitisation
+l Repeated or strong stimulation leads to phosphorylation, uncoupling and loss of receptors, so the response falls.
+## Statistics for the bench
+t Question|Test
+r Two means|t test
+r Three or more means|ANOVA, then a post hoc test
+r Proportions|chi-square
+r Counts of rare events|Poisson
+l Report the mean, the standard deviation or standard error, the number and the test used.
+## Questions
+q An antagonist makes nine times as much agonist needed, at 8 nM. Find K_B.
+a Dose ratio 9, so K_B = 8/8 = 1 nM.
+q What does a Schild slope well above 1 suggest?
+a The antagonism is not simple competition.
+E 20|Explain occupancy theory and show how the Schild equation is used to measure a competitive antagonist.
++ 4|Occupancy|Drug and receptor bind reversibly. The fraction occupied is [D]/(K_D + [D]), which gives the hyperbola that becomes an S-shape on a log scale.
++ 4|Effect and efficacy|Effect is taken as proportional to occupancy times intrinsic activity. A partial agonist occupies the same receptors but produces a smaller maximum.
++ 4|Dose ratio|A competitive antagonist shifts the agonist curve to the right. The dose ratio is the factor by which the agonist concentration must rise to give the same effect.
++ 4|Schild equation|Dose ratio − 1 = [B]/K_B. Plotting log(dose ratio − 1) against log[B] gives a line of slope 1, whose intercept on the x axis is pA₂ = −log K_B.
++ 4|Interpretation|pA₂ measures the antagonist's affinity and is independent of the agonist used, so it identifies the receptor. A slope far from 1 means the antagonism is not simple.

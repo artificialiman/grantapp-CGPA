@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha306",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "ACE inhibitors are avoided in pregnancy because they",
+      "options": [
+        {
+          "id": "a",
+          "text": "raise fetal blood pressure"
+        },
+        {
+          "id": "b",
+          "text": "prevent implantation"
+        },
+        {
+          "id": "c",
+          "text": "cause miscarriage in the first week"
+        },
+        {
+          "id": "d",
+          "text": "damage the fetal kidneys"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Methyldopa, labetalol and nifedipine are used instead.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The two drugs given by nebuliser in an acute severe asthma attack are",
+      "options": [
+        {
+          "id": "a",
+          "text": "adrenaline and atropine"
+        },
+        {
+          "id": "b",
+          "text": "salbutamol and a long-acting beta agonist"
+        },
+        {
+          "id": "c",
+          "text": "ipratropium and theophylline"
+        },
+        {
+          "id": "d",
+          "text": "salbutamol and ipratropium"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Oxygen and a systemic steroid are given as well.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Glyceryl trinitrate must not be combined with sildenafil because the combination causes",
+      "options": [
+        {
+          "id": "a",
+          "text": "a rise in blood pressure"
+        },
+        {
+          "id": "b",
+          "text": "a dangerous fall in blood pressure"
+        },
+        {
+          "id": "c",
+          "text": "bronchospasm"
+        },
+        {
+          "id": "d",
+          "text": "kidney failure"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Both act to increase cyclic GMP.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Warfarin therapy is monitored by the",
+      "options": [
+        {
+          "id": "a",
+          "text": "APTT"
+        },
+        {
+          "id": "b",
+          "text": "INR"
+        },
+        {
+          "id": "c",
+          "text": "bleeding time"
+        },
+        {
+          "id": "d",
+          "text": "platelet count"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Heparin is monitored by the APTT.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Amiodarone belongs to Vaughan Williams class",
+      "options": [
+        {
+          "id": "a",
+          "text": "III"
+        },
+        {
+          "id": "b",
+          "text": "IV"
+        },
+        {
+          "id": "c",
+          "text": "II"
+        },
+        {
+          "id": "d",
+          "text": "I"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Class III drugs prolong repolarisation by blocking potassium channels.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The drugs shown to lengthen life in chronic heart failure include",
+      "options": [
+        {
+          "id": "a",
+          "text": "ACE inhibitors, beta blockers and spironolactone"
+        },
+        {
+          "id": "b",
+          "text": "digoxin and diuretics"
+        },
+        {
+          "id": "c",
+          "text": "nitrates alone"
+        },
+        {
+          "id": "d",
+          "text": "calcium channel blockers"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Diuretics and digoxin relieve symptoms.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "A dry cough with an ACE inhibitor is caused by accumulation of",
+      "options": [
+        {
+          "id": "a",
+          "text": "aldosterone"
+        },
+        {
+          "id": "b",
+          "text": "bradykinin"
+        },
+        {
+          "id": "c",
+          "text": "angiotensin II"
+        },
+        {
+          "id": "d",
+          "text": "renin"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "An angiotensin receptor blocker avoids it.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Amlodipine commonly causes",
+      "options": [
+        {
+          "id": "a",
+          "text": "a low potassium"
+        },
+        {
+          "id": "b",
+          "text": "bradycardia"
+        },
+        {
+          "id": "c",
+          "text": "ankle swelling"
+        },
+        {
+          "id": "d",
+          "text": "a dry cough"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Flushing and headache also occur.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Inhaled corticosteroids in asthma are used to",
+      "options": [
+        {
+          "id": "a",
+          "text": "treat infection"
+        },
+        {
+          "id": "b",
+          "text": "relieve an attack quickly"
+        },
+        {
+          "id": "c",
+          "text": "prevent attacks by reducing inflammation"
+        },
+        {
+          "id": "d",
+          "text": "replace the reliever"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "A spacer improves delivery and reduces oral thrush.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Aspirin in low dose prevents clots by acting on",
+      "options": [
+        {
+          "id": "a",
+          "text": "platelet cyclooxygenase for the life of the platelet"
+        },
+        {
+          "id": "b",
+          "text": "vitamin K"
+        },
+        {
+          "id": "c",
+          "text": "the liver"
+        },
+        {
+          "id": "d",
+          "text": "clotting factors"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Platelets cannot make new enzyme.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Heparin differs from warfarin in that heparin",
+      "options": [
+        {
+          "id": "a",
+          "text": "is given by mouth"
+        },
+        {
+          "id": "b",
+          "text": "takes several days to act"
+        },
+        {
+          "id": "c",
+          "text": "is monitored by the INR"
+        },
+        {
+          "id": "d",
+          "text": "acts immediately"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Heparin is given by injection.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Beta blockers must be used with caution in diabetes because they can",
+      "options": [
+        {
+          "id": "a",
+          "text": "raise blood sugar dangerously"
+        },
+        {
+          "id": "b",
+          "text": "prevent insulin absorption"
+        },
+        {
+          "id": "c",
+          "text": "mask the warning signs of low blood sugar"
+        },
+        {
+          "id": "d",
+          "text": "cause ketoacidosis"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Tremor and palpitations are hidden.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

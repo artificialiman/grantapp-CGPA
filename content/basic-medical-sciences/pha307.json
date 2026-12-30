@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha307",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Phase I clinical trials are carried out mainly in",
+      "options": [
+        {
+          "id": "a",
+          "text": "healthy volunteers"
+        },
+        {
+          "id": "b",
+          "text": "pregnant women"
+        },
+        {
+          "id": "c",
+          "text": "patients with the disease"
+        },
+        {
+          "id": "d",
+          "text": "children"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The aim is safety and pharmacokinetics.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The phase of a clinical trial that compares a new drug with standard treatment in large numbers is",
+      "options": [
+        {
+          "id": "a",
+          "text": "phase II"
+        },
+        {
+          "id": "b",
+          "text": "phase III"
+        },
+        {
+          "id": "c",
+          "text": "phase I"
+        },
+        {
+          "id": "d",
+          "text": "phase IV"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It usually involves a thousand or more patients.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Phase IV studies are carried out",
+      "options": [
+        {
+          "id": "a",
+          "text": "before any human use"
+        },
+        {
+          "id": "b",
+          "text": "after the drug is approved and on the market"
+        },
+        {
+          "id": "c",
+          "text": "only in animals"
+        },
+        {
+          "id": "d",
+          "text": "during phase I"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "They detect rare adverse effects and long-term problems.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A placebo control removes from the result the part of the response due to",
+      "options": [
+        {
+          "id": "a",
+          "text": "the disease itself"
+        },
+        {
+          "id": "b",
+          "text": "the route of administration"
+        },
+        {
+          "id": "c",
+          "text": "being treated rather than to the drug"
+        },
+        {
+          "id": "d",
+          "text": "the dose used"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Blinding keeps expectation out of the measurement.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Randomisation in a clinical trial serves to",
+      "options": [
+        {
+          "id": "a",
+          "text": "reduce the cost"
+        },
+        {
+          "id": "b",
+          "text": "increase the sample size"
+        },
+        {
+          "id": "c",
+          "text": "distribute unknown differences evenly between the groups"
+        },
+        {
+          "id": "d",
+          "text": "shorten the study"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It is what makes the comparison fair.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The body that registers medicines for use in Nigeria is",
+      "options": [
+        {
+          "id": "a",
+          "text": "WHO"
+        },
+        {
+          "id": "b",
+          "text": "NUC"
+        },
+        {
+          "id": "c",
+          "text": "the Ministry of Education"
+        },
+        {
+          "id": "d",
+          "text": "NAFDAC"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It also regulates food and other regulated products.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Preclinical toxicology studies are performed to establish",
+      "options": [
+        {
+          "id": "a",
+          "text": "patient preference"
+        },
+        {
+          "id": "b",
+          "text": "the brand name"
+        },
+        {
+          "id": "c",
+          "text": "the market price"
+        },
+        {
+          "id": "d",
+          "text": "the harm caused and the dose at which it occurs"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "They include effects on reproduction and on genes.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "A lead compound is best described as",
+      "options": [
+        {
+          "id": "a",
+          "text": "an excipient"
+        },
+        {
+          "id": "b",
+          "text": "a molecule with the desired activity that will be improved by chemistry"
+        },
+        {
+          "id": "c",
+          "text": "the final marketed drug"
+        },
+        {
+          "id": "d",
+          "text": "a placebo"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Optimisation improves potency, absorption and safety.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The approximate time from discovery to registration of a new medicine is",
+      "options": [
+        {
+          "id": "a",
+          "text": "fifty years"
+        },
+        {
+          "id": "b",
+          "text": "one year"
+        },
+        {
+          "id": "c",
+          "text": "ten to fifteen years"
+        },
+        {
+          "id": "d",
+          "text": "three months"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Most candidates fail before reaching patients.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Informed consent in a clinical trial requires that the participant",
+      "options": [
+        {
+          "id": "a",
+          "text": "is a patient of the investigator"
+        },
+        {
+          "id": "b",
+          "text": "is paid"
+        },
+        {
+          "id": "c",
+          "text": "signs without reading"
+        },
+        {
+          "id": "d",
+          "text": "understands the study and may withdraw at any time"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It must be given freely and in plain language.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Phase II trials are designed mainly to establish",
+      "options": [
+        {
+          "id": "a",
+          "text": "the dose and first evidence of benefit"
+        },
+        {
+          "id": "b",
+          "text": "the price"
+        },
+        {
+          "id": "c",
+          "text": "long-term safety"
+        },
+        {
+          "id": "d",
+          "text": "the manufacturing process"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Phase III then confirms benefit in larger numbers.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The strongest design for testing whether a treatment works is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "randomised double-blind controlled trial"
+        },
+        {
+          "id": "b",
+          "text": "expert opinion"
+        },
+        {
+          "id": "c",
+          "text": "case series"
+        },
+        {
+          "id": "d",
+          "text": "case report"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It removes both selection and expectation.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

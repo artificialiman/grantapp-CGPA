@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha310",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "An antiseptic differs from a disinfectant in that an antiseptic is",
+      "options": [
+        {
+          "id": "a",
+          "text": "never used on skin"
+        },
+        {
+          "id": "b",
+          "text": "applied to living tissue"
+        },
+        {
+          "id": "c",
+          "text": "always sporicidal"
+        },
+        {
+          "id": "d",
+          "text": "applied to surfaces only"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Disinfectants may be too harsh for tissue.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Ethanol kills microbes most effectively at a concentration of about",
+      "options": [
+        {
+          "id": "a",
+          "text": "50%"
+        },
+        {
+          "id": "b",
+          "text": "70%"
+        },
+        {
+          "id": "c",
+          "text": "100%"
+        },
+        {
+          "id": "d",
+          "text": "20%"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Water is needed to carry it into the cell.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A surface must be cleaned before it is disinfected because organic matter",
+      "options": [
+        {
+          "id": "a",
+          "text": "changes the colour"
+        },
+        {
+          "id": "b",
+          "text": "makes the surface slippery"
+        },
+        {
+          "id": "c",
+          "text": "uses up the disinfectant and shields microbes"
+        },
+        {
+          "id": "d",
+          "text": "dilutes the water"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Blood and pus are the usual culprits.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Glutaraldehyde is used chiefly for",
+      "options": [
+        {
+          "id": "a",
+          "text": "heat-sensitive instruments such as endoscopes"
+        },
+        {
+          "id": "b",
+          "text": "floors"
+        },
+        {
+          "id": "c",
+          "text": "drinking water"
+        },
+        {
+          "id": "d",
+          "text": "hands"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It cross-links proteins and is irritant.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The agent used to disinfect public drinking water supplies is",
+      "options": [
+        {
+          "id": "a",
+          "text": "phenol"
+        },
+        {
+          "id": "b",
+          "text": "chlorine"
+        },
+        {
+          "id": "c",
+          "text": "glutaraldehyde"
+        },
+        {
+          "id": "d",
+          "text": "benzalkonium chloride"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It is cheap and leaves a residual effect.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Quaternary ammonium compounds such as benzalkonium chloride act by",
+      "options": [
+        {
+          "id": "a",
+          "text": "oxidising proteins"
+        },
+        {
+          "id": "b",
+          "text": "cross-linking DNA"
+        },
+        {
+          "id": "c",
+          "text": "chelating metals"
+        },
+        {
+          "id": "d",
+          "text": "disrupting the cell membrane"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "They are used as preservatives in eye drops.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The term sporicidal means that an agent",
+      "options": [
+        {
+          "id": "a",
+          "text": "stops bacterial growth"
+        },
+        {
+          "id": "b",
+          "text": "kills fungi only"
+        },
+        {
+          "id": "c",
+          "text": "kills only viruses"
+        },
+        {
+          "id": "d",
+          "text": "kills bacterial spores"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Many disinfectants are not sporicidal.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "For surgical skin preparation the usual choice is",
+      "options": [
+        {
+          "id": "a",
+          "text": "cresol"
+        },
+        {
+          "id": "b",
+          "text": "glutaraldehyde"
+        },
+        {
+          "id": "c",
+          "text": "chlorhexidine in alcohol or povidone-iodine"
+        },
+        {
+          "id": "d",
+          "text": "hypochlorite"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Cresol is for drains and surfaces.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Hand hygiene when hands are visibly soiled requires",
+      "options": [
+        {
+          "id": "a",
+          "text": "gloves alone"
+        },
+        {
+          "id": "b",
+          "text": "alcohol rub alone"
+        },
+        {
+          "id": "c",
+          "text": "soap and water rather than alcohol rub"
+        },
+        {
+          "id": "d",
+          "text": "a quaternary ammonium spray"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Alcohol does not remove dirt.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "An agent described as bacteriostatic",
+      "options": [
+        {
+          "id": "a",
+          "text": "stops bacteria multiplying but does not kill them"
+        },
+        {
+          "id": "b",
+          "text": "kills viruses only"
+        },
+        {
+          "id": "c",
+          "text": "kills spores"
+        },
+        {
+          "id": "d",
+          "text": "kills bacteria"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The immune system clears the rest.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Instruments that will enter sterile tissue must be",
+      "options": [
+        {
+          "id": "a",
+          "text": "rinsed in hypochlorite"
+        },
+        {
+          "id": "b",
+          "text": "wiped with alcohol"
+        },
+        {
+          "id": "c",
+          "text": "boiled for one minute"
+        },
+        {
+          "id": "d",
+          "text": "sterilised, not merely disinfected"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Disinfection cannot be relied on to remove spores.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Hypochlorite solutions lose activity when",
+      "options": [
+        {
+          "id": "a",
+          "text": "mixed with organic matter or stored too long"
+        },
+        {
+          "id": "b",
+          "text": "kept cold"
+        },
+        {
+          "id": "c",
+          "text": "diluted with distilled water"
+        },
+        {
+          "id": "d",
+          "text": "kept in the dark"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Fresh solutions are prepared each day.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha401",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Rifampicin is never given alone for tuberculosis because",
+      "options": [
+        {
+          "id": "a",
+          "text": "it is too weak"
+        },
+        {
+          "id": "b",
+          "text": "it causes deafness"
+        },
+        {
+          "id": "c",
+          "text": "resistant organisms are rapidly selected"
+        },
+        {
+          "id": "d",
+          "text": "it is destroyed in the stomach"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Several drugs together prevent this.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Penicillins kill bacteria by preventing",
+      "options": [
+        {
+          "id": "a",
+          "text": "DNA replication"
+        },
+        {
+          "id": "b",
+          "text": "cross-linking of peptidoglycan in the cell wall"
+        },
+        {
+          "id": "c",
+          "text": "protein synthesis"
+        },
+        {
+          "id": "d",
+          "text": "folate synthesis"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The growing cell then bursts.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Gentamicin and the other aminoglycosides act on the",
+      "options": [
+        {
+          "id": "a",
+          "text": "cell wall"
+        },
+        {
+          "id": "b",
+          "text": "50S subunit"
+        },
+        {
+          "id": "c",
+          "text": "30S ribosomal subunit"
+        },
+        {
+          "id": "d",
+          "text": "DNA gyrase"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Macrolides act on the 50S subunit.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Ciprofloxacin acts by inhibiting",
+      "options": [
+        {
+          "id": "a",
+          "text": "the cell wall"
+        },
+        {
+          "id": "b",
+          "text": "DNA gyrase"
+        },
+        {
+          "id": "c",
+          "text": "RNA polymerase"
+        },
+        {
+          "id": "d",
+          "text": "the ribosome"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Rifampicin inhibits bacterial RNA polymerase.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Sulphonamides and trimethoprim act on the folate pathway, which is a safe target because humans",
+      "options": [
+        {
+          "id": "a",
+          "text": "excrete folate quickly"
+        },
+        {
+          "id": "b",
+          "text": "have no folate"
+        },
+        {
+          "id": "c",
+          "text": "make folate faster"
+        },
+        {
+          "id": "d",
+          "text": "take folate from the diet instead of making it"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Two steps of one pathway are blocked together.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The initial phase of standard tuberculosis treatment lasts",
+      "options": [
+        {
+          "id": "a",
+          "text": "two months, with four drugs"
+        },
+        {
+          "id": "b",
+          "text": "six months, with two drugs"
+        },
+        {
+          "id": "c",
+          "text": "one year"
+        },
+        {
+          "id": "d",
+          "text": "two weeks"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Rifampicin and isoniazid continue for four more months.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Acyclovir acts only in infected cells because it is activated by",
+      "options": [
+        {
+          "id": "a",
+          "text": "a viral enzyme"
+        },
+        {
+          "id": "b",
+          "text": "a human enzyme"
+        },
+        {
+          "id": "c",
+          "text": "stomach acid"
+        },
+        {
+          "id": "d",
+          "text": "plasma esterases"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "This gives it a wide safety margin.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Beta-lactamase causes resistance by",
+      "options": [
+        {
+          "id": "a",
+          "text": "changing the target"
+        },
+        {
+          "id": "b",
+          "text": "pumping the drug out"
+        },
+        {
+          "id": "c",
+          "text": "preventing entry"
+        },
+        {
+          "id": "d",
+          "text": "destroying the antibiotic"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Clavulanic acid inhibits the enzyme.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "A vaccine gives active immunity, which is",
+      "options": [
+        {
+          "id": "a",
+          "text": "immediate and short"
+        },
+        {
+          "id": "b",
+          "text": "immediate and long lasting"
+        },
+        {
+          "id": "c",
+          "text": "slow and short"
+        },
+        {
+          "id": "d",
+          "text": "slow to develop but long lasting"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "A serum gives immediate, short-lived passive immunity.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "A person bitten by a venomous snake needs",
+      "options": [
+        {
+          "id": "a",
+          "text": "antivenom, which is ready-made antibody"
+        },
+        {
+          "id": "b",
+          "text": "a toxoid"
+        },
+        {
+          "id": "c",
+          "text": "an antibiotic alone"
+        },
+        {
+          "id": "d",
+          "text": "a vaccine"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Passive immunity acts at once.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The tetanus vaccine is an example of a",
+      "options": [
+        {
+          "id": "a",
+          "text": "live attenuated vaccine"
+        },
+        {
+          "id": "b",
+          "text": "toxoid"
+        },
+        {
+          "id": "c",
+          "text": "subunit vaccine"
+        },
+        {
+          "id": "d",
+          "text": "inactivated whole organism"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The toxin is altered so that it is no longer harmful.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Amphotericin B and the azole antifungals act on",
+      "options": [
+        {
+          "id": "a",
+          "text": "the ribosome"
+        },
+        {
+          "id": "b",
+          "text": "DNA gyrase"
+        },
+        {
+          "id": "c",
+          "text": "ergosterol in the fungal membrane"
+        },
+        {
+          "id": "d",
+          "text": "peptidoglycan"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Human membranes contain cholesterol instead.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

@@ -71,6 +71,7 @@ export const MODELS = [
 // The same faculties and departments as the CGPA app. A model may stand under more than one.
 export const FACULTIES = [
 	{ name: 'Medicine', depts: [['Human Medicine', 'body heart brain pelvis kidney knee cell energy dna drug digestion homeo synapse nephron microbe', 'human-medicine'], ['Medical Laboratory Science', 'microscope microbe cell dna nephron energy body', 'medical-laboratory-science']] },
+	{ name: 'Basic Medical Sciences', depts: [['Pharmacology', 'drug reaction synapse nephron homeo energy cell dna microbe digestion heart kidney orbitals', 'pharmacology']] },
 	{ name: 'Nursing', depts: [['Nursing Science', 'body heart pelvis digestion homeo drug nephron synapse brain kidney microbe', 'nursing-science']] },
 	{ name: 'Pharmacy', depts: [['Pharmacy', 'drug reaction energy synapse microbe nephron orbitals homeo cell dna', 'pharmacy']] },
 	{ name: 'Engineering', depts: [

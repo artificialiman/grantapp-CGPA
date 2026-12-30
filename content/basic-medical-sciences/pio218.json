@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pio218",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "A blood pressure cuff that is too small for the arm gives a reading that is",
+      "options": [
+        {
+          "id": "a",
+          "text": "unchanged"
+        },
+        {
+          "id": "b",
+          "text": "too high"
+        },
+        {
+          "id": "c",
+          "text": "too low"
+        },
+        {
+          "id": "d",
+          "text": "unreadable"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The cuff width should be about 40% of the arm circumference.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The first Korotkoff sound heard as the cuff deflates marks the",
+      "options": [
+        {
+          "id": "a",
+          "text": "pulse pressure"
+        },
+        {
+          "id": "b",
+          "text": "mean pressure"
+        },
+        {
+          "id": "c",
+          "text": "systolic pressure"
+        },
+        {
+          "id": "d",
+          "text": "diastolic pressure"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Disappearance of sounds marks the diastolic pressure.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A packed cell volume of 45 mm in a 100 mm column is reported as",
+      "options": [
+        {
+          "id": "a",
+          "text": "4.5%"
+        },
+        {
+          "id": "b",
+          "text": "45%"
+        },
+        {
+          "id": "c",
+          "text": "0.45 mm"
+        },
+        {
+          "id": "d",
+          "text": "55%"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The normal adult male range is about 40 to 54%.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Before measuring blood pressure the person should sit at rest for",
+      "options": [
+        {
+          "id": "a",
+          "text": "30 minutes"
+        },
+        {
+          "id": "b",
+          "text": "no particular time"
+        },
+        {
+          "id": "c",
+          "text": "30 seconds"
+        },
+        {
+          "id": "d",
+          "text": "5 minutes"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The arm is supported at the level of the heart.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "A spirometer cannot measure",
+      "options": [
+        {
+          "id": "a",
+          "text": "vital capacity"
+        },
+        {
+          "id": "b",
+          "text": "residual volume"
+        },
+        {
+          "id": "c",
+          "text": "tidal volume"
+        },
+        {
+          "id": "d",
+          "text": "inspiratory reserve volume"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Residual volume needs dilution or plethysmography.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "An FEV1 to FVC ratio below 0.7 in an adult suggests",
+      "options": [
+        {
+          "id": "a",
+          "text": "restriction"
+        },
+        {
+          "id": "b",
+          "text": "poor effort only"
+        },
+        {
+          "id": "c",
+          "text": "normal lungs"
+        },
+        {
+          "id": "d",
+          "text": "airflow obstruction"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Asthma and chronic obstructive disease give this pattern.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The normal adult white cell count is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "4 to 11 x 10 to the 9 per litre"
+        },
+        {
+          "id": "b",
+          "text": "4 to 11 x 10 to the 12 per litre"
+        },
+        {
+          "id": "c",
+          "text": "40 to 110 x 10 to the 9 per litre"
+        },
+        {
+          "id": "d",
+          "text": "0.4 to 1.1 x 10 to the 9 per litre"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The red cell count is of the order of 10 to the 12 per litre.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The ankle jerk mainly tests the spinal segment",
+      "options": [
+        {
+          "id": "a",
+          "text": "L3"
+        },
+        {
+          "id": "b",
+          "text": "C5"
+        },
+        {
+          "id": "c",
+          "text": "T10"
+        },
+        {
+          "id": "d",
+          "text": "S1"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The knee jerk tests L3 and L4.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "When counting cells in a haemocytometer the final result must be corrected for",
+      "options": [
+        {
+          "id": "a",
+          "text": "the dilution and the volume counted"
+        },
+        {
+          "id": "b",
+          "text": "temperature"
+        },
+        {
+          "id": "c",
+          "text": "the microscope magnification only"
+        },
+        {
+          "id": "d",
+          "text": "the operator"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Both corrections are needed.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The arm should be positioned during blood pressure measurement",
+      "options": [
+        {
+          "id": "a",
+          "text": "at the level of the heart"
+        },
+        {
+          "id": "b",
+          "text": "resting on the shoulder"
+        },
+        {
+          "id": "c",
+          "text": "hanging down"
+        },
+        {
+          "id": "d",
+          "text": "raised above the head"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "An arm below heart level gives a falsely high reading.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Any measurement recorded on a person is useful only if it is accompanied by",
+      "options": [
+        {
+          "id": "a",
+          "text": "an opinion"
+        },
+        {
+          "id": "b",
+          "text": "the time of day alone"
+        },
+        {
+          "id": "c",
+          "text": "the method and conditions of measurement"
+        },
+        {
+          "id": "d",
+          "text": "the name of the observer only"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Otherwise it cannot be compared or repeated.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "A bleeding time of about 2 to 7 minutes depends on",
+      "options": [
+        {
+          "id": "a",
+          "text": "clotting factors only"
+        },
+        {
+          "id": "b",
+          "text": "haemoglobin"
+        },
+        {
+          "id": "c",
+          "text": "platelet number and function"
+        },
+        {
+          "id": "d",
+          "text": "white cells"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Prothrombin time tests the clotting factors.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

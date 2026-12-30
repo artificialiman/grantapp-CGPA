@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pio210",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Ovulation is triggered by",
+      "options": [
+        {
+          "id": "a",
+          "text": "a surge of luteinising hormone"
+        },
+        {
+          "id": "b",
+          "text": "a fall in oestrogen"
+        },
+        {
+          "id": "c",
+          "text": "a surge of prolactin"
+        },
+        {
+          "id": "d",
+          "text": "a rise in progesterone"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "High oestrogen for about two days switches feedback from negative to positive.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "In primary hypothyroidism the laboratory finding is",
+      "options": [
+        {
+          "id": "a",
+          "text": "low T4 with low TSH"
+        },
+        {
+          "id": "b",
+          "text": "normal T4 with high T3"
+        },
+        {
+          "id": "c",
+          "text": "high T4 with high TSH"
+        },
+        {
+          "id": "d",
+          "text": "low T4 with high TSH"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The fault is in the gland, so the pituitary drives it harder.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Steroid hormones differ from peptide hormones in that steroids",
+      "options": [
+        {
+          "id": "a",
+          "text": "act on receptors inside the cell"
+        },
+        {
+          "id": "b",
+          "text": "act on the cell surface"
+        },
+        {
+          "id": "c",
+          "text": "cannot cross membranes"
+        },
+        {
+          "id": "d",
+          "text": "are stored in granules"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Their effects appear over hours because genes are involved.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The hormone of the posterior pituitary that conserves water is",
+      "options": [
+        {
+          "id": "a",
+          "text": "antidiuretic hormone"
+        },
+        {
+          "id": "b",
+          "text": "oxytocin"
+        },
+        {
+          "id": "c",
+          "text": "prolactin"
+        },
+        {
+          "id": "d",
+          "text": "growth hormone"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It is made in the hypothalamus and stored in the posterior lobe.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Insulin is secreted by the",
+      "options": [
+        {
+          "id": "a",
+          "text": "delta cells"
+        },
+        {
+          "id": "b",
+          "text": "alpha cells"
+        },
+        {
+          "id": "c",
+          "text": "beta cells of the islets"
+        },
+        {
+          "id": "d",
+          "text": "acinar cells"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Alpha cells make glucagon.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The corpus luteum is kept alive in early pregnancy by",
+      "options": [
+        {
+          "id": "a",
+          "text": "prolactin"
+        },
+        {
+          "id": "b",
+          "text": "progesterone"
+        },
+        {
+          "id": "c",
+          "text": "human chorionic gonadotrophin"
+        },
+        {
+          "id": "d",
+          "text": "luteinising hormone"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Pregnancy tests detect this hormone.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Parathyroid hormone acts to",
+      "options": [
+        {
+          "id": "a",
+          "text": "lower plasma calcium"
+        },
+        {
+          "id": "b",
+          "text": "lower plasma phosphate only"
+        },
+        {
+          "id": "c",
+          "text": "raise plasma potassium"
+        },
+        {
+          "id": "d",
+          "text": "raise plasma calcium"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Calcitonin opposes it.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "In a 28-day cycle, ovulation occurs about day",
+      "options": [
+        {
+          "id": "a",
+          "text": "28"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The luteal phase that follows is about 14 days.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Cortisol released in stress acts to",
+      "options": [
+        {
+          "id": "a",
+          "text": "lower blood pressure"
+        },
+        {
+          "id": "b",
+          "text": "raise blood glucose and reduce inflammation"
+        },
+        {
+          "id": "c",
+          "text": "lower blood glucose"
+        },
+        {
+          "id": "d",
+          "text": "increase inflammation"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Its release is driven by ACTH from the anterior pituitary.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Progesterone in the second half of the cycle acts on the endometrium to",
+      "options": [
+        {
+          "id": "a",
+          "text": "make it proliferate"
+        },
+        {
+          "id": "b",
+          "text": "make it secretory and ready for implantation"
+        },
+        {
+          "id": "c",
+          "text": "thin it"
+        },
+        {
+          "id": "d",
+          "text": "shed it"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It also holds down FSH and LH.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The anterior pituitary hormone that acts on the thyroid gland is",
+      "options": [
+        {
+          "id": "a",
+          "text": "FSH"
+        },
+        {
+          "id": "b",
+          "text": "TSH"
+        },
+        {
+          "id": "c",
+          "text": "ACTH"
+        },
+        {
+          "id": "d",
+          "text": "ADH"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "ACTH acts on the adrenal cortex.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Thyroid hormones act mainly to",
+      "options": [
+        {
+          "id": "a",
+          "text": "lower blood glucose"
+        },
+        {
+          "id": "b",
+          "text": "retain sodium"
+        },
+        {
+          "id": "c",
+          "text": "raise plasma calcium"
+        },
+        {
+          "id": "d",
+          "text": "raise metabolic rate"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Too much causes weight loss, heat intolerance and a fast pulse.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

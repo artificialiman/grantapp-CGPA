@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha302",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "A drug with a half-life of 6 hours reaches steady state in about",
+      "options": [
+        {
+          "id": "a",
+          "text": "24 to 30 hours"
+        },
+        {
+          "id": "b",
+          "text": "3 days"
+        },
+        {
+          "id": "c",
+          "text": "6 hours"
+        },
+        {
+          "id": "d",
+          "text": "12 hours"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Steady state needs four to five half-lives whatever the dose.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "With a volume of distribution of 50 L and a target concentration of 2 mg/L given intravenously, the loading dose is",
+      "options": [
+        {
+          "id": "a",
+          "text": "200 mg"
+        },
+        {
+          "id": "b",
+          "text": "52 mg"
+        },
+        {
+          "id": "c",
+          "text": "100 mg"
+        },
+        {
+          "id": "d",
+          "text": "25 mg"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Loading dose equals Vd times target concentration.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Bioavailability of a drug given intravenously is",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.5"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "variable"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "By definition the whole dose reaches the circulation.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A large volume of distribution indicates that the drug",
+      "options": [
+        {
+          "id": "a",
+          "text": "is rapidly excreted"
+        },
+        {
+          "id": "b",
+          "text": "leaves the plasma and sits in tissues"
+        },
+        {
+          "id": "c",
+          "text": "stays in the plasma"
+        },
+        {
+          "id": "d",
+          "text": "is poorly absorbed"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It is an apparent, not an anatomical, volume.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Phase II metabolism involves",
+      "options": [
+        {
+          "id": "a",
+          "text": "reduction"
+        },
+        {
+          "id": "b",
+          "text": "hydrolysis"
+        },
+        {
+          "id": "c",
+          "text": "attaching a group to make the drug more water soluble"
+        },
+        {
+          "id": "d",
+          "text": "oxidation"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Glucuronidation and sulphation are examples.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Phenytoin, ethanol and aspirin in overdose follow",
+      "options": [
+        {
+          "id": "a",
+          "text": "first-order kinetics"
+        },
+        {
+          "id": "b",
+          "text": "no kinetics"
+        },
+        {
+          "id": "c",
+          "text": "reversible kinetics"
+        },
+        {
+          "id": "d",
+          "text": "zero-order kinetics"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "A constant amount, not a constant fraction, is removed in unit time.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Codeine gives no pain relief in poor metabolisers because it must be converted by",
+      "options": [
+        {
+          "id": "a",
+          "text": "CYP2D6"
+        },
+        {
+          "id": "b",
+          "text": "CYP1A2"
+        },
+        {
+          "id": "c",
+          "text": "CYP3A4"
+        },
+        {
+          "id": "d",
+          "text": "alcohol dehydrogenase"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It is a prodrug converted to morphine.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Slow acetylators treated with isoniazid are more likely to develop",
+      "options": [
+        {
+          "id": "a",
+          "text": "kidney failure"
+        },
+        {
+          "id": "b",
+          "text": "peripheral neuropathy"
+        },
+        {
+          "id": "c",
+          "text": "deafness"
+        },
+        {
+          "id": "d",
+          "text": "hypertension"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Pyridoxine is given to prevent it.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Primaquine and dapsone can cause haemolysis in people with",
+      "options": [
+        {
+          "id": "a",
+          "text": "G6PD deficiency"
+        },
+        {
+          "id": "b",
+          "text": "thalassaemia"
+        },
+        {
+          "id": "c",
+          "text": "haemophilia"
+        },
+        {
+          "id": "d",
+          "text": "sickle cell trait"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The deficiency is common in parts of Nigeria.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Grapefruit juice raises the blood level of several drugs because it inhibits",
+      "options": [
+        {
+          "id": "a",
+          "text": "plasma protein binding"
+        },
+        {
+          "id": "b",
+          "text": "gastric emptying"
+        },
+        {
+          "id": "c",
+          "text": "renal excretion"
+        },
+        {
+          "id": "d",
+          "text": "CYP3A4 in the gut wall"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "More drug survives the first pass.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The maintenance dose rate of a drug is calculated from",
+      "options": [
+        {
+          "id": "a",
+          "text": "volume of distribution alone"
+        },
+        {
+          "id": "b",
+          "text": "clearance and the target steady-state concentration"
+        },
+        {
+          "id": "c",
+          "text": "the loading dose"
+        },
+        {
+          "id": "d",
+          "text": "half-life alone"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Dose rate equals CL times Css divided by F.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "First-order kinetics means that in each unit of time the body removes",
+      "options": [
+        {
+          "id": "a",
+          "text": "all of the drug"
+        },
+        {
+          "id": "b",
+          "text": "none of the drug"
+        },
+        {
+          "id": "c",
+          "text": "a constant fraction of the drug present"
+        },
+        {
+          "id": "d",
+          "text": "a constant amount"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "This gives an exponential fall and a constant half-life.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

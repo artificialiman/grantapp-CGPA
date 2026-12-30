@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha212",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Before weighing, an analytical balance must be",
+      "options": [
+        {
+          "id": "a",
+          "text": "calibrated by the student with any weight"
+        },
+        {
+          "id": "b",
+          "text": "filled with water"
+        },
+        {
+          "id": "c",
+          "text": "heated"
+        },
+        {
+          "id": "d",
+          "text": "levelled and zeroed"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Weighing is done in a vessel, not on the bare pan.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "A hot crucible placed on a balance gives a reading that is",
+      "options": [
+        {
+          "id": "a",
+          "text": "too low"
+        },
+        {
+          "id": "b",
+          "text": "too high"
+        },
+        {
+          "id": "c",
+          "text": "zero"
+        },
+        {
+          "id": "d",
+          "text": "correct"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Warm air rising from it creates an upward force.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A pipette is read at",
+      "options": [
+        {
+          "id": "a",
+          "text": "any convenient angle"
+        },
+        {
+          "id": "b",
+          "text": "the middle of the liquid"
+        },
+        {
+          "id": "c",
+          "text": "the top of the meniscus"
+        },
+        {
+          "id": "d",
+          "text": "the bottom of the meniscus, at eye level"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Reading from above or below causes parallax error.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Used needles should be placed",
+      "options": [
+        {
+          "id": "a",
+          "text": "in a puncture-proof sharps container"
+        },
+        {
+          "id": "b",
+          "text": "back in their caps"
+        },
+        {
+          "id": "c",
+          "text": "in a plastic bag"
+        },
+        {
+          "id": "d",
+          "text": "in the general waste bin"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Recapping is the commonest cause of needlestick injury.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "If acid splashes on the skin the first action is to",
+      "options": [
+        {
+          "id": "a",
+          "text": "apply a neutralising base"
+        },
+        {
+          "id": "b",
+          "text": "report it and wait"
+        },
+        {
+          "id": "c",
+          "text": "rinse with plenty of running water"
+        },
+        {
+          "id": "d",
+          "text": "cover with a dressing"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Report it after rinsing.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Ethanol and ether are labelled as",
+      "options": [
+        {
+          "id": "a",
+          "text": "corrosive"
+        },
+        {
+          "id": "b",
+          "text": "radioactive"
+        },
+        {
+          "id": "c",
+          "text": "flammable"
+        },
+        {
+          "id": "d",
+          "text": "oxidising"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Strong acids and sodium hydroxide are corrosive.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "A mistake in a laboratory logbook should be",
+      "options": [
+        {
+          "id": "a",
+          "text": "left and the page torn out"
+        },
+        {
+          "id": "b",
+          "text": "covered with correction fluid"
+        },
+        {
+          "id": "c",
+          "text": "erased completely"
+        },
+        {
+          "id": "d",
+          "text": "struck through once so it can still be read"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The record must show what was first written.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "A standard operating procedure exists so that",
+      "options": [
+        {
+          "id": "a",
+          "text": "records are shorter"
+        },
+        {
+          "id": "b",
+          "text": "the result does not depend on who performed the task"
+        },
+        {
+          "id": "c",
+          "text": "fewer materials are used"
+        },
+        {
+          "id": "d",
+          "text": "the work goes faster"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Any change must be approved and recorded.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Chemical waste in a laboratory should be",
+      "options": [
+        {
+          "id": "a",
+          "text": "left in the fume cupboard"
+        },
+        {
+          "id": "b",
+          "text": "separated and disposed of by category"
+        },
+        {
+          "id": "c",
+          "text": "poured down the sink"
+        },
+        {
+          "id": "d",
+          "text": "mixed before disposal"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Mixing wastes can cause violent reactions.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "A logbook entry should include the date, the task, the method, the observations and",
+      "options": [
+        {
+          "id": "a",
+          "text": "the cost of reagents"
+        },
+        {
+          "id": "b",
+          "text": "the weather"
+        },
+        {
+          "id": "c",
+          "text": "what was learned"
+        },
+        {
+          "id": "d",
+          "text": "the names of visitors"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The supervisor signs it regularly.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Protective equipment for ordinary bench work is",
+      "options": [
+        {
+          "id": "a",
+          "text": "gloves only"
+        },
+        {
+          "id": "b",
+          "text": "a laboratory coat, gloves and goggles"
+        },
+        {
+          "id": "c",
+          "text": "none, if care is taken"
+        },
+        {
+          "id": "d",
+          "text": "a face shield alone"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The coat is removed before leaving the laboratory.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "When diluting a stock solution the student should",
+      "options": [
+        {
+          "id": "a",
+          "text": "add the concentrate to the solvent"
+        },
+        {
+          "id": "b",
+          "text": "add the solvent to the concentrate"
+        },
+        {
+          "id": "c",
+          "text": "heat first"
+        },
+        {
+          "id": "d",
+          "text": "mix them in any order"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "This matters most with acids, which give out heat.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

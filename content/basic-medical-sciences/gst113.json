@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "gst113",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "A research article reporting a new experiment for the first time is a",
+      "options": [
+        {
+          "id": "a",
+          "text": "primary source"
+        },
+        {
+          "id": "b",
+          "text": "secondary source"
+        },
+        {
+          "id": "c",
+          "text": "grey source"
+        },
+        {
+          "id": "d",
+          "text": "tertiary source"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "A review of several such articles is secondary.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "In a database search, the operator that narrows a search is",
+      "options": [
+        {
+          "id": "a",
+          "text": "OR"
+        },
+        {
+          "id": "b",
+          "text": "AND"
+        },
+        {
+          "id": "c",
+          "text": "NEAR"
+        },
+        {
+          "id": "d",
+          "text": "NOT"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "AND requires both terms to appear in the record.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A review article in a journal is best described as a",
+      "options": [
+        {
+          "id": "a",
+          "text": "primary source"
+        },
+        {
+          "id": "b",
+          "text": "preprint"
+        },
+        {
+          "id": "c",
+          "text": "secondary source"
+        },
+        {
+          "id": "d",
+          "text": "tertiary source"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It gathers and interprets the work of others.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The free database most used for medical literature is",
+      "options": [
+        {
+          "id": "a",
+          "text": "Google Images"
+        },
+        {
+          "id": "b",
+          "text": "PubMed"
+        },
+        {
+          "id": "c",
+          "text": "a library catalogue"
+        },
+        {
+          "id": "d",
+          "text": "Wikipedia"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It indexes journals and uses MeSH subject headings.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Using another writer's idea in your own words without citing it is",
+      "options": [
+        {
+          "id": "a",
+          "text": "acceptable paraphrasing"
+        },
+        {
+          "id": "b",
+          "text": "only a style error"
+        },
+        {
+          "id": "c",
+          "text": "fair use"
+        },
+        {
+          "id": "d",
+          "text": "still plagiarism"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The idea, not only the wording, belongs to its author.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The call number on a library catalogue record tells you",
+      "options": [
+        {
+          "id": "a",
+          "text": "how often it is borrowed"
+        },
+        {
+          "id": "b",
+          "text": "how many copies exist"
+        },
+        {
+          "id": "c",
+          "text": "the price"
+        },
+        {
+          "id": "d",
+          "text": "where the book stands on the shelf"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Library of Congress R covers medicine, and Dewey 615 covers pharmacology.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "To widen a search that returned too few records you would",
+      "options": [
+        {
+          "id": "a",
+          "text": "shorten the time range"
+        },
+        {
+          "id": "b",
+          "text": "join alternative terms with OR"
+        },
+        {
+          "id": "c",
+          "text": "add more AND terms"
+        },
+        {
+          "id": "d",
+          "text": "use NOT"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "OR brings in records that use either word.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The most useful first question when judging a web source is",
+      "options": [
+        {
+          "id": "a",
+          "text": "how attractive the page looks"
+        },
+        {
+          "id": "b",
+          "text": "how fast it loads"
+        },
+        {
+          "id": "c",
+          "text": "who wrote it and on what evidence"
+        },
+        {
+          "id": "d",
+          "text": "how many images it has"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Authorship and evidence decide reliability.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Peer review means that a paper has been",
+      "options": [
+        {
+          "id": "a",
+          "text": "read and judged by independent experts before publication"
+        },
+        {
+          "id": "b",
+          "text": "checked for spelling"
+        },
+        {
+          "id": "c",
+          "text": "approved by the author's friends"
+        },
+        {
+          "id": "d",
+          "text": "paid for by the journal"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It reduces, but does not remove, error.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "MeSH terms are useful because they",
+      "options": [
+        {
+          "id": "a",
+          "text": "find articles that use different words for the same idea"
+        },
+        {
+          "id": "b",
+          "text": "sort by date"
+        },
+        {
+          "id": "c",
+          "text": "translate the article"
+        },
+        {
+          "id": "d",
+          "text": "count citations"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "They are a controlled vocabulary.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Details of every source should be recorded",
+      "options": [
+        {
+          "id": "a",
+          "text": "only for quotations"
+        },
+        {
+          "id": "b",
+          "text": "at the end of the project"
+        },
+        {
+          "id": "c",
+          "text": "only for books"
+        },
+        {
+          "id": "d",
+          "text": "as you read each one"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Recovering details later wastes time and causes errors.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "An encyclopaedia entry is a",
+      "options": [
+        {
+          "id": "a",
+          "text": "dataset"
+        },
+        {
+          "id": "b",
+          "text": "secondary source"
+        },
+        {
+          "id": "c",
+          "text": "tertiary source"
+        },
+        {
+          "id": "d",
+          "text": "primary source"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It summarises secondary sources as a way into a subject.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

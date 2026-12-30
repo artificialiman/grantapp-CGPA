@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha311",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "With a mean of 20, a standard deviation of 4 and n = 16, the standard error of the mean is",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "0.25"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "SEM is the standard deviation divided by the square root of n.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The test used to compare the means of three or more groups is",
+      "options": [
+        {
+          "id": "a",
+          "text": "the Poisson test"
+        },
+        {
+          "id": "b",
+          "text": "the t test"
+        },
+        {
+          "id": "c",
+          "text": "the chi-square test"
+        },
+        {
+          "id": "d",
+          "text": "analysis of variance"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "A post hoc test then identifies which groups differ.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A p value below 0.05 means that",
+      "options": [
+        {
+          "id": "a",
+          "text": "a result this large would be uncommon by chance alone"
+        },
+        {
+          "id": "b",
+          "text": "the hypothesis is proved"
+        },
+        {
+          "id": "c",
+          "text": "the effect is large"
+        },
+        {
+          "id": "d",
+          "text": "the effect matters clinically"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Statistical significance is not clinical importance.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The design used to study a rare outcome by looking back at exposure is a",
+      "options": [
+        {
+          "id": "a",
+          "text": "case-control study"
+        },
+        {
+          "id": "b",
+          "text": "randomised trial"
+        },
+        {
+          "id": "c",
+          "text": "cross-sectional survey"
+        },
+        {
+          "id": "d",
+          "text": "cohort study"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "A cohort study follows exposed and unexposed forward.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The chi-square test is used to compare",
+      "options": [
+        {
+          "id": "a",
+          "text": "proportions"
+        },
+        {
+          "id": "b",
+          "text": "means"
+        },
+        {
+          "id": "c",
+          "text": "medians of paired data"
+        },
+        {
+          "id": "d",
+          "text": "variances"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The t test compares two means.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The three Rs in animal research are replace, reduce and",
+      "options": [
+        {
+          "id": "a",
+          "text": "report"
+        },
+        {
+          "id": "b",
+          "text": "refine"
+        },
+        {
+          "id": "c",
+          "text": "review"
+        },
+        {
+          "id": "d",
+          "text": "repeat"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Refinement means reducing suffering in the animals used.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "A cross-sectional survey is best suited to finding",
+      "options": [
+        {
+          "id": "a",
+          "text": "the cause of a rare disease"
+        },
+        {
+          "id": "b",
+          "text": "long-term outcomes"
+        },
+        {
+          "id": "c",
+          "text": "whether a treatment works"
+        },
+        {
+          "id": "d",
+          "text": "how common a condition is at one time"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It gives prevalence, not causation.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Research involving human participants must first be approved by",
+      "options": [
+        {
+          "id": "a",
+          "text": "the head of department alone"
+        },
+        {
+          "id": "b",
+          "text": "the journal"
+        },
+        {
+          "id": "c",
+          "text": "an independent ethics committee"
+        },
+        {
+          "id": "d",
+          "text": "the funding body alone"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Consent is then obtained from each participant.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Results of a study should be published",
+      "options": [
+        {
+          "id": "a",
+          "text": "only if the sponsor agrees"
+        },
+        {
+          "id": "b",
+          "text": "whether they are favourable or not"
+        },
+        {
+          "id": "c",
+          "text": "only if positive"
+        },
+        {
+          "id": "d",
+          "text": "only in local journals"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Publishing only positive results distorts the evidence.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The section of a paper that decides whether its findings can be believed is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "introduction"
+        },
+        {
+          "id": "b",
+          "text": "discussion"
+        },
+        {
+          "id": "c",
+          "text": "abstract"
+        },
+        {
+          "id": "d",
+          "text": "methods"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It shows whether the work can be repeated.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Data should be backed up",
+      "options": [
+        {
+          "id": "a",
+          "text": "on one computer"
+        },
+        {
+          "id": "b",
+          "text": "at the end of the project"
+        },
+        {
+          "id": "c",
+          "text": "in at least two separate places"
+        },
+        {
+          "id": "d",
+          "text": "on paper only"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Loss of data ends a project.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The t test is appropriate for comparing",
+      "options": [
+        {
+          "id": "a",
+          "text": "three means"
+        },
+        {
+          "id": "b",
+          "text": "proportions"
+        },
+        {
+          "id": "c",
+          "text": "two means"
+        },
+        {
+          "id": "d",
+          "text": "ranks only"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "For three or more means, ANOVA is used.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

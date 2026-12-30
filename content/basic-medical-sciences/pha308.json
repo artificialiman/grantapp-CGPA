@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha308",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Metformin is avoided when kidney function is poor because of the risk of",
+      "options": [
+        {
+          "id": "a",
+          "text": "liver failure"
+        },
+        {
+          "id": "b",
+          "text": "low blood sugar"
+        },
+        {
+          "id": "c",
+          "text": "lactic acidosis"
+        },
+        {
+          "id": "d",
+          "text": "weight gain"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It does not itself cause hypoglycaemia.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The insulin preparation that may be given intravenously is",
+      "options": [
+        {
+          "id": "a",
+          "text": "soluble insulin"
+        },
+        {
+          "id": "b",
+          "text": "isophane insulin"
+        },
+        {
+          "id": "c",
+          "text": "premixed insulin"
+        },
+        {
+          "id": "d",
+          "text": "insulin glargine"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Long-acting insulins are for subcutaneous use only.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A patient on long-term prednisolone must not stop it suddenly because",
+      "options": [
+        {
+          "id": "a",
+          "text": "the effect would last too long"
+        },
+        {
+          "id": "b",
+          "text": "the drug accumulates"
+        },
+        {
+          "id": "c",
+          "text": "their own adrenal production is suppressed"
+        },
+        {
+          "id": "d",
+          "text": "the tablets are addictive"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "A steroid card warns others of this.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The first treatment for a conscious patient with hypoglycaemia is",
+      "options": [
+        {
+          "id": "a",
+          "text": "insulin"
+        },
+        {
+          "id": "b",
+          "text": "intravenous glucose"
+        },
+        {
+          "id": "c",
+          "text": "sugar by mouth"
+        },
+        {
+          "id": "d",
+          "text": "intramuscular glucagon"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Glucagon or intravenous glucose is for the unconscious patient.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Levothyroxine is best taken",
+      "options": [
+        {
+          "id": "a",
+          "text": "with food"
+        },
+        {
+          "id": "b",
+          "text": "on an empty stomach, away from iron and calcium"
+        },
+        {
+          "id": "c",
+          "text": "at night with milk"
+        },
+        {
+          "id": "d",
+          "text": "with an antacid"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "These reduce its absorption.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "A sore throat in a patient taking carbimazole should prompt",
+      "options": [
+        {
+          "id": "a",
+          "text": "an urgent white cell count"
+        },
+        {
+          "id": "b",
+          "text": "a change of diet"
+        },
+        {
+          "id": "c",
+          "text": "an increase in dose"
+        },
+        {
+          "id": "d",
+          "text": "reassurance"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Agranulocytosis is a rare but serious effect.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The drug used first in eclampsia is",
+      "options": [
+        {
+          "id": "a",
+          "text": "phenytoin"
+        },
+        {
+          "id": "b",
+          "text": "nifedipine"
+        },
+        {
+          "id": "c",
+          "text": "diazepam"
+        },
+        {
+          "id": "d",
+          "text": "magnesium sulphate"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It both prevents and treats the fits.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Oxytocin is used to",
+      "options": [
+        {
+          "id": "a",
+          "text": "treat eclampsia"
+        },
+        {
+          "id": "b",
+          "text": "start or strengthen labour and control bleeding after delivery"
+        },
+        {
+          "id": "c",
+          "text": "prevent pregnancy"
+        },
+        {
+          "id": "d",
+          "text": "suppress lactation"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It contracts uterine smooth muscle.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The combined oral contraceptive pill prevents pregnancy mainly by",
+      "options": [
+        {
+          "id": "a",
+          "text": "preventing implantation only"
+        },
+        {
+          "id": "b",
+          "text": "preventing ovulation"
+        },
+        {
+          "id": "c",
+          "text": "killing sperm"
+        },
+        {
+          "id": "d",
+          "text": "thickening the endometrium"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It also thickens cervical mucus.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Sulphonylureas lower blood glucose by",
+      "options": [
+        {
+          "id": "a",
+          "text": "blocking absorption"
+        },
+        {
+          "id": "b",
+          "text": "increasing excretion"
+        },
+        {
+          "id": "c",
+          "text": "reducing glucose production only"
+        },
+        {
+          "id": "d",
+          "text": "stimulating the release of insulin"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Hypoglycaemia and weight gain are the main problems.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Finasteride is used in prostatic enlargement because it blocks",
+      "options": [
+        {
+          "id": "a",
+          "text": "testosterone synthesis"
+        },
+        {
+          "id": "b",
+          "text": "luteinising hormone"
+        },
+        {
+          "id": "c",
+          "text": "the androgen receptor"
+        },
+        {
+          "id": "d",
+          "text": "the conversion of testosterone to dihydrotestosterone"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It acts on 5-alpha-reductase.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Long-term systemic corticosteroid use causes",
+      "options": [
+        {
+          "id": "a",
+          "text": "thin skin, high blood sugar and thin bones"
+        },
+        {
+          "id": "b",
+          "text": "increased immunity"
+        },
+        {
+          "id": "c",
+          "text": "low blood pressure only"
+        },
+        {
+          "id": "d",
+          "text": "weight loss"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Infection risk is also increased.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

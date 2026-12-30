@@ -1,0 +1,130 @@
+@basic-medical-sciences/pio212 pharmacology
+The normal glomerular filtration rate in an adult is about | 125 mL a minute | 1250 mL a minute | 12 mL a minute | 500 mL a minute | That is about 180 litres filtered a day, nearly all of it reabsorbed. | C E 1
+With U = 60 mg/mL, V = 2 mL/min and P = 1 mg/mL, the clearance is | 120 mL/min | 30 mL/min | 60 mL/min | 240 mL/min | Clearance = UV divided by P. | M M 1
+Furosemide acts on the | thick ascending limb of the loop of Henle | proximal tubule | collecting duct | glomerulus | It blocks the sodium-potassium-two-chloride carrier. | C E 1
+Spironolactone is described as potassium-sparing because it | blocks the action of aldosterone | blocks the sodium pump | increases filtration | acts on the loop | Amiloride blocks the sodium channel directly. | L E 2
+Glucose appears in the urine in diabetes mellitus when | the filtered load exceeds the capacity of the carriers | the glomerulus is damaged | aldosterone falls | the loop stops working | The threshold is near 10 mmol/L of plasma glucose. | L E 2
+Antidiuretic hormone concentrates the urine by inserting | water channels in the collecting duct | sodium pumps in the loop | chloride channels in the glomerulus | urea carriers in the proximal tubule | The channels are aquaporin-2. | C E 2
+Total body water in an average adult man is about | 60% of body weight | 30% | 80% | 45% | About two thirds of it is inside the cells. | C E 1
+The osmolality at the tip of the renal medulla can reach about | 1200 mOsm/kg | 300 mOsm/kg | 100 mOsm/kg | 5000 mOsm/kg | The countercurrent multiplier builds this gradient. | C M 2
+The vasa recta prevent the medullary gradient from being washed away because they | run in opposite directions and exchange solute both ways | carry no blood | are impermeable | flow very fast | This is countercurrent exchange. | L E 2
+About two thirds of filtered sodium and water is reabsorbed in the | proximal tubule | loop of Henle | distal tubule | collecting duct | Acetazolamide acts there. | C E 2
+Aldosterone acts on the collecting duct to | retain sodium and lose potassium | lose sodium and retain potassium | retain both | lose both | It is released in response to angiotensin II and high potassium. | C E 1
+Plasma makes up about what share of body weight in an adult | 5% | 20% | 40% | 1% | Extracellular fluid in total is about 20%. | C M 2
+@basic-medical-sciences/pio214 pharmacology
+The pacemaker of the normal heart is the | sinoatrial node | atrioventricular node | bundle of His | Purkinje network | It sets the rate at about 60 to 100 a minute at rest. | C E 1
+With a heart rate of 70 a minute and a stroke volume of 70 mL, cardiac output is about | 4.9 L/min | 49 L/min | 0.49 L/min | 1.4 L/min | Output equals rate times stroke volume. | M M 1
+The QRS complex of the ECG represents | depolarisation of the ventricles | depolarisation of the atria | repolarisation of the ventricles | atrial contraction alone | The T wave is ventricular repolarisation. | C E 1
+For a blood pressure of 120/80 mmHg the mean arterial pressure is about | 93 mmHg | 100 mmHg | 80 mmHg | 120 mmHg | Diastolic plus one third of the pulse pressure. | M M 2
+Starling's law of the heart states that within limits the force of contraction | increases as the heart is filled more | falls as filling rises | is independent of filling | depends only on heart rate | Greater stretch improves the overlap of the filaments. | C E 1
+Baroreceptors that act within seconds to correct a fall in blood pressure are found in the | carotid sinus and aortic arch | kidney | adrenal medulla | lungs | The renin system acts over minutes to days. | C E 1
+Surfactant in the alveoli acts to | lower surface tension and keep small alveoli open | increase surface tension | carry oxygen | fight infection | Without it the small alveoli would empty into the large. | L E 1
+Most carbon dioxide is carried in the blood as | bicarbonate | carbaminohaemoglobin | dissolved gas | carbonic acid | The reaction is catalysed by carbonic anhydrase in the red cell. | C E 1
+A shift of the oxygen dissociation curve to the right is caused by | a rise in temperature, acid and carbon dioxide | a fall in temperature | alkalosis | a fall in 2,3-BPG | It helps tissues to take up more oxygen. | L E 2
+The main chemical drive to breathe in a healthy person is | carbon dioxide, acting through pH at the central chemoreceptors | oxygen at the carotid body | nitrogen | blood pressure | Oxygen becomes the main drive only in chronic lung disease. | L E 2
+Air flows into the lungs during inspiration because the pressure inside the chest | falls below atmospheric pressure | rises above atmospheric | stays the same | becomes zero | The diaphragm descends and the rib cage expands. | L E 1
+The proportion of oxygen carried bound to haemoglobin rather than dissolved is about | 98% | 60% | 25% | 50% | Only a small amount is dissolved in plasma. | C M 1
+@basic-medical-sciences/pio216 pharmacology
+Hydrochloric acid in the stomach is secreted by the | parietal cells | chief cells | G cells | mucous cells | Chief cells secrete pepsinogen. | C E 1
+The final step in acid secretion, common to all stimuli, is the | hydrogen-potassium ATPase | sodium pump | chloride channel | calcium pump | Omeprazole blocks this pump. | L E 1
+Vitamin B12 is absorbed in the | terminal ileum | duodenum | stomach | colon | It needs intrinsic factor from the parietal cells. | C E 1
+Iron is absorbed mainly in the | duodenum | terminal ileum | colon | stomach | Vitamin C helps by keeping it in the iron(II) form. | C E 1
+Oral rehydration solution contains both glucose and salt because | they are absorbed together by the same carrier, and water follows | glucose improves the taste | salt preserves the solution | glucose prevents vomiting | The carrier is SGLT1. | L E 1
+Secretin released from the duodenum causes the pancreas to secrete | bicarbonate-rich fluid | enzymes mainly | insulin | gastrin | Cholecystokinin brings the enzymes and empties the gall bladder. | C E 2
+Peristalsis differs from segmentation in that peristalsis | moves contents along | only mixes contents | occurs in the stomach alone | needs no nerves | Segmentation mixes food with secretions. | C E 1
+Blood leaving the gut reaches the liver first through the | hepatic portal vein | hepatic artery | inferior vena cava | thoracic duct | This is why some oral drugs lose much of their dose. | C E 1
+Fats are absorbed from the small intestine and enter the | lymphatic vessels as chylomicrons | portal vein directly | stomach wall | colon | They join the blood at the thoracic duct. | C E 2
+Gastrin is released from G cells mainly in response to | protein in the stomach and stretch | acid in the stomach | fat in the duodenum | fasting | Acid inhibits it through somatostatin. | L E 2
+Removal of the terminal ileum leads in time to deficiency of | vitamin B12 | vitamin C | iron only | calcium only | Bile salts are also lost there. | L A 2
+Most water in the gut is absorbed in the | small intestine | colon | stomach | oesophagus | The colon absorbs the remainder and concentrates the stool. | C E 1
+@basic-medical-sciences/pio218 pharmacology
+A blood pressure cuff that is too small for the arm gives a reading that is | too high | too low | unchanged | unreadable | The cuff width should be about 40% of the arm circumference. | L P 2
+The first Korotkoff sound heard as the cuff deflates marks the | systolic pressure | diastolic pressure | mean pressure | pulse pressure | Disappearance of sounds marks the diastolic pressure. | C P 1
+A packed cell volume of 45 mm in a 100 mm column is reported as | 45% | 4.5% | 55% | 0.45 mm | The normal adult male range is about 40 to 54%. | M M 1
+Before measuring blood pressure the person should sit at rest for | 5 minutes | 30 seconds | 30 minutes | no particular time | The arm is supported at the level of the heart. | C P 1
+A spirometer cannot measure | residual volume | tidal volume | vital capacity | inspiratory reserve volume | Residual volume needs dilution or plethysmography. | C E 2
+An FEV1 to FVC ratio below 0.7 in an adult suggests | airflow obstruction | restriction | normal lungs | poor effort only | Asthma and chronic obstructive disease give this pattern. | C A 2
+The normal adult white cell count is about | 4 to 11 x 10 to the 9 per litre | 4 to 11 x 10 to the 12 per litre | 40 to 110 x 10 to the 9 per litre | 0.4 to 1.1 x 10 to the 9 per litre | The red cell count is of the order of 10 to the 12 per litre. | C E 1
+The ankle jerk mainly tests the spinal segment | S1 | L3 | C5 | T10 | The knee jerk tests L3 and L4. | C E 2
+When counting cells in a haemocytometer the final result must be corrected for | the dilution and the volume counted | temperature | the microscope magnification only | the operator | Both corrections are needed. | L P 2
+The arm should be positioned during blood pressure measurement | at the level of the heart | hanging down | raised above the head | resting on the shoulder | An arm below heart level gives a falsely high reading. | C P 1
+Any measurement recorded on a person is useful only if it is accompanied by | the method and conditions of measurement | the time of day alone | the name of the observer only | an opinion | Otherwise it cannot be compared or repeated. | L E 2
+A bleeding time of about 2 to 7 minutes depends on | platelet number and function | clotting factors only | haemoglobin | white cells | Prothrombin time tests the clotting factors. | C E 2
+@basic-medical-sciences/pha301 pharmacology
+Affinity describes how tightly a drug | binds to its receptor | produces an effect | is absorbed | is excreted | Efficacy describes the effect produced once bound. | C E 1
+A competitive antagonist shifts the agonist dose-response curve | to the right with the maximum unchanged | to the left | downwards | upwards | Enough agonist can overcome it. | L M 1
+Drug A has an EC50 of 1 nM and drug B of 100 nM with the same maximum. Drug A is | 100 times more potent | 100 times more effective | equally potent | less potent | Potency is read from the EC50, efficacy from the maximum. | M M 2
+A partial agonist differs from a full agonist in that it has | lower efficacy | lower affinity | no affinity | a different site of action | It cannot produce the maximal response even at saturating doses. | C E 2
+A non-competitive antagonist changes the curve by | lowering the maximum response | shifting it right in parallel | shifting it left | having no effect | More agonist does not restore the maximum. | L M 2
+The therapeutic index is calculated as | TD50 divided by ED50 | ED50 divided by TD50 | LD50 times ED50 | EC50 divided by K_D | A larger index means a safer drug. | C M 1
+Nicotinic receptors are an example of | ligand-gated ion channels | G protein-coupled receptors | nuclear receptors | enzyme-linked receptors | They act within milliseconds. | C E 1
+Steroid hormone receptors act over hours because they | alter gene transcription | are slow to bind | are found in the blood | need ATP | Ion channel receptors act in milliseconds. | L E 2
+Digoxin and warfarin need their levels or effects monitored because they have a | narrow therapeutic index | long half-life only | high potency | low bioavailability | Small changes in dose can cause toxicity or failure. | L E 1
+The EC50 of a drug is the concentration producing | half the maximum response | the threshold response | the maximum response | a toxic response | It is read from the S-shaped log dose-response curve. | C M 1
+An antagonist is a drug with | affinity but no efficacy | efficacy but no affinity | neither | both | It occupies the receptor without activating it. | C E 1
+When the drug concentration equals the dissociation constant K_D, the fraction of receptors occupied is | one half | one quarter | all | none | This follows from the occupancy equation. | M M 2
+@basic-medical-sciences/pha303 pharmacology
+Atropine causes a dry mouth and a fast heart because it blocks | muscarinic receptors | nicotinic receptors | beta-1 receptors | alpha-1 receptors | M3 at the glands and M2 at the heart. | L E 1
+Propranolol is avoided in a patient with asthma because it blocks | beta-2 receptors in the bronchi | beta-1 receptors only | alpha-1 receptors | muscarinic receptors | Blocking beta-2 allows the airways to narrow. | L A 1
+Salbutamol relieves asthma by acting as an agonist at | beta-2 receptors | beta-1 receptors | alpha-1 receptors | muscarinic receptors | Relaxation of bronchial smooth muscle follows. | C E 1
+Stimulation of alpha-1 receptors on blood vessels causes | vasoconstriction and a rise in blood pressure | vasodilation | a fall in heart rate | bronchodilation | Prazosin blocks these receptors and lowers pressure. | C E 1
+The transmitter released at the neuromuscular junction is | acetylcholine | noradrenaline | dopamine | adrenaline | It acts on nicotinic receptors on the end plate. | C E 1
+Neostigmine improves muscle power in myasthenia gravis by | inhibiting cholinesterase | blocking muscarinic receptors | releasing noradrenaline | blocking calcium channels | More acetylcholine remains at the end plate. | L E 2
+Sweat glands are unusual because although sympathetic they use | acetylcholine as transmitter | noradrenaline only | adrenaline only | dopamine | This is why atropine causes dry skin. | L E 2
+The first-line drug in organophosphate poisoning is | atropine | pralidoxime | adrenaline | naloxone | Pralidoxime is given after atropine to reactivate the enzyme. | C P 2
+Alpha-2 receptors on nerve endings act to | reduce the release of noradrenaline | increase its release | constrict vessels directly | speed the heart | Clonidine acts at these receptors. | C E 2
+Adrenaline is used in anaphylaxis because it acts at | alpha-1, beta-1 and beta-2 receptors together | alpha-1 only | beta-2 only | muscarinic receptors | It constricts vessels, supports the heart and opens the airway. | L E 2
+Stimulation of M2 receptors in the heart causes the rate to | slow | rise | stay the same | become irregular | The vagus acts here, and atropine blocks it. | C E 1
+The adrenal medulla is best described as a modified | sympathetic ganglion | parasympathetic ganglion | endocrine gland with no nerve supply | part of the kidney | It releases adrenaline into the blood. | C E 2
+@basic-medical-sciences/pha305 pharmacology
+Benzodiazepines increase the action of GABA by making the chloride channel | open more often | stay open longer | close | become permeable to sodium | Barbiturates increase the duration of opening. | C E 2
+The antidote for benzodiazepine overdose is | flumazenil | naloxone | atropine | acetylcysteine | It is used with care because it can precipitate seizures. | C P 1
+Ethosuximide is the drug of choice for | absence seizures | tonic-clonic seizures | focal seizures | status epilepticus | It blocks T-type calcium channels in the thalamus. | C E 2
+Phenytoin and carbamazepine act mainly by blocking | voltage-gated sodium channels | GABA receptors | calcium channels | dopamine receptors | They prevent rapid repetitive firing. | C E 1
+The drug given first in status epilepticus is | a benzodiazepine such as diazepam or lorazepam | phenytoin | valproate | phenobarbital | A longer-acting drug follows once seizures stop. | C P 2
+Morphine produces analgesia by acting at the | mu opioid receptor | GABA-A receptor | NMDA receptor | muscarinic receptor | Naloxone reverses it. | C E 1
+The adverse effect of morphine that does not lessen with continued use is | constipation | sedation | nausea | respiratory depression | Tolerance develops to the others. | L E 2
+Older antipsychotic drugs such as haloperidol cause stiffness and tremor because they block | dopamine D2 receptors | serotonin receptors | GABA receptors | histamine receptors | The effect is on the extrapyramidal pathways. | L E 2
+Selective serotonin reuptake inhibitors take two to four weeks to lift mood because | receptor adaptation takes that long, though reuptake is blocked at once | absorption is slow | they must accumulate in fat | the dose must be increased | Patients must be warned, or they stop the drug. | L E 2
+The danger of combining a benzodiazepine with alcohol or an opioid is | respiratory depression | liver failure | kidney failure | hypertension | This combination is a common cause of death in overdose. | L P 1
+Valproate is avoided in pregnancy where possible because it | harms the developing fetus | is ineffective | causes hypertension | cannot be absorbed | It causes neural tube defects and developmental problems. | C P 1
+Caffeine acts as a central stimulant mainly by blocking | adenosine receptors | dopamine reuptake | GABA receptors | sodium channels | Amphetamine instead releases dopamine and noradrenaline. | C E 2
+@basic-medical-sciences/pha307 pharmacology
+Phase I clinical trials are carried out mainly in | healthy volunteers | patients with the disease | children | pregnant women | The aim is safety and pharmacokinetics. | C E 1
+The phase of a clinical trial that compares a new drug with standard treatment in large numbers is | phase III | phase I | phase II | phase IV | It usually involves a thousand or more patients. | C E 1
+Phase IV studies are carried out | after the drug is approved and on the market | before any human use | only in animals | during phase I | They detect rare adverse effects and long-term problems. | C E 1
+A placebo control removes from the result the part of the response due to | being treated rather than to the drug | the disease itself | the dose used | the route of administration | Blinding keeps expectation out of the measurement. | L E 2
+Randomisation in a clinical trial serves to | distribute unknown differences evenly between the groups | increase the sample size | reduce the cost | shorten the study | It is what makes the comparison fair. | L E 1
+The body that registers medicines for use in Nigeria is | NAFDAC | NUC | WHO | the Ministry of Education | It also regulates food and other regulated products. | C E 1
+Preclinical toxicology studies are performed to establish | the harm caused and the dose at which it occurs | the market price | the brand name | patient preference | They include effects on reproduction and on genes. | C E 1
+A lead compound is best described as | a molecule with the desired activity that will be improved by chemistry | the final marketed drug | a placebo | an excipient | Optimisation improves potency, absorption and safety. | C E 2
+The approximate time from discovery to registration of a new medicine is | ten to fifteen years | one year | three months | fifty years | Most candidates fail before reaching patients. | C E 1
+Informed consent in a clinical trial requires that the participant | understands the study and may withdraw at any time | signs without reading | is paid | is a patient of the investigator | It must be given freely and in plain language. | C E 1
+Phase II trials are designed mainly to establish | the dose and first evidence of benefit | long-term safety | the manufacturing process | the price | Phase III then confirms benefit in larger numbers. | C E 2
+The strongest design for testing whether a treatment works is the | randomised double-blind controlled trial | case report | case series | expert opinion | It removes both selection and expectation. | C E 1
+@basic-medical-sciences/pha309 pharmacology
+The antidote for paracetamol poisoning is | acetylcysteine | naloxone | atropine | desferrioxamine | It restores glutathione and removes the toxic metabolite. | C P 1
+The antidote for opioid overdose is | naloxone | flumazenil | acetylcysteine | pralidoxime | It is a competitive antagonist at the mu receptor. | C P 1
+Ethanol or fomepizole is given in methanol poisoning because it | competes for alcohol dehydrogenase | binds methanol directly | increases excretion in sweat | neutralises formic acid | Less formic acid is then produced. | L E 2
+Activated charcoal is of no use in poisoning by | iron | aspirin | paracetamol | carbamazepine | It also fails to bind lithium, alcohols and strong acids and alkalis. | C P 2
+A drug with an LD50 of 1000 mg/kg and an ED50 of 10 mg/kg has a therapeutic index of | 100 | 10 | 1000 | 0.01 | The index is LD50 divided by ED50. | M M 1
+The first priority in managing any poisoned patient is | airway, breathing and circulation | identifying the poison | giving the antidote | gastric lavage | The patient is treated before the poison. | L P 1
+Chronic exposure in toxicology is usually defined as exposure lasting | three months or more | one day | one week | one hour | Subacute is about a month. | C E 1
+A teratogen is a substance that | harms the developing fetus | causes cancer | damages DNA directly | causes allergy | Thalidomide is the best known example. | C E 1
+The antidote used in organophosphate poisoning to reactivate cholinesterase is | pralidoxime | atropine | naloxone | acetylcysteine | Atropine is given first to control the muscarinic effects. | C P 2
+Activated charcoal is most effective when given within | about one hour of ingestion | six hours | twelve hours | any time | Later doses may help with modified-release preparations. | C P 1
+Forensic toxicology is chiefly concerned with | answering legal questions about exposure or death | treating poisoned patients | setting workplace limits | licensing medicines | Clinical toxicology treats the patient. | C E 1
+Cyanide poisoning is treated with | hydroxocobalamin or sodium thiosulphate | naloxone | atropine | activated charcoal | Cyanide blocks cytochrome oxidase. | C P 2
+@basic-medical-sciences/pha311 pharmacology
+With a mean of 20, a standard deviation of 4 and n = 16, the standard error of the mean is | 1 | 4 | 0.25 | 16 | SEM is the standard deviation divided by the square root of n. | M M 1
+The test used to compare the means of three or more groups is | analysis of variance | the t test | the chi-square test | the Poisson test | A post hoc test then identifies which groups differ. | C M 1
+A p value below 0.05 means that | a result this large would be uncommon by chance alone | the effect is large | the effect matters clinically | the hypothesis is proved | Statistical significance is not clinical importance. | L M 2
+The design used to study a rare outcome by looking back at exposure is a | case-control study | cohort study | randomised trial | cross-sectional survey | A cohort study follows exposed and unexposed forward. | C E 2
+The chi-square test is used to compare | proportions | means | medians of paired data | variances | The t test compares two means. | C M 1
+The three Rs in animal research are replace, reduce and | refine | repeat | report | review | Refinement means reducing suffering in the animals used. | C E 1
+A cross-sectional survey is best suited to finding | how common a condition is at one time | whether a treatment works | the cause of a rare disease | long-term outcomes | It gives prevalence, not causation. | C E 2
+Research involving human participants must first be approved by | an independent ethics committee | the head of department alone | the funding body alone | the journal | Consent is then obtained from each participant. | C E 1
+Results of a study should be published | whether they are favourable or not | only if positive | only if the sponsor agrees | only in local journals | Publishing only positive results distorts the evidence. | L E 1
+The section of a paper that decides whether its findings can be believed is the | methods | abstract | introduction | discussion | It shows whether the work can be repeated. | L E 2
+Data should be backed up | in at least two separate places | on one computer | on paper only | at the end of the project | Loss of data ends a project. | C P 1
+The t test is appropriate for comparing | two means | three means | proportions | ranks only | For three or more means, ANOVA is used. | C M 1

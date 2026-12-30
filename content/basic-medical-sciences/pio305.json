@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pio305",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The resting membrane potential of a typical nerve cell is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "minus 20 mV"
+        },
+        {
+          "id": "b",
+          "text": "zero"
+        },
+        {
+          "id": "c",
+          "text": "minus 70 mV"
+        },
+        {
+          "id": "d",
+          "text": "plus 70 mV"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The membrane at rest is most permeable to potassium.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The upstroke of the action potential is caused by the entry of",
+      "options": [
+        {
+          "id": "a",
+          "text": "sodium ions"
+        },
+        {
+          "id": "b",
+          "text": "chloride ions"
+        },
+        {
+          "id": "c",
+          "text": "calcium ions"
+        },
+        {
+          "id": "d",
+          "text": "potassium ions"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Voltage-gated sodium channels open at threshold.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The sodium-potassium pump moves",
+      "options": [
+        {
+          "id": "a",
+          "text": "2 sodium out for 3 potassium in"
+        },
+        {
+          "id": "b",
+          "text": "3 sodium ions out for 2 potassium ions in"
+        },
+        {
+          "id": "c",
+          "text": "1 for 1"
+        },
+        {
+          "id": "d",
+          "text": "sodium only"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It uses one molecule of ATP for each cycle.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Local anaesthetics such as lidocaine stop pain by blocking",
+      "options": [
+        {
+          "id": "a",
+          "text": "calcium pumps"
+        },
+        {
+          "id": "b",
+          "text": "voltage-gated sodium channels"
+        },
+        {
+          "id": "c",
+          "text": "potassium channels"
+        },
+        {
+          "id": "d",
+          "text": "GABA receptors"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Without sodium entry no action potential can travel.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Conduction is faster in a myelinated fibre because the impulse",
+      "options": [
+        {
+          "id": "a",
+          "text": "jumps from node to node"
+        },
+        {
+          "id": "b",
+          "text": "travels through the myelin"
+        },
+        {
+          "id": "c",
+          "text": "uses less sodium"
+        },
+        {
+          "id": "d",
+          "text": "has a larger amplitude"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "This is saltatory conduction.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "During the absolute refractory period",
+      "options": [
+        {
+          "id": "a",
+          "text": "the cell is at rest"
+        },
+        {
+          "id": "b",
+          "text": "no second action potential can be started"
+        },
+        {
+          "id": "c",
+          "text": "potassium channels are closed"
+        },
+        {
+          "id": "d",
+          "text": "a stronger stimulus will work"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Sodium channels are inactivated.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "A rise in extracellular potassium makes the resting potential",
+      "options": [
+        {
+          "id": "a",
+          "text": "zero at once"
+        },
+        {
+          "id": "b",
+          "text": "more negative"
+        },
+        {
+          "id": "c",
+          "text": "less negative, bringing the cell nearer to firing"
+        },
+        {
+          "id": "d",
+          "text": "unchanged"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "This is why high plasma potassium is dangerous to the heart.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The action potential is described as all or none, which means that",
+      "options": [
+        {
+          "id": "a",
+          "text": "it occurs in all cells together"
+        },
+        {
+          "id": "b",
+          "text": "it cannot be blocked"
+        },
+        {
+          "id": "c",
+          "text": "it has no threshold"
+        },
+        {
+          "id": "d",
+          "text": "its size does not depend on the strength of the stimulus"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "A stronger stimulus gives more spikes a second, not larger ones.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Release of transmitter at the nerve terminal is triggered by entry of",
+      "options": [
+        {
+          "id": "a",
+          "text": "chloride ions"
+        },
+        {
+          "id": "b",
+          "text": "magnesium ions"
+        },
+        {
+          "id": "c",
+          "text": "calcium ions"
+        },
+        {
+          "id": "d",
+          "text": "sodium ions"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The arriving action potential opens voltage-gated calcium channels.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The knee jerk is an example of a reflex with",
+      "options": [
+        {
+          "id": "a",
+          "text": "no synapse"
+        },
+        {
+          "id": "b",
+          "text": "two synapses"
+        },
+        {
+          "id": "c",
+          "text": "three synapses"
+        },
+        {
+          "id": "d",
+          "text": "one synapse"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The withdrawal reflex is polysynaptic.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Repolarisation of the nerve membrane is caused mainly by",
+      "options": [
+        {
+          "id": "a",
+          "text": "potassium leaving the cell"
+        },
+        {
+          "id": "b",
+          "text": "sodium leaving the cell"
+        },
+        {
+          "id": "c",
+          "text": "chloride entering"
+        },
+        {
+          "id": "d",
+          "text": "the pump alone"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Sodium channels inactivate while potassium channels open.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "A large myelinated nerve fibre conducts at about",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 metre a second"
+        },
+        {
+          "id": "b",
+          "text": "1 centimetre a second"
+        },
+        {
+          "id": "c",
+          "text": "10 kilometres a second"
+        },
+        {
+          "id": "d",
+          "text": "100 metres a second"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Unmyelinated fibres conduct near 1 metre a second.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

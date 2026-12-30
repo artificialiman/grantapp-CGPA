@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha317",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Apoptosis causes no inflammation because the cell",
+      "options": [
+        {
+          "id": "a",
+          "text": "is replaced at once"
+        },
+        {
+          "id": "b",
+          "text": "releases enzymes slowly"
+        },
+        {
+          "id": "c",
+          "text": "has no nucleus"
+        },
+        {
+          "id": "d",
+          "text": "breaks into membrane-bound packets that macrophages remove"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Necrosis spills contents and inflammation follows.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "A thrombus is best defined as",
+      "options": [
+        {
+          "id": "a",
+          "text": "a clot formed after death"
+        },
+        {
+          "id": "b",
+          "text": "a clot formed in a vessel during life"
+        },
+        {
+          "id": "c",
+          "text": "dead tissue"
+        },
+        {
+          "id": "d",
+          "text": "anything carried in the blood"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "An embolus is carried until it lodges.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "An infarct is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a benign tumour"
+        },
+        {
+          "id": "b",
+          "text": "tissue that has died from loss of blood supply"
+        },
+        {
+          "id": "c",
+          "text": "a collection of pus"
+        },
+        {
+          "id": "d",
+          "text": "a clot in a vein"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Coagulative necrosis is the usual pattern.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The feature that distinguishes a malignant from a benign tumour is",
+      "options": [
+        {
+          "id": "a",
+          "text": "invasion of surrounding tissue and spread to distant sites"
+        },
+        {
+          "id": "b",
+          "text": "a capsule"
+        },
+        {
+          "id": "c",
+          "text": "fast growth alone"
+        },
+        {
+          "id": "d",
+          "text": "large size"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Benign tumours are usually encapsulated.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "A tumour arising from epithelium is called a",
+      "options": [
+        {
+          "id": "a",
+          "text": "lymphoma"
+        },
+        {
+          "id": "b",
+          "text": "sarcoma"
+        },
+        {
+          "id": "c",
+          "text": "carcinoma"
+        },
+        {
+          "id": "d",
+          "text": "leukaemia"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "A sarcoma arises from connective tissue.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Granuloma formation is characteristic of",
+      "options": [
+        {
+          "id": "a",
+          "text": "healing by first intention"
+        },
+        {
+          "id": "b",
+          "text": "acute inflammation"
+        },
+        {
+          "id": "c",
+          "text": "apoptosis"
+        },
+        {
+          "id": "d",
+          "text": "chronic inflammation, as in tuberculosis"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Macrophages become epithelioid and fuse into giant cells.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The first cells to arrive at a site of acute inflammation are",
+      "options": [
+        {
+          "id": "a",
+          "text": "neutrophils"
+        },
+        {
+          "id": "b",
+          "text": "fibroblasts"
+        },
+        {
+          "id": "c",
+          "text": "plasma cells"
+        },
+        {
+          "id": "d",
+          "text": "lymphocytes"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Macrophages and lymphocytes dominate later.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The five cardinal signs of inflammation are redness, heat, swelling, pain and",
+      "options": [
+        {
+          "id": "a",
+          "text": "bleeding"
+        },
+        {
+          "id": "b",
+          "text": "itching"
+        },
+        {
+          "id": "c",
+          "text": "fever"
+        },
+        {
+          "id": "d",
+          "text": "loss of function"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Rubor, calor, tumor, dolor and functio laesa.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Healing by second intention differs from first intention in that the gap",
+      "options": [
+        {
+          "id": "a",
+          "text": "heals faster"
+        },
+        {
+          "id": "b",
+          "text": "fills with granulation tissue and leaves a larger scar"
+        },
+        {
+          "id": "c",
+          "text": "heals without a scar"
+        },
+        {
+          "id": "d",
+          "text": "needs no blood supply"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Wide or infected wounds heal this way.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Reversible cell injury is characterised by",
+      "options": [
+        {
+          "id": "a",
+          "text": "release of all enzymes"
+        },
+        {
+          "id": "b",
+          "text": "membrane rupture"
+        },
+        {
+          "id": "c",
+          "text": "cell swelling and fatty change"
+        },
+        {
+          "id": "d",
+          "text": "nuclear fragmentation"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The nuclear changes mark irreversible injury.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Chronic inflammation is characterised by the presence of",
+      "options": [
+        {
+          "id": "a",
+          "text": "lymphocytes, plasma cells and macrophages"
+        },
+        {
+          "id": "b",
+          "text": "eosinophils alone"
+        },
+        {
+          "id": "c",
+          "text": "neutrophils alone"
+        },
+        {
+          "id": "d",
+          "text": "no cells"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Tissue destruction and repair occur together.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Metastasis refers to",
+      "options": [
+        {
+          "id": "a",
+          "text": "invasion of the capsule"
+        },
+        {
+          "id": "b",
+          "text": "formation of new vessels"
+        },
+        {
+          "id": "c",
+          "text": "spread of tumour to a distant site"
+        },
+        {
+          "id": "d",
+          "text": "growth of the primary tumour"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The routes are lymphatic, blood and across body cavities.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

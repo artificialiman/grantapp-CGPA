@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha102",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Magnesium hydroxide relieves heartburn because it",
+      "options": [
+        {
+          "id": "a",
+          "text": "kills bacteria"
+        },
+        {
+          "id": "b",
+          "text": "blocks the proton pump"
+        },
+        {
+          "id": "c",
+          "text": "coats the oesophagus"
+        },
+        {
+          "id": "d",
+          "text": "neutralises hydrochloric acid in the stomach"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It is a weak base and reacts with the acid.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Aluminium hydroxide and magnesium hydroxide are often combined because their effects on the bowel are",
+      "options": [
+        {
+          "id": "a",
+          "text": "both to loosen"
+        },
+        {
+          "id": "b",
+          "text": "both to constipate"
+        },
+        {
+          "id": "c",
+          "text": "opposite, so they balance"
+        },
+        {
+          "id": "d",
+          "text": "identical"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Aluminium constipates and magnesium loosens.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Normal saline for infusion is sodium chloride at",
+      "options": [
+        {
+          "id": "a",
+          "text": "9%"
+        },
+        {
+          "id": "b",
+          "text": "0.09%"
+        },
+        {
+          "id": "c",
+          "text": "0.9%"
+        },
+        {
+          "id": "d",
+          "text": "5%"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It holds 154 mmol of each ion in a litre, near that of plasma.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The mass of sodium chloride in 500 mL of normal saline is",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.9 g"
+        },
+        {
+          "id": "b",
+          "text": "45 g"
+        },
+        {
+          "id": "c",
+          "text": "9 g"
+        },
+        {
+          "id": "d",
+          "text": "4.5 g"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "0.9 g in 100 mL, so 4.5 g in 500 mL.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Concentrated potassium chloride must never be given undiluted into a vein because it can",
+      "options": [
+        {
+          "id": "a",
+          "text": "raise the temperature"
+        },
+        {
+          "id": "b",
+          "text": "stop the heart"
+        },
+        {
+          "id": "c",
+          "text": "dissolve the cannula"
+        },
+        {
+          "id": "d",
+          "text": "clot the blood"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It must be diluted and infused slowly.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Barium sulphate is safe as a contrast medium for the gut because it",
+      "options": [
+        {
+          "id": "a",
+          "text": "does not dissolve, so it is not absorbed"
+        },
+        {
+          "id": "b",
+          "text": "is destroyed by acid"
+        },
+        {
+          "id": "c",
+          "text": "is excreted by the kidney"
+        },
+        {
+          "id": "d",
+          "text": "binds to protein"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Soluble barium salts are poisons.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Iron is best given as an iron(II) salt because the gut",
+      "options": [
+        {
+          "id": "a",
+          "text": "absorbs iron(II) better than iron(III)"
+        },
+        {
+          "id": "b",
+          "text": "converts all iron to iron(III)"
+        },
+        {
+          "id": "c",
+          "text": "cannot absorb iron(III) at all"
+        },
+        {
+          "id": "d",
+          "text": "needs no transporter for iron(II)"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Ascorbic acid helps by keeping iron in the iron(II) state.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "A limit test in a pharmacopoeia is used to",
+      "options": [
+        {
+          "id": "a",
+          "text": "test the taste"
+        },
+        {
+          "id": "b",
+          "text": "show an impurity is below a set amount"
+        },
+        {
+          "id": "c",
+          "text": "measure the active ingredient"
+        },
+        {
+          "id": "d",
+          "text": "identify the substance"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Chloride, sulphate, iron, arsenic and lead are common limit tests.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Cisplatin is active as an anticancer drug only in its",
+      "options": [
+        {
+          "id": "a",
+          "text": "cis form"
+        },
+        {
+          "id": "b",
+          "text": "oxidised form"
+        },
+        {
+          "id": "c",
+          "text": "hydrated form"
+        },
+        {
+          "id": "d",
+          "text": "trans form"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The cis arrangement allows it to form the right links with DNA.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Sodium hydrogencarbonate as an antacid has the drawback that it",
+      "options": [
+        {
+          "id": "a",
+          "text": "is insoluble"
+        },
+        {
+          "id": "b",
+          "text": "releases carbon dioxide and adds sodium"
+        },
+        {
+          "id": "c",
+          "text": "cannot neutralise acid"
+        },
+        {
+          "id": "d",
+          "text": "tastes of metal only"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The added sodium matters in heart failure and hypertension.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The osmotic pressure of normal saline compared with plasma is",
+      "options": [
+        {
+          "id": "a",
+          "text": "zero"
+        },
+        {
+          "id": "b",
+          "text": "much lower"
+        },
+        {
+          "id": "c",
+          "text": "about the same"
+        },
+        {
+          "id": "d",
+          "text": "much higher"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "That is why it can be given into a vein in volume.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Calcium gluconate is given in preference to calcium chloride by peripheral vein because it is",
+      "options": [
+        {
+          "id": "a",
+          "text": "absorbed faster"
+        },
+        {
+          "id": "b",
+          "text": "more concentrated"
+        },
+        {
+          "id": "c",
+          "text": "cheaper to make"
+        },
+        {
+          "id": "d",
+          "text": "less irritant to the vein"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Calcium chloride can cause tissue damage if it leaks.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

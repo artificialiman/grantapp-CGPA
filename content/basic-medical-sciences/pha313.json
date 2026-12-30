@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha313",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "A patient on furosemide who becomes weak with cramps should have which electrolyte checked first",
+      "options": [
+        {
+          "id": "a",
+          "text": "calcium"
+        },
+        {
+          "id": "b",
+          "text": "potassium"
+        },
+        {
+          "id": "c",
+          "text": "phosphate"
+        },
+        {
+          "id": "d",
+          "text": "chloride"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Loop diuretics commonly cause hypokalaemia.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Omeprazole is taken about 30 minutes before food because it",
+      "options": [
+        {
+          "id": "a",
+          "text": "needs an empty stomach to dissolve"
+        },
+        {
+          "id": "b",
+          "text": "is destroyed by food"
+        },
+        {
+          "id": "c",
+          "text": "blocks pumps that are active, and food activates them"
+        },
+        {
+          "id": "d",
+          "text": "tastes bitter"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Taking it after a meal reduces its effect.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Thiazide diuretics act on the",
+      "options": [
+        {
+          "id": "a",
+          "text": "proximal tubule"
+        },
+        {
+          "id": "b",
+          "text": "collecting duct"
+        },
+        {
+          "id": "c",
+          "text": "thick ascending limb"
+        },
+        {
+          "id": "d",
+          "text": "distal convoluted tubule"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Loop diuretics act on the thick ascending limb.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Mannitol is used mainly to",
+      "options": [
+        {
+          "id": "a",
+          "text": "spare potassium"
+        },
+        {
+          "id": "b",
+          "text": "treat hypertension"
+        },
+        {
+          "id": "c",
+          "text": "treat heart failure"
+        },
+        {
+          "id": "d",
+          "text": "reduce raised intracranial or intraocular pressure"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It is filtered and holds water in the tubule.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Infection with Helicobacter pylori in peptic ulcer is treated with",
+      "options": [
+        {
+          "id": "a",
+          "text": "an antacid alone"
+        },
+        {
+          "id": "b",
+          "text": "a proton pump inhibitor and two antibiotics"
+        },
+        {
+          "id": "c",
+          "text": "one antibiotic alone"
+        },
+        {
+          "id": "d",
+          "text": "a proton pump inhibitor alone"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Triple therapy reduces relapse.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Ondansetron is most useful for vomiting caused by",
+      "options": [
+        {
+          "id": "a",
+          "text": "early pregnancy as first choice"
+        },
+        {
+          "id": "b",
+          "text": "motion sickness"
+        },
+        {
+          "id": "c",
+          "text": "chemotherapy"
+        },
+        {
+          "id": "d",
+          "text": "vestibular disease"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It blocks 5-HT3 receptors.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The first treatment for a child with acute diarrhoea is",
+      "options": [
+        {
+          "id": "a",
+          "text": "an antibiotic"
+        },
+        {
+          "id": "b",
+          "text": "an antiemetic"
+        },
+        {
+          "id": "c",
+          "text": "loperamide"
+        },
+        {
+          "id": "d",
+          "text": "oral rehydration solution"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Zinc is also recommended in children.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Loperamide should not be used in",
+      "options": [
+        {
+          "id": "a",
+          "text": "bloody diarrhoea or in young children"
+        },
+        {
+          "id": "b",
+          "text": "ileostomy output"
+        },
+        {
+          "id": "c",
+          "text": "irritable bowel syndrome"
+        },
+        {
+          "id": "d",
+          "text": "adult travellers' diarrhoea"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Slowing the bowel in invasive infection is dangerous.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "ACE inhibitors slow the progression of kidney damage in diabetes but may cause",
+      "options": [
+        {
+          "id": "a",
+          "text": "a rise in potassium and a dry cough"
+        },
+        {
+          "id": "b",
+          "text": "a fall in potassium"
+        },
+        {
+          "id": "c",
+          "text": "low calcium"
+        },
+        {
+          "id": "d",
+          "text": "hearing loss"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "They are avoided in pregnancy.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Acetazolamide acts in the proximal tubule by inhibiting",
+      "options": [
+        {
+          "id": "a",
+          "text": "carbonic anhydrase"
+        },
+        {
+          "id": "b",
+          "text": "the Na-K-2Cl carrier"
+        },
+        {
+          "id": "c",
+          "text": "the sodium pump"
+        },
+        {
+          "id": "d",
+          "text": "aldosterone"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It is used in glaucoma and altitude sickness.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Lactulose relieves constipation by acting as an",
+      "options": [
+        {
+          "id": "a",
+          "text": "bulking agent"
+        },
+        {
+          "id": "b",
+          "text": "stimulant"
+        },
+        {
+          "id": "c",
+          "text": "osmotic agent"
+        },
+        {
+          "id": "d",
+          "text": "lubricant"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Bisacodyl is a stimulant laxative.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Amiloride spares potassium by blocking",
+      "options": [
+        {
+          "id": "a",
+          "text": "the Na-K-2Cl carrier"
+        },
+        {
+          "id": "b",
+          "text": "the sodium channel in the collecting duct"
+        },
+        {
+          "id": "c",
+          "text": "the aldosterone receptor"
+        },
+        {
+          "id": "d",
+          "text": "carbonic anhydrase"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Spironolactone instead blocks the aldosterone receptor.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

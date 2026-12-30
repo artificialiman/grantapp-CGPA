@@ -1,0 +1,104 @@
+@basic-medical-sciences/pha313 pharmacology
+A patient on furosemide who becomes weak with cramps should have which electrolyte checked first | potassium | calcium | chloride | phosphate | Loop diuretics commonly cause hypokalaemia. | L A 1
+Omeprazole is taken about 30 minutes before food because it | blocks pumps that are active, and food activates them | is destroyed by food | tastes bitter | needs an empty stomach to dissolve | Taking it after a meal reduces its effect. | L P 2
+Thiazide diuretics act on the | distal convoluted tubule | thick ascending limb | collecting duct | proximal tubule | Loop diuretics act on the thick ascending limb. | C E 1
+Mannitol is used mainly to | reduce raised intracranial or intraocular pressure | treat hypertension | spare potassium | treat heart failure | It is filtered and holds water in the tubule. | C E 2
+Infection with Helicobacter pylori in peptic ulcer is treated with | a proton pump inhibitor and two antibiotics | an antacid alone | a proton pump inhibitor alone | one antibiotic alone | Triple therapy reduces relapse. | C P 1
+Ondansetron is most useful for vomiting caused by | chemotherapy | motion sickness | early pregnancy as first choice | vestibular disease | It blocks 5-HT3 receptors. | C E 2
+The first treatment for a child with acute diarrhoea is | oral rehydration solution | loperamide | an antibiotic | an antiemetic | Zinc is also recommended in children. | C P 1
+Loperamide should not be used in | bloody diarrhoea or in young children | adult travellers' diarrhoea | irritable bowel syndrome | ileostomy output | Slowing the bowel in invasive infection is dangerous. | L P 2
+ACE inhibitors slow the progression of kidney damage in diabetes but may cause | a rise in potassium and a dry cough | a fall in potassium | hearing loss | low calcium | They are avoided in pregnancy. | L A 2
+Acetazolamide acts in the proximal tubule by inhibiting | carbonic anhydrase | the sodium pump | aldosterone | the Na-K-2Cl carrier | It is used in glaucoma and altitude sickness. | C E 2
+Lactulose relieves constipation by acting as an | osmotic agent | stimulant | bulking agent | lubricant | Bisacodyl is a stimulant laxative. | C E 1
+Amiloride spares potassium by blocking | the sodium channel in the collecting duct | the aldosterone receptor | the Na-K-2Cl carrier | carbonic anhydrase | Spironolactone instead blocks the aldosterone receptor. | C E 2
+@basic-medical-sciences/pha315 pharmacology
+A bioassay compares an unknown with a standard on the same tissue because | the tissue itself is the measuring instrument and varies | it is quicker | the standard is cheap | the law requires it | Alternating doses allows for the tissue changing with time. | L E 2
+Standard and unknown doses are alternated in a bioassay in order to | allow for the tissue tiring or changing with time | save solutions | shorten the experiment | avoid washing | Otherwise a drift would be read as a difference in potency. | L P 2
+A blocker that makes four times as much agonist necessary gives a dose ratio of | 4 | 3 | 0.25 | 8 | The dose ratio is the factor by which the agonist must rise. | M M 1
+The frog rectus abdominis preparation is classically used to assay | acetylcholine | oxytocin | adrenaline | histamine | The rat uterus is used for oxytocin. | C E 2
+The rabbit aortic strip responds well to | adrenaline and noradrenaline | acetylcholine | oxytocin | insulin | It is used to study alpha-adrenoceptor agonists. | C E 2
+In the bracketing method of bioassay the unknown is | placed between two doses of the standard | compared with one dose only | given first | given at the end | Matching finds the standard dose giving the same response. | C P 2
+pA2 is defined as the negative logarithm of the antagonist concentration giving a dose ratio of | 2 | 10 | 1 | 100 | It measures the affinity of a competitive antagonist. | C M 2
+The response in an organ bath is plotted against | the logarithm of the dose | the dose on a linear scale | time only | the volume added | This gives the familiar S-shaped curve. | C M 1
+Contact time for each dose in an organ bath must be | the same for every dose | longer for larger doses | as short as possible | decided for each dose | Otherwise responses cannot be compared. | L P 1
+Experiments on animals may be started only after | approval by an ethics committee | the supervisor arrives | the animals are weighed | the reagents are prepared | The three Rs guide the design. | C E 1
+Oxygen or air is bubbled through an organ bath to | keep the tissue alive and responsive | mix the drug | warm the solution | prevent contamination | Without it responses fade quickly. | L P 1
+The potency ratio in a matching bioassay is calculated as | the standard dose divided by the unknown dose that give equal responses | the sum of the doses | the difference of the doses | the unknown dose times the standard dose | Several pairs are used and the mean reported. | M M 2
+@basic-medical-sciences/pha317 pharmacology
+Apoptosis causes no inflammation because the cell | breaks into membrane-bound packets that macrophages remove | releases enzymes slowly | is replaced at once | has no nucleus | Necrosis spills contents and inflammation follows. | L E 2
+A thrombus is best defined as | a clot formed in a vessel during life | a clot formed after death | anything carried in the blood | dead tissue | An embolus is carried until it lodges. | C E 1
+An infarct is | tissue that has died from loss of blood supply | a clot in a vein | a collection of pus | a benign tumour | Coagulative necrosis is the usual pattern. | C E 1
+The feature that distinguishes a malignant from a benign tumour is | invasion of surrounding tissue and spread to distant sites | fast growth alone | large size | a capsule | Benign tumours are usually encapsulated. | L E 1
+A tumour arising from epithelium is called a | carcinoma | sarcoma | lymphoma | leukaemia | A sarcoma arises from connective tissue. | C E 1
+Granuloma formation is characteristic of | chronic inflammation, as in tuberculosis | acute inflammation | apoptosis | healing by first intention | Macrophages become epithelioid and fuse into giant cells. | C E 2
+The first cells to arrive at a site of acute inflammation are | neutrophils | lymphocytes | plasma cells | fibroblasts | Macrophages and lymphocytes dominate later. | C E 1
+The five cardinal signs of inflammation are redness, heat, swelling, pain and | loss of function | fever | bleeding | itching | Rubor, calor, tumor, dolor and functio laesa. | C E 1
+Healing by second intention differs from first intention in that the gap | fills with granulation tissue and leaves a larger scar | heals without a scar | heals faster | needs no blood supply | Wide or infected wounds heal this way. | C E 2
+Reversible cell injury is characterised by | cell swelling and fatty change | nuclear fragmentation | membrane rupture | release of all enzymes | The nuclear changes mark irreversible injury. | C E 2
+Chronic inflammation is characterised by the presence of | lymphocytes, plasma cells and macrophages | neutrophils alone | eosinophils alone | no cells | Tissue destruction and repair occur together. | C E 1
+Metastasis refers to | spread of tumour to a distant site | growth of the primary tumour | invasion of the capsule | formation of new vessels | The routes are lymphatic, blood and across body cavities. | C E 1
+@basic-medical-sciences/pha302 pharmacology
+A drug with a half-life of 6 hours reaches steady state in about | 24 to 30 hours | 6 hours | 3 days | 12 hours | Steady state needs four to five half-lives whatever the dose. | M M 1
+With a volume of distribution of 50 L and a target concentration of 2 mg/L given intravenously, the loading dose is | 100 mg | 25 mg | 52 mg | 200 mg | Loading dose equals Vd times target concentration. | M M 1
+Bioavailability of a drug given intravenously is | 1 | 0.5 | 0 | variable | By definition the whole dose reaches the circulation. | C M 1
+A large volume of distribution indicates that the drug | leaves the plasma and sits in tissues | stays in the plasma | is poorly absorbed | is rapidly excreted | It is an apparent, not an anatomical, volume. | L M 2
+Phase II metabolism involves | attaching a group to make the drug more water soluble | oxidation | reduction | hydrolysis | Glucuronidation and sulphation are examples. | C E 1
+Phenytoin, ethanol and aspirin in overdose follow | zero-order kinetics | first-order kinetics | no kinetics | reversible kinetics | A constant amount, not a constant fraction, is removed in unit time. | C M 2
+Codeine gives no pain relief in poor metabolisers because it must be converted by | CYP2D6 | CYP3A4 | CYP1A2 | alcohol dehydrogenase | It is a prodrug converted to morphine. | L E 2
+Slow acetylators treated with isoniazid are more likely to develop | peripheral neuropathy | deafness | kidney failure | hypertension | Pyridoxine is given to prevent it. | L A 2
+Primaquine and dapsone can cause haemolysis in people with | G6PD deficiency | sickle cell trait | thalassaemia | haemophilia | The deficiency is common in parts of Nigeria. | C A 2
+Grapefruit juice raises the blood level of several drugs because it inhibits | CYP3A4 in the gut wall | renal excretion | plasma protein binding | gastric emptying | More drug survives the first pass. | L E 2
+The maintenance dose rate of a drug is calculated from | clearance and the target steady-state concentration | volume of distribution alone | half-life alone | the loading dose | Dose rate equals CL times Css divided by F. | C M 2
+First-order kinetics means that in each unit of time the body removes | a constant fraction of the drug present | a constant amount | all of the drug | none of the drug | This gives an exponential fall and a constant half-life. | C M 1
+@basic-medical-sciences/pha306 pharmacology
+ACE inhibitors are avoided in pregnancy because they | damage the fetal kidneys | cause miscarriage in the first week | raise fetal blood pressure | prevent implantation | Methyldopa, labetalol and nifedipine are used instead. | C P 1
+The two drugs given by nebuliser in an acute severe asthma attack are | salbutamol and ipratropium | salbutamol and a long-acting beta agonist | ipratropium and theophylline | adrenaline and atropine | Oxygen and a systemic steroid are given as well. | C P 2
+Glyceryl trinitrate must not be combined with sildenafil because the combination causes | a dangerous fall in blood pressure | a rise in blood pressure | bronchospasm | kidney failure | Both act to increase cyclic GMP. | L P 2
+Warfarin therapy is monitored by the | INR | APTT | platelet count | bleeding time | Heparin is monitored by the APTT. | C P 1
+Amiodarone belongs to Vaughan Williams class | III | I | II | IV | Class III drugs prolong repolarisation by blocking potassium channels. | C E 2
+The drugs shown to lengthen life in chronic heart failure include | ACE inhibitors, beta blockers and spironolactone | digoxin and diuretics | nitrates alone | calcium channel blockers | Diuretics and digoxin relieve symptoms. | C E 2
+A dry cough with an ACE inhibitor is caused by accumulation of | bradykinin | angiotensin II | renin | aldosterone | An angiotensin receptor blocker avoids it. | L E 2
+Amlodipine commonly causes | ankle swelling | a dry cough | a low potassium | bradycardia | Flushing and headache also occur. | C A 1
+Inhaled corticosteroids in asthma are used to | prevent attacks by reducing inflammation | relieve an attack quickly | replace the reliever | treat infection | A spacer improves delivery and reduces oral thrush. | L E 1
+Aspirin in low dose prevents clots by acting on | platelet cyclooxygenase for the life of the platelet | the liver | clotting factors | vitamin K | Platelets cannot make new enzyme. | L E 2
+Heparin differs from warfarin in that heparin | acts immediately | takes several days to act | is given by mouth | is monitored by the INR | Heparin is given by injection. | C E 1
+Beta blockers must be used with caution in diabetes because they can | mask the warning signs of low blood sugar | raise blood sugar dangerously | cause ketoacidosis | prevent insulin absorption | Tremor and palpitations are hidden. | L A 2
+@basic-medical-sciences/pha308 pharmacology
+Metformin is avoided when kidney function is poor because of the risk of | lactic acidosis | low blood sugar | weight gain | liver failure | It does not itself cause hypoglycaemia. | C A 2
+The insulin preparation that may be given intravenously is | soluble insulin | isophane insulin | insulin glargine | premixed insulin | Long-acting insulins are for subcutaneous use only. | C P 1
+A patient on long-term prednisolone must not stop it suddenly because | their own adrenal production is suppressed | the drug accumulates | the tablets are addictive | the effect would last too long | A steroid card warns others of this. | L P 1
+The first treatment for a conscious patient with hypoglycaemia is | sugar by mouth | intramuscular glucagon | intravenous glucose | insulin | Glucagon or intravenous glucose is for the unconscious patient. | C P 1
+Levothyroxine is best taken | on an empty stomach, away from iron and calcium | with food | at night with milk | with an antacid | These reduce its absorption. | C P 2
+A sore throat in a patient taking carbimazole should prompt | an urgent white cell count | an increase in dose | reassurance | a change of diet | Agranulocytosis is a rare but serious effect. | L A 2
+The drug used first in eclampsia is | magnesium sulphate | diazepam | phenytoin | nifedipine | It both prevents and treats the fits. | C P 1
+Oxytocin is used to | start or strengthen labour and control bleeding after delivery | prevent pregnancy | treat eclampsia | suppress lactation | It contracts uterine smooth muscle. | C E 1
+The combined oral contraceptive pill prevents pregnancy mainly by | preventing ovulation | killing sperm | preventing implantation only | thickening the endometrium | It also thickens cervical mucus. | C E 1
+Sulphonylureas lower blood glucose by | stimulating the release of insulin | reducing glucose production only | blocking absorption | increasing excretion | Hypoglycaemia and weight gain are the main problems. | C E 1
+Finasteride is used in prostatic enlargement because it blocks | the conversion of testosterone to dihydrotestosterone | testosterone synthesis | the androgen receptor | luteinising hormone | It acts on 5-alpha-reductase. | C E 2
+Long-term systemic corticosteroid use causes | thin skin, high blood sugar and thin bones | low blood pressure only | weight loss | increased immunity | Infection risk is also increased. | C E 1
+@basic-medical-sciences/pha310 pharmacology
+An antiseptic differs from a disinfectant in that an antiseptic is | applied to living tissue | applied to surfaces only | always sporicidal | never used on skin | Disinfectants may be too harsh for tissue. | C E 1
+Ethanol kills microbes most effectively at a concentration of about | 70% | 100% | 20% | 50% | Water is needed to carry it into the cell. | L P 1
+A surface must be cleaned before it is disinfected because organic matter | uses up the disinfectant and shields microbes | changes the colour | makes the surface slippery | dilutes the water | Blood and pus are the usual culprits. | L P 1
+Glutaraldehyde is used chiefly for | heat-sensitive instruments such as endoscopes | hands | drinking water | floors | It cross-links proteins and is irritant. | C P 2
+The agent used to disinfect public drinking water supplies is | chlorine | phenol | glutaraldehyde | benzalkonium chloride | It is cheap and leaves a residual effect. | C P 1
+Quaternary ammonium compounds such as benzalkonium chloride act by | disrupting the cell membrane | oxidising proteins | cross-linking DNA | chelating metals | They are used as preservatives in eye drops. | C E 2
+The term sporicidal means that an agent | kills bacterial spores | stops bacterial growth | kills only viruses | kills fungi only | Many disinfectants are not sporicidal. | C E 1
+For surgical skin preparation the usual choice is | chlorhexidine in alcohol or povidone-iodine | cresol | hypochlorite | glutaraldehyde | Cresol is for drains and surfaces. | C P 1
+Hand hygiene when hands are visibly soiled requires | soap and water rather than alcohol rub | alcohol rub alone | gloves alone | a quaternary ammonium spray | Alcohol does not remove dirt. | L P 1
+An agent described as bacteriostatic | stops bacteria multiplying but does not kill them | kills bacteria | kills spores | kills viruses only | The immune system clears the rest. | C E 1
+Instruments that will enter sterile tissue must be | sterilised, not merely disinfected | wiped with alcohol | boiled for one minute | rinsed in hypochlorite | Disinfection cannot be relied on to remove spores. | L P 1
+Hypochlorite solutions lose activity when | mixed with organic matter or stored too long | kept cold | diluted with distilled water | kept in the dark | Fresh solutions are prepared each day. | L P 2
+@basic-medical-sciences/pha314 pharmacology
+Artemisinin, used against malaria, is obtained from | Artemisia annua | Cinchona bark | the opium poppy | the foxglove | Quinine comes from Cinchona bark. | C E 1
+A lasting froth when a plant extract is shaken suggests the presence of | saponins | alkaloids | tannins | flavonoids | The froth test is the simple screening test. | C P 1
+Dragendorff's reagent is used to detect | alkaloids | glycosides | tannins | saponins | Mayer's reagent is also used. | C P 1
+Digoxin, used in heart failure and atrial fibrillation, comes from the | foxglove | periwinkle | opium poppy | neem tree | It is a cardiac glycoside. | C E 1
+Vincristine, used in cancer treatment, is obtained from the | rosy periwinkle | cinchona tree | bitter leaf | moringa tree | It acts on the mitotic spindle. | C E 2
+A blue-black colour with iron(III) chloride suggests | tannins | alkaloids | saponins | terpenes | Many barks give this reaction. | C P 2
+A voucher specimen is kept so that | another worker can confirm exactly which plant was studied | the plant can be sold | the extract lasts longer | the weight is recorded | A botanist identifies and deposits it. | L E 2
+Standardisation of a herbal product means that each batch is | adjusted against a marker compound | the same weight | from the same farm | the same colour | Without it the dose varies between batches. | L E 2
+The Keller-Kiliani test is used for | cardiac glycosides | alkaloids | proteins | reducing sugars | The Shinoda test is for flavonoids. | C P 2
+Soxhlet extraction is used to | extract continuously with hot solvent | distil volatile oils | filter a suspension | measure moisture | Maceration and percolation are cold methods. | C P 2
+Menthol is classified as a | terpene present in volatile oil | alkaloid | glycoside | tannin | Volatile oils are usually obtained by distillation. | C E 2
+Pharmacognosy is best defined as the study of | drugs obtained from natural sources | drug action on the body | drug formulation | prescription writing | A crude drug is the dried part of the plant used. | C E 1

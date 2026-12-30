@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pio216",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Hydrochloric acid in the stomach is secreted by the",
+      "options": [
+        {
+          "id": "a",
+          "text": "G cells"
+        },
+        {
+          "id": "b",
+          "text": "mucous cells"
+        },
+        {
+          "id": "c",
+          "text": "chief cells"
+        },
+        {
+          "id": "d",
+          "text": "parietal cells"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Chief cells secrete pepsinogen.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The final step in acid secretion, common to all stimuli, is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "hydrogen-potassium ATPase"
+        },
+        {
+          "id": "b",
+          "text": "calcium pump"
+        },
+        {
+          "id": "c",
+          "text": "chloride channel"
+        },
+        {
+          "id": "d",
+          "text": "sodium pump"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Omeprazole blocks this pump.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Vitamin B12 is absorbed in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "stomach"
+        },
+        {
+          "id": "b",
+          "text": "terminal ileum"
+        },
+        {
+          "id": "c",
+          "text": "colon"
+        },
+        {
+          "id": "d",
+          "text": "duodenum"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It needs intrinsic factor from the parietal cells.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Iron is absorbed mainly in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "terminal ileum"
+        },
+        {
+          "id": "b",
+          "text": "colon"
+        },
+        {
+          "id": "c",
+          "text": "duodenum"
+        },
+        {
+          "id": "d",
+          "text": "stomach"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Vitamin C helps by keeping it in the iron(II) form.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Oral rehydration solution contains both glucose and salt because",
+      "options": [
+        {
+          "id": "a",
+          "text": "glucose improves the taste"
+        },
+        {
+          "id": "b",
+          "text": "they are absorbed together by the same carrier, and water follows"
+        },
+        {
+          "id": "c",
+          "text": "salt preserves the solution"
+        },
+        {
+          "id": "d",
+          "text": "glucose prevents vomiting"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The carrier is SGLT1.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Secretin released from the duodenum causes the pancreas to secrete",
+      "options": [
+        {
+          "id": "a",
+          "text": "gastrin"
+        },
+        {
+          "id": "b",
+          "text": "insulin"
+        },
+        {
+          "id": "c",
+          "text": "enzymes mainly"
+        },
+        {
+          "id": "d",
+          "text": "bicarbonate-rich fluid"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Cholecystokinin brings the enzymes and empties the gall bladder.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Peristalsis differs from segmentation in that peristalsis",
+      "options": [
+        {
+          "id": "a",
+          "text": "only mixes contents"
+        },
+        {
+          "id": "b",
+          "text": "needs no nerves"
+        },
+        {
+          "id": "c",
+          "text": "moves contents along"
+        },
+        {
+          "id": "d",
+          "text": "occurs in the stomach alone"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Segmentation mixes food with secretions.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Blood leaving the gut reaches the liver first through the",
+      "options": [
+        {
+          "id": "a",
+          "text": "hepatic portal vein"
+        },
+        {
+          "id": "b",
+          "text": "hepatic artery"
+        },
+        {
+          "id": "c",
+          "text": "thoracic duct"
+        },
+        {
+          "id": "d",
+          "text": "inferior vena cava"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "This is why some oral drugs lose much of their dose.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Fats are absorbed from the small intestine and enter the",
+      "options": [
+        {
+          "id": "a",
+          "text": "lymphatic vessels as chylomicrons"
+        },
+        {
+          "id": "b",
+          "text": "colon"
+        },
+        {
+          "id": "c",
+          "text": "stomach wall"
+        },
+        {
+          "id": "d",
+          "text": "portal vein directly"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "They join the blood at the thoracic duct.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Gastrin is released from G cells mainly in response to",
+      "options": [
+        {
+          "id": "a",
+          "text": "acid in the stomach"
+        },
+        {
+          "id": "b",
+          "text": "protein in the stomach and stretch"
+        },
+        {
+          "id": "c",
+          "text": "fat in the duodenum"
+        },
+        {
+          "id": "d",
+          "text": "fasting"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Acid inhibits it through somatostatin.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Removal of the terminal ileum leads in time to deficiency of",
+      "options": [
+        {
+          "id": "a",
+          "text": "calcium only"
+        },
+        {
+          "id": "b",
+          "text": "vitamin C"
+        },
+        {
+          "id": "c",
+          "text": "iron only"
+        },
+        {
+          "id": "d",
+          "text": "vitamin B12"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Bile salts are also lost there.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Most water in the gut is absorbed in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "stomach"
+        },
+        {
+          "id": "b",
+          "text": "colon"
+        },
+        {
+          "id": "c",
+          "text": "small intestine"
+        },
+        {
+          "id": "d",
+          "text": "oesophagus"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The colon absorbs the remainder and concentrates the stool.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

@@ -322,3 +322,14 @@ is edited.
 - **Free books and slides:** `src/lib/content/materials.ts` puts links on the course page (IAEA, OpenStax, MIT OpenCourseWare, National Open University). Links only, with publisher and terms; nothing is copied into the app.
 
 - **Control centre (founder):** a message sent from https://grantappai.online/admin shows at the top of First Class and grantedsystems. Its server is the `hub` function in the shared Supabase project (source in grantapp-shell).
+
+## 2026-12-30: Pharmacology, under a new faculty of Basic Medical Sciences
+
+- **Founder:** "also add pharmacology department/program. Federal university of health science".
+- **Source:** the course table published by the Federal University of Health Sciences, Ila-Orangun (B.Sc. Pharmacology, Faculty of Basic Medical Sciences, CCMAS, Senate-approved), read 30 December 2026. Four years; 131 credit units by UTME, 102 by direct entry. The page prints years 1, 2 and 3 only.
+- **Year 4:** the national list in the NUC Benchmark Minimum Academic Standards for Basic Medical and Health Sciences, section 3.8 Pharmacology. The NUC CCMAS volume for Basic Medical Sciences published in 2026 covers only Human Anatomy and Physiology, so it holds no Pharmacology table.
+- **New faculty:** Basic Medical Sciences. The NUC publishes it as its own discipline and the university runs it as a faculty, so it becomes a faculty under the founder's rule of 2026-10-30.
+- **Added:** 61 courses (migration 0032), 480 questions in 40 banks (0033), 41 lessons each with a marked essay. 21 of the 61 courses already had a lesson, an essay and a bank under the same title, and those are reused as they stand.
+- **Status letters:** the university's page marks courses C or R without defining either, so every course is recorded as core.
+- **Difference between the sources:** the BMAS table gives 3 units for PHA 409 and PHA 412 while their synopses say 2, and it codes the first 300-level autonomic course PCH 303 while the synopsis says PHA 303. The university's own 300-level list is followed where the two differ.
+- **3D models:** Pharmacology is added to `explore/src/content/models.js` and shows 13 models.
