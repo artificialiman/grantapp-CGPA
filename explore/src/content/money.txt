@@ -1,0 +1,269 @@
+@ brokerage solo
+# order | Order to settlement | #f0833a | What happens after you press Buy.
+You = you | You choose the share, the number and the price limit. | Market order: fill now at any price; Limit order: fill only at my price or better | You need an account with a licensed broker and a CSCS account in your name.
+Broker = broker | Licensed to put your order on the exchange. | Earns a commission | In Nigeria check the broker on the SEC list before you send money.
+Exchange = exch | Matches buyers with sellers. | Best price first, then who came first | The Nigerian Exchange, NGX.
+Depository = csd | The register of who owns what. | Shares are entries, not paper | CSCS, the Central Securities Clearing System.
+Settlement bank = bankS | Pays the seller as the shares move. | Delivery against payment: neither goes first | Nigerian shares settle one working day after the trade, T+1, since 1 June 2026.
+Regulator = rules | Writes the rules and licenses the players. | | The Securities and Exchange Commission, under the Investments and Securities Act 2025.
+Your order on its way = roadO, od* | Out to the exchange, back as ownership. | | 
+# book | Order book | #5fae7b | Everyone who is willing to trade, sorted by price.
+Buyers' orders = bids | What people will pay. The highest is the bid. | | 
+Sellers' orders = asks | What people will take. The lowest is the ask, or offer. | | 
+Spread = spread | The gap between best bid and best ask. | Narrow in busy shares, wide in quiet ones | Buy and sell at once and you lose the spread.
+Your average price = fill | Drag the slider: a bigger order eats further up. | | Use limit orders in shares that trade little.
+Axes of the book = bAx | Price across, number of shares up. | | 
+# candles | Price chart | #e2483a | Made-up prices, to learn the shapes.
+Rising day = rise | Closed above where it opened. | | 
+Falling day = fall | Closed below where it opened. | | 
+Wicks = wicks | The highest and lowest price of the day. | | 
+Volume = volume | How many shares changed hands. | A move on heavy volume says more than one on light volume | 
+Moving average = avg | The mean of the last five closes. | It smooths, and so it lags | A chart shows what happened. It does not know what comes next.
+Axes of the chart = cAx | Days across, price up. | | 
+@ tax solo
+# who | Who collects | #e2483a | Nigeria, under the tax laws in force since January 2026.
+Employer = worker | Takes income tax from pay before you see it: PAYE. | | 
+State revenue service = irs | Receives PAYE for the state where you live. | | So a Lagos resident's PAYE goes to Lagos.
+Shop = buyer | Adds VAT to the price and hands it in. | 7.5% | 
+Company = comp | Pays tax on its profit. | 30%, plus a 4% development levy; Small companies pay neither | Small means turnover up to ₦100 million and fixed assets up to ₦250 million.
+Importer = port | Pays duty on goods brought in. | | 
+Nigeria Revenue Service = nrs | Collects company tax and VAT. | Took over from FIRS | 
+Customs = customs | Collects duty at the border. | | 
+Public purse = purse | Shared between the federal, state and local governments. | | 
+Tax on its way = roadT, tp*, tv* | From payer to purse. | | 
+# bands | Income tax bands | #f0833a | Each slice of income has its own rate.
+First ₦800,000 = band0 | Tax free. | 0% | Someone on ₦65,000 a month pays no income tax.
+Next ₦2.2 million = band1 | From ₦800,000 to ₦3 million. | 15% | 
+Next ₦9 million = band2 | From ₦3 million to ₦12 million. | 18% | 
+Next ₦13 million = band3 | From ₦12 million to ₦25 million. | 21% | 
+Next ₦25 million = band4 | From ₦25 million to ₦50 million. | 23% | 
+Above ₦50 million = band5 | The top rate. | 25% | 
+Your last naira = last | The band you are in: the marginal rate. | | Use it to decide about extra work or extra pension saving.
+Share of all income = real | Tax divided by income: the effective rate. | Always below the marginal rate | 
+Axes of the bands = tAx | Bands across, rate up. | | 
+# vat | VAT along a chain | #4f94d6 | A table: sawmill, carpenter, shop.
+Bought in = *In | What the seller paid for its materials. | | 
+Value added = *Add | What the seller's own work was worth. | | This is what the tax is named after.
+VAT charged = *Vat | 7.5% of the full price. | Output VAT | 
+Goods move on = vMove | To the next seller. | | 
+Handed in = vPay | Output VAT less input VAT. | 75, then 45, then 60 | Since 2026 VAT paid on services and equipment can be taken off too.
+@ fiscal solo
+# budget | The budget | #fff27a | Bars show the shape of a budget, not one year's figures.
+Oil and gas income = oil | Swings with the price of oil and the barrels pumped. | | 
+Taxes = taxes | VAT, company tax, customs. | | 
+Other income = other | Fees, dividends, recovered funds. | | 
+Deficit = gap | What is missing, and must be borrowed. | Deficit = spending - income | Borrowing every year adds up to the debt.
+Debt service = debt | Interest and repayments on old borrowing. | Paid before anything else | 
+Salaries and running costs = wages | Recurrent spending. | | 
+Projects = capital | Roads, schools, power: capital spending. | | Usually the first to be cut.
+# share | Sharing the money | #4f94d6 | Every month, by the Federation Account Allocation Committee.
+Federal Government = fg* | The largest share of one pool, the smallest of the other. | 52.68% of the Federation Account; 10% of VAT | 
+States = st* | The 36 states and the FCT. | 26.72% of the Federation Account; 55% of VAT | VAT was 50% before 2026.
+Local governments = lg* | 774 councils. | 20.60% of the Federation Account; 35% of VAT | 
+Derivation = derive | Goes first to the states the oil or minerals come from. | 13%, set by the Constitution | A new sharing formula has been drafted. Check whether it has become law.
+# path | Will the debt grow? | #e2483a | It depends less on the debt than on two rates.
+Interest above growth = dUp | Debt outruns the economy. | r greater than g | 
+Growth above interest = dDown | The economy outruns the debt. | g greater than r | 
+Where you end up = dNow | Drag the slider. | Change in debt ratio = (r - g) x debt + new borrowing | 
+Axes of the path = dAx | Years across, debt over national income up. | | 
+@ monetary solo
+# reach | How a rate reaches you | #e2483a | The chain from the central bank to a market stall.
+Policy rate = mpc | Set by the Monetary Policy Committee. | 23% on 24 November 2026 | It moves. Check the CBN before you quote it.
+Banks = mBanks | Their own borrowing now costs more or less. | | 
+Loans = loans | They pass it on. | | 
+Spending = spendM | Dearer loans, less borrowed, less spent. | | 
+Prices = prices | With less chasing the same goods, they rise more slowly. | | 
+Exchange rate = naira | Higher rates draw in foreign money and support the naira. | | Imports get cheaper, which also slows prices.
+The push = roadM, mo* | Slow: often a year or more. | | 
+# corridor | Rate corridor | #fff27a | How the central bank keeps the bank-to-bank rate near its target.
+Lending rate = ceil | Banks short of cash can always borrow at this. | Policy rate + 0.5 = 23.5% | 
+Policy rate line = mpr | The rate in the news. | 23% | 
+Deposit rate = floor | Banks with spare cash can always earn this. | Policy rate - 3 = 20% | 
+Bank to bank rate = inter | What banks charge each other. | Stays inside, because neither side would accept worse | 
+Axes of the corridor = kAx | Days across, rate up. | | 
+# create | How banks make money | #5fae7b | A loan is spent, and lands in another bank as a new deposit.
+Held back = keep* | The cash reserve ratio. | 45% for commercial banks, 16% for merchant banks, in November 2026 | One of the highest in the world.
+Lent on = lend* | The rest, which becomes the next deposit. | Most money = first deposit / ratio | 
+Axes of the deposits = gAx | Banks across, deposits up. | | 
+# worth | What inflation does | #f0b04a | Money kept still loses.
+What it buys = pw* | The same notes, fewer goods. | Real rate = interest rate - inflation, roughly | Savings that earn less than inflation are shrinking.
+Axes of worth = pAx | Years across, buying power up. | | 
+@ payments solo
+# nip | Bank transfer | #f0833a | A transfer from one Nigerian bank app to another.
+You, the sender = nYou | Enter ten digits and choose a bank. | | 
+Your bank = nA | Checks your balance, takes the money out. | | If it leaves you but does not arrive, your own bank must trace it.
+NIBSS = nib | The switch every bank is joined to. Owned by the banks and the Central Bank. | NIP: NIBSS Instant Payment; Name enquiry comes first | The National Payment Stack, live since November 2025, is replacing NIP and can settle at once.
+Their bank = nB | Credits the account, then confirms. | | 
+They, the receiver = nThey | See an alert in seconds. | | Check the account itself, not a screenshot of an alert.
+Central Bank = cbn | Every bank keeps an account here. | Real-time gross settlement | 
+Transfer = roadN, np* | A message, answered in seconds. | | 
+Settlement = later | The banks pay each other the difference, in batches. | Deferred net settlement | 
+# card | Card payment | #4f94d6 | What happens while the terminal says Processing.
+Card = cCard | The chip makes a new code each time. | | A copied magnetic stripe cannot do that.
+Terminal = cPos | Reads the chip, asks for the PIN. | | 
+Shop's bank = cAcq | The acquirer. | | 
+Switch = cSw | Sends the question to the right place. | Interswitch, started in 2002, is Nigeria's best known | 
+Card scheme = cScheme | Owns the rules and the brand. | Verve, Mastercard, Visa, AfriGo | Verve belongs to Interswitch.
+Your bank, the issuer = cIss | Checks PIN, balance and fraud, then answers. | | 
+Question = roadC, cd* | Out to your bank. | | 
+Answer = answer | Back to the till. | | Declined but debited? The reversal is automatic, but keep the slip.
+# swift | Money abroad | #b98be0 | Paying a supplier in China from Lagos, in dollars.
+Sending bank = sA | Takes your naira, sells you dollars. | | 
+SWIFT = swf | A secure messaging service for banks. | It holds no money; Every bank has a code of 8 or 11 letters and digits | 
+Correspondent bank = corr | Both banks keep dollars here. | | Each correspondent takes a fee, so less arrives.
+Receiving bank = sB | Reads the message, credits the supplier. | | 
+Messages = msg, sw* | Who, how much, to whom. | | Ask your bank for the SWIFT copy when a payment is late.
+Nostro account = nostro | Our money, held with you. Goes down. | | 
+Receiver's account = vostro | Goes up by the same amount. | | 
+Book entry = book | This is the actual payment. | | 
+# net | Netting | #fff27a | One day between three banks.
+Sent = send | All transfers out. | | 
+Received = recv | All transfers in. | | 
+Owed after netting = nett | Only this moves at the Central Bank. | A owes 200; B is owed 150; C is owed 50 | Less cash needed, but if one bank fails before settling, all are hurt.
+Axes of netting = eAx | Banks across, naira up. | | 
+@ bitcoin solo
+# send | Sending | #4f94d6 | From your phone to a block.
+Wallet = wallet | Holds your private key, and signs with it. | The coins are on the shared list, not in the wallet | Lose the key and nobody can give the coins back.
+Nodes = nodes | Computers that check: is it signed, and not already spent? | | 
+Waiting pool = pool | Checked, not yet in a block. | Higher fee, sooner in | 
+Miner = miner | Gathers payments and hunts for a number that makes the block's hash small enough. | Proof of work | It takes as much electricity as a mid-sized country.
+New block = blk | One about every ten minutes. | | In Nigeria digital assets count as securities since 2025, and exchanges need an SEC licence.
+Payment on its way = roadB, bt* | Seen by all, final only when buried under blocks. | | A payment cannot be called back. Fraud depends on this.
+# chain | The chain | #f0833a | Four blocks, each sealed to the one before.
+Hash of the block before = prev | A fingerprint of everything in it. | SHA-256, twice | 
+Nonce = nonce | The number the miner was hunting for. | | 
+Merkle root = root | One fingerprint for all the payments. | | A phone can check one payment without the whole list.
+Transactions = txs | A few thousand in each block. | | 
+Links = links | Each block points back. | | 
+# supply | Supply | #f0b04a | Nobody votes on it. The rule is in the program.
+Coins made = made | Fast at first, then slower and slower. | | 
+Limit = cap | 21 million. | | 
+Reward = reward | New coins paid to the miner of each block. | 50 in 2009, 3.125 since April 2024 | When it is gone, miners live on fees.
+The year = when | Drag the slider. | | A fixed supply does not make a steady price: it has fallen by more than half several times.
+Axes of supply = uAx | Years across, coins up. | | 
+# attack | Can it be undone? | #e2483a | The chance that an attacker rewrites a payment.
+Chance = ch* | Falls with every block added on top. | From section 11 of the 2008 paper | 
+Axes of attack = aAx | Blocks across, chance up. | | 
+@ bonds solo
+# cash | What you get | #5fae7b | A five-year bond.
+Price paid = pay | You lend. | | The Debt Management Office sells savings bonds to individuals.
+Coupons = coupon | Interest, usually twice a year. | Drawn once a year here | 
+Face value = face | The loan, returned at the end. | | Only as safe as the borrower.
+Time = tline | Today to maturity. | | 
+# price | Price and yield | #f0833a | When rates go up, prices of old bonds go down.
+Price curve = pcurve | Bends: it falls fast, then slowly. | Price = sum of each payment / (1 + y)^t | 
+At par = par | Yield equals coupon, price is 100. | | 
+Your bond now = pnow | Drag the slider. | Longer bonds move more: duration | Hold to the end and the dips do not matter. Sell early and they do.
+Axes of price = yAx | Yield across, price up. | | 
+# yields | Yield curve | #4f94d6 | The same borrower, different lengths of loan.
+Normal = normal | Longer pays more. | | 
+Flat = flat | Time adds nothing. | | 
+Inverted = invert | Shorter pays more. Investors expect rates to fall. | | 
+Axes of yields = cuAx | Years across, yield up. | | 
+@ options solo
+# call | Call: a right to buy | #5fae7b | You paid ₦8 for the right to buy at ₦100.
+Profit from a call = clLine | Flat, then rising with the price. | Profit = max(0, S - K) - premium | 
+Agreed price of the call = clK | The strike, K. | | 
+Break-even of the call = clBe | K + premium = ₦108. | | 
+Fee for the call = clPrem | The premium. | | 
+Call today = clNow | Drag the slider. | | The seller of a call can lose without limit.
+Axes of the call = clAx | Price across, profit up. | | 
+# put | Put: a right to sell | #f0833a | You paid ₦8 for the right to sell at ₦100.
+Profit from a put = ptLine | Pays when the price falls. | Profit = max(0, K - S) - premium | A farmer can use one like insurance on the harvest price.
+Agreed price of the put = ptK | The strike, K. | | 
+Break-even of the put = ptBe | K - premium = ₦92. | | 
+Fee for the put = ptPrem | The premium. | | 
+Put today = ptNow | Drag the slider. | | 
+Axes of the put = ptAx | Price across, profit up. | | 
+# forward | Forward: a promise | #4f94d6 | Both sides must trade at ₦100 on the day.
+Profit from a forward = fwLine | Straight: gains and losses are equal. | Profit = S - K | A future is a forward traded on an exchange, with a deposit called margin.
+Agreed price of the forward = fwK | Fixed today. | | 
+Forward today = fwNow | Drag the slider. | | 
+Axes of the forward = fwAx | Price across, profit up. | | 
+@ accounts solo
+# sheet | Balance sheet | #4f94d6 | One moment in the life of a company.
+Fixed assets = fixed | Buildings, machines, vehicles. | Lose value by depreciation | 
+Stock = stock | Goods and materials. | | 
+Owed to us = owed | Debtors, or receivables. | | A sale is not cash until they pay.
+Cash = cash | In hand and at the bank. | | Profitable companies still die without it.
+Owners' equity = equity | Shares sold plus profits kept. | Equity = assets - liabilities | 
+Long loans = long | Due after more than a year. | | 
+Owed soon = short | Suppliers, overdraft, tax. | Current ratio = current assets / current liabilities | Under 1 is a warning.
+# profit | Sales to profit | #5fae7b | Every ₦100 of sales, step by step.
+Sales = sales | Also called revenue or turnover. | | 
+Cost of goods = cogs | What the things sold cost to make or buy. | | 
+Gross profit = gross | Sales less what the goods cost. | Gross margin = 45 / 100 | 
+Running costs = opex | Rent, salaries, power, depreciation. | | 
+Operating profit = ebit | Before interest and tax. | EBIT | 
+Interest = intr | To lenders. | | 
+Tax = ctax | 30% of what is left, here. | | 
+Net profit = netp | To pay out, or to keep. | Net margin = 10.5% | 
+# even | Break-even | #fff27a | A bakery with one kind of loaf.
+Money in = rev | Price x loaves. | | 
+All costs = tot | Fixed plus ₦600 a loaf. | | 
+Fixed costs = fix | The same if you sell none. | | 
+Break-even point = beven | Neither profit nor loss. | Fixed costs / (price - cost of each) | 240,000 / 400 = 600 loaves.
+Loaves this month = unow | Drag the slider. | | 
+Axes of break-even = beAx | Loaves across, money up. | | 
+@ fx solo
+# flow | Who wants dollars | #5fae7b | Why the naira rises and falls.
+Exporters = exporters | Oil, gas, cocoa, software: they earn dollars and sell them. | | 
+Family abroad = remit | Money sent home. | | 
+Investors = invest | Bring dollars in to buy bonds and shares. | They can leave in a day | 
+Bank market = market | Banks trade with each other here. | Orders are matched on an electronic system since December 2024 | 
+Importers = importers | Fuel, machines, wheat. | | 
+Fees and travel = fees | School fees, hospital bills, tickets. | | 
+Foreign debt payments = oweD | By government and companies. | | 
+Reserves = reserve | Dollars the Central Bank can sell or buy. | Often counted in months of imports | 
+Dollars in = inD | Supply. | | 
+Dollars out = outD | Demand. | | 
+Central Bank steps in = swing | Buys when there are many, sells when there are few. | | 
+# cross | Cross rates | #b98be0 | Made-up rates that fit each other.
+Naira = tN | The home currency here. | | 
+Dollar = tD | Most currencies are priced against it. | | 
+Euro = tE | Priced in dollars. | | 
+Quoted rates = quote | Two prices from the market. | | 
+Cross rate = crossR | Follows from the other two. | 1.10 x 1,500 = 1,650 | Compare what a dealer offers with this. The gap is his margin.
+@ pension solo
+# who | Who does what | #e2483a | Nigeria's Contributory Pension Scheme.
+You, working = pYou | At least 8% of monthly pay. | | You choose the administrator, and can move to another.
+Employer = pEmp | At least 10%, on top of your pay. | Together at least 18% | A bill proposes 12% from employers. Check whether it has passed.
+Custodian = pfc | Pension Fund Custodian: keeps the money and the papers. | | 
+Administrator = pfa | Pension Fund Administrator: keeps your account and decides what to buy. | | 
+Investments = assets | Mostly government bonds, some shares. | | Younger savers can hold more shares.
+PenCom = pencom | The regulator. | | 
+You, retired = retire | Part as a lump sum, the rest monthly. | From 50, or when you retire | 
+Contributions = roadP, pn* | Every month. | | If your employer deducts but does not remit, report it to PenCom.
+# growth | How it grows | #5fae7b | Growth earns growth.
+Put in = paid* | Yours and your employer's. | | 
+Growth = won* | Small at first, then most of the pot. | Pot = c x ((1 + g)^n - 1) / g | 
+Axes of growth = grAx | Years across, pot up. | | 
+@ trade solo
+# credit | Letter of credit | #fff27a | Two strangers trade across an ocean.
+Buyer = importer | Afraid to pay before the goods are sent. | | In Nigeria an import starts with a Form M at the buyer's bank.
+Buyer's bank = issuing | Issues the letter: we will pay if the papers are right. | Issuing bank | 
+Seller's bank = advising | Checks the letter is real, passes it on. | Advising bank; if it adds its own promise, confirming bank | 
+Seller = seller | Afraid to send before being paid. | | 
+Goods = ship | On the water for weeks. | | 
+Goods on their way = goods | Released to whoever holds the bill of lading. | | 
+Promise to pay = credit, lc* | Goes from buyer to seller. | | 
+Documents = papers | Invoice, bill of lading, insurance, certificates. | One wrong letter can stop payment | Banks look at papers only. A bad cargo with good papers is still paid.
+# terms | Who pays how far | #4f94d6 | Four of the eleven Incoterms.
+EXW, ex works = exw | The buyer collects at the factory. | | 
+FOB, free on board = fob | The seller pays until the goods are on the ship. | | 
+CIF, cost, insurance, freight = cif | The seller also pays the ship and the insurance, to your port. | Risk still passes on board | 
+DDP, delivered duty paid = ddp | The seller does everything, customs included. | | 
+Where risk passes = risk | Not always where the paying stops. | | A Lagos price quoted CIF leaves out duty, clearing and transport.
+@ bank solo
+# books | A bank's books | #4f94d6 | What a bank has, and whom it owes.
+Held at the Central Bank = bRes | Reserves the bank may not lend. | | 
+Government bonds = bSec | Safe, and easy to sell. | | 
+Loans = bLoan | Where most of the income comes from, and most of the danger. | | 
+Deposits = bDep | Savers' money, owed on demand. | | NDIC insures deposits up to a limit.
+Borrowed = bBor | From other banks and investors. | | 
+Capital = bCap | The owners' own money. | Capital ratio = capital / risk-weighted assets | 
+# loss | When loans go bad | #e2483a | A bank with 100 of assets, 90 of deposits and 10 of capital.
+Good assets = lA | What is still worth something. | | 
+Lost = lH | Loans that will not be repaid. | | 
+Depositors' claim = lD | Does not shrink when assets do. | | 
+Cushion = lC | Capital takes the loss first. | | This is why regulators keep raising it.

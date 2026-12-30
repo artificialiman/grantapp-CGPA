@@ -1,9 +1,12 @@
 import { BufferAttribute, BufferGeometry } from 'three';
 import { MeshoptDecoder } from 'meshoptimizer';
 const kept = new Map(), wait = (ms) => new Promise((r) => setTimeout(r, ms));
-/* global __DATA__ */
+/* global __DATA__, __PATH__ */
+/** Inside Engineer Path there is no server, so each scan is a script beside the page that hands over its bytes as text. */
+function packed(name) { return new Promise((yes, no) => { const s = document.createElement('script'); s.src = `./models/m/${name}.js`; s.onload = () => { const t = self.__scan?.[name]; s.remove(); if (!t) return no(new Error('The file is empty.')); delete self.__scan[name]; const b = atob(t), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); yes(u.buffer); }; s.onerror = () => { s.remove(); no(new Error('The file did not open.')); }; document.head.append(s); }); }
 /** From the phone if it is there; else from the network, and kept. The first visit has no service worker yet, so this does its own saving. */
 async function get(name) {
+	if (__PATH__) return packed(name);
 	const url = new URL(`./m/${name}.bin`, location.href).href; let c = null; try { c = await caches.open(__DATA__); const hit = await c.match(url, { ignoreVary: true }); if (hit) return await hit.arrayBuffer(); } catch { /* storage blocked: use the network */ }
 	const r = await fetch(url); if (!r.ok) throw new Error('HTTP ' + r.status); c?.put(url, r.clone()).catch(() => {}); return r.arrayBuffer();
 }

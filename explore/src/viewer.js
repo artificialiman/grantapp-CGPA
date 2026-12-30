@@ -28,7 +28,7 @@ export class Viewer {
 		const loop = () => { this.raf = requestAnimationFrame(loop); this.frame(); }; loop();
 	}
 	wake(n = 2) { this.dirty = Math.max(this.dirty, n); }
-	size() { const w = this.host.clientWidth || 300, h = this.host.clientHeight || 300; this.cam.aspect = w / h; this.cam.updateProjectionMatrix(); if (this.soft) this.r.setSize(w, h); else { this.r.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); this.r.setSize(w, h, false); } this.wake(3); }
+	size() { const w = this.host.clientWidth || 300, h = this.host.clientHeight || 300; this.cam.aspect = w / h; if (this.gap) this.free(...this.gap); this.cam.updateProjectionMatrix(); if (this.soft) this.r.setSize(w, h); else { this.r.setPixelRatio(Math.min(devicePixelRatio || 1, 2)); this.r.setSize(w, h, false); } this.wake(3); }
 	material(kind) {
 		const m = new THREE.MeshStandardMaterial(kind === 'metal' ? { metalness: 0.72, roughness: 0.36 } : kind === 'glass' ? { metalness: 0, roughness: 0.15 } : { metalness: 0, roughness: 0.62 });
 		m.side = THREE.DoubleSide; m.clippingPlanes = []; m.shadowSide = THREE.FrontSide;
@@ -74,10 +74,23 @@ export class Viewer {
 	}
 	bounds(ps) { const b = new THREE.Box3(); for (const p of ps) b.union(p.box.clone().applyMatrix4(p.mat4)); if (b.isEmpty()) b.set(new V3(-1, -1, -1), new V3(1, 1, 1)); return b; }
 	/** Moves the camera so these parts fill the view, seen from dir. */
+	/** The part of the screen that buttons and words leave free, in pixels from each edge. Scenes are centred in it. */
+	free(l, r, t, b) { this.gap = [l, r, t, b]; const w = this.host.clientWidth || 300, h = this.host.clientHeight || 300; this.cam.setViewOffset(w, h, (r - l) / 2, (b - t) / 2, w, h); }
+	/** Fits a flat chart with its words. words: [x, y, pixels to the left, pixels to the right]. */
+	chart(ps, words, dir, quick) {
+		const b = this.bounds(ps), W = this.host.clientWidth, H = this.host.clientHeight, [l, r, t, u] = this.gap, aw = W - l - r, ah = H - t - u, X = [[b.min.x, 0, 0], [b.max.x, 0, 0], ...words.map((q) => [q[0], q[2], q[3]])], Y = [[b.min.y, 0, 0], [b.max.y, 0, 0], ...words.map((q) => [q[1], 9, 9])];
+		let s = 1e9; for (const [A, room] of [[X, aw], [Y, ah]]) for (const i of A) for (const j of A) if (j[0] - i[0] > 0.01) s = Math.min(s, Math.max(16, (room - i[1] - j[2]) / (j[0] - i[0])));
+		const mid = (A) => (Math.min(...A.map((i) => i[0] * s - i[1])) + Math.max(...A.map((j) => j[0] * s + j[2]))) / 2 / s, to = new V3(...dir).normalize(), d = (H / 2 / Math.tan((this.cam.fov * Math.PI) / 360) / s) * 1.03 + 0.2;
+		this.goTo({ p: new V3(mid(X), mid(Y), 0).addScaledVector(to, d), t: new V3(mid(X), mid(Y), 0) }, d, quick);
+	}
 	look(ps, dir, quick, pad = 1.12) {
+		const W = this.host.clientWidth || 300, H = this.host.clientHeight || 300, g = this.gap || [0, 0, 0, 0], fw = (W - g[0] - g[1]) / W, fh = (H - g[2] - g[3]) / H;
 		const b = this.bounds(ps), c = b.getCenter(new V3()), s = b.getSize(new V3()), to = dir ? new V3(...dir).normalize() : this.cam.position.clone().sub(this.ctl.target).normalize();
-		const t = Math.tan((this.cam.fov * Math.PI) / 360), r = new V3(0, 1, 0).cross(to).normalize(), up = to.clone().cross(r), span = (q) => (s.x * Math.abs(q.x) + s.y * Math.abs(q.y) + s.z * Math.abs(q.z)) / 2, d = Math.max(span(up) / t, span(r) / t / this.cam.aspect, s.length() * 0.3) * pad + span(to) * 0.75;
-		const end = { p: c.clone().addScaledVector(to, d), t: c }; this.ctl.minDistance = 0.02; this.ctl.maxDistance = d * 8; this.cam.near = Math.max(d / 300, 0.002); this.cam.far = d * 30; this.cam.updateProjectionMatrix();
+		const t = Math.tan((this.cam.fov * Math.PI) / 360), r = new V3(0, 1, 0).cross(to).normalize(), up = to.clone().cross(r), span = (q) => (s.x * Math.abs(q.x) + s.y * Math.abs(q.y) + s.z * Math.abs(q.z)) / 2, d = Math.max(span(up) / t / fh, span(r) / t / this.cam.aspect / fw, s.length() * 0.3) * pad + span(to) * 0.75;
+		this.goTo({ p: c.clone().addScaledVector(to, d), t: c }, d, quick);
+	}
+	goTo(end, d, quick) {
+		this.ctl.minDistance = 0.02; this.ctl.maxDistance = d * 8; this.cam.near = Math.max(d / 300, 0.002); this.cam.far = d * 30; this.cam.updateProjectionMatrix();
 		if (quick || matchMedia('(prefers-reduced-motion: reduce)').matches) { this.cam.position.copy(end.p); this.ctl.target.copy(end.t); this.fly = null; } else this.fly = { ...end, p0: this.cam.position.clone(), t0: this.ctl.target.clone(), at: performance.now() }; this.wake(3);
 	}
 	pick(x, y) {
@@ -91,6 +104,8 @@ export class Viewer {
 		const c = one(0, 0); if (c) return c; for (const q of [7, 14]) for (let i = 0; i < 6; i++) { const p = one((Math.cos(i * 1.047) * q) / r.width, (Math.sin(i * 1.047) * q) / r.height); if (p) return p; } return null;
 	}
 	/** Where a part's middle is on the screen, in pixels. */
+	/** Where a point of the scene is on the screen. */
+	spot(x, y, z = 0) { const v = new THREE.Vector3(x, y, z).project(this.cam); return { x: (v.x * 0.5 + 0.5) * this.host.clientWidth, y: (0.5 - v.y * 0.5) * this.host.clientHeight }; }
 	screen(p) { const v = p.c.clone().applyMatrix4(p.mat4).project(this.cam); return { x: (v.x * 0.5 + 0.5) * this.host.clientWidth, y: (0.5 - v.y * 0.5) * this.host.clientHeight, z: v.z }; }
 	frame() {
 		if (this.spin) { this.ctl.autoRotate = true; this.ctl.autoRotateSpeed = 1.4; } else this.ctl.autoRotate = false;

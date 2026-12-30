@@ -13,3 +13,4 @@ __pycache__/
 
 # built from explore/ by scripts/build-explore.mjs
 static/explore/
+explore/dist-path/

@@ -52,8 +52,21 @@ export const MODELS = [
 	{ slug: 'soil', title: 'Soil and crop', sub: 'Profile, roots, water table', view: [0.45, 0.25, 1] },
 	{ slug: 'network', title: 'Networks and security', sub: 'Path of a click, layers, defence', view: [0.15, 0.2, 1], names: true },
 	{ slug: 'law', title: 'Law in pictures', sub: 'Courts, contract, negligence', view: [0.12, 0.12, 1], names: true },
-	{ slug: 'economy', title: 'Economy', sub: 'Circular flow, supply and demand', view: [0.12, 0.12, 1], names: true },
-	{ slug: 'insurance', title: 'Insurance', sub: 'Pooling, excess, reinsurance', view: [0.4, 0.3, 1], names: true }
+	{ slug: 'economy', title: 'Economy', sub: 'Circular flow, supply and demand, costs, cycles', view: [0.12, 0.12, 1], names: true, quiet: ['limits', 'costs', 'cycle', 'share'] },
+	{ slug: 'insurance', title: 'Insurance', sub: 'Pooling, reinsurance, large numbers, ratios', view: [0.4, 0.3, 1], names: true, quiet: ['numbers', 'ratio'], views: { numbers: [0.05, 0.07, 1], ratio: [0.05, 0.07, 1] } },
+	{ slug: 'brokerage', title: 'Buying shares', sub: 'Order, order book, price chart', view: [0.05, 0.07, 1] },
+	{ slug: 'tax', title: 'Tax', sub: 'Who collects, income tax bands, VAT', view: [0.05, 0.07, 1] },
+	{ slug: 'fiscal', title: 'Government budget', sub: 'Deficit, revenue sharing, debt', view: [0.05, 0.07, 1] },
+	{ slug: 'monetary', title: 'Central bank', sub: 'Rates, making money, inflation', view: [0.05, 0.07, 1] },
+	{ slug: 'payments', title: 'Payments', sub: 'NIBSS, Interswitch, SWIFT, netting', view: [0.05, 0.07, 1] },
+	{ slug: 'bitcoin', title: 'Bitcoin', sub: 'Sending, blocks, supply, attacks', view: [0.05, 0.07, 1] },
+	{ slug: 'bonds', title: 'Bonds', sub: 'Payments, price and yield, yield curve', view: [0.05, 0.07, 1] },
+	{ slug: 'options', title: 'Options and forwards', sub: 'Calls, puts, promises', view: [0.05, 0.07, 1] },
+	{ slug: 'accounts', title: 'Company accounts', sub: 'Balance sheet, profit, break-even', view: [0.05, 0.07, 1] },
+	{ slug: 'fx', title: 'Exchange rates', sub: 'Who wants dollars, cross rates', view: [0.05, 0.07, 1] },
+	{ slug: 'pension', title: 'Pension', sub: 'Who holds it, how it grows', view: [0.05, 0.07, 1] },
+	{ slug: 'trade', title: 'Trade finance', sub: 'Letter of credit, shipping terms', view: [0.05, 0.07, 1] },
+	{ slug: 'bank', title: 'Inside a bank', sub: 'Its books, and bad loans', view: [0.05, 0.07, 1] }
 ];
 // The same faculties and departments as the CGPA app. A model may stand under more than one.
 export const FACULTIES = [
@@ -61,11 +74,11 @@ export const FACULTIES = [
 	{ name: 'Nursing', depts: [['Nursing Science', 'body heart pelvis digestion homeo drug nephron synapse brain kidney microbe', 'nursing-science']] },
 	{ name: 'Pharmacy', depts: [['Pharmacy', 'drug reaction energy synapse microbe nephron orbitals homeo cell dna', 'pharmacy']] },
 	{ name: 'Engineering', depts: [
-		['Every department', 'stress fluids syseng crystals bench'], ['Mechanical', 'engine gearbox pump ac jet turboprop radial landing aero ev robot', 'mechanical-engineering'], ['Aircraft and space', 'jet turboprop radial landing aero satellite'],
+		['Every department', 'stress fluids syseng crystals bench'], ['Mechanical', 'engine gearbox pump ac jet turboprop radial landing aero ev robot', 'mechanical-engineering'], ['Aircraft and space', 'jet turboprop radial landing aero satellite', 'aerospace'], ['Mechatronics', 'robot motor gearbox computer ev landing', 'mechatronics'], ['Computer', 'computer harddrive network ai robot satellite', 'computer-engineering'], ['Biomedical', 'body heart knee kidney brain synapse microscope motor robot', 'biomedical'],
 		['Electrical and Electronic', 'motor transformer solar wind computer satellite ev robot', 'electrical-and-electronic-engineering'], ['Civil', 'frame bridges earth soil waterworks harness knots', 'civil-engineering'], ['Chemical', 'column pump reaction waterworks', 'chemical-engineering'], ['Petroleum', 'rig earth column pump', 'petroleum-engineering'],
 		['Agricultural and Bioresources', 'soil pump engine gearbox waterworks solar', 'agricultural-and-bioresources-engineering'], ['Metallurgical and Materials', 'crystals stress orbitals jet column', 'metallurgical-and-materials-engineering']] },
-	{ name: 'Science', depts: [['Computer Science', 'computer ai harddrive network syseng robot', 'computer-science'], ['Cybersecurity', 'network computer harddrive ai', 'cybersecurity'], ['Biochemistry', 'energy dna reaction cell drug orbitals homeo', 'biochemistry'], ['Microbiology', 'microbe microscope dna cell', 'microbiology'], ['Medical Physics', 'orbitals body heart brain fluids satellite', 'medical-physics'], ['Environmental Management and Toxicology', 'earth soil waterworks solar wind', 'environmental-management-and-toxicology']] },
-	{ name: 'Law', depts: [['Common Law', 'law', 'common-law']] }, { name: 'Economics', depts: [['Economics', 'economy syseng', 'economics']] }, { name: 'Insurance', depts: [['Insurance', 'insurance economy', 'insurance']] }
+	{ name: 'Science', depts: [['Computer Science', 'computer ai harddrive network payments bitcoin syseng robot', 'computer-science'], ['Cybersecurity', 'network payments bitcoin computer harddrive ai', 'cybersecurity'], ['Biochemistry', 'energy dna reaction cell drug orbitals homeo', 'biochemistry'], ['Microbiology', 'microbe microscope dna cell', 'microbiology'], ['Medical Physics', 'orbitals body heart brain fluids satellite', 'medical-physics'], ['Environmental Management and Toxicology', 'earth soil waterworks solar wind', 'environmental-management-and-toxicology']] },
+	{ name: 'Law', depts: [['Common Law', 'law tax trade payments brokerage bitcoin insurance pension', 'common-law']] }, { name: 'Economics', depts: [['Economics', 'economy monetary fiscal tax payments bank fx brokerage bonds options bitcoin accounts trade pension insurance syseng', 'economics']] }, { name: 'Insurance', depts: [['Insurance', 'insurance pension brokerage bonds options accounts bank tax economy', 'insurance']] }
 ].map((f) => ({ ...f, id: f.name.toLowerCase(), depts: f.depts.map(([name, s, id]) => ({ name, id, slugs: s.split(' ') })) }));
 /** Files for one system of a scanned model. */
 export const files = (m, sys) => [`${m.data}-${sys}`];
