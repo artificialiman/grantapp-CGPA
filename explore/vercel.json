@@ -1,0 +1,4 @@
+{
+	"rewrites": [{ "source": "/assets/:file(.*\\.js)", "destination": "/rescue.js" }],
+	"headers": [{ "source": "/rescue.js", "headers": [{ "key": "Cache-Control", "value": "no-store" }] }]
+}
