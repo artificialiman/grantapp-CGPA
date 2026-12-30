@@ -1,0 +1,538 @@
+# Introduction to Computing Sciences|How a computer holds and handles data|programming, medical imaging|ccmasp
+S Everything in a computer, a word, a scan or a program, is a row of bits.
+## The machine
+t Part|Work
+r Processor|fetches, decodes and carries out instructions
+r RAM|holds what is in use; lost when power goes
+r Storage|keeps files when power is off
+r Input and output|keyboard, scanner, screen, printer
+## Number systems
+l Binary has two digits. Each place is worth twice the place to its right.
+f 101101_2 = 32 + 8 + 4 + 1 = 45
+l One byte is 8 bits and holds 2⁸ = 256 values, from 0 to 255.
+## Software
+l System software runs the machine: the operating system and drivers.
+l Application software does the user's work: a browser, a spreadsheet, an image viewer.
+l A compiler translates the whole program before it runs. An interpreter works line by line.
+## Size of a picture
+f \text{size} = \text{rows} \times \text{columns} \times \text{bytes per pixel}
+l A CT slice of 512 × 512 pixels at 2 bytes each takes 512 KiB. A study of 300 slices takes 150 MiB.
+## Safe use
+s Patient files need a password, encryption and a backup kept in another place.
+## Questions
+q Change 26 to binary.
+a 16 + 8 + 2, so 11010.
+q Why does a computer need both RAM and a disk?
+a RAM is fast but loses its contents without power. A disk is slower but keeps them.
+E 15|Describe the main parts of a computer system and explain how data is stored in it.
++ 3|Processor|It fetches each instruction from memory, decodes it and carries it out. Its speed is given in clock cycles each second.
++ 3|Memory and storage|RAM holds programs and data in use and is volatile. Disks and flash memory keep data without power and hold far more.
++ 2|Input and output|Devices such as a keyboard or scanner bring data in. A screen or printer gives results out.
++ 3|Software|System software manages the hardware. Application software does tasks for the user and runs on top of it.
++ 4|Data as bits|Whole numbers are held in binary, letters by a code such as Unicode, and pictures as a grid of numbers. For example, 45 is 101101, and a 512 × 512 picture at 2 bytes a pixel takes 512 KiB.
+# General Physics III|Matter: stretching, flowing and heating|engineering, physiology|ccmasp
+S Matter answers a force by changing shape, a pressure difference by flowing, and heat by changing temperature or state.
+## Elastic solids
+f Y = \frac{F/A}{\Delta L/L}
+l Stress is force for each unit of area. Strain is the change in length divided by the length and has no unit.
+l A steel wire 2 m long and 1 mm² in area, pulled by 100 N, stretches 1 mm. So Y = 10⁸/(5 × 10⁻⁴) = 2 × 10¹¹ Pa.
+## Liquids at rest
+l Pressure grows with depth: P = ρgh. Surface tension pulls a surface to its smallest area.
+f \Delta P_{\text{drop}} = \frac{2\gamma}{r}, \qquad \Delta P_{\text{bubble}} = \frac{4\gamma}{r}
+## Liquids in motion
+f A_1 v_1 = A_2 v_2, \qquad P + \tfrac12\rho v^2 + \rho g h = \text{constant}
+f Q = \frac{\pi r^4 \Delta P}{8 \eta L}
+s Flow goes as the fourth power of the radius: half the radius gives one sixteenth of the flow.
+## Gases
+l PV = nRT, with T in kelvin. The mean kinetic energy of a molecule is (3/2)kT.
+## Heat
+t Law|What it says
+r Zeroth|bodies in balance with a third are in balance with each other
+r First|heat in = rise in internal energy + work done by the system
+r Second|heat does not pass by itself from cold to hot
+f \eta_{\max} = 1 - \frac{T_c}{T_h}
+## Questions
+q An artery narrows to 80% of its radius. What part of the flow is left at the same pressure?
+a 0.8⁴ = 0.41, so 41%.
+q Gas at 27 °C is heated at constant volume until its pressure doubles. Find the temperature.
+a 600 K, which is 327 °C.
+E 20|State the equation of continuity, Bernoulli's equation and Poiseuille's law, and apply each to the flow of a liquid in a tube.
++ 3|Continuity|For a liquid that cannot be compressed, area × speed is the same at every section. If the diameter is halved, the speed becomes four times as great.
++ 4|Bernoulli|Along a streamline of steady flow without friction, P + ½ρv² + ρgh is constant. It is the conservation of energy for each unit of volume.
++ 3|Use of Bernoulli|Where the tube narrows, speed rises and pressure falls. A Venturi meter finds the flow rate from this fall.
++ 4|Poiseuille|For slow, smooth flow of a viscous liquid, Q = πr⁴ΔP/8ηL. Flow rises with pressure difference and falls with length and viscosity.
++ 3|Use of Poiseuille|With the radius halved, the flow at the same pressure is one sixteenth. A narrowed vessel therefore needs a much larger pressure.
++ 3|Limits|Bernoulli leaves out viscosity. Poiseuille needs laminar flow in a long straight tube, which fails when the Reynolds number passes about 2000.
+# General Physics IV|Oscillations, sound and light|ultrasound, optics|ccmasp
+S A wave carries energy without carrying matter, and the same few rules hold for sound and for light.
+## Simple harmonic motion
+f a = -\omega^2 x, \qquad T = 2\pi\sqrt{\frac{m}{k}}, \qquad T = 2\pi\sqrt{\frac{L}{g}}
+l Speed is greatest at the centre. Acceleration is greatest at the ends.
+## Waves
+f v = f\lambda
+l Sound at 5 MHz in soft tissue travels at 1540 m/s, so its wavelength is 0.31 mm.
+l The frequency is set by the source and does not change from one medium to the next.
+## Sound level and Doppler effect
+f \beta = 10 \log_{10}\frac{I}{I_0}
+f f' = f\,\frac{v + v_o}{v - v_s}
+l Every 10 dB multiplies the intensity by 10.
+## Light through surfaces
+f n_1 \sin\theta_1 = n_2 \sin\theta_2, \qquad \frac1f = \frac1u + \frac1v
+l Beyond the critical angle all light stays inside. Optical fibres in an endoscope use this.
+## Light as a wave
+f \Delta y = \frac{\lambda D}{d}
+s Interference and diffraction show that light is a wave. Polarisation shows that the wave is transverse.
+## Questions
+q An object is 30 cm from a converging lens of focal length 20 cm. Describe the image.
+a It is 60 cm away, real, upside down and twice as large.
+q Sound rises by 30 dB. By what factor does the intensity rise?
+a 1000.
+E 20|Explain the Doppler effect, derive the frequency heard when a source approaches a still observer, and describe one use in medicine.
++ 3|Meaning|It is the change in observed frequency caused by motion of the source or the observer along the line between them.
++ 5|Derivation|In one period T the source moves v_sT, so the waves ahead have length λ′ = vT − v_sT = (v − v_s)/f. The observer hears f′ = v/λ′ = fv/(v − v_s).
++ 3|Direction|The pitch is higher as the source comes near and lower as it goes away, where the sign of v_s changes.
++ 5|Blood flow|Ultrasound is sent at an angle θ to a vessel and is scattered by moving red cells. The shift is Δf = 2fv cos θ/c, so the speed v is found.
++ 4|Worked value|With f = 5 MHz, v = 0.5 m/s, θ = 60° and c = 1540 m/s, Δf = 2 × 5 × 10⁶ × 0.5 × 0.5/1540 = 1.6 kHz, which can be heard.
+# Computer Programming I|Programs from small parts: Java basics|image processing, data work|ccmasp
+S A program is built from three patterns only: do in order, choose, and repeat.
+## Types and variables
+t Type|Holds|Example
+r int|whole numbers|int n = 7;
+r double|numbers with a fraction|double d = 2.5;
+r boolean|true or false|boolean ok = true;
+r String|text|String s = "CT";
+s 7 / 2 gives 3 with integers. Write 7 / 2.0 to get 3.5.
+## Choose and repeat
+l if (dose > limit) { … } else { … }
+l for (int i = 0; i < 5; i++) { … } runs five times, with i from 0 to 4.
+l while tests before the body. do … while tests after it.
+## Methods and recursion
+l A method takes inputs, does one job and returns a result.
+l A recursive method calls itself on a smaller case and needs a case that stops.
+f n! = n \times (n-1)!, \qquad 0! = 1
+## Search and sort
+t Method|Works on|Most steps for n items
+r Linear search|any list|n
+r Binary search|sorted list|about log₂ n
+r Bubble sort|any list|about n²/2
+## Classes and objects
+l A class is a plan with fields and methods. An object is made from it with new.
+t Idea|Meaning
+r Encapsulation|fields are private and reached through methods
+r Inheritance|a class takes over another by extends
+r Polymorphism|the same call acts by the kind of object
+## Questions
+q What are the values of i when for (int i = 1; i <= 3; i++) runs?
+a 1, 2 and 3.
+q How many comparisons may binary search need in a sorted list of 1000?
+a About 10, since 2¹⁰ = 1024.
+E 20|Explain encapsulation, inheritance and polymorphism with one example each, and state what each gives the programmer.
++ 3|Class and object|A class describes fields and methods. An object is one item built from it with values of its own.
++ 5|Encapsulation|Fields are private and are changed only through methods. A setDose method can refuse a negative number, so a wrong value never enters.
++ 5|Inheritance|class CTScan extends Scan takes the patient name and date from Scan and adds slice thickness. Shared code is written once.
++ 5|Polymorphism|Each kind of scan has its own display() method. A loop over a list of Scan objects calls display(), and the version run is that of each object.
++ 2|Gain|Programs become easier to test, to change and to extend without touching parts that work.
+# Systemic and Functional Anatomy|The body in systems, with the words that locate things|medical imaging, radiotherapy planning|ccmasp
+S Every scan report uses the same position, planes and directions. Learn these first.
+## Position, planes and directions
+l The anatomical position: standing, facing forward, palms forward.
+t Plane|Divides|CT view
+r Sagittal|left from right|side view
+r Coronal|front from back|front view
+r Transverse|upper from lower|the usual axial slice
+l Anterior is front, medial is nearer the middle line, and distal is farther along a limb.
+## Bones, joints and muscle
+l The spine has 7 cervical, 12 thoracic and 5 lumbar vertebrae, then the sacrum and coccyx.
+t Muscle|Striped|Under will
+r Skeletal|yes|yes
+r Cardiac|yes|no
+r Smooth|no|no
+## Nervous and sensory systems
+l The brain and cord are central. 12 pairs of cranial and 31 pairs of spinal nerves are peripheral.
+## Heart and vessels
+l Body → right atrium → right ventricle → lungs → left atrium → left ventricle → body.
+s The left ventricle has the thickest wall because it works against the pressure of the whole body.
+## Chest, abdomen and pelvis
+l Right lung three lobes, left lung two. The liver lies under the right half of the diaphragm.
+l Kidneys lie behind the peritoneum at about T12 to L3, the right a little lower than the left.
+l Urine passes from kidney to ureter to bladder to urethra.
+## Questions
+q On an axial CT, why is the liver seen on the left side of the picture?
+a The picture is viewed from the feet, so the patient's right is on the viewer's left.
+q Name the plane that shows both kidneys and the spine from the front.
+a Coronal.
+E 20|Describe the heart as an organ: its position, chambers, valves, blood flow and blood supply.
++ 3|Position|It lies in the middle mediastinum behind the sternum, with its apex to the left at about the fifth intercostal space. The pericardium covers it.
++ 4|Chambers|Two atria receive blood and two ventricles pump it. The left ventricle has the thickest wall, as it works against the pressure of the whole body.
++ 4|Valves|The tricuspid lies between the right chambers and the mitral between the left. The pulmonary and aortic valves guard the exits.
++ 5|Flow|Blood from the body enters the right atrium by the venae cavae, goes to the right ventricle and by the pulmonary arteries to the lungs. It returns by the pulmonary veins to the left atrium, goes to the left ventricle and out through the aorta.
++ 4|Blood supply|The right and left coronary arteries arise from the start of the aorta. Most venous blood drains by the coronary sinus into the right atrium.
+# Elementary Modern Physics|Where the old physics stopped working|quantum physics, radiation|ccmasp
+S Light comes in lumps, matter has waves, and no signal passes the speed of light.
+## Relativity in three lines
+f \gamma = \frac{1}{\sqrt{1 - v^2/c^2}}, \qquad E = \gamma mc^2, \qquad E^2 = p^2c^2 + m^2c^4
+l At 0.6c, γ is 1.25: a moving clock runs slow by this factor and a moving rod is shorter by it.
+## Light as particles
+f E = hf = \frac{1240\ \text{eV nm}}{\lambda}
+f K_{\max} = hf - \phi
+l Light of 250 nm on a metal of 3.0 eV gives electrons of up to 1.96 eV. Brighter light gives more electrons, not faster ones.
+## Compton scattering
+f \lambda' - \lambda = \frac{h}{m_e c}(1 - \cos\theta), \qquad \frac{h}{m_e c} = 0.00243\ \text{nm}
+## Matter as waves
+f \lambda = \frac{h}{p}, \qquad \Delta x\,\Delta p \ge \frac{\hbar}{2}
+## The Bohr atom
+f E_n = -\frac{13.6\ \text{eV}}{n^2}
+l A fall from n = 3 to n = 2 gives a photon of 1.89 eV, the red line at 656 nm.
+## X-rays and radioactivity
+l Electrons slowed in a metal target give a continuous spectrum. Gaps filled in inner shells give sharp lines.
+f \lambda_{\min} = \frac{1240}{V}\ \text{nm (V in volts)}, \qquad N = N_0 e^{-\lambda t}
+## Questions
+q A tube works at 100 kV. Find the shortest wavelength.
+a 1240/100 000 = 0.0124 nm.
+q Why does the electron microscope show more than a light microscope?
+a Fast electrons have a wavelength far shorter than that of light.
+E 20|Describe the photoelectric effect, state Einstein's equation, and explain three results that the wave theory could not explain.
++ 3|Effect|Light of high enough frequency on a clean metal in a vacuum frees electrons from it. A voltage that just stops them measures their greatest energy.
++ 4|Equation|One photon of energy hf gives all of it to one electron: K = hf − φ, where φ is the least energy to leave the metal.
++ 3|Threshold|Below f₀ = φ/h no electrons leave, however bright the light. On the wave theory bright light of any colour should do it.
++ 3|Energy and brightness|The greatest energy depends on frequency only. Brighter light brings more photons and frees more electrons.
++ 3|No delay|Electrons leave at once, since one photon is enough. A wave would need time to build up the energy.
++ 4|Worked value|For 250 nm light on a metal with φ = 3.0 eV, hf = 4.96 eV, K = 1.96 eV and the stopping voltage is 1.96 V. The threshold wavelength is 1240/3.0 = 413 nm.
+# Energy and Environment|Where energy comes from and what it leaves behind|engineering, public health|ccmasp
+S Energy is never used up. It is changed into less useful forms, and each change has a cost.
+## Sources
+t Kind|Examples|Limit
+r Fossil|coal, oil, gas|carbon dioxide; will run out
+r Nuclear|fission of uranium|long-lived waste
+r Flowing|hydro, wind, tides, waves|depends on the site
+r Solar|panels, heaters|day and weather
+r Biofuel|wood, ethanol, biogas|land and smoke
+## Efficiency
+f \eta = \frac{\text{useful energy out}}{\text{energy in}}
+l An engine that turns 30 MJ of 100 MJ into work is 30% efficient. The other 70 MJ warms the surroundings.
+## Three working formulas
+f P_{\text{hydro}} = \eta\rho Q g h, \qquad P_{\text{wind}} = \tfrac12 C_p \rho A v^3, \qquad P_{\text{sun}} = \eta G A
+s Wind power goes as the cube of the speed, so twice the wind gives eight times the power.
+## Fission and fusion
+l Fission splits a heavy nucleus and gives about 200 MeV. Fusion joins light nuclei and needs a very high temperature.
+## Effects on the environment
+l Greenhouse gases absorb infrared from the ground and send part of it back.
+l Sulphur and nitrogen oxides make acid rain. Warm water from power stations holds less oxygen for fish.
+## Questions
+q Water falls 50 m at 20 m³/s with 90% efficiency. Find the power (g = 9.8 m/s²).
+a 0.9 × 1000 × 20 × 9.8 × 50 = 8.8 MW.
+q A 2 m² panel of 18% efficiency gets 1000 W/m² for 5 hours. How much energy does it give?
+a 360 W × 5 h = 1.8 kWh.
+E 20|Explain the greenhouse effect and compare three energy sources that could replace fossil fuels in Nigeria.
++ 4|Greenhouse effect|Sunlight passes the air and warms the ground. The ground gives out infrared, and carbon dioxide, methane and water vapour absorb part of it and send some back.
++ 3|Cause of the rise|Burning coal, oil and gas adds carbon dioxide faster than plants and oceans remove it, so the mean temperature rises.
++ 4|Solar|Sunlight is strong, most of all in the north, and panels have no fuel cost. Supply stops at night, so batteries or another source are needed.
++ 4|Hydro|It gives steady power and can be switched quickly. It needs suitable rivers, floods land and falls in the dry season.
++ 3|Wind or biomass|Wind has no fuel cost but needs sites with high steady speed, since power goes as v³. Biogas uses farm waste but gives small amounts.
++ 2|Judgement|No single source is enough. A mix with storage and a stronger grid is needed.
+# Experimental Physics III|From readings to a result you can defend|all laboratory work|ccmasp
+S A number without its error is not a result.
+## Errors
+t Kind|What it does|What helps
+r Systematic|shifts all readings one way|check the zero, change the method
+r Random|scatters the readings|repeat and take the mean
+f \bar{x} = \frac{\sum x}{n}, \qquad \sigma_{\bar x} = \frac{\sigma}{\sqrt n}
+l Four times as many readings halve the error of the mean.
+## Joining errors
+f z = x \pm y:\ \Delta z = \sqrt{\Delta x^2 + \Delta y^2}
+f z = xy \text{ or } \frac{x}{y}:\ \frac{\Delta z}{z} = \sqrt{\left(\frac{\Delta x}{x}\right)^2 + \left(\frac{\Delta y}{y}\right)^2}
+n note|Adding the errors directly gives the largest possible error. Use the rule that your laboratory manual states.
+## Straight-line graphs
+t Law|Plot|Slope
+r T = 2π√(L/g)|T² against L|4π²/g
+r y = axⁿ|log y against log x|n
+r y = Ae⁻ᵏˣ|ln y against x|−k
+## Experiments of this course
+l Friction: a block just slides at angle θ, and μ = tan θ.
+l Flywheel: energy lost by the falling mass = motion of both + friction.
+f mgh = \tfrac12 mv^2 + \tfrac12 I\omega^2 + n_1 f
+l Prism: at least deviation D, the refractive index follows.
+f n = \frac{\sin\frac{A+D}{2}}{\sin\frac A2}
+## Questions
+q A = 60° and D = 40°. Find n.
+a sin 50°/sin 30° = 1.53.
+q The slope of T² against L is 4.03 s²/m. Find g.
+a 39.48/4.03 = 9.80 m/s².
+E 20|Describe an experiment to find g with a simple pendulum, including the graph and the treatment of errors.
++ 4|Set-up|A small heavy bob hangs from a light thread at a firm support. L is measured from the support to the centre of the bob.
++ 4|Readings|The bob swings through less than about 10°. Twenty swings are timed, three times for each of six lengths from 0.4 m to 1.4 m.
++ 4|Graph|T² is plotted against L. T² = 4π²L/g, so the points lie on a straight line of slope 4π²/g.
++ 3|Result|The slope is read from two far points on the line. A slope of 4.03 s²/m gives g = 9.80 m/s².
++ 3|Errors|Timing many swings spreads the reaction error. The line through the points shows a wrong length as an intercept, and the steepest and flattest fair lines give the error in the slope.
++ 2|Care|Draughts are kept out, the bob moves in one plane, and counting starts from the centre of the swing.
+# Experimental Physics IV|Measuring what cannot be seen|atomic physics, electronics|ccmasp
+S The constants of nature are found by turning small things into a slope.
+## Charge and mass of the electron
+l A beam speeded up by voltage V bends in a field B into a circle of radius r.
+f \frac{e}{m} = \frac{2V}{B^2 r^2} \approx 1.76\times10^{11}\ \text{C/kg}
+l Millikan balanced charged oil drops. Every charge was a whole multiple of 1.6 × 10⁻¹⁹ C.
+## Planck's constant
+l Light of known frequencies falls on a metal, and the stopping voltage is read.
+f V_s = \frac{h}{e}f - \frac{\phi}{e}
+s The slope is h/e = 4.14 × 10⁻¹⁵ V s, the same for every metal.
+## Discharge of a capacitor
+f V = V_0 e^{-t/RC}, \qquad \ln V = \ln V_0 - \frac{t}{RC}
+l With 100 kΩ and 10 μF, the time constant is 1 s and 37% of the voltage is left after it.
+## Diffraction grating
+f d\sin\theta = n\lambda
+l 500 lines per mm gives d = 2 μm. Light of 600 nm has its first order at 17.5°.
+## Counting
+f \sigma = \sqrt N
+l 400 counts have an error of 20, or 5%. 10 000 counts have 1%.
+## Questions
+q A source gives 900 counts in a minute and the background 100. Find the net count and its error.
+a 800, with error √(900 + 100) = 32.
+q Why is the slope of the stopping voltage graph the same for all metals?
+a It is h/e. Only the intercept depends on the metal.
+E 20|Describe an experiment to find Planck's constant from the photoelectric effect.
++ 3|Theory|eV_s = hf − φ. A graph of V_s against f is a straight line of slope h/e.
++ 4|Apparatus|A vacuum photocell, a mercury lamp with filters for single colours, a voltage that can be varied and reversed, and a meter for very small currents.
++ 5|Method|For each colour the reverse voltage is raised until the current just falls to zero. This is repeated three times for at least four frequencies.
++ 4|Graph|V_s is plotted against f. The slope times e gives h, and the point where the line meets the frequency axis is the threshold f₀.
++ 2|Expected value|A slope of 4.14 × 10⁻¹⁵ V s gives h = 6.63 × 10⁻³⁴ J s.
++ 2|Errors|Stray light, a small reverse current from the other electrode and difficulty in judging the exact zero are the main ones.
+# Workshop Practice|Safe hands, right tool, right material|instrumentation, maintenance|ccmasp
+S A physicist who can make and mend a part is never held up by a broken machine.
+## Safety first
+s Isolate the supply, lock it, and test that it is dead before you open a machine.
+l Eye protection for drilling and grinding. No loose sleeves, rings or long hair near moving parts.
+t Fire|Use
+r Wood, paper|water
+r Oil, fuel|foam or powder
+r Live electrical|carbon dioxide
+## Measure, mark and cut
+l A scriber marks a line, a centre punch marks a hole, and calipers check the size.
+t Tool|Job
+r Drill, then reamer|hole to an exact size
+r Tap|thread inside a hole
+r Die|thread outside a rod
+r Hacksaw and file|cut and finish
+## Machines
+l In a lathe the work turns. In a milling machine the cutter turns.
+## Joining
+l Soldering uses a filler that melts below the metals. In welding the parts themselves melt.
+## Materials
+t Material|Why it is chosen
+r Lead|dense, high atomic number, stops X-rays
+r Aluminium|light, does not rust, good for beam filters
+r Copper|carries heat and current
+r Perspex|clear, close to tissue for X-rays, good for phantoms
+r Stainless steel|strong, can be sterilised
+## Electronic parts
+l Resistor colours: brown 1, black 0, red two zeros, so 1 kΩ. A diode passes current one way.
+## Questions
+q A hole must take a 10 mm pin closely. How is it made?
+a Drill slightly under size, then ream to 10 mm.
+q Why must a resistance not be measured in a live circuit?
+a The meter sends its own current. The live voltage gives a false reading and may damage it.
+E 15|A small lead-lined storage box for a sealed radioactive source is to be made in the workshop. Describe the materials, tools, steps and safety measures.
++ 3|Materials|A mild steel box for strength with a lead sheet lining for shielding. The thickness of lead follows from the energy and activity of the source.
++ 3|Tools|Steel rule, scriber, guillotine or hacksaw, folding bars, drill, files, welding set and a soft hammer to dress the lead.
++ 4|Steps|Mark and cut the sheet, fold and weld the box, fit the lead with overlapped corners so that no straight gap is left, fit a hinged lid with a lock, then clean and paint.
++ 3|Workshop safety|Eye protection and gloves are worn. Lead is poisonous, so dust is not raised by dry sanding, hands are washed and no food is allowed.
++ 2|Test and label|The dose rate outside is measured with the source inside. The box carries the radiation sign, the source name, activity and date.
+# Classical Physics I|Particles, orbits and spinning bodies|analytical mechanics, MRI|ccmasp
+S Look for what is conserved before you write an equation of motion.
+## One particle
+f \mathbf F = \frac{d\mathbf p}{dt}, \qquad F = -\frac{dU}{dx}
+l A force is conservative when its work depends only on the end points.
+## Central forces
+l The force points to a fixed centre, so angular momentum L is constant and the path stays in one plane.
+f \frac{dA}{dt} = \frac{L}{2m}
+l This is Kepler's second law: equal areas in equal times.
+f E_{\text{circular}} = -\frac{GMm}{2r}, \qquad T^2 = \frac{4\pi^2}{GM}r^3
+## Rotating frames
+f m\mathbf a' = \mathbf F - 2m\,\boldsymbol\omega\times\mathbf v' - m\,\boldsymbol\omega\times(\boldsymbol\omega\times\mathbf r)
+l The second term is the Coriolis force. It turns moving air to the right in the north and to the left in the south.
+## Rigid bodies
+f I = \sum m r^2, \qquad I = I_{cm} + Md^2, \qquad \boldsymbol\tau = \frac{d\mathbf L}{dt}
+t Body|Moment of inertia
+r Thin rod about its centre|ML²/12
+r Thin rod about its end|ML²/3
+r Solid cylinder|MR²/2
+r Solid sphere|2MR²/5
+## Gyroscope
+f \Omega = \frac{Mgr}{L_{\text{spin}}}
+s The torque turns the direction of L and does not change its size. Protons in a magnet precess in the same way.
+## Questions
+q Find the speed in a circular orbit close to the Earth (R = 6.4 × 10⁶ m, g = 9.8 m/s²).
+a √(gR) = 7.9 km/s.
+q A disc of 0.2 kg m² turns at 50 rad/s. Find its angular momentum.
+a 10 kg m²/s.
+E 20|Show that motion under a central force lies in a plane and obeys the law of equal areas, and derive Kepler's third law for circular orbits.
++ 4|Angular momentum|The torque about the centre is r × F, which is zero because F lies along r. So L = r × p is constant.
++ 3|Plane|r is always at a right angle to the fixed direction of L, so the particle never leaves one plane.
++ 5|Equal areas|In time dt the line r sweeps dA = ½r² dθ. Since L = mr² dθ/dt, dA/dt = L/2m, which is constant.
++ 5|Third law|For a circular orbit GMm/r² = m(2π/T)²r. This gives T² = 4π²r³/GM.
++ 3|Meaning|The constant depends on the mass at the centre only. All satellites of one body share it, and the mass of a planet can be found from its moon.
+# Classical Physics II|Potentials, waves and radiation from charges|electromagnetism, radiation physics|ccmasp
+S Fields can be got from two potentials, and a charge that accelerates sends energy away.
+## Potentials
+f \mathbf B = \nabla\times\mathbf A, \qquad \mathbf E = -\nabla\varphi - \frac{\partial\mathbf A}{\partial t}
+l Poisson's equation: ∇²φ = −ρ/ε₀. Where there is no charge it is Laplace's equation, ∇²φ = 0.
+## Gauge freedom
+f \mathbf A \to \mathbf A + \nabla\chi, \qquad \varphi \to \varphi - \frac{\partial\chi}{\partial t}
+s The potentials change and the fields do not.
+## Waves
+f \nabla^2\mathbf E = \mu_0\varepsilon_0\frac{\partial^2\mathbf E}{\partial t^2}, \qquad c = \frac{1}{\sqrt{\mu_0\varepsilon_0}}
+## Radiation from an accelerated charge
+f P = \frac{q^2 a^2}{6\pi\varepsilon_0 c^3}
+l This is Larmor's formula. Electrons stopped in tungsten give X-rays in this way.
+l The effect at a distance r is felt after a time r/c.
+## Scattering
+t Kind|Scatterer|Dependence
+r Rayleigh|bound charges, much smaller than λ|1/λ⁴
+r Thomson|free electrons, low energy|none on λ
+r Compton|free electrons, high energy|λ grows
+l Blue at 450 nm scatters (650/450)⁴ = 4.4 times as much as red at 650 nm.
+## Relativity
+l E and B are parts of one object and mix when the observer moves. Charge is the same for all.
+## Questions
+q Why is the sky blue and the evening sun red?
+a Blue is scattered most. In the evening the path is long, and mostly red is left in the direct light.
+q Why does a proton beam give far fewer braking X-rays than an electron beam?
+a Power goes as a². For the same force a proton's acceleration is 1836 times smaller.
+E 20|Starting from Maxwell's equations in empty space, derive the wave equation and find the speed of the waves.
++ 4|Equations|In empty space ∇·E = 0, ∇·B = 0, ∇×E = −∂B/∂t and ∇×B = μ₀ε₀∂E/∂t.
++ 5|Curl of the curl|Take the curl of Faraday's law: ∇×(∇×E) = −∂(∇×B)/∂t = −μ₀ε₀∂²E/∂t².
++ 4|Identity|∇×(∇×E) = ∇(∇·E) − ∇²E, and the first term is zero. So ∇²E = μ₀ε₀∂²E/∂t². B obeys the same equation.
++ 3|Speed|This is a wave equation with speed 1/√(μ₀ε₀) = 3.00 × 10⁸ m/s, the speed of light.
++ 4|Form of the wave|For a plane wave, ∇·E = 0 makes E lie at a right angle to the direction of travel. B is at a right angle to both, and E = cB.
+# Analytical Mechanics I|From forces to energy: Lagrange and Hamilton|quantum mechanics|ccmasp
+S Choose the coordinates that fit the motion, write T − V, and the equations follow.
+## Coordinates
+l Degrees of freedom = the least number of coordinates that fix the system.
+l A pendulum has one, a double pendulum has two, and a free rigid body has six.
+## Lagrange's equation
+f L = T - V, \qquad \frac{d}{dt}\frac{\partial L}{\partial \dot q} - \frac{\partial L}{\partial q} = 0
+s Forces of constraint that do no work never appear.
+## Worked: the pendulum
+f L = \tfrac12 ml^2\dot\theta^2 + mgl\cos\theta
+f \ddot\theta = -\frac gl \sin\theta
+## What is conserved
+t If L does not contain|Then this is constant
+r a coordinate q|its momentum p = ∂L/∂q̇
+r the time|the energy function
+## Hamilton's equations
+f H = \sum p\dot q - L, \qquad \dot q = \frac{\partial H}{\partial p}, \qquad \dot p = -\frac{\partial H}{\partial q}
+f H_{\text{spring}} = \frac{p^2}{2m} + \tfrac12 kx^2
+## Collisions
+l In the centre-of-mass frame the total momentum is zero.
+f \frac{\Delta E}{E} = \frac{4mM}{(m+M)^2}
+l A neutron can give all its energy to a proton, and at most 28% to carbon.
+## Questions
+q Masses m₁ > m₂ hang over a light pulley. Use Lagrange to find the acceleration.
+a (m₁ − m₂)g/(m₁ + m₂).
+q Why is water a good shield for fast neutrons?
+a Its hydrogen nuclei have the same mass as the neutron and take up most energy.
+E 20|Use Lagrange's method to find the equations of motion of (a) a simple pendulum and (b) two masses over a light smooth pulley, and state one gain over Newton's method.
++ 3|Method|Choose a generalised coordinate, write L = T − V, and use d/dt(∂L/∂q̇) − ∂L/∂q = 0.
++ 4|Pendulum: L|With θ as the coordinate, T = ½ml²θ̇² and V = −mgl cos θ, so L = ½ml²θ̇² + mgl cos θ.
++ 4|Pendulum: equation|ml²θ̈ + mgl sin θ = 0, so θ̈ = −(g/l) sin θ. For small angles the period is 2π√(l/g).
++ 3|Pulley: L|If m₁ falls by x, m₂ rises by x. L = ½(m₁ + m₂)ẋ² + (m₁ − m₂)gx.
++ 3|Pulley: equation|(m₁ + m₂)ẍ = (m₁ − m₂)g.
++ 3|Gain|The tension in the string does not enter, because the forces of constraint do no work in total. One scalar function gives every equation.
+# Electromagnetism|Maxwell's four laws and what they build|MRI, X-ray generators|ccmasp
+S Charges make electric fields, currents make magnetic fields, and each field makes the other when it changes.
+## The four laws
+f \nabla\cdot\mathbf E = \frac{\rho}{\varepsilon_0}, \qquad \nabla\cdot\mathbf B = 0
+f \nabla\times\mathbf E = -\frac{\partial\mathbf B}{\partial t}, \qquad \nabla\times\mathbf B = \mu_0\mathbf J + \mu_0\varepsilon_0\frac{\partial\mathbf E}{\partial t}
+## Fields worth knowing
+t Source|Field
+r Point charge|Q/4πε₀r²
+r Charged plane|σ/2ε₀
+r Long wire|μ₀I/2πr
+r Long solenoid|μ₀nI
+## At a boundary
+l With no charge or current on the surface, D and B across it, and E and H along it, are continuous.
+## Stored energy
+f u = \tfrac12\varepsilon_0 E^2 + \frac{B^2}{2\mu_0}
+l At 3 T the magnet of an MRI unit stores 3.6 MJ in each cubic metre.
+## Alternating current
+f Z = \sqrt{R^2 + \left(\omega L - \frac1{\omega C}\right)^2}, \qquad f_0 = \frac{1}{2\pi\sqrt{LC}}
+s At resonance the two reactances cancel and Z = R.
+## Energy flow
+f \mathbf S = \frac{1}{\mu_0}\mathbf E\times\mathbf B
+## Questions
+q Find the field of a solenoid with 1000 turns per metre and 5 A.
+a 4π × 10⁻⁷ × 1000 × 5 = 6.3 mT.
+q Find the resonance of 10 mH with 1 μF.
+a 1/(2π × 10⁻⁴) = 1.6 kHz.
+E 20|State Maxwell's equations in differential form, give the physical meaning of each, and explain why Maxwell added the displacement current.
++ 3|Gauss, electric|∇·E = ρ/ε₀. Charge is the source of the electric field.
++ 3|Gauss, magnetic|∇·B = 0. Lines of B are closed; no single magnetic pole has been found.
++ 3|Faraday|∇×E = −∂B/∂t. A changing magnetic field makes an electric field that opposes the change.
++ 3|Ampère and Maxwell|∇×B = μ₀J + μ₀ε₀∂E/∂t. Currents and changing electric fields make magnetic fields.
++ 5|Why it was added|The divergence of ∇×B is zero, so without the new term ∇·J would always be zero. That breaks the conservation of charge at a charging capacitor, where ∇·J = −∂ρ/∂t. The term ε₀∂E/∂t repairs it.
++ 3|Result|With it, the fields can support each other in empty space as waves of speed 1/√(μ₀ε₀) = 3 × 10⁸ m/s.
+# Electromagnetic Waves and Optics|Interference, diffraction, polarisation and the laser|imaging, laser safety|ccmasp
+S Add the waves first, then square to get the brightness.
+## The plane wave
+f E = E_0\cos(kx - \omega t), \qquad E_0 = cB_0, \qquad I = \tfrac12 c\varepsilon_0E_0^2
+## Interference
+f d\sin\theta = m\lambda, \qquad \Delta y = \frac{\lambda D}{d}
+l Only coherent sources, with a steady phase difference, give steady fringes.
+l With d = 0.5 mm, D = 1 m and 600 nm the fringes are 1.2 mm apart.
+## Interferometers
+t Instrument|Principle|Use
+r Michelson|one beam split in two; 2d = Nλ|small lengths, OCT scans of the eye
+r Fabry-Perot|many reflected beams|very close wavelengths, laser cavity
+## Diffraction
+f a\sin\theta = m\lambda, \qquad \theta_{\min} = 1.22\frac{\lambda}{D}
+l Two points can just be told apart when the centre of one pattern is on the first dark ring of the other.
+## Polarisation
+f I = I_0\cos^2\theta, \qquad \tan\theta_B = \frac{n_2}{n_1}
+## The laser
+l Pumping puts more atoms in the upper level than in the lower. A photon then makes others leave in step with it.
+s Laser light is of one colour, coherent and narrow. A class 4 beam can blind even after reflection.
+## Questions
+q A mirror of a Michelson moves 0.03 mm and 100 fringes pass. Find λ.
+a 2 × 0.03 mm/100 = 600 nm.
+q Unpolarised light passes two polarisers at 60°. What part gets through?
+a ½ × ¼ = 1/8.
+E 20|Describe the Michelson interferometer and show how it is used to measure a wavelength.
++ 4|Construction|Light from one source meets a half-silvered plate at 45°. One half goes to a fixed mirror and the other to a mirror that a fine screw can move. A second plate equals the paths in glass.
++ 4|Fringes|The beams return and interfere. With the mirrors exactly at a right angle the fringes are circles; with a slight tilt they are nearly straight lines.
++ 4|Condition|For light along the axis the path difference is 2d. Each time d changes by λ/2, one fringe passes.
++ 4|Measurement|The mirror is moved a distance d while N fringes are counted. Then λ = 2d/N. With d = 0.03 mm and N = 100, λ = 600 nm.
++ 4|Other uses|It measures small lengths and refractive index of gases, it failed to find motion through an ether in 1887, and optical coherence tomography of the retina is built on it.
+# Quantum Physics|What the wave function tells and what it hides|quantum mechanics, spectroscopy|ccmasp
+S The wave function gives chances, and its shape in a closed space gives the energies.
+## The wave function
+f \int |\psi|^2\,dx = 1
+l |ψ|² dx is the chance of finding the particle between x and x + dx.
+## Schrödinger's equation
+f -\frac{\hbar^2}{2m}\frac{d^2\psi}{dx^2} + V\psi = E\psi
+## Particle in a box
+f \psi_n = \sqrt{\frac2L}\sin\frac{n\pi x}{L}, \qquad E_n = \frac{n^2h^2}{8mL^2}
+l For an electron in 1 nm, E₁ = 0.38 eV and E₂ = 1.50 eV. n = 0 is not allowed, since ψ would be zero.
+## Oscillator and tunnelling
+f E_n = \left(n + \tfrac12\right)\hbar\omega, \qquad T \approx e^{-2\kappa a}, \quad \kappa = \frac{\sqrt{2m(V-E)}}{\hbar}
+l Alpha decay is tunnelling through the barrier round the nucleus.
+## Hydrogen
+f E_n = -\frac{13.6\ \text{eV}}{n^2}
+t Number|Values|Sets
+r n|1, 2, 3 …|energy
+r l|0 to n − 1|size of angular momentum
+r m|−l to +l|its direction
+r spin|±½|two states each
+s A level holds 2n² states: 2, 8, 18.
+## Operators
+f \hat p = -i\hbar\frac{d}{dx}, \qquad [\hat x, \hat p] = i\hbar
+## Questions
+q Where is a particle in the state n = 2 of a box least likely to be found, apart from the walls?
+a At the middle, where ψ = 0.
+q A box is made half as wide. What happens to its energies?
+a They become four times as large.
+E 20|Solve Schrödinger's equation for a particle in a one-dimensional box with hard walls. Find the energies and the normalised wave functions, and discuss the lowest energy.
++ 3|Setting up|V = 0 for 0 < x < L and infinite outside. Inside, d²ψ/dx² = −k²ψ with k² = 2mE/ħ².
++ 3|General solution|ψ = A sin kx + B cos kx. The wave function must be zero at both walls.
++ 4|Boundary conditions|ψ(0) = 0 gives B = 0. ψ(L) = 0 gives kL = nπ with n = 1, 2, 3 ….
++ 3|Energies|E = ħ²k²/2m = n²h²/8mL². They are separate and grow as n².
++ 3|Normalising|A²∫sin²(nπx/L)dx = A²L/2 = 1, so A = √(2/L).
++ 4|Lowest energy|E₁ = h²/8mL² is not zero. A particle at rest would have exact momentum in a limited space, which the uncertainty principle forbids. For an electron in 1 nm it is 0.38 eV.

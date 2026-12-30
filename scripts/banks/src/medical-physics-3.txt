@@ -1,0 +1,195 @@
+@science/phy301 medical-physics
+The number of degrees of freedom of a double pendulum moving in one plane is | 2 | 4 | 1 | 3 | Two angles fix it completely. | L E 1
+The Lagrangian of a system is | T − V | T + V | V − T | T × V | T + V is the energy. | C E 1
+The Lagrange equation for a coordinate q is | d/dt(∂L/∂q̇) − ∂L/∂q = 0 | ∂L/∂q̇ + ∂L/∂q = 0 | dL/dt = 0 | d/dt(∂L/∂q) = ∂L/∂q̇ | It needs no forces of constraint. | C M 1
+For a simple pendulum, L = ½ml²θ̇² + mgl cos θ. The equation of motion is | θ̈ = −(g/l) sin θ | θ̈ = −(g/l) cos θ | θ̈ = −gl sin θ | θ̈ = (g/l) sin θ | For small angles it is simple harmonic. | M M 2
+If a coordinate does not appear in the Lagrangian, then its | conjugate momentum is conserved | velocity is zero | force is a maximum | energy is lost | It is called a cyclic or ignorable coordinate. | L E 2
+When the Lagrangian has no explicit time in it, the quantity conserved is | the energy function | linear momentum | angular momentum | mass | Each symmetry gives a conserved quantity. This is Noether's theorem. | L E 2
+Hamilton's equations are | q̇ = ∂H/∂p, ṗ = −∂H/∂q | q̇ = −∂H/∂p, ṗ = ∂H/∂q | q̇ = ∂H/∂q, ṗ = ∂H/∂p | q̇ = p, ṗ = q | They give two first-order equations in place of one of second order. | C M 2
+The Hamiltonian of a mass on a spring is | p²/2m + ½kx² | p²/2m − ½kx² | ½mv² − ½kx² | pv + ½kx² | It equals the total energy here. | M M 1
+A bead of mass m slides on a fixed smooth wire. The push of the wire does no work because it is | at a right angle to the motion | very small | a friction force | constant | That is why it drops out of Lagrange's method. | L A 2
+Escape speed from the Earth is about | 11.2 km/s | 7.9 km/s | 3.1 km/s | 42 km/s | √(2gR). 7.9 km/s is the speed of a low circular orbit. | M M 1
+In the centre-of-mass frame the total momentum is | zero | a maximum | equal to that in the laboratory | mv | This is what makes the frame useful for collisions. | C E 1
+A neutron (mass 1) hits a carbon nucleus (mass 12) at rest head-on. The part of its energy lost is | 28% | 8% | 72% | 100% | 4mM/(m + M)² = 48/169. With hydrogen it can lose all, so water slows neutrons well. | M M 3
+@science/phy303 medical-physics
+Gauss's law in differential form is | ∇·E = ρ/ε₀ | ∇×E = ρ/ε₀ | ∇·B = ρ | ∇·E = 0 everywhere | Charge is the source of the electric field. | C M 1
+Faraday's law in differential form is | ∇×E = −∂B/∂t | ∇·E = −∂B/∂t | ∇×B = −∂E/∂t | ∇×E = 0 always | The minus sign is Lenz's law. | C M 1
+At a boundary with no surface charge, the part of D at a right angle to the surface is | continuous | zero | doubled | reversed | The part of E along the surface is also continuous. | L M 2
+A parallel-plate capacitor of fixed charge is filled with a dielectric of εᵣ = 4. Its voltage becomes | one quarter | four times | half | unchanged | C is four times, and V = Q/C. | M M 2
+The field inside a long solenoid of n turns per metre carrying I is | μ₀nI | μ₀I/2πr | μ₀nI/2 | μ₀I/n | At each end it is half as much. | M M 1
+The energy stored in each cubic metre of a magnetic field B is | B²/2μ₀ | μ₀B²/2 | B/2μ₀ | ½ε₀B² | At 3 T this is 3.6 MJ/m³, a store that an MRI quench must release safely. | M M 2
+An inductor of 0.5 H carries 4 A. Its stored energy is | 4 J | 8 J | 1 J | 2 J | ½LI² = ½ × 0.5 × 16. | M M 1
+In a series RLC circuit at resonance the impedance equals | R | zero | ωL | 1/ωC | The two reactances cancel and the current is greatest. | L E 1
+L = 10 mH and C = 1 μF resonate at about | 1.6 kHz | 10 kHz | 160 Hz | 16 kHz | f = 1/2π√(LC) = 1/(2π × 10⁻⁴). | M M 2
+The Poynting vector E × B/μ₀ gives the | power carried through each unit area | force on a charge | energy stored | momentum of a charge | Its unit is W/m², and its direction is that in which the wave travels. | C E 2
+The skin depth of a conductor becomes smaller when the frequency | rises | falls | is zero | has no effect | High-frequency current keeps to the surface. | L E 2
+An a.c. voltage has a peak of 325 V. Its r.m.s. value is | 230 V | 325 V | 460 V | 163 V | For a sine wave the r.m.s. value is the peak divided by √2: 325/1.414. | M M 1
+@science/phy304 medical-physics
+In a plane electromagnetic wave in space, E and B are | at right angles to each other and to the direction of travel | parallel to each other | along the direction of travel | out of phase by 90° | They rise and fall together, with E = cB. | L A 1
+Two sources give steady interference only if they are | coherent | bright | far apart | of different colours | They must keep a constant phase difference. | L E 1
+In Young's experiment d = 0.5 mm, D = 1 m and λ = 600 nm. The fringe spacing is | 1.2 mm | 0.3 mm | 3 mm | 0.12 mm | Spacing = λD/d = 600 × 10⁻⁹ × 1/(0.5 × 10⁻³) = 1.2 × 10⁻³ m. | M M 2
+A single slit of width a has its first dark band at | sin θ = λ/a | sin θ = λ/2a | sin θ = a/λ | sin θ = 2λ/a | A narrower slit spreads the light more. | M M 2
+Unpolarised light passes one polariser. The intensity left is | one half | all | one quarter | zero | A second one at angle θ passes cos²θ of that. | M E 1
+The second polariser is set at 60° to the first. The final part of the first intensity is | 1/8 | 1/4 | 1/2 | 3/8 | The first passes ½ and the second cos² 60° = ¼, so ½ × ¼ = 1/8. | M M 2
+At Brewster's angle the reflected light is | fully polarised | absent | circular | brighter | tan θ = n₂/n₁, which is 56.3° for glass of 1.5. | C E 2
+In a Michelson interferometer a mirror is moved by 0.03 mm and 100 fringes pass. The wavelength is | 600 nm | 300 nm | 1200 nm | 60 nm | 2d = Nλ, because the light goes there and back. | M M 2
+A Fabry-Perot etalon gives very sharp fringes because of | many reflected beams that interfere | a single slit | white light | one beam split in two | Higher reflectivity gives sharper fringes. | L E 2
+Laser action needs | more atoms in the upper level than in the lower | a very hot gas | equal numbers in both levels | no mirrors at all | This is population inversion. The mirrors send light through the medium many times. | L E 1
+Two points can just be told apart when the centre of one pattern falls on the | first dark ring of the other | centre of the other | second bright ring | edge of the lens | This is Rayleigh's rule: θ = 1.22λ/D. | C A 2
+A thin oil film shows colours because of | interference from its two surfaces | dyes in the oil | total reflection | dispersion | The colour at each place depends on the thickness there. | L A 1
+@science/phy305 medical-physics
+In quantum mechanics |ψ|² at a point gives the | probability density of finding the particle there | charge of the particle | energy | speed | This is Born's rule. | C E 1
+A wave function is normalised so that | the total probability is one | its greatest value is one | its energy is zero | it is real | The particle must be somewhere. | L M 1
+The energy levels of a particle in a box of width L go as | n²/L² | n/L | 1/n² | n²L² | E = n²h²/8mL². A smaller box has wider gaps. | M M 1
+An electron in a box of 1 nm has a lowest energy of about | 0.38 eV | 13.6 eV | 3.8 eV | 0.038 eV | E₁ = h²/8mL² = 6.0 × 10⁻²⁰ J, which is 0.376 eV. | M M 3
+The lowest energy of a quantum harmonic oscillator is | ½ħω | zero | ħω | ħω/4 | It cannot be at rest at the centre, by the uncertainty principle. | L E 1
+A particle can pass a barrier higher than its energy. This is | tunnelling | diffraction | resonance | ionisation | It explains alpha decay and the scanning tunnelling microscope. | C E 1
+When a barrier is made wider, the chance of tunnelling falls | exponentially | in direct proportion | as the square | not at all | It goes about as e⁻²ᵏᵃ. | M E 2
+Two observables can both have exact values together when their operators | commute | are equal | are unitary | have no eigenvalues | Position and momentum do not: [x, p] = iħ. | L M 2
+The result of one measurement of an observable is always | an eigenvalue of its operator | the average value | zero | a complex number | Averages appear only over many measurements. | L E 2
+Observables are given by Hermitian operators because their eigenvalues are | real | positive | whole numbers | imaginary | A meter shows real numbers. | L M 2
+For the quantum number l = 2, the number of allowed values of m is | 5 | 2 | 3 | 4 | m runs from −2 to +2, so 2l + 1. | M E 1
+The degeneracy of the hydrogen level n = 3, with spin counted, is | 18 | 9 | 6 | 3 | There are 2n² states in a level, so 2 × 9 = 18. | M M 2
+@science/phy306 medical-physics
+Boltzmann's relation for the entropy is | S = k ln W | S = kT | S = W/k | S = kW² | W is the number of microscopic arrangements. | C E 1
+The partition function is the sum over states of | e^(−E/kT) | e^(E/kT) | E/kT | kT/E | Energy, entropy and free energy all follow from it. | C M 2
+Two states differ in energy by kT. The ratio of upper to lower population is | 0.37 | 0.63 | 0.50 | 2.72 | The Boltzmann factor is e^(−kT/kT) = e⁻¹ = 0.37. | M M 1
+Particles that obey the Pauli principle follow | Fermi-Dirac statistics | Bose-Einstein statistics | Maxwell-Boltzmann statistics only | no statistics | Electrons, protons and neutrons are examples. | C E 1
+At absolute zero, electrons in a metal fill the levels up to the | Fermi energy | band gap | thermal energy kT | work function | It is a few electronvolts, far above kT at room temperature. | C E 1
+Photons are | bosons | fermions | classical particles | charged | Any number may share one state. | C E 1
+The power given out by a black body varies with absolute temperature to the power | 4 | 1 | 2 | 3 | This is Stefan's law, σT⁴. | M E 1
+Skin at 310 K gives out most strongly near (Wien's constant 2.9 × 10⁻³ m K) | 9.4 μm | 0.94 μm | 94 μm | 500 nm | 2.9 × 10⁻³/310. Thermal cameras work in this band. | M M 2
+The heat capacity at constant volume of one mole of a monatomic ideal gas is | (3/2)R | (5/2)R | R | 3R | Three directions of motion with ½R each. | M E 1
+The classical theory of black body radiation failed at | short wavelengths | long wavelengths | low temperature only | all wavelengths | It predicted endless energy there. Planck's quanta removed the fault. | L E 2
+In Bose-Einstein condensation, a large share of the particles | falls into the lowest state | breaks up | becomes charged | moves faster | It appears below a certain very low temperature. | C E 2
+In free expansion of an ideal gas into a vacuum, its entropy | rises | falls | stays the same | becomes zero | The temperature does not change, but there are more places to be. | L E 2
+@science/phy325 medical-physics
+The Michelson-Morley experiment found | no motion of the Earth through an ether | that light has mass | that light is slower in summer | the size of the electron | The expected fringe shift did not appear. | C E 1
+The two postulates of special relativity are that physical laws are the same in all inertial frames and that | the speed of light in space is the same for all | mass is constant | time is absolute | nothing has energy at rest | The rest follows from these two. | C E 1
+A clock moves at 0.8c. While it shows 3 s, the clocks at rest show | 5 s | 1.8 s | 3 s | 3.75 s | γ = 1/√(1 − 0.64) = 1/0.6 = 1.67, and 3 s × 1.67 = 5 s. | M M 2
+A 10 m rod moves along its length at 0.6c. Its measured length is | 8 m | 12.5 m | 6 m | 10 m | The moving length is L₀/γ, with 1/γ = √(1 − 0.36) = 0.8. | M M 1
+Muons made high in the air reach the ground because | their decay is slowed as we see it | they do not decay | they move faster than light | the air holds them up | In their own frame, it is the air that is thinner. | L E 2
+Two bodies move towards each other, each at 0.5c. The speed of one as seen from the other is | 0.8c | c | 0.75c | 0.5c | (0.5 + 0.5)/(1 + 0.25). | M M 2
+The quantity that is the same in every inertial frame is | c²t² − x² | x | t | x/t for a car | It is the spacetime interval. | L M 2
+Energy and momentum are joined by | E² = p²c² + m²c⁴ | E = pc + mc² | E² = p²c² − m²c⁴ | E = ½pc | For a photon m = 0, so E = pc. | C M 1
+A proton (rest energy 938 MeV) is given 200 MeV for therapy. Its Lorentz factor is | 1.21 | 0.21 | 4.69 | 1.02 | (938 + 200)/938. Its speed is about 0.57c. | M M 3
+An electron of kinetic energy 0.511 MeV has a speed of about | 0.87c | 0.50c | c | 0.71c | γ = 2, so β = √(1 − 1/4). | M M 3
+Events at the same time in one frame but at different places are, in a moving frame, | generally not at the same time | always at the same time | in the same place | impossible | The order of cause and effect is never changed. | L E 2
+A body with mass cannot reach the speed of light because | the energy needed grows without limit | friction stops it | its charge rises | light pushes it back | γ goes to infinity as v goes to c. | L E 1
+@science/mph323 medical-physics
+In a test of the X-ray tube, the half-value layer of aluminium is a check of | beam quality | tube current | film speed | room size | Too low a value means too many soft X-rays, which only add dose to the skin. | P P 2
+A beam gives 8.0 mGy with no filter and 4.0 mGy behind 3.0 mm of aluminium. Its half-value layer is | 3.0 mm | 6.0 mm | 1.5 mm | 4.0 mm | It is the thickness that halves the reading. | M P 1
+The dose rate is 40 μGy/h at 1 m from a small source. At 2 m it is | 10 μGy/h | 20 μGy/h | 80 μGy/h | 5 μGy/h | The inverse square law. | M M 1
+Raising the tube current-time product (mAs) from 10 to 20 at the same kV makes the exposure | twice as great | four times as great | half as great | the same | It is in direct proportion. The kV has a stronger effect. | M P 1
+In a water phantom, the CT number of water should be close to | 0 HU | 1000 HU | −1000 HU | 100 HU | Air is −1000 HU. Daily tests check that water stays within a few units. | P P 1
+Before entering the MRI magnet room, a person must remove | all loose magnetic metal | cotton clothes | glasses with plastic frames | paper | The magnet is on at all times, even when no scan is running. | P P 1
+In ultrasound, gel is used between the probe and the skin to | remove the air between them | cool the skin | kill germs | colour the image | Air reflects almost all of the sound. | L P 1
+An echo returns after 65 μs. With c = 1540 m/s, the reflector lies at about | 5 cm | 10 cm | 2.5 cm | 1 cm | Depth is ct/2, because the sound goes there and back. | M M 2
+An ionisation chamber reading must be corrected for | air temperature and pressure | colour of the wall | time of day | cable length only | The mass of air in an open chamber changes with the weather. | P P 2
+A Geiger counter must be used on the flat part of its curve because there the count rate | changes little with the voltage | is zero | is highest possible | does not depend on the source | This part is the plateau. | L A 2
+The survey meter best suited to finding a small spill of technetium-99m is a | contamination monitor with a thin window | personal film badge | thermometer | sound level meter | The spill is then covered, cleaned and measured again. | P P 2
+A calibration certificate of a dose meter is kept because it shows | the link to a national standard | who bought the meter | the price | the model number only | The chain leads to a standards laboratory. In Africa, several countries have one supported by the IAEA and WHO. | C C 2
+@science/mph326 medical-physics
+Bone appears white on a radiograph because it | absorbs more X-rays | gives out light | reflects X-rays | is cold | Calcium has a higher atomic number than soft tissue, and bone is denser. | L A 1
+At diagnostic energies, contrast between bone and soft tissue comes mainly from the | photoelectric effect | pair production | Compton effect | nuclear reactions | It goes about as Z³/E³. | L E 2
+A CT number is defined as 1000 times | (μ − μ of water)/μ of water | μ/μ of water | (μ − μ of air)/μ of bone | the density | Water is 0 and air −1000. | C M 2
+Filtered back projection uses a filter in order to | remove the blur left by simple back projection | lower the dose | cool the detector | add colour | Simple back projection leaves a 1/r blur round each point. | L A 2
+In PET, the two photons used have an energy each of | 511 keV | 140 keV | 1.02 MeV | 80 keV | A positron meets an electron, and the photons go off in opposite directions. | C E 1
+The photon of technetium-99m used in SPECT has an energy of | 140 keV | 511 keV | 30 keV | 1.25 MeV | High enough to leave the body, and low enough to be stopped by the detector. | C E 1
+The proton resonance frequency at 1.5 T is about (γ/2π = 42.58 MHz/T) | 63.9 MHz | 42.6 MHz | 127.7 MHz | 28.4 MHz | The Larmor rule is f = (γ/2π)B = 42.58 × 1.5 = 63.9 MHz. | M M 1
+In a T2-weighted MR image, free fluid is usually | bright | dark | absent | the same as fat in every sequence | Its T2 is long, so its signal lasts. | L A 2
+In spin echo, the 180° pulse is used to | bring back phase lost to uneven fields | heat the tissue | choose the slice only | stop the scan | Dephasing by true T2 is not recovered. | L P 3
+Raising the frequency of an ultrasound probe gives | finer detail but less depth | more depth and finer detail | less detail and more depth | no change | Absorption in tissue is about 0.5 dB for each cm and MHz, one way. | L E 1
+In radiotherapy, the volume that adds a margin for set-up error to the clinical target is the | planning target volume | gross tumour volume | organ at risk | treated volume | The order is GTV, CTV, PTV. | C E 2
+Which method gives the patient no ionising radiation? | Magnetic resonance imaging | Computed tomography | Positron emission tomography | Mammography | Ultrasound is the other common one. | C E 1
+@science/ana301 medical-physics
+The central nervous system is made of the | brain and spinal cord | brain and cranial nerves | spinal nerves and ganglia | cord and its nerves | The nerves and ganglia are the peripheral part. | C E 1
+The number of pairs of spinal nerves is | 31 | 12 | 33 | 24 | 8 cervical, 12 thoracic, 5 lumbar, 5 sacral and 1 coccygeal. The 12 pairs are cranial. | C E 1
+In the adult, the spinal cord usually ends at about vertebra | L1 to L2 | T10 | S2 | L5 | A lumbar puncture is done below this, at L3/L4 or L4/L5. | P E 2
+Dorsal roots of spinal nerves carry fibres that are | sensory | motor | mixed | autonomic motor only | Ventral roots are motor. | C E 1
+The lobe that receives visual signals first is the | occipital lobe | frontal lobe | temporal lobe | parietal lobe | The area lies round the calcarine sulcus. | C E 1
+Control of heartbeat and breathing lies mainly in the | medulla oblongata | cerebellum | thalamus | frontal lobe | Pressure on it is rapidly dangerous. | C E 1
+Damage to one side of the cerebellum gives poor coordination on the | same side of the body | opposite side | face only | arms only | Its pathways cross twice. | L E 3
+Almost all sensory signals, except smell, pass on their way to the cortex through the | thalamus | hypothalamus | hippocampus | pons | It is part of the diencephalon. | C E 2
+Parkinson's disease follows loss of cells in the | substantia nigra | hippocampus | cerebellar cortex | medulla | These cells send dopamine to the basal ganglia. | C E 1
+The brain and spinal cord develop from the | neural tube | neural crest | notochord | mesoderm | The crest gives ganglia and other cells. Failure to close the lower tube gives spina bifida. | C E 2
+The middle cerebral artery supplies most of the | outer side of the cerebral hemisphere | brainstem | cerebellum | occipital pole | The face and arm areas lie there, so these are often weak after a stroke. | C E 2
+Cerebrospinal fluid is made mainly by the | choroid plexus | arachnoid villi | dura mater | pituitary gland | The villi take it back into the venous blood. | C E 1
+@science/phy401 medical-physics
+In Dirac notation ⟨φ|ψ⟩ is | a complex number | an operator | a state vector | a matrix | Its squared modulus is a probability. | C M 1
+The commutator [Lₓ, L_y] equals | iħL_z | 0 | ħL_z² | −iħL² | So two parts of angular momentum cannot both be sharp, but L² and L_z can. | C M 2
+The size of the spin angular momentum of an electron is | (√3/2)ħ | ħ/2 | ħ | 2ħ | √(s(s + 1)) ħ with s = ½. Its part along z is ±ħ/2. | M M 2
+The square of any Pauli matrix is | the identity matrix | zero | itself | −1 times itself | Its eigenvalues are therefore ±1. | M M 1
+For the oscillator, the lowering operator a acts on |n⟩ to give | √n |n − 1⟩ | n|n − 1⟩ | √(n + 1) |n + 1⟩ | |n − 1⟩ only | It gives zero on the ground state. | M M 2
+First-order perturbation theory gives the energy shift as | the average of the perturbation in the unperturbed state | the square of the perturbation | zero always | the unperturbed energy | The shift is ⟨n|H′|n⟩, using the state found before H′ was added. | C M 2
+The variational method always gives a ground state energy that is | not below the true one | below the true one | exact | zero | A better trial function brings it down towards the true value. | L M 2
+Fine structure in hydrogen comes from | spin-orbit coupling and relativity | the size of the nucleus | an outside electric field | gravity | It is about α² = 1/18 800 of the main energy. | C E 2
+The splitting of spectral lines in a magnetic field is the | Zeeman effect | Stark effect | Lamb shift | Auger effect | In an electric field it is the Stark effect. | C E 1
+The total wave function of two electrons must, when they are exchanged, | change sign | stay the same | become zero always | double | The Pauli principle follows from this. | L E 2
+Two spin-½ particles can combine to a total spin of | 0 or 1 | ½ only | 1 only | 0, ½ or 1 | There is one singlet state and there are three triplet states. | M E 2
+A state is given by (3|a⟩ + 4i|b⟩)/5. The probability of finding |b⟩ is | 0.64 | 0.80 | 0.36 | 0.16 | The probability is the squared size of the coefficient: (4/5)² = 0.64. | M M 1
+@science/phy403 medical-physics
+The gradient of f = x²y + z at (1, 2, 3) is | (4, 1, 1) | (4, 2, 1) | (2, 1, 3) | (2, 2, 1) | The partial derivatives are (2xy, x², 1), taken at x = 1 and y = 2. | M M 1
+The divergence of F = (x², y², z²) is | 2(x + y + z) | 2xyz | (2x, 2y, 2z) | 0 | Divergence is a number at each point, not a vector. | M M 1
+The curl of the gradient of any smooth function is | zero | the Laplacian | the function | one | The divergence of any curl is also zero. | C M 1
+The divergence theorem changes an integral over a closed surface into one over | the volume inside | its edge | a line | another surface | Stokes' theorem joins a surface and its edge. | C E 1
+The eigenvalues of the matrix [[2, 1], [1, 2]] are | 3 and 1 | 2 and 2 | 4 and 0 | 2 and 1 | Solve (2 − λ)² − 1 = 0, so 2 − λ = ±1. | M M 2
+Eigenvectors of a Hermitian matrix with different eigenvalues are | orthogonal | parallel | equal | complex always | This is why they serve as axes. | L M 2
+The Fourier series of an even function holds only | cosine terms and a constant | sine terms | both kinds in equal number | no constant | A sine is an odd function, so its share in an even function is zero. | L M 1
+The Fourier transform of a narrow pulse in time is | wide in frequency | narrow in frequency | one single frequency | zero | The two widths have a least product. A short ultrasound pulse therefore has a wide band. | L M 2
+The Laplace transform of sin ωt is | ω/(s² + ω²) | s/(s² + ω²) | 1/(s − ω) | ω/(s² − ω²) | s/(s² + ω²) belongs to cos ωt. | C M 1
+The Legendre polynomial P₂(x) is | (3x² − 1)/2 | x² | (3x² + 1)/2 | (5x³ − 3x)/2 | It is 1 at x = 1. The option (5x³ − 3x)/2 is the next one, P₃. | C M 2
+The value of the gamma function Γ(5) is | 24 | 120 | 5 | 25 | For whole numbers Γ(n) = (n − 1)!, so Γ(5) = 4! = 24. | M M 1
+Bessel functions appear naturally in problems with | cylindrical symmetry | flat plates | one dimension only | no boundaries | Spherical problems use Legendre polynomials. | L E 2
+@science/phy514 medical-physics
+The resting potential of a typical nerve cell is about | −70 mV | +70 mV | 0 mV | −700 mV | The inside is negative compared with the outside. | C E 1
+The equilibrium potential of potassium at 37 °C with 5 mM outside and 140 mM inside is about (61.5 mV × log₁₀) | −89 mV | +89 mV | −61 mV | −70 mV | 61.5 × log(5/140) = 61.5 × (−1.447). | M M 3
+The rising part of an action potential is due to | sodium ions entering | potassium ions leaving | chloride entering | calcium leaving | Potassium leaving brings it down again. | L E 1
+Myelin makes nerve signals faster because | the impulse jumps between nodes | it adds sodium | it makes the axon thinner | it cools the nerve | This is saltatory conduction. | L A 1
+Fick's law says that diffusion flow is proportional to the | concentration gradient | temperature only | membrane colour | time squared | For a membrane: P × area × difference. | C E 1
+The time to diffuse a distance x varies as | x² | x | √x | 1/x | Diffusion serves a cell well but not a limb, so we need blood flow. | M E 2
+In Michaelis-Menten kinetics, when [S] = Kₘ the rate is | half of Vmax | Vmax | zero | twice Vmax | v = Vmax[S]/(Kₘ + [S]). | M M 1
+A competitive inhibitor changes | Kₘ but not Vmax | Vmax but not Kₘ | neither | the pH only | Enough substrate can push it aside. | L E 2
+The bonds that join the two strands of DNA are | hydrogen bonds | covalent bonds | ionic bonds | metallic bonds | G and C have three and A and T two, so DNA rich in G and C melts at a higher temperature. | C E 1
+The biological cell membrane is mainly | a double layer of phospholipid with proteins in it | a single layer of protein | a sheet of cellulose | DNA in water | Its capacitance is about 1 μF for each cm². | C A 1
+The direct effect of radiation on a cell is | ionisation in the DNA itself | damage through water radicals | heating of the cell | infection | With X-rays about two thirds of the damage is indirect, through hydroxyl radicals. | C E 2
+Energy may pass without light from one dye molecule to another nearby. The rate falls with distance as | 1/r⁶ | 1/r² | 1/r | e^r | This is Förster transfer. It serves as a ruler of 1 to 10 nm. | C E 3
+@science/phy518 medical-physics
+The Balmer lines of hydrogen end at the level | n = 2 | n = 1 | n = 3 | n = 4 | The Lyman lines end at n = 1 and lie in the ultraviolet. | C E 1
+The selection rule for the orbital quantum number in an electric dipole transition is | Δl = ±1 | Δl = 0 | Δl = ±2 | any change | The photon carries one unit of angular momentum. | C E 2
+The rotational energy levels of a stiff diatomic molecule go as | J(J + 1) | J² + ½ | 1/J² | J + ½ | So absorption lines are evenly spaced by 2B. | M E 2
+The vibration levels of a molecule near the bottom of its well are spaced | equally | as 1/n² | as J(J + 1) | without order | (v + ½)hν. They come closer together as v grows, since the bond is not a perfect spring. | L E 2
+Rotational, vibrational and electronic transitions lie, in that order, in the | microwave, infrared and visible or ultraviolet | ultraviolet, infrared and microwave | X-ray, visible and infrared | infrared, microwave and visible | Each step has a larger energy than the one before. | C E 1
+Homonuclear molecules such as N₂ show no pure rotational absorption because they | have no electric dipole | do not rotate | are too heavy | are ionised | Raman scattering can show their rotation. | L E 2
+Bragg's law is | nλ = 2d sin θ | nλ = d sin θ | λ = 2d/n | nλ = 2d cos θ | θ is measured from the crystal planes, not from the normal. | C M 1
+X-rays of 0.154 nm give a first-order peak at θ = 22.6°. The plane spacing is about | 0.200 nm | 0.154 nm | 0.400 nm | 0.077 nm | Bragg's law gives d = λ/(2 sin θ) = 0.154/(2 × 0.384). | M M 2
+The term symbol ³P₂ stands for S, L and J values of | 1, 1, 2 | 3, 1, 2 | 1, 0, 2 | 3, 0, 1 | The upper number is 2S + 1. | C E 2
+Electron spin resonance needs a sample that has | unpaired electrons | hydrogen only | no spin | a crystal form only | Free radicals made by radiation can be counted in this way. | L E 2
+Chemical shift in NMR arises because | electrons shield the nucleus from the field | nuclei move | the magnet drifts | the sample is hot | It tells which group the proton belongs to. | L E 2
+The Mössbauer effect is the emission of gamma rays without | recoil of the single nucleus | loss of energy by heat | any magnetic field | a source | The whole crystal takes the recoil. Iron-57 is the usual nucleus. | L E 2
+@science/phy530 medical-physics
+Technetium-99m is obtained in the hospital from a generator that holds | molybdenum-99 | iodine-131 | cobalt-60 | fluorine-18 | Molybdenum has a half-life of 66 h and technetium 6 h. | C E 1
+Fluorine-18 for PET is usually made in a | cyclotron | nuclear reactor | generator | linear accelerator for therapy | Protons strike oxygen-18. Its half-life is 110 minutes. | C E 1
+A dose of 800 MBq of Tc-99m (6 h) is drawn at 8 a.m. Its activity at 2 p.m. is | 400 MBq | 200 MBq | 133 MBq | 600 MBq | One half-life has passed. | M M 1
+A tracer has a physical half-life of 6 h and a biological one of 3 h. Its effective half-life is | 2 h | 9 h | 4.5 h | 3 h | 1/T = 1/6 + 1/3 = 1/2. | M M 2
+Iodine-131 is used to treat the thyroid because its | beta particles deposit their energy within a few millimetres | gamma rays stay in the gland | half-life is a few seconds | atoms are not radioactive | The gland collects iodine. The gammas leave the body and serve for images. | L E 2
+Pair production can take place only when the photon energy is above | 1.022 MeV | 0.511 MeV | 140 keV | 10 MeV | It is the rest energy of two electrons. | C E 1
+In soft tissue, between about 100 keV and 10 MeV, photons interact mostly by | the Compton effect | the photoelectric effect | pair production | coherent scattering | It hardly depends on atomic number, so bone and tissue look alike in high-energy images. | C E 2
+Thermoluminescent dosimeters give their reading when they are | heated | cooled | put in developer | shaken | The light is in proportion to the dose. Lithium fluoride is common and can be used again. | L P 1
+One advantage of a film badge over a TLD is that it gives | a lasting picture record | a reading in real time | no need of developing | no effect from heat | Filters in the badge show the type and energy of the radiation. | P P 2
+The unit of absorbed dose is the | gray | becquerel | sievert | coulomb | One joule per kilogram. The sievert is for equivalent and effective dose. | C E 1
+The moderator in a reactor is there to | slow the neutrons | absorb all neutrons | remove heat only | stop gamma rays | Slow neutrons are far more likely to split uranium-235. | L E 1
+The most sensitive cells to radiation are in general those that | divide often and are not specialised | are fully specialised | hold the most water | are largest | Bone marrow and gut lining are examples. Small lymphocytes are a known exception. | L E 1
+@science/mph525 medical-physics
+ImageJ is mainly a program for | measuring and processing images | writing letters | planning a treatment room | keeping accounts | It is free and in the public domain, and was written at the US National Institutes of Health. | C E 1
+The standard format for medical images and their patient data is | DICOM | JPEG | DOCX | MP3 | The header holds the pixel size, the slice position and the machine settings. | C E 1
+PCXMC estimates | doses to organs from X-ray examinations | tumour growth | the strength of a magnet | blood flow | It follows many random photon paths through a model of the body. This is the Monte Carlo method. | C E 2
+A CT voxel holds 1200 in the file, with slope 1 and intercept −1024. Its value in Hounsfield units is | 176 | 1200 | 2224 | −176 | HU = value × slope + intercept. | M P 2
+A window of level 40 and width 400 shows as shades of grey the range | −160 to 240 HU | 40 to 400 HU | 0 to 400 HU | −400 to 400 HU | Level ± half the width. It suits soft tissue. | M P 2
+A median filter is best for removing | isolated bright and dark spots | slow shading | all edges | blur | It keeps edges better than an average does. | L P 2
+Image segmentation means | marking which pixels belong to which structure | making a file smaller | joining two images | printing slices | The organ outlines used in planning are made in this way. | C E 1
+Lining up a CT and an MR image of the same patient is called | registration | reconstruction | compression | windowing | It lets the tumour seen on MR be drawn on the CT used for dose. | C E 1
+In MATLAB, A(2,3) means the element in | row 2, column 3 | row 3, column 2 | the 23rd place | the second of three arrays | Counting starts at 1, not 0. | C P 1
+A signal holds frequencies up to 100 Hz. It must be sampled at more than | 200 Hz | 100 Hz | 50 Hz | 1000 Hz | This is the Nyquist rule. Slower sampling gives false low frequencies. | L M 2
+A dose-volume histogram shows V20 = 30% for the lung. This means that | 30% of the lung gets at least 20 Gy | 20% of the lung gets 30 Gy | the mean dose is 20 Gy | 30 Gy is given in 20 parts | It is one of the limits checked in a lung plan. | S A 2
+Before new planning software is used on patients it must be | tested against measurements | copied to every computer | painted with a label | used first on one patient | Tests in a phantom are written down and repeated after each update. | P C 1

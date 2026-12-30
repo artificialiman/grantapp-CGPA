@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "ana211",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "A person in the anatomical position stands with palms",
+      "options": [
+        {
+          "id": "a",
+          "text": "facing the thighs"
+        },
+        {
+          "id": "b",
+          "text": "on the hips"
+        },
+        {
+          "id": "c",
+          "text": "facing backward"
+        },
+        {
+          "id": "d",
+          "text": "facing forward"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Directions such as medial and anterior are always named from this position.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The plane that divides the body into left and right parts is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "transverse plane"
+        },
+        {
+          "id": "b",
+          "text": "sagittal plane"
+        },
+        {
+          "id": "c",
+          "text": "coronal plane"
+        },
+        {
+          "id": "d",
+          "text": "oblique plane"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Axial CT slices lie in the transverse plane.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The wrist is described as being … to the elbow.",
+      "options": [
+        {
+          "id": "a",
+          "text": "superior"
+        },
+        {
+          "id": "b",
+          "text": "distal"
+        },
+        {
+          "id": "c",
+          "text": "proximal"
+        },
+        {
+          "id": "d",
+          "text": "medial"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Distal means farther from the trunk along a limb.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The shoulder joint is a",
+      "options": [
+        {
+          "id": "a",
+          "text": "ball and socket joint"
+        },
+        {
+          "id": "b",
+          "text": "hinge joint"
+        },
+        {
+          "id": "c",
+          "text": "fixed joint"
+        },
+        {
+          "id": "d",
+          "text": "pivot joint"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It moves in all directions and so is easily dislocated.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The normal number of cervical vertebrae is",
+      "options": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "There are 7 cervical, 12 thoracic and 5 lumbar vertebrae, but 8 pairs of cervical nerves.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Muscle that is striated and works without conscious control is",
+      "options": [
+        {
+          "id": "a",
+          "text": "smooth muscle"
+        },
+        {
+          "id": "b",
+          "text": "voluntary muscle"
+        },
+        {
+          "id": "c",
+          "text": "cardiac muscle"
+        },
+        {
+          "id": "d",
+          "text": "skeletal muscle"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Skeletal muscle is striated and voluntary. Smooth muscle has no stripes.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Blood returning from the body enters the heart at the",
+      "options": [
+        {
+          "id": "a",
+          "text": "right atrium"
+        },
+        {
+          "id": "b",
+          "text": "left atrium"
+        },
+        {
+          "id": "c",
+          "text": "left ventricle"
+        },
+        {
+          "id": "d",
+          "text": "right ventricle"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It then goes to the right ventricle and the lungs.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The wall of the left ventricle is the thickest because it",
+      "options": [
+        {
+          "id": "a",
+          "text": "receives blood first"
+        },
+        {
+          "id": "b",
+          "text": "holds more blood"
+        },
+        {
+          "id": "c",
+          "text": "has no valve"
+        },
+        {
+          "id": "d",
+          "text": "pumps against the pressure of the whole body"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The lungs offer far less resistance.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The main muscle of breathing is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "trapezius"
+        },
+        {
+          "id": "b",
+          "text": "rectus abdominis"
+        },
+        {
+          "id": "c",
+          "text": "pectoralis major"
+        },
+        {
+          "id": "d",
+          "text": "diaphragm"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It flattens when it contracts. The phrenic nerve, C3 to C5, supplies it.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "On a chest radiograph, the right half of the diaphragm is usually higher because of the",
+      "options": [
+        {
+          "id": "a",
+          "text": "liver"
+        },
+        {
+          "id": "b",
+          "text": "stomach"
+        },
+        {
+          "id": "c",
+          "text": "right kidney"
+        },
+        {
+          "id": "d",
+          "text": "spleen"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It lies just under it.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The part of the eye that holds the light-sensitive cells is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "iris"
+        },
+        {
+          "id": "b",
+          "text": "retina"
+        },
+        {
+          "id": "c",
+          "text": "cornea"
+        },
+        {
+          "id": "d",
+          "text": "lens"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Rods work in dim light and cones see colour.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The structure that carries urine from the kidney to the bladder is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "renal pelvis"
+        },
+        {
+          "id": "b",
+          "text": "urethra"
+        },
+        {
+          "id": "c",
+          "text": "ureter"
+        },
+        {
+          "id": "d",
+          "text": "vas deferens"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The urethra carries it from the bladder to the outside.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

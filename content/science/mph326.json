@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "mph326",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Bone appears white on a radiograph because it",
+      "options": [
+        {
+          "id": "a",
+          "text": "gives out light"
+        },
+        {
+          "id": "b",
+          "text": "is cold"
+        },
+        {
+          "id": "c",
+          "text": "absorbs more X-rays"
+        },
+        {
+          "id": "d",
+          "text": "reflects X-rays"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Calcium has a higher atomic number than soft tissue, and bone is denser.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "At diagnostic energies, contrast between bone and soft tissue comes mainly from the",
+      "options": [
+        {
+          "id": "a",
+          "text": "nuclear reactions"
+        },
+        {
+          "id": "b",
+          "text": "Compton effect"
+        },
+        {
+          "id": "c",
+          "text": "pair production"
+        },
+        {
+          "id": "d",
+          "text": "photoelectric effect"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It goes about as Z³/E³.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A CT number is defined as 1000 times",
+      "options": [
+        {
+          "id": "a",
+          "text": "(μ − μ of air)/μ of bone"
+        },
+        {
+          "id": "b",
+          "text": "(μ − μ of water)/μ of water"
+        },
+        {
+          "id": "c",
+          "text": "μ/μ of water"
+        },
+        {
+          "id": "d",
+          "text": "the density"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Water is 0 and air −1000.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Filtered back projection uses a filter in order to",
+      "options": [
+        {
+          "id": "a",
+          "text": "remove the blur left by simple back projection"
+        },
+        {
+          "id": "b",
+          "text": "lower the dose"
+        },
+        {
+          "id": "c",
+          "text": "add colour"
+        },
+        {
+          "id": "d",
+          "text": "cool the detector"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Simple back projection leaves a 1/r blur round each point.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "In PET, the two photons used have an energy each of",
+      "options": [
+        {
+          "id": "a",
+          "text": "1.02 MeV"
+        },
+        {
+          "id": "b",
+          "text": "80 keV"
+        },
+        {
+          "id": "c",
+          "text": "140 keV"
+        },
+        {
+          "id": "d",
+          "text": "511 keV"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "A positron meets an electron, and the photons go off in opposite directions.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The photon of technetium-99m used in SPECT has an energy of",
+      "options": [
+        {
+          "id": "a",
+          "text": "511 keV"
+        },
+        {
+          "id": "b",
+          "text": "140 keV"
+        },
+        {
+          "id": "c",
+          "text": "30 keV"
+        },
+        {
+          "id": "d",
+          "text": "1.25 MeV"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "High enough to leave the body, and low enough to be stopped by the detector.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The proton resonance frequency at 1.5 T is about (γ/2π = 42.58 MHz/T)",
+      "options": [
+        {
+          "id": "a",
+          "text": "63.9 MHz"
+        },
+        {
+          "id": "b",
+          "text": "42.6 MHz"
+        },
+        {
+          "id": "c",
+          "text": "28.4 MHz"
+        },
+        {
+          "id": "d",
+          "text": "127.7 MHz"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The Larmor rule is f = (γ/2π)B = 42.58 × 1.5 = 63.9 MHz.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "In a T2-weighted MR image, free fluid is usually",
+      "options": [
+        {
+          "id": "a",
+          "text": "bright"
+        },
+        {
+          "id": "b",
+          "text": "dark"
+        },
+        {
+          "id": "c",
+          "text": "absent"
+        },
+        {
+          "id": "d",
+          "text": "the same as fat in every sequence"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Its T2 is long, so its signal lasts.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "In spin echo, the 180° pulse is used to",
+      "options": [
+        {
+          "id": "a",
+          "text": "heat the tissue"
+        },
+        {
+          "id": "b",
+          "text": "bring back phase lost to uneven fields"
+        },
+        {
+          "id": "c",
+          "text": "choose the slice only"
+        },
+        {
+          "id": "d",
+          "text": "stop the scan"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Dephasing by true T2 is not recovered.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Raising the frequency of an ultrasound probe gives",
+      "options": [
+        {
+          "id": "a",
+          "text": "no change"
+        },
+        {
+          "id": "b",
+          "text": "more depth and finer detail"
+        },
+        {
+          "id": "c",
+          "text": "finer detail but less depth"
+        },
+        {
+          "id": "d",
+          "text": "less detail and more depth"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Absorption in tissue is about 0.5 dB for each cm and MHz, one way.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "In radiotherapy, the volume that adds a margin for set-up error to the clinical target is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "organ at risk"
+        },
+        {
+          "id": "b",
+          "text": "treated volume"
+        },
+        {
+          "id": "c",
+          "text": "planning target volume"
+        },
+        {
+          "id": "d",
+          "text": "gross tumour volume"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The order is GTV, CTV, PTV.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Which method gives the patient no ionising radiation?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mammography"
+        },
+        {
+          "id": "b",
+          "text": "Positron emission tomography"
+        },
+        {
+          "id": "c",
+          "text": "Computed tomography"
+        },
+        {
+          "id": "d",
+          "text": "Magnetic resonance imaging"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Ultrasound is the other common one.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "mth202",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The order of the equation y″ + 3(y′)⁴ = x is",
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Order is the highest derivative. The fourth power sits on a lower derivative and does not count.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The solution of dy/dx = ky with y(0) = y₀ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "y = kxy₀"
+        },
+        {
+          "id": "b",
+          "text": "y = y₀ + kx"
+        },
+        {
+          "id": "c",
+          "text": "y = y₀xᵏ"
+        },
+        {
+          "id": "d",
+          "text": "y = y₀eᵏˣ"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Separate to get dy/y = k dx. With k negative it is radioactive decay.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The integrating factor of dy/dx + 2y = x is",
+      "options": [
+        {
+          "id": "a",
+          "text": "x²"
+        },
+        {
+          "id": "b",
+          "text": "2x"
+        },
+        {
+          "id": "c",
+          "text": "e⁻²ˣ"
+        },
+        {
+          "id": "d",
+          "text": "e²ˣ"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It is e raised to ∫2 dx.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The equation M dx + N dy = 0 is exact when",
+      "options": [
+        {
+          "id": "a",
+          "text": "∂M/∂x = ∂N/∂y"
+        },
+        {
+          "id": "b",
+          "text": "M = N"
+        },
+        {
+          "id": "c",
+          "text": "M + N = 0"
+        },
+        {
+          "id": "d",
+          "text": "∂M/∂y = ∂N/∂x"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It is then the total differential of one function.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The general solution of y″ − 5y′ + 6y = 0 is",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ae⁻²ˣ + Be⁻³ˣ"
+        },
+        {
+          "id": "b",
+          "text": "A cos 2x + B sin 3x"
+        },
+        {
+          "id": "c",
+          "text": "Ae²ˣ + Be³ˣ"
+        },
+        {
+          "id": "d",
+          "text": "(A + Bx)e²ˣ"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "m² − 5m + 6 = 0 gives m = 2 and 3.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The general solution of y″ + 9y = 0 is",
+      "options": [
+        {
+          "id": "a",
+          "text": "A cos 9x + B sin 9x"
+        },
+        {
+          "id": "b",
+          "text": "Ae³ˣ + Be⁻³ˣ"
+        },
+        {
+          "id": "c",
+          "text": "A cos 3x + B sin 3x"
+        },
+        {
+          "id": "d",
+          "text": "(A + Bx)e³ˣ"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "m² = −9, so m = ±3i. This is simple harmonic motion.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "When the auxiliary equation has the repeated root m = 4, the general solution is",
+      "options": [
+        {
+          "id": "a",
+          "text": "(A + Bx)e⁴ˣ"
+        },
+        {
+          "id": "b",
+          "text": "Ae⁴ˣ + Be⁻⁴ˣ"
+        },
+        {
+          "id": "c",
+          "text": "Ae⁴ˣ + Be⁴ˣ"
+        },
+        {
+          "id": "d",
+          "text": "A cos 4x + B sin 4x"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "A second, independent solution is needed, and x e⁴ˣ supplies it.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "A trial particular integral for y″ + y = 3e²ˣ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ce²ˣ"
+        },
+        {
+          "id": "b",
+          "text": "C cos 2x"
+        },
+        {
+          "id": "c",
+          "text": "Cx²"
+        },
+        {
+          "id": "d",
+          "text": "Cx e²ˣ"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Putting it in gives 4C + C = 3, so C = 3/5.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "A substance halves every 6 hours. The fraction left after 24 hours is",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/8"
+        },
+        {
+          "id": "b",
+          "text": "1/16"
+        },
+        {
+          "id": "c",
+          "text": "1/12"
+        },
+        {
+          "id": "d",
+          "text": "1/4"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Four half-lives give (1/2)⁴.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "A body cools by dT/dt = −k(T − 25). As time goes on its temperature tends to",
+      "options": [
+        {
+          "id": "a",
+          "text": "k"
+        },
+        {
+          "id": "b",
+          "text": "25"
+        },
+        {
+          "id": "c",
+          "text": "minus infinity"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The rate becomes zero only at T = 25.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The Laplace transform of eᵃᵗ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/(s − a)"
+        },
+        {
+          "id": "b",
+          "text": "1/(s + a)"
+        },
+        {
+          "id": "c",
+          "text": "a/s"
+        },
+        {
+          "id": "d",
+          "text": "s/(s² + a²)"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It holds for s greater than a.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "In a damped oscillator y″ + 2by′ + ω²y = 0, critical damping needs",
+      "options": [
+        {
+          "id": "a",
+          "text": "b < ω"
+        },
+        {
+          "id": "b",
+          "text": "b = 2ω"
+        },
+        {
+          "id": "c",
+          "text": "b = ω"
+        },
+        {
+          "id": "d",
+          "text": "b = 0"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The roots −b ± √(b² − ω²) are then equal, and the body returns fastest without swinging.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    }
+  ]
+}

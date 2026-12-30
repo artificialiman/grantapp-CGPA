@@ -1,0 +1,361 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy207",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "A graph is drawn to find a constant. The slope should be read from",
+      "options": [
+        {
+          "id": "a",
+          "text": "two plotted readings close together"
+        },
+        {
+          "id": "b",
+          "text": "the first and last readings"
+        },
+        {
+          "id": "c",
+          "text": "the origin only"
+        },
+        {
+          "id": "d",
+          "text": "two points far apart on the line"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "A wide triangle makes the reading error small.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Five readings are 2.0, 2.1, 1.9, 2.0 and 2.0 s. The mean is",
+      "options": [
+        {
+          "id": "a",
+          "text": "2.1 s"
+        },
+        {
+          "id": "b",
+          "text": "10.0 s"
+        },
+        {
+          "id": "c",
+          "text": "2.0 s"
+        },
+        {
+          "id": "d",
+          "text": "1.9 s"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The sum of the readings is 10.0 s, and 10.0/5 = 2.0 s.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The error in the mean of n repeated readings falls in proportion to",
+      "options": [
+        {
+          "id": "a",
+          "text": "1/√n"
+        },
+        {
+          "id": "b",
+          "text": "1/n²"
+        },
+        {
+          "id": "c",
+          "text": "1/n"
+        },
+        {
+          "id": "d",
+          "text": "n"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Four times as many readings halve it.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Density is found from m = 50.0 ± 0.5 g and V = 20.0 ± 0.4 cm³. The largest percentage error is",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.9%"
+        },
+        {
+          "id": "b",
+          "text": "3%"
+        },
+        {
+          "id": "c",
+          "text": "2%"
+        },
+        {
+          "id": "d",
+          "text": "1%"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "For a quotient the largest errors add: 0.5/50 + 0.4/20 = 1% + 2%.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "To make y = axⁿ a straight line, plot",
+      "options": [
+        {
+          "id": "a",
+          "text": "y against x"
+        },
+        {
+          "id": "b",
+          "text": "log y against x"
+        },
+        {
+          "id": "c",
+          "text": "log y against log x"
+        },
+        {
+          "id": "d",
+          "text": "y against 1/x"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "log y = n log x + log a, so the slope is n.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "A block just slides when a board is tilted to 30°. The coefficient of static friction is",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.58"
+        },
+        {
+          "id": "b",
+          "text": "1.73"
+        },
+        {
+          "id": "c",
+          "text": "0.50"
+        },
+        {
+          "id": "d",
+          "text": "0.87"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "At the point of sliding mg sin θ = μmg cos θ, so μ = tan 30° = 0.58.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "A flywheel's moment of inertia is found by a falling mass. The energy lost by the mass goes into",
+      "options": [
+        {
+          "id": "a",
+          "text": "sound"
+        },
+        {
+          "id": "b",
+          "text": "motion of both bodies and work against friction"
+        },
+        {
+          "id": "c",
+          "text": "motion of the flywheel only"
+        },
+        {
+          "id": "d",
+          "text": "heat only"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Leaving out friction makes the result too large.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The period of a compound pendulum is least when the distance from the pivot to the centre of mass equals the",
+      "options": [
+        {
+          "id": "a",
+          "text": "half length"
+        },
+        {
+          "id": "b",
+          "text": "thickness"
+        },
+        {
+          "id": "c",
+          "text": "radius of gyration"
+        },
+        {
+          "id": "d",
+          "text": "full length"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "At that distance T = 2π√(2k/g).",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Refractive index is found from the angle of minimum deviation D of a 60° prism. For D = 40° it is",
+      "options": [
+        {
+          "id": "a",
+          "text": "1.33"
+        },
+        {
+          "id": "b",
+          "text": "1.53"
+        },
+        {
+          "id": "c",
+          "text": "1.29"
+        },
+        {
+          "id": "d",
+          "text": "1.45"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "sin 50°/sin 30° = 0.766/0.5.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "A systematic error is one that",
+      "options": [
+        {
+          "id": "a",
+          "text": "shifts every reading the same way"
+        },
+        {
+          "id": "b",
+          "text": "goes away on averaging"
+        },
+        {
+          "id": "c",
+          "text": "changes at random"
+        },
+        {
+          "id": "d",
+          "text": "is always small"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "A zero error is an example. Repeating does not reveal it.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "A reading that lies far from all others should first be",
+      "options": [
+        {
+          "id": "a",
+          "text": "left out without a note"
+        },
+        {
+          "id": "b",
+          "text": "changed to fit"
+        },
+        {
+          "id": "c",
+          "text": "averaged in silently"
+        },
+        {
+          "id": "d",
+          "text": "checked and repeated"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The report must say what was done with it.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Contextual / rhetoric"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy518",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The Balmer lines of hydrogen end at the level",
+      "options": [
+        {
+          "id": "a",
+          "text": "n = 1"
+        },
+        {
+          "id": "b",
+          "text": "n = 2"
+        },
+        {
+          "id": "c",
+          "text": "n = 4"
+        },
+        {
+          "id": "d",
+          "text": "n = 3"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The Lyman lines end at n = 1 and lie in the ultraviolet.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The selection rule for the orbital quantum number in an electric dipole transition is",
+      "options": [
+        {
+          "id": "a",
+          "text": "any change"
+        },
+        {
+          "id": "b",
+          "text": "Δl = ±2"
+        },
+        {
+          "id": "c",
+          "text": "Δl = ±1"
+        },
+        {
+          "id": "d",
+          "text": "Δl = 0"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The photon carries one unit of angular momentum.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The rotational energy levels of a stiff diatomic molecule go as",
+      "options": [
+        {
+          "id": "a",
+          "text": "J + ½"
+        },
+        {
+          "id": "b",
+          "text": "1/J²"
+        },
+        {
+          "id": "c",
+          "text": "J² + ½"
+        },
+        {
+          "id": "d",
+          "text": "J(J + 1)"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "So absorption lines are evenly spaced by 2B.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The vibration levels of a molecule near the bottom of its well are spaced",
+      "options": [
+        {
+          "id": "a",
+          "text": "equally"
+        },
+        {
+          "id": "b",
+          "text": "as J(J + 1)"
+        },
+        {
+          "id": "c",
+          "text": "as 1/n²"
+        },
+        {
+          "id": "d",
+          "text": "without order"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "(v + ½)hν. They come closer together as v grows, since the bond is not a perfect spring.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Rotational, vibrational and electronic transitions lie, in that order, in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "infrared, microwave and visible"
+        },
+        {
+          "id": "b",
+          "text": "microwave, infrared and visible or ultraviolet"
+        },
+        {
+          "id": "c",
+          "text": "X-ray, visible and infrared"
+        },
+        {
+          "id": "d",
+          "text": "ultraviolet, infrared and microwave"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Each step has a larger energy than the one before.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Homonuclear molecules such as N₂ show no pure rotational absorption because they",
+      "options": [
+        {
+          "id": "a",
+          "text": "do not rotate"
+        },
+        {
+          "id": "b",
+          "text": "have no electric dipole"
+        },
+        {
+          "id": "c",
+          "text": "are ionised"
+        },
+        {
+          "id": "d",
+          "text": "are too heavy"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Raman scattering can show their rotation.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Bragg's law is",
+      "options": [
+        {
+          "id": "a",
+          "text": "nλ = 2d sin θ"
+        },
+        {
+          "id": "b",
+          "text": "nλ = d sin θ"
+        },
+        {
+          "id": "c",
+          "text": "λ = 2d/n"
+        },
+        {
+          "id": "d",
+          "text": "nλ = 2d cos θ"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "θ is measured from the crystal planes, not from the normal.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "X-rays of 0.154 nm give a first-order peak at θ = 22.6°. The plane spacing is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.077 nm"
+        },
+        {
+          "id": "b",
+          "text": "0.154 nm"
+        },
+        {
+          "id": "c",
+          "text": "0.400 nm"
+        },
+        {
+          "id": "d",
+          "text": "0.200 nm"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Bragg's law gives d = λ/(2 sin θ) = 0.154/(2 × 0.384).",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The term symbol ³P₂ stands for S, L and J values of",
+      "options": [
+        {
+          "id": "a",
+          "text": "3, 0, 1"
+        },
+        {
+          "id": "b",
+          "text": "3, 1, 2"
+        },
+        {
+          "id": "c",
+          "text": "1, 1, 2"
+        },
+        {
+          "id": "d",
+          "text": "1, 0, 2"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The upper number is 2S + 1.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Electron spin resonance needs a sample that has",
+      "options": [
+        {
+          "id": "a",
+          "text": "hydrogen only"
+        },
+        {
+          "id": "b",
+          "text": "no spin"
+        },
+        {
+          "id": "c",
+          "text": "a crystal form only"
+        },
+        {
+          "id": "d",
+          "text": "unpaired electrons"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Free radicals made by radiation can be counted in this way.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Chemical shift in NMR arises because",
+      "options": [
+        {
+          "id": "a",
+          "text": "the sample is hot"
+        },
+        {
+          "id": "b",
+          "text": "nuclei move"
+        },
+        {
+          "id": "c",
+          "text": "electrons shield the nucleus from the field"
+        },
+        {
+          "id": "d",
+          "text": "the magnet drifts"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It tells which group the proton belongs to.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The Mössbauer effect is the emission of gamma rays without",
+      "options": [
+        {
+          "id": "a",
+          "text": "recoil of the single nucleus"
+        },
+        {
+          "id": "b",
+          "text": "a source"
+        },
+        {
+          "id": "c",
+          "text": "any magnetic field"
+        },
+        {
+          "id": "d",
+          "text": "loss of energy by heat"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The whole crystal takes the recoil. Iron-57 is the usual nucleus.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

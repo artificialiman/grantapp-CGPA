@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy530",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Technetium-99m is obtained in the hospital from a generator that holds",
+      "options": [
+        {
+          "id": "a",
+          "text": "molybdenum-99"
+        },
+        {
+          "id": "b",
+          "text": "iodine-131"
+        },
+        {
+          "id": "c",
+          "text": "cobalt-60"
+        },
+        {
+          "id": "d",
+          "text": "fluorine-18"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Molybdenum has a half-life of 66 h and technetium 6 h.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Fluorine-18 for PET is usually made in a",
+      "options": [
+        {
+          "id": "a",
+          "text": "cyclotron"
+        },
+        {
+          "id": "b",
+          "text": "nuclear reactor"
+        },
+        {
+          "id": "c",
+          "text": "linear accelerator for therapy"
+        },
+        {
+          "id": "d",
+          "text": "generator"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Protons strike oxygen-18. Its half-life is 110 minutes.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A dose of 800 MBq of Tc-99m (6 h) is drawn at 8 a.m. Its activity at 2 p.m. is",
+      "options": [
+        {
+          "id": "a",
+          "text": "400 MBq"
+        },
+        {
+          "id": "b",
+          "text": "600 MBq"
+        },
+        {
+          "id": "c",
+          "text": "133 MBq"
+        },
+        {
+          "id": "d",
+          "text": "200 MBq"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "One half-life has passed.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A tracer has a physical half-life of 6 h and a biological one of 3 h. Its effective half-life is",
+      "options": [
+        {
+          "id": "a",
+          "text": "4.5 h"
+        },
+        {
+          "id": "b",
+          "text": "2 h"
+        },
+        {
+          "id": "c",
+          "text": "9 h"
+        },
+        {
+          "id": "d",
+          "text": "3 h"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "1/T = 1/6 + 1/3 = 1/2.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Iodine-131 is used to treat the thyroid because its",
+      "options": [
+        {
+          "id": "a",
+          "text": "half-life is a few seconds"
+        },
+        {
+          "id": "b",
+          "text": "beta particles deposit their energy within a few millimetres"
+        },
+        {
+          "id": "c",
+          "text": "gamma rays stay in the gland"
+        },
+        {
+          "id": "d",
+          "text": "atoms are not radioactive"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The gland collects iodine. The gammas leave the body and serve for images.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Pair production can take place only when the photon energy is above",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 MeV"
+        },
+        {
+          "id": "b",
+          "text": "0.511 MeV"
+        },
+        {
+          "id": "c",
+          "text": "1.022 MeV"
+        },
+        {
+          "id": "d",
+          "text": "140 keV"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It is the rest energy of two electrons.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "In soft tissue, between about 100 keV and 10 MeV, photons interact mostly by",
+      "options": [
+        {
+          "id": "a",
+          "text": "the photoelectric effect"
+        },
+        {
+          "id": "b",
+          "text": "the Compton effect"
+        },
+        {
+          "id": "c",
+          "text": "coherent scattering"
+        },
+        {
+          "id": "d",
+          "text": "pair production"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It hardly depends on atomic number, so bone and tissue look alike in high-energy images.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Thermoluminescent dosimeters give their reading when they are",
+      "options": [
+        {
+          "id": "a",
+          "text": "shaken"
+        },
+        {
+          "id": "b",
+          "text": "put in developer"
+        },
+        {
+          "id": "c",
+          "text": "heated"
+        },
+        {
+          "id": "d",
+          "text": "cooled"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The light is in proportion to the dose. Lithium fluoride is common and can be used again.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "One advantage of a film badge over a TLD is that it gives",
+      "options": [
+        {
+          "id": "a",
+          "text": "no effect from heat"
+        },
+        {
+          "id": "b",
+          "text": "a reading in real time"
+        },
+        {
+          "id": "c",
+          "text": "a lasting picture record"
+        },
+        {
+          "id": "d",
+          "text": "no need of developing"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Filters in the badge show the type and energy of the radiation.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The unit of absorbed dose is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "becquerel"
+        },
+        {
+          "id": "b",
+          "text": "coulomb"
+        },
+        {
+          "id": "c",
+          "text": "sievert"
+        },
+        {
+          "id": "d",
+          "text": "gray"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "One joule per kilogram. The sievert is for equivalent and effective dose.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The moderator in a reactor is there to",
+      "options": [
+        {
+          "id": "a",
+          "text": "absorb all neutrons"
+        },
+        {
+          "id": "b",
+          "text": "remove heat only"
+        },
+        {
+          "id": "c",
+          "text": "stop gamma rays"
+        },
+        {
+          "id": "d",
+          "text": "slow the neutrons"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Slow neutrons are far more likely to split uranium-235.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The most sensitive cells to radiation are in general those that",
+      "options": [
+        {
+          "id": "a",
+          "text": "are fully specialised"
+        },
+        {
+          "id": "b",
+          "text": "hold the most water"
+        },
+        {
+          "id": "c",
+          "text": "are largest"
+        },
+        {
+          "id": "d",
+          "text": "divide often and are not specialised"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Bone marrow and gut lining are examples. Small lymphocytes are a known exception.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

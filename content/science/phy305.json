@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy305",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "In quantum mechanics |ψ|² at a point gives the",
+      "options": [
+        {
+          "id": "a",
+          "text": "probability density of finding the particle there"
+        },
+        {
+          "id": "b",
+          "text": "energy"
+        },
+        {
+          "id": "c",
+          "text": "speed"
+        },
+        {
+          "id": "d",
+          "text": "charge of the particle"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "This is Born's rule.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "A wave function is normalised so that",
+      "options": [
+        {
+          "id": "a",
+          "text": "its greatest value is one"
+        },
+        {
+          "id": "b",
+          "text": "its energy is zero"
+        },
+        {
+          "id": "c",
+          "text": "it is real"
+        },
+        {
+          "id": "d",
+          "text": "the total probability is one"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The particle must be somewhere.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The energy levels of a particle in a box of width L go as",
+      "options": [
+        {
+          "id": "a",
+          "text": "n²L²"
+        },
+        {
+          "id": "b",
+          "text": "n²/L²"
+        },
+        {
+          "id": "c",
+          "text": "n/L"
+        },
+        {
+          "id": "d",
+          "text": "1/n²"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "E = n²h²/8mL². A smaller box has wider gaps.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "An electron in a box of 1 nm has a lowest energy of about",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.038 eV"
+        },
+        {
+          "id": "b",
+          "text": "13.6 eV"
+        },
+        {
+          "id": "c",
+          "text": "0.38 eV"
+        },
+        {
+          "id": "d",
+          "text": "3.8 eV"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "E₁ = h²/8mL² = 6.0 × 10⁻²⁰ J, which is 0.376 eV.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The lowest energy of a quantum harmonic oscillator is",
+      "options": [
+        {
+          "id": "a",
+          "text": "½ħω"
+        },
+        {
+          "id": "b",
+          "text": "ħω"
+        },
+        {
+          "id": "c",
+          "text": "zero"
+        },
+        {
+          "id": "d",
+          "text": "ħω/4"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It cannot be at rest at the centre, by the uncertainty principle.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "A particle can pass a barrier higher than its energy. This is",
+      "options": [
+        {
+          "id": "a",
+          "text": "resonance"
+        },
+        {
+          "id": "b",
+          "text": "ionisation"
+        },
+        {
+          "id": "c",
+          "text": "tunnelling"
+        },
+        {
+          "id": "d",
+          "text": "diffraction"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It explains alpha decay and the scanning tunnelling microscope.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "When a barrier is made wider, the chance of tunnelling falls",
+      "options": [
+        {
+          "id": "a",
+          "text": "in direct proportion"
+        },
+        {
+          "id": "b",
+          "text": "not at all"
+        },
+        {
+          "id": "c",
+          "text": "exponentially"
+        },
+        {
+          "id": "d",
+          "text": "as the square"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It goes about as e⁻²ᵏᵃ.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Two observables can both have exact values together when their operators",
+      "options": [
+        {
+          "id": "a",
+          "text": "are unitary"
+        },
+        {
+          "id": "b",
+          "text": "are equal"
+        },
+        {
+          "id": "c",
+          "text": "have no eigenvalues"
+        },
+        {
+          "id": "d",
+          "text": "commute"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Position and momentum do not: [x, p] = iħ.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The result of one measurement of an observable is always",
+      "options": [
+        {
+          "id": "a",
+          "text": "an eigenvalue of its operator"
+        },
+        {
+          "id": "b",
+          "text": "a complex number"
+        },
+        {
+          "id": "c",
+          "text": "the average value"
+        },
+        {
+          "id": "d",
+          "text": "zero"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Averages appear only over many measurements.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Observables are given by Hermitian operators because their eigenvalues are",
+      "options": [
+        {
+          "id": "a",
+          "text": "whole numbers"
+        },
+        {
+          "id": "b",
+          "text": "real"
+        },
+        {
+          "id": "c",
+          "text": "imaginary"
+        },
+        {
+          "id": "d",
+          "text": "positive"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "A meter shows real numbers.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "For the quantum number l = 2, the number of allowed values of m is",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "m runs from −2 to +2, so 2l + 1.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The degeneracy of the hydrogen level n = 3, with spin counted, is",
+      "options": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "There are 2n² states in a level, so 2 × 9 = 18.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

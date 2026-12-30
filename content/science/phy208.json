@@ -1,0 +1,361 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy208",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The charge-to-mass ratio of the electron is found by",
+      "options": [
+        {
+          "id": "a",
+          "text": "weighing electrons"
+        },
+        {
+          "id": "b",
+          "text": "counting photons"
+        },
+        {
+          "id": "c",
+          "text": "bending a beam in known fields"
+        },
+        {
+          "id": "d",
+          "text": "heating a wire"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The radius of the path gives e/m = 2V/B²r².",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "In Millikan's experiment, all charges measured were",
+      "options": [
+        {
+          "id": "a",
+          "text": "whole multiples of one value"
+        },
+        {
+          "id": "b",
+          "text": "negative only"
+        },
+        {
+          "id": "c",
+          "text": "zero"
+        },
+        {
+          "id": "d",
+          "text": "equal"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The value is 1.6 × 10⁻¹⁹ C.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A plot of stopping voltage against frequency for a metal has slope",
+      "options": [
+        {
+          "id": "a",
+          "text": "h/e"
+        },
+        {
+          "id": "b",
+          "text": "e/h"
+        },
+        {
+          "id": "c",
+          "text": "work function"
+        },
+        {
+          "id": "d",
+          "text": "h"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The line meets the frequency axis at the threshold.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A capacitor discharges through a resistor. After one time constant, the voltage left is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "50%"
+        },
+        {
+          "id": "b",
+          "text": "10%"
+        },
+        {
+          "id": "c",
+          "text": "63%"
+        },
+        {
+          "id": "d",
+          "text": "37%"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "V = V₀e^(−t/RC), and at t = RC this is e⁻¹ = 0.368 of the start.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "R = 100 kΩ and C = 10 μF. The time constant is",
+      "options": [
+        {
+          "id": "a",
+          "text": "10 s"
+        },
+        {
+          "id": "b",
+          "text": "100 s"
+        },
+        {
+          "id": "c",
+          "text": "0.1 s"
+        },
+        {
+          "id": "d",
+          "text": "1 s"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "RC = 10⁵ Ω × 10⁻⁵ F = 1 s, the time to fall to 37%.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "In the ln V against t graph of a discharge the slope is",
+      "options": [
+        {
+          "id": "a",
+          "text": "RC"
+        },
+        {
+          "id": "b",
+          "text": "−1/RC"
+        },
+        {
+          "id": "c",
+          "text": "1/R"
+        },
+        {
+          "id": "d",
+          "text": "−RC"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "ln V = ln V₀ − t/RC.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "A diffraction grating has 500 lines per mm. Its spacing is",
+      "options": [
+        {
+          "id": "a",
+          "text": "5 × 10⁻⁶ m"
+        },
+        {
+          "id": "b",
+          "text": "2 × 10⁻⁶ m"
+        },
+        {
+          "id": "c",
+          "text": "5 × 10⁻⁴ m"
+        },
+        {
+          "id": "d",
+          "text": "2 × 10⁻³ m"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The spacing is 1 mm divided by 500, which is 0.002 mm.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "With that grating, light of 600 nm gives its first order at about",
+      "options": [
+        {
+          "id": "a",
+          "text": "17.5°"
+        },
+        {
+          "id": "b",
+          "text": "30°"
+        },
+        {
+          "id": "c",
+          "text": "36.9°"
+        },
+        {
+          "id": "d",
+          "text": "3°"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "sin θ = 600 × 10⁻⁹/2 × 10⁻⁶ = 0.30.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "A counter gives 400 counts in one minute. The likely statistical error is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "40"
+        },
+        {
+          "id": "b",
+          "text": "200"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It is √400, which is 5%.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Background counts are measured so that they can be",
+      "options": [
+        {
+          "id": "a",
+          "text": "ignored"
+        },
+        {
+          "id": "b",
+          "text": "subtracted from each reading"
+        },
+        {
+          "id": "c",
+          "text": "added to each reading"
+        },
+        {
+          "id": "d",
+          "text": "used in place of the source"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Rocks, cosmic rays and the building all add counts.",
+      "cognitive_patterns": [
+        "Pragmatic"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The Newton's rings pattern is dark at the centre by reflected light because",
+      "options": [
+        {
+          "id": "a",
+          "text": "glass absorbs it"
+        },
+        {
+          "id": "b",
+          "text": "the gap there is large"
+        },
+        {
+          "id": "c",
+          "text": "one reflection reverses the phase"
+        },
+        {
+          "id": "d",
+          "text": "no light reaches it"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The gap is zero, but reflection at the denser glass adds half a wavelength.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    }
+  ]
+}

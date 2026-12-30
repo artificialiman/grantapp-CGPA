@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy301",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The number of degrees of freedom of a double pendulum moving in one plane is",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Two angles fix it completely.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The Lagrangian of a system is",
+      "options": [
+        {
+          "id": "a",
+          "text": "T × V"
+        },
+        {
+          "id": "b",
+          "text": "T + V"
+        },
+        {
+          "id": "c",
+          "text": "V − T"
+        },
+        {
+          "id": "d",
+          "text": "T − V"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "T + V is the energy.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The Lagrange equation for a coordinate q is",
+      "options": [
+        {
+          "id": "a",
+          "text": "∂L/∂q̇ + ∂L/∂q = 0"
+        },
+        {
+          "id": "b",
+          "text": "dL/dt = 0"
+        },
+        {
+          "id": "c",
+          "text": "d/dt(∂L/∂q̇) − ∂L/∂q = 0"
+        },
+        {
+          "id": "d",
+          "text": "d/dt(∂L/∂q) = ∂L/∂q̇"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It needs no forces of constraint.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "For a simple pendulum, L = ½ml²θ̇² + mgl cos θ. The equation of motion is",
+      "options": [
+        {
+          "id": "a",
+          "text": "θ̈ = −(g/l) sin θ"
+        },
+        {
+          "id": "b",
+          "text": "θ̈ = −gl sin θ"
+        },
+        {
+          "id": "c",
+          "text": "θ̈ = (g/l) sin θ"
+        },
+        {
+          "id": "d",
+          "text": "θ̈ = −(g/l) cos θ"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "For small angles it is simple harmonic.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "If a coordinate does not appear in the Lagrangian, then its",
+      "options": [
+        {
+          "id": "a",
+          "text": "energy is lost"
+        },
+        {
+          "id": "b",
+          "text": "conjugate momentum is conserved"
+        },
+        {
+          "id": "c",
+          "text": "force is a maximum"
+        },
+        {
+          "id": "d",
+          "text": "velocity is zero"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It is called a cyclic or ignorable coordinate.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "When the Lagrangian has no explicit time in it, the quantity conserved is",
+      "options": [
+        {
+          "id": "a",
+          "text": "linear momentum"
+        },
+        {
+          "id": "b",
+          "text": "mass"
+        },
+        {
+          "id": "c",
+          "text": "the energy function"
+        },
+        {
+          "id": "d",
+          "text": "angular momentum"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Each symmetry gives a conserved quantity. This is Noether's theorem.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Hamilton's equations are",
+      "options": [
+        {
+          "id": "a",
+          "text": "q̇ = ∂H/∂p, ṗ = −∂H/∂q"
+        },
+        {
+          "id": "b",
+          "text": "q̇ = −∂H/∂p, ṗ = ∂H/∂q"
+        },
+        {
+          "id": "c",
+          "text": "q̇ = ∂H/∂q, ṗ = ∂H/∂p"
+        },
+        {
+          "id": "d",
+          "text": "q̇ = p, ṗ = q"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "They give two first-order equations in place of one of second order.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The Hamiltonian of a mass on a spring is",
+      "options": [
+        {
+          "id": "a",
+          "text": "p²/2m − ½kx²"
+        },
+        {
+          "id": "b",
+          "text": "p²/2m + ½kx²"
+        },
+        {
+          "id": "c",
+          "text": "pv + ½kx²"
+        },
+        {
+          "id": "d",
+          "text": "½mv² − ½kx²"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It equals the total energy here.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "A bead of mass m slides on a fixed smooth wire. The push of the wire does no work because it is",
+      "options": [
+        {
+          "id": "a",
+          "text": "constant"
+        },
+        {
+          "id": "b",
+          "text": "a friction force"
+        },
+        {
+          "id": "c",
+          "text": "very small"
+        },
+        {
+          "id": "d",
+          "text": "at a right angle to the motion"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "That is why it drops out of Lagrange's method.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Escape speed from the Earth is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "42 km/s"
+        },
+        {
+          "id": "b",
+          "text": "7.9 km/s"
+        },
+        {
+          "id": "c",
+          "text": "11.2 km/s"
+        },
+        {
+          "id": "d",
+          "text": "3.1 km/s"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "√(2gR). 7.9 km/s is the speed of a low circular orbit.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "In the centre-of-mass frame the total momentum is",
+      "options": [
+        {
+          "id": "a",
+          "text": "a maximum"
+        },
+        {
+          "id": "b",
+          "text": "zero"
+        },
+        {
+          "id": "c",
+          "text": "equal to that in the laboratory"
+        },
+        {
+          "id": "d",
+          "text": "mv"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "This is what makes the frame useful for collisions.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "A neutron (mass 1) hits a carbon nucleus (mass 12) at rest head-on. The part of its energy lost is",
+      "options": [
+        {
+          "id": "a",
+          "text": "28%"
+        },
+        {
+          "id": "b",
+          "text": "72%"
+        },
+        {
+          "id": "c",
+          "text": "100%"
+        },
+        {
+          "id": "d",
+          "text": "8%"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "4mM/(m + M)² = 48/169. With hydrogen it can lose all, so water slows neutrons well.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    }
+  ]
+}

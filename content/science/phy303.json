@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy303",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Gauss's law in differential form is",
+      "options": [
+        {
+          "id": "a",
+          "text": "∇×E = ρ/ε₀"
+        },
+        {
+          "id": "b",
+          "text": "∇·B = ρ"
+        },
+        {
+          "id": "c",
+          "text": "∇·E = ρ/ε₀"
+        },
+        {
+          "id": "d",
+          "text": "∇·E = 0 everywhere"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Charge is the source of the electric field.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Faraday's law in differential form is",
+      "options": [
+        {
+          "id": "a",
+          "text": "∇×B = −∂E/∂t"
+        },
+        {
+          "id": "b",
+          "text": "∇·E = −∂B/∂t"
+        },
+        {
+          "id": "c",
+          "text": "∇×E = 0 always"
+        },
+        {
+          "id": "d",
+          "text": "∇×E = −∂B/∂t"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The minus sign is Lenz's law.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "At a boundary with no surface charge, the part of D at a right angle to the surface is",
+      "options": [
+        {
+          "id": "a",
+          "text": "reversed"
+        },
+        {
+          "id": "b",
+          "text": "continuous"
+        },
+        {
+          "id": "c",
+          "text": "zero"
+        },
+        {
+          "id": "d",
+          "text": "doubled"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The part of E along the surface is also continuous.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A parallel-plate capacitor of fixed charge is filled with a dielectric of εᵣ = 4. Its voltage becomes",
+      "options": [
+        {
+          "id": "a",
+          "text": "unchanged"
+        },
+        {
+          "id": "b",
+          "text": "one quarter"
+        },
+        {
+          "id": "c",
+          "text": "half"
+        },
+        {
+          "id": "d",
+          "text": "four times"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "C is four times, and V = Q/C.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The field inside a long solenoid of n turns per metre carrying I is",
+      "options": [
+        {
+          "id": "a",
+          "text": "μ₀I/n"
+        },
+        {
+          "id": "b",
+          "text": "μ₀I/2πr"
+        },
+        {
+          "id": "c",
+          "text": "μ₀nI"
+        },
+        {
+          "id": "d",
+          "text": "μ₀nI/2"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "At each end it is half as much.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The energy stored in each cubic metre of a magnetic field B is",
+      "options": [
+        {
+          "id": "a",
+          "text": "B²/2μ₀"
+        },
+        {
+          "id": "b",
+          "text": "½ε₀B²"
+        },
+        {
+          "id": "c",
+          "text": "μ₀B²/2"
+        },
+        {
+          "id": "d",
+          "text": "B/2μ₀"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "At 3 T this is 3.6 MJ/m³, a store that an MRI quench must release safely.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "An inductor of 0.5 H carries 4 A. Its stored energy is",
+      "options": [
+        {
+          "id": "a",
+          "text": "8 J"
+        },
+        {
+          "id": "b",
+          "text": "2 J"
+        },
+        {
+          "id": "c",
+          "text": "1 J"
+        },
+        {
+          "id": "d",
+          "text": "4 J"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "½LI² = ½ × 0.5 × 16.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "In a series RLC circuit at resonance the impedance equals",
+      "options": [
+        {
+          "id": "a",
+          "text": "ωL"
+        },
+        {
+          "id": "b",
+          "text": "R"
+        },
+        {
+          "id": "c",
+          "text": "1/ωC"
+        },
+        {
+          "id": "d",
+          "text": "zero"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The two reactances cancel and the current is greatest.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "L = 10 mH and C = 1 μF resonate at about",
+      "options": [
+        {
+          "id": "a",
+          "text": "16 kHz"
+        },
+        {
+          "id": "b",
+          "text": "160 Hz"
+        },
+        {
+          "id": "c",
+          "text": "10 kHz"
+        },
+        {
+          "id": "d",
+          "text": "1.6 kHz"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "f = 1/2π√(LC) = 1/(2π × 10⁻⁴).",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The Poynting vector E × B/μ₀ gives the",
+      "options": [
+        {
+          "id": "a",
+          "text": "force on a charge"
+        },
+        {
+          "id": "b",
+          "text": "momentum of a charge"
+        },
+        {
+          "id": "c",
+          "text": "power carried through each unit area"
+        },
+        {
+          "id": "d",
+          "text": "energy stored"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Its unit is W/m², and its direction is that in which the wave travels.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The skin depth of a conductor becomes smaller when the frequency",
+      "options": [
+        {
+          "id": "a",
+          "text": "rises"
+        },
+        {
+          "id": "b",
+          "text": "is zero"
+        },
+        {
+          "id": "c",
+          "text": "falls"
+        },
+        {
+          "id": "d",
+          "text": "has no effect"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "High-frequency current keeps to the surface.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "An a.c. voltage has a peak of 325 V. Its r.m.s. value is",
+      "options": [
+        {
+          "id": "a",
+          "text": "230 V"
+        },
+        {
+          "id": "b",
+          "text": "325 V"
+        },
+        {
+          "id": "c",
+          "text": "163 V"
+        },
+        {
+          "id": "d",
+          "text": "460 V"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "For a sine wave the r.m.s. value is the peak divided by √2: 325/1.414.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

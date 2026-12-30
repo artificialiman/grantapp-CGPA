@@ -3,6 +3,7 @@ import { getCourse } from '$lib/catalog';
 import { packFor } from '$lib/content/packs';
 import { essaysFor } from '$lib/content/essays';
 import { lessonsFor } from '$lib/content/lessons';
+import { materialsFor } from '$lib/content/materials';
 import type { PageLoad } from './$types';
 
 /** Course, its test and its lessons, all from the app. What the database adds is fetched by the page afterwards. */
@@ -15,6 +16,7 @@ export const load: PageLoad = ({ params }) => {
 		facultySlug: found.faculty.slug,
 		questions: packFor(params.facultySlug, params.deptSlug, params.courseSlug)?.count ?? 0,
 		lessons: lessonsFor(found.course),
-		essays: essaysFor(found.course)
+		essays: essaysFor(found.course),
+		materials: materialsFor(found.course)
 	};
 };

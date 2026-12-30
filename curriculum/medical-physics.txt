@@ -1,16 +1,46 @@
 # dept: medical-physics
-# complete_years:
-# source: NO undergraduate Medical Physics course list was found in any source read (UNN, Ritman, Khairun, FUMHSF and NUC pages searched 2026-10-30). Year 1 is the standard NUC CCMAS 100-level science core (GST plus science-year1) and is an ASSUMPTION for this programme, not a confirmed Medical Physics table. Years 2-4 are unresearched. The ten year-4 rows are the subject areas in the UNN Department of Physics and Astronomy Medical Physics list (physicsandastronomy.unn.edu.ng/?p=272), which carries PHY 620 to PHY 629 and is therefore a postgraduate (600-level) list; they are placed at year 4 with no code so the app has something to teach, and are DERIVED, not a verified B.Sc. structure.
-# supersedes:
+# complete_years: 1,2,3,4,5
+# source: NUC Core Curriculum and Minimum Academic Standards (CCMAS), Sciences, 2023, B.Sc. Medical Physics, printed pages 446 to 481 (copy read: https://ijbcoe.edu.ng/IJBCOE4/studmat/CCMAS-Sciences-2023.pdf). Five years, 150 units by UTME and 120 by direct entry. The national table has no chemistry in year 1; it is kept under the founder rule that every science department takes the CHM/PHY/MTH/BIO year-1 courses. PHY 510 is printed "Nuclear and Particle Physics I" but the contents under it are those of modern optics; the title is followed here. "Fundamentals of Nuclear Physics" stands for PHY 510 and "Radiobiology" for MPH 529. The electives are Grant App's additions (each university fills 30% of the programme itself) and come from the subject list of the UNN Department of Physics and Astronomy.
+# supersedes: the provisional list of 2026-10-30
 @include gst
 @include science-year1
-4||Fundamentals of Nuclear Physics|c
-4||Radiation Detection and Dosimetry|c
-4||Nuclear Application in Medicine, Industry and Research|c
-4||Non-Ionizing Radiation|c
-4||Physiology and Anatomy for Medical Physics|c
-4||Radiation Protection|c
-4||Radiobiology|c
-4||Physics of Diagnostic Radiology|c
-4||Physics of Therapeutic Radiology|c
-4||Medical Instrumentation|c
+1|COS101|Introduction to Computing Sciences|c
+1|PHY103|General Physics III|c
+1|PHY104|General Physics IV|c
+2|COS201|Computer Programming I|c
+2|MTH202|Elementary Differential Equations|c
+2|ANA211|Systemic and Functional Anatomy|c
+2|PHY201|Elementary Modern Physics|c
+2|PHY206|Energy and Environment|c
+2|PHY207|Experimental Physics III|c
+2|PHY208|Experimental Physics IV|c
+2|PHY211|Workshop Practice|c
+2|PHY213|Classical Physics I|c
+2|PHY214|Classical Physics II (Electrodynamics)|c
+3|PHY301|Analytical Mechanics I|c
+3|PHY303|Electromagnetism|c
+3|PHY304|Electromagnetic Waves and Optics|c
+3|PHY305|Quantum Physics|c
+3|PHY306|Statistical and Thermal Physics|c
+3|PHY325|Introduction to Special Theory of Relativity|c
+3|MPH323|Medical Physics Practical|c
+3|MPH326|Medical Imaging|c
+3|ANA301|Neuroanatomy|c
+4|PHY401|Quantum Mechanics I|c
+4|PHY403|Mathematical Methods in Physics I|c
+4|PHY499|Industrial Training (SIWES)|c
+4||Medical Instrumentation|e
+4||Non-Ionizing Radiation|e
+4||Physiology and Anatomy for Medical Physics|e
+4||Radiation Detection and Dosimetry|e
+4||Radiation Protection|e
+5|PHY514|Biophysics I|c
+5|PHY518|Atomic and Molecular Spectroscopy|c
+5|PHY530|Medical Nuclear Physics|c
+5|MPH525|Applications Software and Programming for Medical Physics|c
+5|MPH555|Research Project|c
+5||Fundamentals of Nuclear Physics|c
+5||Nuclear Application in Medicine, Industry and Research|e
+5||Physics of Diagnostic Radiology|e
+5||Physics of Therapeutic Radiology|e
+5||Radiobiology|c

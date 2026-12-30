@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy206",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Which of these is a non-renewable source of energy?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Wind"
+        },
+        {
+          "id": "b",
+          "text": "Sunlight"
+        },
+        {
+          "id": "c",
+          "text": "Natural gas"
+        },
+        {
+          "id": "d",
+          "text": "Falling water"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It took millions of years to form.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The greenhouse effect works because gases such as carbon dioxide",
+      "options": [
+        {
+          "id": "a",
+          "text": "reflect sound"
+        },
+        {
+          "id": "b",
+          "text": "block sunlight from coming in"
+        },
+        {
+          "id": "c",
+          "text": "destroy ozone"
+        },
+        {
+          "id": "d",
+          "text": "absorb the infrared given out by the Earth"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Sunlight passes in. Part of the heat going out is held back.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A petrol engine turns 30 MJ of 100 MJ of fuel energy into work. Its efficiency is",
+      "options": [
+        {
+          "id": "a",
+          "text": "130%"
+        },
+        {
+          "id": "b",
+          "text": "30%"
+        },
+        {
+          "id": "c",
+          "text": "3.3%"
+        },
+        {
+          "id": "d",
+          "text": "70%"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The other 70 MJ leaves as heat.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The power in a wind is proportional to its speed raised to the power",
+      "options": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "A wind twice as fast carries eight times the power, so the site matters most.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Water falls 50 m at 20 m³/s through a turbine of 90% efficiency (g = 9.8 m/s²). The output is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "9.8 MW"
+        },
+        {
+          "id": "b",
+          "text": "88 MW"
+        },
+        {
+          "id": "c",
+          "text": "0.88 MW"
+        },
+        {
+          "id": "d",
+          "text": "8.8 MW"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "ρQgh = 1000 × 20 × 9.8 × 50 = 9.8 MW, then × 0.9.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "A panel of 2 m² and 18% efficiency in sunlight of 1000 W/m² gives",
+      "options": [
+        {
+          "id": "a",
+          "text": "180 W"
+        },
+        {
+          "id": "b",
+          "text": "36 W"
+        },
+        {
+          "id": "c",
+          "text": "360 W"
+        },
+        {
+          "id": "d",
+          "text": "2000 W"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Power = efficiency × sunlight × area = 0.18 × 1000 × 2 = 360 W.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "In nuclear fission the energy comes from",
+      "options": [
+        {
+          "id": "a",
+          "text": "electrons changing shells"
+        },
+        {
+          "id": "b",
+          "text": "joining light nuclei"
+        },
+        {
+          "id": "c",
+          "text": "burning uranium in air"
+        },
+        {
+          "id": "d",
+          "text": "the mass lost when a heavy nucleus splits"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Joining light nuclei is fusion, as in the Sun.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The rods that absorb neutrons in a reactor are the",
+      "options": [
+        {
+          "id": "a",
+          "text": "moderator rods"
+        },
+        {
+          "id": "b",
+          "text": "fuel rods"
+        },
+        {
+          "id": "c",
+          "text": "control rods"
+        },
+        {
+          "id": "d",
+          "text": "coolant tubes"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The moderator slows neutrons. It does not remove them.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Thermal pollution of a river harms fish mainly because warm water",
+      "options": [
+        {
+          "id": "a",
+          "text": "is acidic"
+        },
+        {
+          "id": "b",
+          "text": "holds less dissolved oxygen"
+        },
+        {
+          "id": "c",
+          "text": "is more salty"
+        },
+        {
+          "id": "d",
+          "text": "blocks light"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Power stations return cooling water at a higher temperature.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Tides are caused mainly by",
+      "options": [
+        {
+          "id": "a",
+          "text": "the gravity of the Moon"
+        },
+        {
+          "id": "b",
+          "text": "the heat of the Sun"
+        },
+        {
+          "id": "c",
+          "text": "wind"
+        },
+        {
+          "id": "d",
+          "text": "earthquakes"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The Sun's gravity adds a smaller part.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Burning biofuel is called nearly carbon-neutral because",
+      "options": [
+        {
+          "id": "a",
+          "text": "the plant took in that carbon dioxide while growing"
+        },
+        {
+          "id": "b",
+          "text": "it gives no carbon dioxide"
+        },
+        {
+          "id": "c",
+          "text": "it gives no heat"
+        },
+        {
+          "id": "d",
+          "text": "its smoke has no soot"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Fuel used in farming and transport still adds some.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Acid rain is caused mainly by",
+      "options": [
+        {
+          "id": "a",
+          "text": "ozone"
+        },
+        {
+          "id": "b",
+          "text": "sulphur dioxide and nitrogen oxides"
+        },
+        {
+          "id": "c",
+          "text": "methane"
+        },
+        {
+          "id": "d",
+          "text": "carbon monoxide"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "They come from coal, oil and hot engines and form strong acids in cloud water.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "bio102",
+  "department_slugs": [
+    "*"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Viruses are not usually counted as living cells because they",
+      "options": [
+        {
+          "id": "a",
+          "text": "have no genetic material"
+        },
+        {
+          "id": "b",
+          "text": "contain ribosomes"
+        },
+        {
+          "id": "c",
+          "text": "are too large"
+        },
+        {
+          "id": "d",
+          "text": "reproduce only inside a host cell"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "They hold DNA or RNA in a protein coat.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The cell wall of fungi is made mainly of",
+      "options": [
+        {
+          "id": "a",
+          "text": "chitin"
+        },
+        {
+          "id": "b",
+          "text": "peptidoglycan"
+        },
+        {
+          "id": "c",
+          "text": "cellulose"
+        },
+        {
+          "id": "d",
+          "text": "lignin"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Peptidoglycan is in bacteria and cellulose in plants.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Mosses need water for fertilisation because",
+      "options": [
+        {
+          "id": "a",
+          "text": "their spores are too heavy"
+        },
+        {
+          "id": "b",
+          "text": "their sperm swim to the egg"
+        },
+        {
+          "id": "c",
+          "text": "they have no chlorophyll"
+        },
+        {
+          "id": "d",
+          "text": "their seeds must float"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Seed plants escaped this need with pollen.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Vascular tissue is absent in",
+      "options": [
+        {
+          "id": "a",
+          "text": "maize"
+        },
+        {
+          "id": "b",
+          "text": "mosses"
+        },
+        {
+          "id": "c",
+          "text": "pines"
+        },
+        {
+          "id": "d",
+          "text": "ferns"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "This is one reason why mosses stay small.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "A flower with parts in threes and leaves with parallel veins belongs to a",
+      "options": [
+        {
+          "id": "a",
+          "text": "fern"
+        },
+        {
+          "id": "b",
+          "text": "monocotyledon"
+        },
+        {
+          "id": "c",
+          "text": "gymnosperm"
+        },
+        {
+          "id": "d",
+          "text": "dicotyledon"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Maize, rice and oil palm are examples.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Water moves up tall plants mainly because of",
+      "options": [
+        {
+          "id": "a",
+          "text": "root hair growth"
+        },
+        {
+          "id": "b",
+          "text": "active transport in the xylem"
+        },
+        {
+          "id": "c",
+          "text": "phloem loading"
+        },
+        {
+          "id": "d",
+          "text": "transpiration pull"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Water columns hold together by cohesion as leaves lose vapour.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The light-dependent reactions of photosynthesis take place in the",
+      "options": [
+        {
+          "id": "a",
+          "text": "mitochondria"
+        },
+        {
+          "id": "b",
+          "text": "cytoplasm"
+        },
+        {
+          "id": "c",
+          "text": "stroma"
+        },
+        {
+          "id": "d",
+          "text": "thylakoid membranes"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "They make ATP, NADPH and oxygen. The stroma holds the Calvin cycle.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "An animal with jointed legs and a hard outer skeleton is",
+      "options": [
+        {
+          "id": "a",
+          "text": "an arthropod"
+        },
+        {
+          "id": "b",
+          "text": "an echinoderm"
+        },
+        {
+          "id": "c",
+          "text": "a mollusc"
+        },
+        {
+          "id": "d",
+          "text": "an annelid"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Insects, spiders and crabs are examples.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Which vertebrates have a heart with four full chambers?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Fishes and mammals"
+        },
+        {
+          "id": "b",
+          "text": "Amphibians and birds"
+        },
+        {
+          "id": "c",
+          "text": "Birds and mammals"
+        },
+        {
+          "id": "d",
+          "text": "Fishes and amphibians"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Fresh and used blood do not mix, which supports a warm, active body.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The part of the human nephron where most water and salt are taken back is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "ureter"
+        },
+        {
+          "id": "b",
+          "text": "Bowman's capsule"
+        },
+        {
+          "id": "c",
+          "text": "proximal convoluted tubule"
+        },
+        {
+          "id": "d",
+          "text": "collecting duct"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "About two thirds is taken back there.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Insulin lowers blood glucose mainly by",
+      "options": [
+        {
+          "id": "a",
+          "text": "making cells take it up and store it as glycogen"
+        },
+        {
+          "id": "b",
+          "text": "raising glucagon"
+        },
+        {
+          "id": "c",
+          "text": "stopping digestion"
+        },
+        {
+          "id": "d",
+          "text": "breaking down glycogen"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Glucagon does the opposite between meals.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The gap between two nerve cells is crossed by",
+      "options": [
+        {
+          "id": "a",
+          "text": "the action potential itself"
+        },
+        {
+          "id": "b",
+          "text": "blood"
+        },
+        {
+          "id": "c",
+          "text": "chemical messengers"
+        },
+        {
+          "id": "d",
+          "text": "myelin"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Vesicles release a transmitter that binds to the next cell.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}

@@ -924,7 +924,8 @@
     }
    ],
    "shared_with": [
-    "cybersecurity"
+    "cybersecurity",
+    "medical-physics"
    ],
    "general_name": "Introduction to Programming I",
    "summary": "Variables, control structures, functions, arrays and structured programming in a high-level language.",
@@ -1427,7 +1428,9 @@
      "source": "computing.ui.edu.ng"
     }
    ],
-   "shared_with": [],
+   "shared_with": [
+    "medical-physics"
+   ],
    "general_name": "Elementary Differential Equations",
    "summary": "First- and second-order ordinary differential equations and Laplace transforms.",
    "psychometric": [

@@ -1,0 +1,431 @@
+# Statistical and Thermal Physics|Counting arrangements to get temperature and entropy|solid state, MRI signal|ccmasp
+S Nature goes to the state that can happen in the most ways.
+## Entropy
+f S = k\ln W, \qquad dS = \frac{dQ_{\text{rev}}}{T}
+l The entropy of an isolated system never falls.
+## Boltzmann factor
+f \frac{N_2}{N_1} = e^{-(E_2 - E_1)/kT}
+l Two states apart by kT hold particles in the ratio 0.37 to 1.
+l For protons at 1.5 T and 310 K the two spin states differ by only about 10 in a million. This small excess gives the whole MRI signal.
+## Partition function
+f Z = \sum_i e^{-E_i/kT}, \qquad F = -kT\ln Z
+f \bar E = -\frac{\partial \ln Z}{\partial\beta}, \qquad \beta = \frac1{kT}
+## Three kinds of statistics
+t Name|Particles|Mean number in a state
+r Maxwell-Boltzmann|distinct, thin gas|e^−(E−μ)/kT
+r Fermi-Dirac|electrons, protons|1/(e^(E−μ)/kT + 1)
+r Bose-Einstein|photons, helium-4|1/(e^(E−μ)/kT − 1)
+## Radiation from hot bodies
+f P = \sigma A T^4, \qquad \lambda_{\max}T = 2.9\times10^{-3}\ \text{m K}
+l Skin at 310 K is brightest near 9.4 μm, where thermal cameras work.
+## Bose-Einstein condensation
+l Below a critical temperature a large share of bosons falls into the lowest state.
+## Questions
+q One mole of ideal gas expands freely to twice its volume. Find the change in entropy.
+a R ln 2 = 5.8 J/K.
+q Why do electrons add little to the heat capacity of a metal?
+a Only those within about kT of the Fermi energy can take up heat.
+E 20|Define the partition function and use it to find the mean energy and heat capacity of a system with two levels, 0 and ε.
++ 3|Definition|Z = Σ e^(−E/kT), taken over all states. It measures how many states are open at temperature T.
++ 3|For two levels|Z = 1 + e^(−ε/kT).
++ 5|Mean energy|Ē = −∂ln Z/∂β = ε/(e^(ε/kT) + 1). It is 0 at low T and tends to ε/2 at high T.
++ 4|Heat capacity|C = dĒ/dT = k(ε/kT)² e^(ε/kT)/(e^(ε/kT) + 1)².
++ 3|Shape|C is small at both ends and has a peak near kT = 0.42ε. This is the Schottky anomaly.
++ 2|Physical case|Protons in a magnetic field are such a system, and their small excess in the lower level gives the MRI signal.
+# Introduction to Special Theory of Relativity|Space and time measured by moving observers|nuclear physics, particle therapy|ccmasp
+S Keep the speed of light the same for everybody, and clocks and rods must change.
+## Why it was needed
+l Michelson and Morley looked for the Earth's motion through an ether in 1887 and found none.
+## The two postulates
+l The laws of physics are the same in every inertial frame.
+l The speed of light in empty space is the same for every observer.
+## Lorentz transformation
+f x' = \gamma(x - vt), \qquad t' = \gamma\left(t - \frac{vx}{c^2}\right), \qquad \gamma = \frac1{\sqrt{1 - v^2/c^2}}
+## What follows
+t Effect|Formula|At 0.8c
+r Moving clocks run slow|t = γt₀|3 s becomes 5 s
+r Moving rods are shorter|L = L₀/γ|10 m becomes 6 m
+r Speeds do not simply add|u = (u′ + v)/(1 + u′v/c²)|0.8c with 0.8c gives 0.976c
+s Events at one time in one frame are in general not at one time in another.
+## Energy and momentum
+f E = \gamma mc^2, \qquad K = (\gamma - 1)mc^2, \qquad E^2 = p^2c^2 + m^2c^4
+l A therapy proton of 200 MeV has γ = 1.21 and a speed of 0.57c. An electron of 6 MeV has γ = 12.7 and moves at 0.997c.
+## Four-vectors
+l (ct, x, y, z) and (E/c, p) change by the same rule. Their lengths are the same for all.
+f s^2 = c^2t^2 - x^2 - y^2 - z^2
+## Questions
+q A muon lives 2.2 μs at rest. How long does it live at γ = 10?
+a 22 μs, so it can cross several kilometres of air.
+q Find the energy set free when 1 g of matter vanishes.
+a mc² = 10⁻³ × 9 × 10¹⁶ = 9 × 10¹³ J.
+E 20|State the postulates of special relativity, derive time dilation with a light clock, and give one piece of evidence.
++ 3|Postulates|The laws of physics are the same in all inertial frames. The speed of light in empty space is the same for all observers.
++ 3|Light clock at rest|Light goes between two mirrors a distance d apart and back. The time between ticks is t₀ = 2d/c.
++ 6|Moving clock|Seen from the ground the clock moves v t/2 sideways while light goes up, so the path is longer: (ct/2)² = d² + (vt/2)². With d = ct₀/2, t²(c² − v²) = c²t₀².
++ 3|Result|t = t₀/√(1 − v²/c²) = γt₀. The moving clock is seen to run slow.
++ 3|Evidence|Muons made at about 10 km live 2.2 μs, enough for 660 m. Many reach the ground, as their life is stretched by γ.
++ 2|Everyday limit|At v much less than c, γ is almost 1. At 300 m/s it differs from 1 by only 5 parts in 10¹³.
+# Medical Physics Practical|Testing the machines before they meet a patient|imaging, dosimetry|ccmasp
+S Measure, compare with the limit, write it down, act.
+## X-ray tube tests
+t Test|Tool|Looks for
+r kV|kV meter|true tube voltage
+r Output|ionisation chamber|mGy for each mAs, and its steadiness
+r Half-value layer|aluminium sheets|enough filtration
+r Light and beam|markers on the cassette|the two edges agree
+f I = I_0 e^{-\mu x}, \qquad \text{HVL} = \frac{0.693}{\mu}
+l 8.0 mGy open and 4.0 mGy behind 3.0 mm of aluminium: the half-value layer is 3.0 mm.
+## Air chamber correction
+f k_{TP} = \frac{273.2 + T}{293.2}\times\frac{101.3}{P}
+l T in °C and P in kPa. At 30 °C and 100.0 kPa the factor is 1.048.
+## Ultrasound
+l A phantom has wires at known depths and shows the error in distance. Depth = ct/2, with c = 1540 m/s.
+## MRI
+s The magnet is always on. Check for pacemakers, clips and loose steel before anyone enters.
+l A phantom shows signal-to-noise ratio, evenness and straightness of lines.
+## Radiation measurement
+f \dot D = \frac{\Gamma A}{d^2}
+l From 1 m to 2 m the dose rate falls to one quarter.
+## Report
+l Date, machine, serial number, meter and its certificate, settings, readings, limit, result, name.
+n note|Limits differ between countries and are revised. Use those of the Nigerian Nuclear Regulatory Authority and of the maker.
+## Questions
+q An echo comes after 65 μs. How deep is the reflector?
+a 1540 × 65 × 10⁻⁶/2 = 5.0 cm.
+q Three half-value layers are put in a beam. What part gets through?
+a 1/8.
+E 20|Describe how you would measure the half-value layer of a diagnostic X-ray beam and explain what the result shows.
++ 3|Definition|It is the thickness of a stated material, here aluminium, that reduces the air kerma of the beam to one half.
++ 4|Set-up|A chamber is placed on the axis well away from scattering surfaces. The beam is narrowed to just cover it. Sheets of pure aluminium are placed midway between tube and chamber.
++ 4|Readings|At fixed kV and mAs, the open reading is taken three times. Sheets are added in steps of 0.5 or 1 mm until the reading is below half. The open reading is repeated at the end.
++ 4|Graph and value|The logarithm of the reading is plotted against thickness, and the half-value is read off. For example, 8.0 mGy falls to 4.0 mGy at 3.0 mm.
++ 3|Meaning|A low value means too little filtration, so soft X-rays that never reach the image give dose to the skin. A high value may show an old tube or too much filtration.
++ 2|Action|The value is compared with the limit for that kV. If it fails, the unit is taken out of use until filtration is corrected and tested again.
+# Medical Imaging|Five ways to see inside the body|diagnosis, radiotherapy planning|ccmasp
+S Each machine maps one property: attenuation, tracer, echo or water signal.
+## What each one maps
+t Method|Maps|Radiation
+r Radiograph and CT|attenuation of X-rays|ionising
+r SPECT and PET|where a tracer goes|ionising
+r Ultrasound|change of acoustic impedance|none
+r MRI|water and its surroundings|none
+## CT
+f \text{HU} = 1000\,\frac{\mu - \mu_w}{\mu_w}
+l Air −1000, fat about −100, water 0, soft tissue 20 to 70, dense bone 1000 and above.
+l Many views are filtered and then projected back. Newer machines also use iterative methods.
+## Emission tomography
+l SPECT uses gamma cameras, often with Tc-99m at 140 keV. PET finds two 511 keV photons that leave in opposite directions.
+## Ultrasound
+f R = \left(\frac{Z_2 - Z_1}{Z_2 + Z_1}\right)^2
+l High frequency gives finer detail and less depth.
+## MRI
+f f = 42.58\,\text{MHz/T}\times B
+t Picture|TR and TE|Free fluid
+r T1-weighted|both short|dark
+r T2-weighted|both long|bright
+l Spin echo uses a 90° pulse and then a 180° pulse. Gradients tell where a signal comes from.
+## Volumes for treatment
+l GTV: tumour that can be seen. CTV: plus spread that cannot be seen. PTV: plus a margin for movement and set-up.
+## Questions
+q Why is gel used in ultrasound?
+a Between air and skin almost all the sound is reflected. Gel removes the air.
+q A PET image uses no lead collimator between patient and detector. How is direction known?
+a Two detectors fire together, and the source lies on the line that joins them.
+E 25|Compare computed tomography, magnetic resonance imaging and ultrasound under physical principle, contrast, resolution, safety and use.
++ 5|Principle|CT measures the attenuation of X-rays from many angles and computes a map. MRI measures radio signals from protons in a strong field. Ultrasound sends MHz sound and times the echoes.
++ 5|Contrast|CT contrast follows electron density and atomic number, so bone and air stand out. MRI contrast follows water content, T1 and T2, so soft tissues separate well. Ultrasound shows changes of acoustic impedance and shows flow by the Doppler shift.
++ 5|Resolution|CT gives about 0.5 mm. MRI gives about 1 mm, or finer with more time. Ultrasound gives 0.2 to 1 mm along the beam, finer at high frequency, but with less depth.
++ 5|Safety|CT gives ionising dose, so each scan must be justified. MRI gives none, but the field pulls steel and may stop pacemakers. Ultrasound has no known harm at diagnostic levels if heating is limited.
++ 5|Use|CT is first for injury, lungs and bone, and is fast. MRI is first for brain, cord and joints. Ultrasound is first in pregnancy, for gallstones and for the heart, and is cheap and can be carried.
+# Quantum Mechanics I|States, operators and approximate answers|atomic physics, MRI|ccmasp
+S A state is a vector, a measurement is an operator, and the results are its eigenvalues.
+## States
+f |\psi\rangle = \sum_n c_n|n\rangle, \qquad P_n = |c_n|^2
+l For (3|a⟩ + 4i|b⟩)/5 the chances are 0.36 and 0.64.
+## Operators
+f \langle A\rangle = \langle\psi|\hat A|\psi\rangle, \qquad \Delta A\,\Delta B \ge \tfrac12|\langle[\hat A,\hat B]\rangle|
+s Two quantities can be sharp together only if their operators commute.
+## Angular momentum
+f [\hat L_x,\hat L_y] = i\hbar\hat L_z, \qquad L^2 = l(l+1)\hbar^2, \qquad L_z = m\hbar
+## Spin one half
+f \hat S = \frac\hbar2\boldsymbol\sigma, \qquad \sigma_z = \begin{pmatrix}1&0\\0&-1\end{pmatrix}
+l Two spins join to a total of 0 (one state) or 1 (three states).
+## Oscillator by ladder operators
+f \hat a|n\rangle = \sqrt n\,|n-1\rangle, \qquad \hat a^\dagger|n\rangle = \sqrt{n+1}\,|n+1\rangle, \qquad E_n = \left(n+\tfrac12\right)\hbar\omega
+## Approximate methods
+f E_n^{(1)} = \langle n|H'|n\rangle, \qquad E_n^{(2)} = \sum_{k\ne n}\frac{|\langle k|H'|n\rangle|^2}{E_n - E_k}
+l The variational method gives an energy that is never below the true ground state.
+## Hydrogen in detail
+t Effect|Cause
+r Fine structure|spin-orbit coupling and relativity
+r Zeeman|a magnetic field
+r Stark|an electric field
+## Questions
+q Find the first-order shift of a box state n under a small constant potential V₀.
+a V₀ for every n. The spacing does not change.
+q In 2 T, by how much do the two spin states of a free electron differ? (μ_B = 5.79 × 10⁻⁵ eV/T, g = 2)
+a gμ_B B = 2.3 × 10⁻⁴ eV.
+E 20|Set out first-order perturbation theory for a state with no degeneracy and use it to find the shift of the oscillator ground state by H′ = λx⁴.
++ 3|Setting up|H = H₀ + H′, where H₀ψₙ = Eₙψₙ is solved and H′ is small. The energy and state are expanded in powers of H′.
++ 4|First order in energy|Matching terms of first order and taking the product with the state n gives E_n⁽¹⁾ = the average of H′ in state n, ∫ψₙ* H′ ψₙ dx.
++ 3|First order in state|The state gains parts of others: c_k = (∫ψ_k* H′ ψₙ dx)/(Eₙ − E_k). It is valid when these are much less than one.
++ 5|Integral|For the ground state the probability density is a Gaussian with ⟨x²⟩ = ħ/2mω. For a Gaussian ⟨x⁴⟩ = 3⟨x²⟩² = 3ħ²/4m²ω².
++ 3|Shift|ΔE = 3λħ²/4m²ω².
++ 2|Validity|It holds when ΔE is much less than ħω, the spacing of the levels.
+# Mathematical Methods in Physics I|The tools behind fields, waves and images|electromagnetism, image reconstruction|ccmasp
+S Most problems become easy in the right set of axes, whether they are vectors or functions.
+## Vector calculus
+f \nabla f, \qquad \nabla\cdot\mathbf F, \qquad \nabla\times\mathbf F
+f \oint \mathbf F\cdot d\mathbf S = \int \nabla\cdot\mathbf F\,dV, \qquad \oint\mathbf F\cdot d\mathbf l = \int(\nabla\times\mathbf F)\cdot d\mathbf S
+s curl grad = 0 and div curl = 0, always.
+## Linear algebra
+f \det(A - \lambda I) = 0
+l [[2, 1], [1, 2]] has eigenvalues 3 and 1, with eigenvectors along (1, 1) and (1, −1).
+l A Hermitian matrix has real eigenvalues, and its eigenvectors are at right angles.
+## Functions as vectors
+f \langle f|g\rangle = \int f^*g\,dx
+## Special functions
+t Function|Where it appears
+r Legendre Pₙ|spheres, multipoles
+r Bessel Jₙ|cylinders, drums, waveguides
+r Hermite Hₙ|quantum oscillator
+r Gamma|Γ(n) = (n − 1)!
+## Fourier
+f f(x) = \frac{a_0}2 + \sum\left(a_n\cos nx + b_n\sin nx\right), \qquad F(k) = \int f(x)e^{-ikx}dx
+l Even functions have cosines only and odd functions sines only. A short pulse has a wide spectrum.
+l An MRI scanner measures the Fourier transform of the slice. The picture comes by the inverse transform.
+## Laplace
+f \mathcal L\{f'\} = sF(s) - f(0)
+l It turns a differential equation into algebra and takes in the starting values.
+## Questions
+q Solve y′ + 2y = 0 with y(0) = 3 by Laplace transform.
+a sY − 3 + 2Y = 0, Y = 3/(s + 2), y = 3e⁻²ᵗ.
+q Find the flux of F = (x, y, z) out of a sphere of radius R.
+a div F = 3, so 3 × 4πR³/3 = 4πR³.
+E 20|Find the Fourier series of the square wave f(x) = 1 for 0 < x < π and −1 for −π < x < 0, and discuss its convergence.
++ 3|Symmetry|f is odd, so a₀ and every aₙ are zero. Only sine terms are left.
++ 5|Coefficients|bₙ = (2/π)∫₀^π sin nx dx = (2/nπ)(1 − cos nπ). This is 4/nπ for odd n and 0 for even n.
++ 3|Series|f(x) = (4/π)(sin x + sin 3x/3 + sin 5x/5 + …).
++ 3|At a jump|At x = 0 the sum is 0, the mean of the two sides.
++ 3|Gibbs effect|Near the jump any finite sum goes too far by about 9% of the whole step, however many terms are used. In MRI this shows as rings near sharp edges.
++ 3|Use|Putting x = π/2 gives π/4 = 1 − 1/3 + 1/5 − 1/7 + …
+# Industrial Training|Six months in a hospital or industry, and how it is marked|professional practice|ccmasp
+S The placement is a course: log every day, ask why, and write it up.
+## Before you go
+l Collect the letter from the SIWES unit, get a place accepted, and open the logbook.
+l Good places: radiotherapy and radiology departments, nuclear medicine units, the regulator, instrument makers and research centres.
+n note|The national table gives 24 weeks and 6 units. Dates, forms and the marks for each part are set by your university and the ITF.
+## In the unit
+t Section|See and record
+r Diagnostic X-ray|quality tests, exposure charts
+r CT and MRI|phantom tests, safety screening
+r Radiotherapy|morning checks, planning, calibration
+r Nuclear medicine|generator, dose calibrator, waste
+r Protection|badges, surveys, signs
+## The logbook
+l Each day: date, task, instrument, reading, what was learned. Your supervisor signs each week.
+s Never write a patient's name or number in a logbook or report.
+## Safety
+l Wear your badge. Do not enter a controlled area alone. Report any spill or fault at once.
+## Report and seminar
+l Title page, thanks, summary, the place and its structure, work done, one problem studied in depth, conclusion, references.
+## Questions
+q What makes a weak report strong?
+a One question studied in depth with your own readings and a graph, not a list of machines.
+q A supervisor asks you to expose a patient alone. What do you do?
+a Decline politely. A student works only under a qualified person who is present. Report it if it is repeated.
+E 15|Write a plan for a 24-week placement in the radiotherapy and radiology departments of a teaching hospital.
++ 3|Aim|To learn how radiation equipment is tested, how treatment is planned and how staff and patients are protected.
++ 4|Timetable|Weeks 1 to 2 introduction and safety; 3 to 8 diagnostic X-ray and CT; 9 to 12 MRI, ultrasound and nuclear medicine; 13 to 20 radiotherapy; 21 to 24 project and report.
++ 3|Records|A daily logbook signed each week, readings kept in tables, and no patient names.
++ 3|Project|One question, for example whether the output of one X-ray unit stays steady over six weeks, with readings, a graph and the limit.
++ 2|Assessment|Visits by the supervisor, the employer's form, the written report and a seminar.
+# Biophysics I|Membranes, nerve signals and molecules by physics|physiology, radiobiology|ccmasp
+S A living cell is a salt solution in a thin insulating bag with pumps in its wall.
+## The membrane
+l A double layer of lipid about 5 to 8 nm thick, with proteins in it. It acts as a capacitor of 1 μF for each cm².
+f E = \frac{0.07\ \text{V}}{7\times10^{-9}\ \text{m}} = 10^7\ \text{V/m}
+## Transport
+t Way|Energy|Example
+r Diffusion|none|oxygen
+r Channel or carrier|none|potassium, glucose
+r Pump|ATP|3 Na⁺ out, 2 K⁺ in
+f J = P(c_1 - c_2), \qquad x^2 \approx 2Dt
+## Resting potential
+f E_{ion} = 61.5\ \text{mV}\,\log_{10}\frac{c_{out}}{c_{in}}\quad(37\,^\circ\text{C, charge }+1)
+l Potassium 5 mM out and 140 mM in: −89 mV. Sodium 145 out and 12 in: +67 mV. The cell rests near −70 mV.
+## Action potential
+l Sodium channels open and the inside goes positive. Then potassium leaves and brings it back.
+s It is all or none, and myelin makes it jump from node to node.
+## Enzymes
+f v = \frac{V_{\max}[S]}{K_m + [S]}
+## Radiation and molecules
+l Direct effect: DNA itself is ionised. Indirect effect: OH radicals from water do the damage, about two thirds of it for X-rays.
+l Energy can pass between dye molecules 1 to 10 nm apart, with a rate that falls as 1/r⁶.
+## Questions
+q How long does a small molecule (D = 10⁻⁹ m²/s) take to diffuse 10 μm, and 1 cm?
+a 10⁻¹⁰/(2 × 10⁻⁹) = 0.05 s, and 5 × 10⁴ s, about 14 hours.
+q At [S] = 3Kₘ, what part of Vmax is reached?
+a Three quarters.
+E 20|Explain the origin of the resting potential and describe the action potential of a nerve fibre.
++ 4|Unequal ions|The pump keeps potassium high inside and sodium high outside. It moves 3 Na⁺ out and 2 K⁺ in for each ATP.
++ 4|Resting potential|At rest the membrane lets potassium through far more easily than sodium. Potassium leaks out until the inside is negative enough to hold it, so the value of about −70 mV lies near E_K = −89 mV.
++ 4|Rising phase|A stimulus past the threshold, about −55 mV, opens sodium channels. Sodium rushes in, more channels open, and the inside reaches about +30 mV.
++ 4|Falling phase|Sodium channels close and potassium channels open. Potassium leaves and the inside becomes negative again, for a short time below rest.
++ 4|Travel along the fibre|Local currents bring the next part to threshold. The refractory period stops it going back. With myelin it jumps between nodes, at up to about 100 m/s.
+# Atomic and Molecular Spectroscopy|Reading atoms and molecules from their lines|NMR, X-ray analysis|ccmasp
+S Each kind of motion has its own energy step and so its own part of the spectrum.
+## The scale
+t Motion|Region|Step
+r Nuclear spin in a magnet|radio|10⁻⁷ eV
+r Rotation|microwave|10⁻⁴ to 10⁻³ eV
+r Vibration|infrared|0.05 to 0.5 eV
+r Outer electrons|visible, ultraviolet|1 to 10 eV
+r Inner electrons|X-ray|keV
+## Atoms
+f \frac1\lambda = R\left(\frac1{n_1^2} - \frac1{n_2^2}\right), \qquad \Delta l = \pm1
+l A term is written ²ˢ⁺¹L_J. ³P₂ has S = 1, L = 1, J = 2.
+f \Delta E = g_J\,\mu_B\,B\,m_J
+## Diatomic molecules
+f E_J = BJ(J+1), \qquad E_v = \left(v+\tfrac12\right)h\nu, \qquad \nu = \frac1{2\pi}\sqrt{\frac k\mu}
+l Rotation lines are 2B apart, and B gives the bond length.
+l N₂ and O₂ have no dipole and show no pure rotation lines. Raman scattering shows them.
+## X-ray diffraction
+f n\lambda = 2d\sin\theta
+l With 0.154 nm and θ = 22.6°, d = 0.200 nm.
+## Resonance methods
+t Method|Feels|Tells
+r NMR|nuclear spin|chemical groups; MRI
+r ESR|unpaired electrons|free radicals, dose in tooth enamel
+r Mössbauer|nuclear levels without recoil|state of iron
+## Solids
+l In a crystal the levels join into bands. The gap between them makes a metal, semiconductor or insulator.
+## Questions
+q Lines of HCl are 20.8 cm⁻¹ apart. Find B.
+a 10.4 cm⁻¹.
+q Why does ESR work in bone after an accident with radiation?
+a Free radicals stay trapped in the mineral, and their number is in proportion to dose.
+E 20|Explain the rotational and vibrational spectra of a diatomic molecule and show what can be learned from them.
++ 4|Rotation|A stiff rotor has E_J = BJ(J + 1), with B = ħ²/2I. With ΔJ = +1, absorption lines lie at 2B(J + 1), evenly spaced by 2B.
++ 3|Bond length|B gives I = μr², and so r. For HCl a spacing of 20.8 cm⁻¹ gives r of about 0.13 nm.
++ 4|Vibration|Near its lowest point the bond acts as a spring: E_v = (v + ½)hν with ν = (1/2π)√(k/μ). The main line, Δv = 1, lies in the infrared and gives the stiffness k.
++ 3|Anharmonic bond|A real bond breaks when stretched far. The levels come closer together with v, and weak overtones appear.
++ 3|Joined spectrum|Each vibration line is split into P and R branches, because J changes by −1 or +1 at the same time.
++ 3|Rule for absorption|Pure rotation needs a permanent dipole. Vibration needs a dipole that changes. N₂ has neither and is studied by Raman scattering.
+# Medical Nuclear Physics|Radionuclides from the reactor to the patient|nuclear medicine, protection|ccmasp
+S Choose the nuclide for its half-life, its radiation and where the body sends it.
+## Making radionuclides
+t Source|Method|Examples
+r Reactor|neutrons, fission|Mo-99, I-131, Lu-177
+r Cyclotron|protons|F-18, C-11
+r Generator|decay of a parent|Tc-99m from Mo-99
+## Decay in the body
+f A = A_0 e^{-\lambda t}, \qquad \frac1{T_{eff}} = \frac1{T_{phys}} + \frac1{T_{biol}}
+l 6 h physical and 3 h biological give 2 h effective.
+## For pictures or for treatment
+l Pictures need photons of 100 to 511 keV and little else. Treatment needs beta or alpha particles that stop within a short distance.
+## Interactions
+t Radiation|Main way|Shield
+r Alpha|dense ionisation, short range|paper
+r Beta|ionisation, some braking X-rays|plastic first
+r Photon|photoelectric, Compton, pair|lead, concrete
+r Neutron|collisions with nuclei|water, then boron
+l Pair production needs more than 1.022 MeV.
+## Dosimeters
+t Kind|How read|Note
+r Film|darkening|lasting record
+r TLD|light on heating|small, used again
+r OSL|light on laser light|can be read again
+## Protection
+s Justify, optimise, limit. Then time, distance, shielding.
+n note|The international limit for workers is 20 mSv a year averaged over 5 years, and for the public 1 mSv. Check the current Nigerian regulations.
+## Questions
+q A vial holds 800 MBq of Tc-99m at 8 a.m. What is left at 8 p.m.?
+a Two half-lives: 200 MBq.
+q Why is plastic, not lead, placed next to a strong beta source?
+a Braking X-rays grow with atomic number. Plastic stops the betas with few of them, and lead outside stops the rest.
+E 20|Describe the molybdenum-technetium generator and explain why technetium-99m is the most used radionuclide in diagnosis.
++ 4|Build|Molybdenum-99, half-life 66 h, is held on a column of alumina in a lead shield. It decays to technetium-99m.
++ 4|Elution|Sterile saline is drawn through the column. It washes out technetium as pertechnetate and leaves the molybdenum behind.
++ 4|Growth|After elution technetium builds up again, to half of its limit in 6 h and near its greatest value in about 23 h. A generator is thus used each day for about a week.
++ 5|Why technetium|Its 6 h half-life is long enough for a study and short enough for a low dose. Its 140 keV photon leaves the body and suits the gamma camera, and it gives almost no beta. It joins many molecules, for bone, heart, kidney and more.
++ 3|Checks|The eluate is tested for molybdenum that came through, for aluminium and for its activity in a dose calibrator before any use.
+# Applications Software and Programming for Medical Physics|Working on scans with free tools and short scripts|imaging, treatment planning|ccmasp
+S A scan is an array of numbers. A program that reads it right can measure anything in it.
+## The file
+l DICOM holds the picture and a header: patient, machine, pixel size, slice position.
+f \text{HU} = \text{stored value}\times\text{slope} + \text{intercept}
+l 1200 with slope 1 and intercept −1024 is 176 HU.
+## Tools
+t Program|For|Cost
+r ImageJ or Fiji|measure and process pictures|free
+r 3D Slicer|outline organs, 3D views, registration|free
+r PCXMC|organ dose from X-ray examinations|licence
+r MATLAB, or GNU Octave|own calculations|licence; Octave is free
+r Planning system|dose in the patient|hospital licence
+## Windowing
+l Level 40 and width 400 shows −160 to 240 HU as greys. For lung use about −600 and 1500.
+## Processing
+t Step|Does
+r Median filter|removes single bad pixels, keeps edges
+r Threshold|splits bone from tissue
+r Registration|lines up CT and MR
+r Segmentation|marks an organ
+## A short script
+l A = dicomread('slice.dcm');
+l H = double(A)*1 - 1024;
+l bone = H > 300;
+l area = sum(bone(:)) * 0.5 * 0.5
+n note|The slope, intercept and pixel size are typed in here to keep it short. A real script reads them from the header with dicominfo.
+## Signals
+s Sample at more than twice the highest frequency, or false low frequencies appear.
+## Before clinical use
+l Test against a measured case, write down version and result, and test again after every update.
+## Questions
+q 5000 pixels are marked, each 0.5 mm × 0.5 mm. Find the area.
+a 1250 mm², or 12.5 cm².
+q What does V20 = 30% mean on a lung plan?
+a 30% of the lung volume gets 20 Gy or more.
+E 20|Describe the steps by which a CT study is used in software to plan radiotherapy, and the checks needed at each step.
++ 3|Import|DICOM files are read in. The name, number, orientation and slice spacing are checked against the request.
++ 4|Hounsfield units to density|The slope and intercept give HU, and a curve measured with a phantom on that scanner turns HU into electron density. The wrong curve gives the wrong dose.
++ 4|Outlining|The doctor draws the GTV and CTV and the physicist or planner adds the PTV margin and organs at risk. MR may be registered to the CT, and the match is checked by eye at bones.
++ 4|Dose calculation|Beams are set and the dose is computed on a grid. A dose-volume histogram shows whether the target is covered and organs are below their limits.
++ 5|Checks|A second person reviews the plan, a separate program checks the monitor units, and the plan is measured in a phantom where needed. The software itself was accepted with test cases and is tested again after updates.
+# Research Project|From one clear question to a defended report|all courses|ccmasp
+S A good project answers one small question with your own data.
+## Choose
+l The question must be answerable with the instruments, time and permission you have.
+t Too wide|Right size
+r Radiation in hospitals|Dose rate at the doors of two X-ray rooms over four weeks
+r Cancer treatment|Daily output of one treatment machine for 30 days
+r MRI|Signal-to-noise ratio against slice thickness in one phantom
+## Permission
+s Work with patients, their files or their pictures needs approval from an ethics committee before the first reading.
+## Plan
+l Title, question, aim, method, number of readings, timetable, cost.
+f n = \left(\frac{1.96\,\sigma}{d}\right)^2
+l To know a mean to ±d with 95% confidence. If σ = 10 and d = 2, n = 97.
+## Data
+l Keep the raw readings. Give each result its error and its unit. Do not leave out a point without saying so.
+## Report
+t Chapter|Holds
+r 1|the question and why it matters
+r 2|what others have found
+r 3|what you did, so that another can repeat it
+r 4|results and what they mean
+r 5|answer, limits, next step
+## Defence
+l Ten slides, one graph that carries the answer, and a clear word on what the work cannot show.
+## Questions
+q Your result does not agree with published values. What do you write?
+a The result as it is, a check of your errors, and possible reasons.
+q What is plagiarism in a literature review?
+a Using another person's words or findings without naming the source.
+E 15|Write a short proposal for a final-year project on radiation safety in a diagnostic X-ray department.
++ 2|Title|Dose rates at occupied points round two diagnostic X-ray rooms of one hospital.
++ 2|Problem|Shielding was planned for a certain workload. If the workload has grown, corridors may get more than planned.
++ 2|Aim|To measure the dose at doors, control panels and waiting areas and compare it with the limits for staff and public.
++ 5|Method|A calibrated survey meter and TLDs are placed at marked points for four weeks, with a phantom for test exposures. Background is subtracted, the weekly workload is noted, and results are scaled to a year.
++ 2|Permission|The hospital and its ethics committee approve. No patient details are recorded.
++ 2|Expected result|A table and plan of the rooms with the yearly dose at each point, and advice for any point above the limit.

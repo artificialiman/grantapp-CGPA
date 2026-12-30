@@ -1,0 +1,425 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "bio101",
+  "department_slugs": [
+    "*"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The organelle that makes most of the ATP in an animal cell is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "Golgi body"
+        },
+        {
+          "id": "b",
+          "text": "ribosome"
+        },
+        {
+          "id": "c",
+          "text": "mitochondrion"
+        },
+        {
+          "id": "d",
+          "text": "lysosome"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Its folded inner membrane holds the electron transport chain.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "A feature of plant cells that is absent from animal cells is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "cell membrane"
+        },
+        {
+          "id": "b",
+          "text": "ribosome"
+        },
+        {
+          "id": "c",
+          "text": "nucleus"
+        },
+        {
+          "id": "d",
+          "text": "cellulose cell wall"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Large permanent vacuoles and chloroplasts are others.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Which cell has no membrane round its genetic material?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Liver cell"
+        },
+        {
+          "id": "b",
+          "text": "Bacterial cell"
+        },
+        {
+          "id": "c",
+          "text": "Leaf cell"
+        },
+        {
+          "id": "d",
+          "text": "Yeast cell"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Bacteria are prokaryotes. Yeast is a eukaryote.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Red blood cells placed in distilled water will",
+      "options": [
+        {
+          "id": "a",
+          "text": "stay the same"
+        },
+        {
+          "id": "b",
+          "text": "divide"
+        },
+        {
+          "id": "c",
+          "text": "swell and burst"
+        },
+        {
+          "id": "d",
+          "text": "shrink"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Water enters by osmosis. In strong salt solution they shrink.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Active transport differs from diffusion because it",
+      "options": [
+        {
+          "id": "a",
+          "text": "works only in plants"
+        },
+        {
+          "id": "b",
+          "text": "needs no membrane protein"
+        },
+        {
+          "id": "c",
+          "text": "moves only water"
+        },
+        {
+          "id": "d",
+          "text": "uses energy to move substances up a gradient"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The sodium-potassium pump moves 3 Na⁺ out and 2 K⁺ in for each ATP.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "A human cell has 46 chromosomes. After meiosis each daughter cell has",
+      "options": [
+        {
+          "id": "a",
+          "text": "92"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "46"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Meiosis halves the number. Mitosis keeps it at 46.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Crossing over takes place in",
+      "options": [
+        {
+          "id": "a",
+          "text": "prophase I of meiosis"
+        },
+        {
+          "id": "b",
+          "text": "interphase"
+        },
+        {
+          "id": "c",
+          "text": "metaphase of mitosis"
+        },
+        {
+          "id": "d",
+          "text": "anaphase II of meiosis"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Paired chromosomes exchange parts, which gives new mixtures of genes.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Two carriers of sickle cell trait (AS × AS) have a child. The chance that the child has SS is",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 in 4"
+        },
+        {
+          "id": "b",
+          "text": "1 in 2"
+        },
+        {
+          "id": "c",
+          "text": "1 in 8"
+        },
+        {
+          "id": "d",
+          "text": "3 in 4"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The cross gives AA : AS : SS = 1 : 2 : 1, for every pregnancy afresh.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "A man of blood group AB cannot be the father of a child of group",
+      "options": [
+        {
+          "id": "a",
+          "text": "B"
+        },
+        {
+          "id": "b",
+          "text": "O"
+        },
+        {
+          "id": "c",
+          "text": "A"
+        },
+        {
+          "id": "d",
+          "text": "AB"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "He gives either A or B to every child.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "In a DNA molecule 30% of the bases are adenine. The percentage of guanine is",
+      "options": [
+        {
+          "id": "a",
+          "text": "40%"
+        },
+        {
+          "id": "b",
+          "text": "30%"
+        },
+        {
+          "id": "c",
+          "text": "70%"
+        },
+        {
+          "id": "d",
+          "text": "20%"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "A = T = 30%, which leaves 40% shared equally by G and C.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The first-named part of a scientific name, as in Homo sapiens, is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "genus"
+        },
+        {
+          "id": "b",
+          "text": "order"
+        },
+        {
+          "id": "c",
+          "text": "family"
+        },
+        {
+          "id": "d",
+          "text": "species"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It takes a capital letter. Both words are set in italics.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "In a food chain, the energy passed from one level to the next is about",
+      "options": [
+        {
+          "id": "a",
+          "text": "1%"
+        },
+        {
+          "id": "b",
+          "text": "50%"
+        },
+        {
+          "id": "c",
+          "text": "10%"
+        },
+        {
+          "id": "d",
+          "text": "90%"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Most is lost as heat, in movement and in waste, so chains are short.",
+      "cognitive_patterns": [
+        "Statistical / Predictive"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q013",
+      "prompt": "Natural selection acts directly on the",
+      "options": [
+        {
+          "id": "a",
+          "text": "phenotype of individuals"
+        },
+        {
+          "id": "b",
+          "text": "genes not expressed"
+        },
+        {
+          "id": "c",
+          "text": "whole ecosystem"
+        },
+        {
+          "id": "d",
+          "text": "habits learned in life"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Those with helpful features leave more young, so their genes become more common.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 3,
+      "status": "approved"
+    }
+  ]
+}

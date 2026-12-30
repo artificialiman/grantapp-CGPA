@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "science",
+  "course_slug": "phy401",
+  "department_slugs": [
+    "medical-physics"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "In Dirac notation ⟨φ|ψ⟩ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "an operator"
+        },
+        {
+          "id": "b",
+          "text": "a state vector"
+        },
+        {
+          "id": "c",
+          "text": "a matrix"
+        },
+        {
+          "id": "d",
+          "text": "a complex number"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Its squared modulus is a probability.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The commutator [Lₓ, L_y] equals",
+      "options": [
+        {
+          "id": "a",
+          "text": "ħL_z²"
+        },
+        {
+          "id": "b",
+          "text": "iħL_z"
+        },
+        {
+          "id": "c",
+          "text": "−iħL²"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "So two parts of angular momentum cannot both be sharp, but L² and L_z can.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The size of the spin angular momentum of an electron is",
+      "options": [
+        {
+          "id": "a",
+          "text": "ħ"
+        },
+        {
+          "id": "b",
+          "text": "ħ/2"
+        },
+        {
+          "id": "c",
+          "text": "(√3/2)ħ"
+        },
+        {
+          "id": "d",
+          "text": "2ħ"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "√(s(s + 1)) ħ with s = ½. Its part along z is ±ħ/2.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The square of any Pauli matrix is",
+      "options": [
+        {
+          "id": "a",
+          "text": "zero"
+        },
+        {
+          "id": "b",
+          "text": "−1 times itself"
+        },
+        {
+          "id": "c",
+          "text": "itself"
+        },
+        {
+          "id": "d",
+          "text": "the identity matrix"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Its eigenvalues are therefore ±1.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "For the oscillator, the lowering operator a acts on |n⟩ to give",
+      "options": [
+        {
+          "id": "a",
+          "text": "√(n + 1) |n + 1⟩"
+        },
+        {
+          "id": "b",
+          "text": "n|n − 1⟩"
+        },
+        {
+          "id": "c",
+          "text": "√n |n − 1⟩"
+        },
+        {
+          "id": "d",
+          "text": "|n − 1⟩ only"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It gives zero on the ground state.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "First-order perturbation theory gives the energy shift as",
+      "options": [
+        {
+          "id": "a",
+          "text": "the average of the perturbation in the unperturbed state"
+        },
+        {
+          "id": "b",
+          "text": "the square of the perturbation"
+        },
+        {
+          "id": "c",
+          "text": "zero always"
+        },
+        {
+          "id": "d",
+          "text": "the unperturbed energy"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The shift is ⟨n|H′|n⟩, using the state found before H′ was added.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The variational method always gives a ground state energy that is",
+      "options": [
+        {
+          "id": "a",
+          "text": "not below the true one"
+        },
+        {
+          "id": "b",
+          "text": "exact"
+        },
+        {
+          "id": "c",
+          "text": "zero"
+        },
+        {
+          "id": "d",
+          "text": "below the true one"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "A better trial function brings it down towards the true value.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Fine structure in hydrogen comes from",
+      "options": [
+        {
+          "id": "a",
+          "text": "spin-orbit coupling and relativity"
+        },
+        {
+          "id": "b",
+          "text": "an outside electric field"
+        },
+        {
+          "id": "c",
+          "text": "gravity"
+        },
+        {
+          "id": "d",
+          "text": "the size of the nucleus"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It is about α² = 1/18 800 of the main energy.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The splitting of spectral lines in a magnetic field is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "Auger effect"
+        },
+        {
+          "id": "b",
+          "text": "Lamb shift"
+        },
+        {
+          "id": "c",
+          "text": "Stark effect"
+        },
+        {
+          "id": "d",
+          "text": "Zeeman effect"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "In an electric field it is the Stark effect.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The total wave function of two electrons must, when they are exchanged,",
+      "options": [
+        {
+          "id": "a",
+          "text": "become zero always"
+        },
+        {
+          "id": "b",
+          "text": "stay the same"
+        },
+        {
+          "id": "c",
+          "text": "change sign"
+        },
+        {
+          "id": "d",
+          "text": "double"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The Pauli principle follows from this.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Two spin-½ particles can combine to a total spin of",
+      "options": [
+        {
+          "id": "a",
+          "text": "1 only"
+        },
+        {
+          "id": "b",
+          "text": "0 or 1"
+        },
+        {
+          "id": "c",
+          "text": "0, ½ or 1"
+        },
+        {
+          "id": "d",
+          "text": "½ only"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "There is one singlet state and there are three triplet states.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "A state is given by (3|a⟩ + 4i|b⟩)/5. The probability of finding |b⟩ is",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.16"
+        },
+        {
+          "id": "b",
+          "text": "0.64"
+        },
+        {
+          "id": "c",
+          "text": "0.36"
+        },
+        {
+          "id": "d",
+          "text": "0.80"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The probability is the squared size of the coefficient: (4/5)² = 0.64.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}
