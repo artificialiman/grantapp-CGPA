@@ -1,0 +1,23 @@
+/* Engineer Path's own look, laid over style.css by tools/path-app.mjs: lilac ground, brown glass, honey, Archivo. Colours are those of its page. */
+:root{color-scheme:light dark;--bg:#ece6f1;--bg2:#ece6f1;--ink:#1f1624;--soft:#62566b;--line:#cfc4d8;--gold:#7d4d2d;--ok:#2f7d4f;--red:#b23a28;--glass:rgba(84,48,24,.77);--honey:linear-gradient(#f3c979,#dca048)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#17131d;--bg2:#17131d;--ink:#f3ecf4;--soft:#b5a8bd;--line:#382f42;--gold:#f0bd6a;--ok:#5cc489;--red:#e0604a;--glass:rgba(122,76,44,.62)}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#17131d;--bg2:#17131d;--ink:#f3ecf4;--soft:#b5a8bd;--line:#382f42;--gold:#f0bd6a;--ok:#5cc489;--red:#e0604a;--glass:rgba(122,76,44,.62)}:root[data-theme=light]{color-scheme:light}
+body{background:none}html,body{font-variant-numeric:tabular-nums;scrollbar-width:thin;scrollbar-color:var(--line) transparent}:focus-visible{outline-color:currentColor;border-radius:6px}
+#wm{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}#wm svg{position:absolute}#wm .s{width:min(150vw,820px);left:-22%;top:4%;opacity:.06}#wm .m{width:min(74vw,420px);right:-9%;bottom:5%;opacity:.06}
+h1,h2,h3{letter-spacing:-.01em}
+/* list: its page column, headings and chips; each model is a brown piece */
+.home{max-width:1180px;padding:22px 16px 170px}.home h1{font-size:clamp(29px,7.6vw,44px);line-height:1.02;font-weight:760;font-stretch:88%;letter-spacing:-.02em;margin:0}.home .lead{margin:6px 0 10px;max-width:64ch}.home h2{font-size:22px;font-weight:720;margin:26px 0 8px}.home h3{font-size:17px;font-weight:720;color:var(--ink);margin:22px 0 8px}
+.chips{gap:6px;padding:8px 0;position:static;background:none}.chips .pill{min-height:44px;padding:0 13px;font-weight:600;background:var(--bg)}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tile,.view,.sl,.tools{--ink:#fff6ec;--soft:#f0dcc8;--line:rgba(255,236,214,.3);--gold:#f3c979}
+.tile{color:var(--ink);background:linear-gradient(#80502f,#583318);border:1px solid rgba(255,240,222,.55);border-radius:14px;box-shadow:0 4px 7px rgba(40,20,8,.22)}.tile:hover{border-color:#f3c979}.tile img{background:radial-gradient(circle at 50% 42%,#4a2d1a,#2a170c 78%)}.tile b{font-size:17px;font-weight:690;font-stretch:88%;line-height:1.15}.tile small{font-size:14px;margin-top:3px}.tile .n{margin-top:6px;font-weight:620}
+.credit{font-size:14px;max-width:68ch;border:0;padding:0;margin-top:34px}
+/* model: a brown stage on the lilac page */
+.top{border:0;padding-inline:8px 16px}.top h1{font-size:22px;font-weight:720}.pg{font-size:15px}.ib{border-radius:22px}
+.view,.sl{color:var(--ink)}.view{margin:0 10px;border-radius:26px;background:radial-gradient(circle at 50% 42%,#4f301b,#28150b 80%);box-shadow:inset 0 0 0 1px rgba(255,236,214,.16)}
+.tools .ib,.sl,.say.q{background:var(--glass);color:var(--ink);border:0;box-shadow:inset 0 1px 0 rgba(255,240,222,.5),inset 0 0 0 1px rgba(255,236,214,.16);backdrop-filter:blur(16px) saturate(1.7);-webkit-backdrop-filter:blur(16px) saturate(1.7)}@supports not (backdrop-filter:blur(1px)){.tools .ib,.sl,.say.q{background:#5c381f}}
+.tools .ib[aria-pressed=true],.seg [aria-pressed=true],.pill.go,.tag{background:var(--honey);color:#2b1a08}.pill.go{border-color:transparent}.sl{border-radius:24px}.seg button{border-radius:18px;padding:0 .75rem}.say.q{border-radius:20px}.tag{border-radius:14px}
+.lb,.nt,.say b,.say span{text-shadow:0 0 4px #28150b,0 0 3px #28150b}.nt{color:#f0dcc8}
+.strip{border:0;padding:10px}.sys{border-radius:22px;background:var(--bg);padding:.3rem 1rem}.sys[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);box-shadow:none}.sys[aria-pressed=true] small{color:inherit;opacity:.75}
+.hd h2{font-size:22px;font-weight:700}.tabs button{border-bottom-width:3px}.tabs [aria-selected=true]{border-color:var(--ink);font-weight:760}.bd h3{font-weight:720;color:var(--ink)}.pill{border-radius:22px;min-height:44px;font-weight:560}.pill:hover{border-color:var(--ink)}.pill.good{color:#fff}.find{border-radius:22px}
+@media(min-width:900px){.sheet{border:0}.view{margin:0 0 0 10px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

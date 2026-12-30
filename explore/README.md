@@ -21,7 +21,7 @@ tests fail if an item has no part, a part is not taught, or a shape is broken. T
 
 `#engineering`-style links are `#faculty/<id>`; `#<model>` and `#<model>/<system>` open a model.
 
-**Engineer Path** carries the same models: `node tools/path-app.mjs <folder>` writes `models.html` and `models/`, which open with no server and no network. Its page asks for a department with `postMessage({ dept })` and for one step back with `{ back: 1 }`.
+**Engineer Path** carries the same models: `node tools/path-app.mjs <folder>` writes `models.html` and `models/`, which open with no server and no network. It wears that app's look: `src/path.css` (lilac, brown glass, honey, Archivo) over `style.css`, and see-through pictures from `tools/thumbs.py --clear`. A new model needs both sets of pictures. Its page asks for a department with `postMessage({ dept })` and for one step back with `{ back: 1 }`.
 
 Rules
 - Money rules change. `money.txt` gives the date beside each rate; check `grep -n 2026 src/content/money.txt` against the source at least once a year.
