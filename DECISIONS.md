@@ -295,3 +295,5 @@ is edited.
 - **Made-up numbers say so** on the picture.
 - Not advice, and not checked by an economist or accountant.
 - **Engineer Path** gets the same models from `explore/tools/path-app.mjs`.
+
+- **Engineer Path look (founder):** the models there match that app's theme, light and dark, not CGPA's navy.
