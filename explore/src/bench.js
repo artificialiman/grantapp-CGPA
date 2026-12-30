@@ -11,7 +11,7 @@ export function openBench(app, id, leave) {
 	const task = TASKS.find((t) => t.id === id) || TASKS[0], free = !task.make, target = free ? null : build(task.make), first = () => [{ op: 'add', kind: 'block', size: [40, 20, 30], at: [0, 0, 0], axis: 'y' }];
 	let F = first(), open = 0, tab = free ? 1 : 0, ghost = false, me = null, res = null, raf = 0;
 	const root = el(`<div class="m cad"><header class="top">${ib('back', 'back', 'All models')}<h1>CAD practice</h1><span class="sp"></span><span class="pg"></span></header><section class="view" aria-label="Your part. Drag to turn, pinch to zoom."><div class="say"></div><p class="load"></p><div class="tools">${ib('reset', 'reset', 'Reset the view')}${ib('ghost', 'ghost', 'Show the finished part faintly', false)}</div>${__PATH__ ? '' : '<img class="mark" src="./cap.webp" alt="">'}</section><nav class="strip" aria-label="Parts to make"></nav><section class="sheet"></section></div>`);
-	app.replaceChildren(root); document.title = 'CAD practice | Grant App Explore'; const $ = (q) => root.querySelector(q), sheet = $('.sheet');
+	app.replaceChildren(root); document.title = 'CAD practice | grantedsystems'; const $ = (q) => root.querySelector(q), sheet = $('.sheet');
 	const v = new Viewer($('.view'), { tap() {}, lost() { $('.load').textContent = 'The phone closed the 3D view. Reload the page.'; } }); $('#ghost').hidden = free;
 	function show(fit) {
 		$('.load').textContent = ''; try { me = build(F); } catch { me = null; $('.load').textContent = 'That shape could not be made. Change the last size.'; }

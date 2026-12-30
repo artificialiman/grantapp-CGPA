@@ -297,3 +297,11 @@ is edited.
 - **Engineer Path** gets the same models from `explore/tools/path-app.mjs`.
 
 - **Engineer Path look (founder):** the models there match that app's theme, light and dark, not CGPA's navy.
+
+## 2026-12-29: Explore is called grantedsystems, and can be installed from its own screen
+
+- **Founder:** "grantapp explore... which should be called grantedsystems isnt allowing installs".
+- **Cause:** Chrome's own check found no fault in the manifest, icons or service worker. Nothing in the app offered the install, and the copy at getfirstclass.vercel.app/explore sits inside Grant App CGPA's scope, which phones treat as already installed.
+- **Now:** an "Install this app" button on the home screen. It opens the browser's install box where there is one, and gives the steps where there is not (iPhone, or a page opened inside WhatsApp). In the copy inside CGPA it opens the app's own address. It is hidden once installed.
+- **Address:** https://grantedsystems.vercel.app. https://grantapp-explore.vercel.app stays up on the same release, because progress is kept per address.
+- The folder is still `explore/`, and CGPA still serves its copy at `/explore`. Engineer Path is unchanged.
