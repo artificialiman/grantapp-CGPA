@@ -48,3 +48,8 @@ async function route() {
 }
 addEventListener('hashchange', route); route();
 saveAll();
+// The message sent from the control centre (grantappai.online/admin), if there is one for this app. No answer, no message.
+if (!__PATH__ && navigator.onLine) fetch('https://zwimeecflbuqlnqabziw.supabase.co/functions/v1/hub?lite=1').then((r) => r.json()).then(({ notices: N }) => {
+	const n = [N.grantedsystems, N.all].filter(Boolean).sort((a, b) => b.at - a.at)[0]; let seen = 0; try { seen = Number(keep.get('hub-notice') || 0); } catch { /* storage blocked */ } if (!n || n.at <= seen) return;
+	const b = el(`<div class="notice${n.level === 'warn' ? ' warn' : ''}" role="status"><p></p><button>Close</button></div>`); b.querySelector('p').textContent = n.text; b.querySelector('button').onclick = () => { b.remove(); try { keep.set('hub-notice', String(n.at)); } catch { /* it shows again */ } }; document.body.prepend(b);
+}).catch(() => {});

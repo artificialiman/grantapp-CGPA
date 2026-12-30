@@ -8,6 +8,7 @@
 	import UpdatePrompt from '$lib/components/offline/UpdatePrompt.svelte';
 	import { checkNow } from '$lib/notify/client';
 	import ChatBar from '$lib/components/shell/ChatBar.svelte';
+	import HubNotice from '$lib/components/HubNotice.svelte';
 
 	let online = true;
 
@@ -43,6 +44,8 @@
 		<span role="status">{online ? '' : 'Offline'}</span>
 	</header>
 {/if}
+
+<HubNotice app="firstclass" hidden={$examActive} />
 
 <main class:bar><slot /></main>
 
