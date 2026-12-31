@@ -1,12 +1,21 @@
 import numpy as np, sys, wave
 SR=44100
 def env(n,a,d,s,r,sus=0.7):
-    e=np.zeros(n); A=int(a*SR); D=int(d*SR); R=int(r*SR); S=max(0,n-A-D-R)
-    if A: e[:A]=np.linspace(0,1,A)
-    if D: e[A:A+D]=np.linspace(1,sus,D)
-    e[A+D:A+D+S]=sus
-    if R: e[A+D+S:A+D+S+R]=np.linspace(sus,0,R)
-    return e
+    # Build the four stages, then fit them to n. A note cut short by the end of the
+    # buffer keeps its shape instead of overrunning the slice.
+    if n <= 0: return np.zeros(0)
+    A=int(a*SR); D=int(d*SR); R=int(r*SR)
+    if A+D+R > n:                      # no room for the full shape: scale it down
+        k=n/float(A+D+R) if (A+D+R) else 0
+        A=int(A*k); D=int(D*k); R=n-A-D
+    S=max(0,n-A-D-R)
+    e=np.concatenate([
+        np.linspace(0,1,A) if A else np.zeros(0),
+        np.linspace(1,sus,D) if D else np.zeros(0),
+        np.full(S,sus),
+        np.linspace(sus,0,R) if R else np.zeros(0)])
+    if len(e)<n: e=np.concatenate([e,np.zeros(n-len(e))])
+    return e[:n]
 def pluck(f,n,decay=3.5):
     # Karplus-Strong, corrected fractional delay
     N=SR/f; L=int(N-.5); fr=N-.5-L
@@ -59,7 +68,8 @@ def make(seconds,key=0,seed=1):
     out=out-lp(out,90)*0.8
     out=out[:int(seconds*SR)]
     # fades
-    f=int(1.5*SR); out[:f]*=np.linspace(0,1,f); out[-f:]*=np.linspace(1,0,f)
+    f=min(int(1.5*SR), len(out)//2)   # a short bed still fades, just faster
+    if f: out[:f]*=np.linspace(0,1,f); out[-f:]*=np.linspace(1,0,f)
     m=np.max(np.abs(out))+1e-9
     return (out/m*0.25)
 if __name__=='__main__':

@@ -31,7 +31,8 @@ from diagrams import D  # noqa: E402
 
 # Students see course titles, not codes (DECISIONS 2026-10-30), so a lesson carries the title.
 TITLES = {'BIO102': 'General Biology II', 'PHY102': 'General Physics II', 'CHM102': 'General Chemistry II',
-          'GST112': 'Nigerian Peoples and Culture', 'MCB102': 'Laboratory Organisation and Management'}
+          'GST112': 'Nigerian Peoples and Culture', 'MCB102': 'Laboratory Organisation and Management',
+          'GST111': 'Communication in English'}
 
 # Every lesson says which university its material is from and which it is mostly for (founder, 29 Dec 2026).
 # A university is named as the source only when the file itself names it.

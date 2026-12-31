@@ -9,7 +9,7 @@ Every clip gets a quiet original music bed, no voice, and a script beside it.
   python3 batch.py make N [--from K] [year]
 """
 import json,os,re,sys,html,subprocess,pathlib,multiprocessing as mp,time,collections
-ROOT=pathlib.Path(os.environ.get('CGPA_ROOT', pathlib.Path(__file__).resolve().parent.parent.parent)); VID=pathlib.Path(__file__).resolve().parent
+ROOT=pathlib.Path('/home/claude/app'); VID=pathlib.Path('/home/claude/vid')
 OUT=VID/'social'; FR=VID/'frames'; PORT=5801
 FPS=int(os.environ.get('FPS','24'))
 PACE=float(os.environ.get('PACE','0.78'))   # content speed; <1 holds longer
@@ -35,13 +35,20 @@ def text_of(h):
     t=html.unescape(re.sub(r'<[^>]+>',' ',h))
     t=re.sub(r'[ \t]+',' ',t); t=re.sub(r' \| *\n','\n',t)
     return '\n'.join(l.strip() for l in t.splitlines() if l.strip())
+def plain(t):
+    return re.sub(r'[^a-z0-9]+',' ',re.sub(r'\([^)]*\)',' ',(t or '').lower())).strip()
+
 def lessons_for(year):
+    # Match a lesson to a course the way the app does (src/lib/content/lessons.ts):
+    # by the course slug, or by the plain course title where a university numbers it differently.
     rows=catalog(); by={}
-    for r in rows: by.setdefault(r['course'],[]).append(r)
+    for r in rows:
+        by.setdefault(r['course'],[]).append(r)
+        by.setdefault('t:'+plain(r['cname']),[]).append(r)
     idx=json.loads((ROOT/'src/lib/content/lessons.json').read_text())
     out=[]; seen=set()
     for l in idx:
-        rs=by.get(l['course'])
+        rs=by.get(l['course']) or by.get('t:'+plain(l.get('course_title','')))
         if not rs or l['slug'] in seen: continue
         yr=min(r['year'] for r in rs)
         if year and yr!=year: continue
