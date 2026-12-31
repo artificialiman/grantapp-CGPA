@@ -158,7 +158,12 @@ if __name__=='__main__':
         for i in items[:8]: print('   %-9s %-26s clip %d  %-34s %4.0fs'%(i['code'],i['title'],i['n'],' + '.join(i['titles'])[:34],i['dur']))
     elif cmd=='make':
         n=int(sys.argv[2]); fr=int(sys.argv[3]) if len(sys.argv)>3 else 0
-        sel=[(it,i) for i,it in list(enumerate(items))[fr:fr+n]]
+        def done(it):
+            d=OUT/(it['code'] or 'X')
+            return any(d.glob('%s-%s-%02d-*.mp4'%(it['code'] or 'X',slugify(it['title']),it['n'])))
+        todo=[(it,i) for i,it in enumerate(items) if not done(it)]
+        print('%d of %d still to render'%(len(todo),len(items)),flush=True)
+        sel=todo[fr:fr+n]
         t0=time.time()
         with mp.Pool(int(os.environ.get('W','6'))) as pool:
             for r in pool.imap_unordered(render,sel): print(json.dumps(r))

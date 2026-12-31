@@ -358,32 +358,32 @@ r NYSC|1973 ||
 r First handover to opposition|2015 || 
 @GST111|1|Speaking, writing and being understood|Speaking-and-Writing|study skills, research
 spine Communication has succeeded only when the listener understands what you meant. || Communication has succeeded only when the listener understands what you meant.
-## The process || The process
+## The process
 l **Sender, message, channel, receiver, feedback**, with **noise** at any point. || Sender, message, channel, receiver, feedback, with noise at any point.
-## Sounds || Sounds
+## Sounds
 t Pair|Difference || 
 r ship, sheep|short, long vowel || 
 r three, tree|th, t || 
 r RE-cord, re-CORD|noun, verb by stress || 
-## Parts of speech || Parts of speech
+## Parts of speech
 l Noun, pronoun, verb, adjective, adverb, preposition, conjunction, interjection. || Noun, pronoun, verb, adjective, adverb, preposition, conjunction, interjection.
-## Writing in stages || Writing in stages
+## Writing in stages
 l **Plan, draft, revise, edit, proofread.** Revise ideas before you correct commas. || Plan, draft, revise, edit, proofread. Revise ideas before you correct commas.
-## Questions || Questions
+## Questions
 q "Having eaten the food, the plates were washed." What is wrong? || "Having eaten the food, the plates were washed." What is wrong?
 a A dangling phrase: the plates did not eat. "Having eaten, we washed the plates." || A dangling phrase: the plates did not eat. "Having eaten, we washed the plates."
 q A lecturer speaks clearly but a generator drowns the voice. What is this called? || A lecturer speaks clearly but a generator drowns the voice. What is this called?
 a Noise, in the channel. || Noise, in the channel.
 @GST111|2|Register, tone and the four skills|Register-and-Tone|writing, study skills
 spine Say it in the register the reader expects. || Say it in the register the reader expects.
-## The four skills || The four skills
+## The four skills
 t Skill|Direction|Where it is examined || 
 r Listening|In|Dictation, oral comprehension || 
 r Speaking|Out|Seminar, viva, interview || 
 r Reading|In|Comprehension, summary || 
 r Writing|Out|Essay, report, letter || 
 l Listening and reading take language **in**. Speaking and writing send it **out**. || Listening and reading take language in. Speaking and writing send it out.
-## Register || Register
+## Register
 l **Register** is the level of language a situation expects: formal for a lecturer, informal for a friend. || Register is the level of language a situation expects: formal for a lecturer, informal for a friend.
 t Informal|Formal || 
 r Kids|Children || 
@@ -391,23 +391,23 @@ r Get in touch|Contact ||
 r A lot of|Considerable || 
 r Guy, oga|The gentleman, the supervisor || 
 l Contractions, slang and pidgin belong to speech, not to an examination script. || Contractions, slang and pidgin belong to speech, not to an examination script.
-## Tone || Tone
+## Tone
 l Tone is the writer's attitude. The same fact can be reported, urged or apologised for. || Tone is the writer's attitude. The same fact can be reported, urged or apologised for.
 s Choose the register first, then the tone. The wrong register cannot be rescued by politeness. || Choose the register first, then the tone. The wrong register cannot be rescued by politeness.
-## Non-verbal || Non-verbal
+## Non-verbal
 l Posture, gesture, eye contact, silence and dress carry meaning. Where words and body disagree, hearers believe the body. || Posture, gesture, eye contact, silence and dress carry meaning. Where words and body disagree, hearers believe the body.
-## Questions || Questions
+## Questions
 q Rewrite formally: "The guy said the thing no dey work." || Rewrite formally: "The guy said the thing no dey work."
 a The technician reported that the equipment was not functioning. || The technician reported that the equipment was not functioning.
 q Which two skills send language out? || Which two skills send language out?
 a Speaking and writing. || Speaking and writing.
 @GST111|3|Summary, report and the formal letter|Summary-and-Report|writing, study skills
 spine A summary keeps the argument and drops the decoration. || A summary keeps the argument and drops the decoration.
-## Summary || Summary
+## Summary
 l Read for the main claim, mark the topic sentence of each paragraph, then write those claims in your own words. || Read for the main claim, mark the topic sentence of each paragraph, then write those claims in your own words.
 l Cut examples, repetition and figures of speech. Keep cause, contrast and conclusion. || Cut examples, repetition and figures of speech. Keep cause, contrast and conclusion.
 l Obey the word limit. A summary over the limit loses marks however good it reads. || Obey the word limit. A summary over the limit loses marks however good it reads.
-## Report || Report
+## Report
 t Part|Carries || 
 r Title and terms of reference|What was asked, and by whom || 
 r Procedure|How the facts were gathered || 
@@ -415,10 +415,10 @@ r Findings|What was found, without opinion ||
 r Conclusion|What the findings mean || 
 r Recommendation|What should now be done || 
 l Findings and opinion are kept apart. A reader must be able to reach a different conclusion from the same findings. || Findings and opinion are kept apart. A reader must be able to reach a different conclusion from the same findings.
-## The formal letter || The formal letter
+## The formal letter
 l Writer's address, date, receiver's address, salutation, heading, body, subscription, signature and name. || Writer's address, date, receiver's address, salutation, heading, body, subscription, signature and name.
 l **Dear Sir** closes with **Yours faithfully**. **Dear Mr Bello** closes with **Yours sincerely**. || Dear Sir closes with Yours faithfully. Dear Mr Bello closes with Yours sincerely.
-## Questions || Questions
+## Questions
 q A 300-word passage, summary limited to 80 words. You write 95. What happens? || A 300-word passage, summary limited to 80 words. You write 95. What happens?
 a It is penalised. The limit is part of the question. || It is penalised. The limit is part of the question.
 q A letter opens "Dear Sir". How does it close? || A letter opens "Dear Sir". How does it close?

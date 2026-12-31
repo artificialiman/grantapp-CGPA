@@ -5,7 +5,7 @@
   python3 qbatch.py make N [FROM]
 """
 import json,os,re,sys,subprocess,pathlib,multiprocessing as mp,time,collections
-ROOT=pathlib.Path(os.environ.get('CGPA_ROOT', pathlib.Path(__file__).resolve().parent.parent.parent)); VID=pathlib.Path(__file__).resolve().parent
+ROOT=pathlib.Path('/home/claude/app'); VID=pathlib.Path('/home/claude/vid')
 OUT=VID/'social-q'; FR=VID/'qframes'; PORT=5802
 FPS=int(os.environ.get('FPS','24'))
 URL='getfirstclass.vercel.app'
@@ -122,6 +122,11 @@ if __name__=='__main__':
         for k,v in c.most_common(): print('   %-50s %d'%(k,v))
     elif cmd=='make':
         n=int(sys.argv[2]); fr=int(sys.argv[3]) if len(sys.argv)>3 else 0
-        sel=[(it,i) for i,it in list(enumerate(items))[fr:fr+n]]
+        def done(it):
+            d=OUT/(it['code'] or 'X')
+            return any(d.glob('%s-%s-*.mp4'%(it['code'] or 'X',it['qid'])))
+        todo=[(it,i) for i,it in enumerate(items) if not done(it)]
+        print('%d of %d still to render'%(len(todo),len(items)),flush=True)
+        sel=todo[fr:fr+n]
         with mp.Pool(int(os.environ.get('W','2'))) as pool:
             for r in pool.imap_unordered(render,sel): print(json.dumps(r),flush=True)
