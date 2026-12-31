@@ -58,6 +58,7 @@ OUTLINES = {
     'abuagr': 'Outline: Ahmadu Bello University, Zaria (Agricultural and Bio-Resources Engineering handbook, 2025)',
     'unizik': 'Outline: Nnamdi Azikiwe University, Awka (Electrical Engineering course descriptions)',
     'ccmasp': 'Outline: national core curriculum for Medical Physics (NUC CCMAS, Sciences, 2023)',
+    'fuhsi': 'Outline: Federal University of Health Sciences, Ila-Orangun (B.Sc. Pharmacology, CCMAS course list) and the NUC Benchmark Minimum Academic Standards for Pharmacology',
     'ccmasm': 'Outline: national core curriculum for Medicine (CCMAS, federal course listing)',
 }
 EVERYONE = 'every university that teaches this course'

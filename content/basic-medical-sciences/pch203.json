@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pch203",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Old aspirin smells of vinegar because its ester group has been",
+      "options": [
+        {
+          "id": "a",
+          "text": "oxidised"
+        },
+        {
+          "id": "b",
+          "text": "hydrolysed to ethanoic acid"
+        },
+        {
+          "id": "c",
+          "text": "reduced"
+        },
+        {
+          "id": "d",
+          "text": "polymerised"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Moisture in the air causes it, so tablets are kept dry.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "A violet colour with iron(III) chloride in an aspirin sample shows the presence of",
+      "options": [
+        {
+          "id": "a",
+          "text": "a free phenol, such as salicylic acid"
+        },
+        {
+          "id": "b",
+          "text": "an amine"
+        },
+        {
+          "id": "c",
+          "text": "an ester"
+        },
+        {
+          "id": "d",
+          "text": "a ketone"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It is the test for incomplete reaction or breakdown.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Many basic drugs are supplied as hydrochloride salts because the salt",
+      "options": [
+        {
+          "id": "a",
+          "text": "cannot be absorbed"
+        },
+        {
+          "id": "b",
+          "text": "is less potent"
+        },
+        {
+          "id": "c",
+          "text": "dissolves better in water and is a stable solid"
+        },
+        {
+          "id": "d",
+          "text": "tastes better"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The free base is often an oil or poorly soluble.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The strained four-membered ring of penicillin is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "beta-lactam ring"
+        },
+        {
+          "id": "b",
+          "text": "pyrrole ring"
+        },
+        {
+          "id": "c",
+          "text": "furan ring"
+        },
+        {
+          "id": "d",
+          "text": "lactone ring"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Opening it by beta-lactamase destroys the antibiotic.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Enantiomers of a drug can differ in effect because the receptor is",
+      "options": [
+        {
+          "id": "a",
+          "text": "always negative"
+        },
+        {
+          "id": "b",
+          "text": "too small"
+        },
+        {
+          "id": "c",
+          "text": "made of lipid"
+        },
+        {
+          "id": "d",
+          "text": "itself chiral"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "S-ibuprofen inhibits cyclooxygenase while the R form is much weaker.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Aspirin is prepared from salicylic acid by reaction with",
+      "options": [
+        {
+          "id": "a",
+          "text": "ethanol"
+        },
+        {
+          "id": "b",
+          "text": "sodium hydroxide"
+        },
+        {
+          "id": "c",
+          "text": "hydrochloric acid"
+        },
+        {
+          "id": "d",
+          "text": "ethanoic anhydride"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The reaction forms the ester and releases ethanoic acid.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "The form of a drug that crosses a cell membrane most easily is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "salt form"
+        },
+        {
+          "id": "b",
+          "text": "ionised form"
+        },
+        {
+          "id": "c",
+          "text": "uncharged form"
+        },
+        {
+          "id": "d",
+          "text": "hydrated form"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Charge keeps a molecule in the aqueous phase.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Paracetamol contains an amide group, which compared with an ester is",
+      "options": [
+        {
+          "id": "a",
+          "text": "basic"
+        },
+        {
+          "id": "b",
+          "text": "never hydrolysed"
+        },
+        {
+          "id": "c",
+          "text": "hydrolysed more slowly"
+        },
+        {
+          "id": "d",
+          "text": "hydrolysed faster"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "That is one reason it is stable in tablets.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Benzene reacts mainly by substitution rather than addition because substitution",
+      "options": [
+        {
+          "id": "a",
+          "text": "needs no catalyst"
+        },
+        {
+          "id": "b",
+          "text": "keeps the stable aromatic ring"
+        },
+        {
+          "id": "c",
+          "text": "is faster at low temperature"
+        },
+        {
+          "id": "d",
+          "text": "produces less heat"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Addition would destroy the delocalised system.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Levodopa rather than its mirror image is used in Parkinson's disease because only levodopa is",
+      "options": [
+        {
+          "id": "a",
+          "text": "carried and converted by the body's enzymes"
+        },
+        {
+          "id": "b",
+          "text": "stable in air"
+        },
+        {
+          "id": "c",
+          "text": "soluble"
+        },
+        {
+          "id": "d",
+          "text": "tasteless"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The transporters and enzymes are stereoselective.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "A carboxylic acid group such as that of aspirin in plasma at pH 7.4 is mostly",
+      "options": [
+        {
+          "id": "a",
+          "text": "esterified"
+        },
+        {
+          "id": "b",
+          "text": "ionised"
+        },
+        {
+          "id": "c",
+          "text": "protonated"
+        },
+        {
+          "id": "d",
+          "text": "uncharged"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Its pKa is about 3.5, well below plasma pH.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Suspensions of amoxicillin are made up with water just before dispensing because the drug",
+      "options": [
+        {
+          "id": "a",
+          "text": "tastes bitter when fresh"
+        },
+        {
+          "id": "b",
+          "text": "settles out"
+        },
+        {
+          "id": "c",
+          "text": "is destroyed by light only"
+        },
+        {
+          "id": "d",
+          "text": "is hydrolysed in water"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The reconstituted suspension has a short shelf life.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

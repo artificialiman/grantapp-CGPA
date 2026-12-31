@@ -1,0 +1,156 @@
+@basic-medical-sciences/bms101 pharmacology
+The correct depth of chest compression for an adult is | 5 to 6 cm | 1 to 2 cm | 8 to 10 cm | as deep as possible | Too shallow does not move blood; too deep injures the chest. | C E 1
+The ratio of compressions to rescue breaths for an adult with one rescuer is | 30 to 2 | 15 to 2 | 5 to 1 | 10 to 2 | The same ratio is used by one rescuer or two in adults. | C E 1
+Chest compressions are given at a rate of | 100 to 120 a minute | 60 a minute | 150 a minute | 200 a minute | Faster than this leaves no time for the chest to fill. | C E 1
+The first thing to do before approaching a collapsed person is to | check that the place is safe | start compressions | feel for a pulse | give two breaths | A rescuer who is injured cannot help anyone. | L P 1
+A person who is unresponsive but breathing normally should be | placed in the recovery position | given chest compressions | sat upright and given water | left exactly as found | The position lets the tongue fall forward and fluid drain out. | C P 1
+A burn should be cooled under running water for | 20 minutes | 30 seconds | 2 hours | until a blister forms | Ice, oil and toothpaste all cause further damage. | C P 1
+A tourniquet is used for | limb bleeding that direct pressure cannot stop | any cut that bleeds | bleeding from the abdomen | a nosebleed | The time it was applied must be written down. | L P 2
+For an adult who is choking and cannot cough or speak, give | 5 back blows then 5 abdominal thrusts | abdominal thrusts only | water to drink | a finger sweep of the throat | A blind finger sweep can push the object deeper. | C P 2
+Letting the chest come up fully between compressions matters because | the heart fills with blood only while the chest is up | it rests the rescuer | it prevents rib fracture | it warms the patient | Leaning on the chest halves the blood moved. | L E 2
+An automated external defibrillator should be used | as soon as it arrives, following its voice prompts | only by a doctor | only after 10 minutes of CPR | only if a pulse is felt | It analyses the rhythm itself and shocks only when needed. | C P 1
+A person in shock from blood loss is best managed by | pressing on the wound, laying them flat and keeping them warm | sitting them up | giving them a hot drink | raising the head | Pressure stops the loss; lying flat helps blood reach the brain. | L P 2
+Cardiac arrest is recognised in an adult by | no response and no normal breathing | a weak pulse | pale skin alone | shallow breathing | Occasional gasps are not normal breathing. | C E 1
+@basic-medical-sciences/gst113 pharmacology
+A research article reporting a new experiment for the first time is a | primary source | secondary source | tertiary source | grey source | A review of several such articles is secondary. | C E 1
+In a database search, the operator that narrows a search is | AND | OR | NOT | NEAR | AND requires both terms to appear in the record. | C P 1
+A review article in a journal is best described as a | secondary source | primary source | tertiary source | preprint | It gathers and interprets the work of others. | C E 1
+The free database most used for medical literature is | PubMed | Wikipedia | Google Images | a library catalogue | It indexes journals and uses MeSH subject headings. | C E 1
+Using another writer's idea in your own words without citing it is | still plagiarism | acceptable paraphrasing | fair use | only a style error | The idea, not only the wording, belongs to its author. | L E 1
+The call number on a library catalogue record tells you | where the book stands on the shelf | how many copies exist | how often it is borrowed | the price | Library of Congress R covers medicine, and Dewey 615 covers pharmacology. | C P 1
+To widen a search that returned too few records you would | join alternative terms with OR | add more AND terms | use NOT | shorten the time range | OR brings in records that use either word. | L P 2
+The most useful first question when judging a web source is | who wrote it and on what evidence | how attractive the page looks | how many images it has | how fast it loads | Authorship and evidence decide reliability. | L E 1
+Peer review means that a paper has been | read and judged by independent experts before publication | checked for spelling | approved by the author's friends | paid for by the journal | It reduces, but does not remove, error. | C E 1
+MeSH terms are useful because they | find articles that use different words for the same idea | sort by date | count citations | translate the article | They are a controlled vocabulary. | L P 2
+Details of every source should be recorded | as you read each one | at the end of the project | only for quotations | only for books | Recovering details later wastes time and causes errors. | P P 1
+An encyclopaedia entry is a | tertiary source | primary source | secondary source | dataset | It summarises secondary sources as a way into a subject. | C E 2
+@basic-medical-sciences/pha102 pharmacology
+Magnesium hydroxide relieves heartburn because it | neutralises hydrochloric acid in the stomach | kills bacteria | coats the oesophagus | blocks the proton pump | It is a weak base and reacts with the acid. | L E 1
+Aluminium hydroxide and magnesium hydroxide are often combined because their effects on the bowel are | opposite, so they balance | identical | both to loosen | both to constipate | Aluminium constipates and magnesium loosens. | L E 2
+Normal saline for infusion is sodium chloride at | 0.9% | 0.09% | 9% | 5% | It holds 154 mmol of each ion in a litre, near that of plasma. | C E 1
+The mass of sodium chloride in 500 mL of normal saline is | 4.5 g | 0.9 g | 9 g | 45 g | 0.9 g in 100 mL, so 4.5 g in 500 mL. | M M 1
+Concentrated potassium chloride must never be given undiluted into a vein because it can | stop the heart | clot the blood | dissolve the cannula | raise the temperature | It must be diluted and infused slowly. | L P 1
+Barium sulphate is safe as a contrast medium for the gut because it | does not dissolve, so it is not absorbed | is excreted by the kidney | is destroyed by acid | binds to protein | Soluble barium salts are poisons. | L E 2
+Iron is best given as an iron(II) salt because the gut | absorbs iron(II) better than iron(III) | cannot absorb iron(III) at all | converts all iron to iron(III) | needs no transporter for iron(II) | Ascorbic acid helps by keeping iron in the iron(II) state. | L E 2
+A limit test in a pharmacopoeia is used to | show an impurity is below a set amount | measure the active ingredient | identify the substance | test the taste | Chloride, sulphate, iron, arsenic and lead are common limit tests. | C P 2
+Cisplatin is active as an anticancer drug only in its | cis form | trans form | hydrated form | oxidised form | The cis arrangement allows it to form the right links with DNA. | C E 2
+Sodium hydrogencarbonate as an antacid has the drawback that it | releases carbon dioxide and adds sodium | is insoluble | tastes of metal only | cannot neutralise acid | The added sodium matters in heart failure and hypertension. | L E 2
+The osmotic pressure of normal saline compared with plasma is | about the same | much higher | much lower | zero | That is why it can be given into a vein in volume. | C E 1
+Calcium gluconate is given in preference to calcium chloride by peripheral vein because it is | less irritant to the vein | more concentrated | cheaper to make | absorbed faster | Calcium chloride can cause tissue damage if it leaks. | L P 2
+@basic-medical-sciences/ana201 pharmacology
+The nerve most at risk in a fracture of the shaft of the humerus is the | radial nerve | ulnar nerve | median nerve | axillary nerve | It lies in the spiral groove, and injury gives wrist drop. | C A 2
+Wrist drop follows injury to the | radial nerve | median nerve | ulnar nerve | musculocutaneous nerve | The extensors of the wrist and fingers lose their supply. | C E 1
+The brachial plexus is formed from the anterior rami of | C5 to T1 | C1 to C4 | C7 to T4 | L1 to L4 | Five roots, three trunks, six divisions, three cords. | C E 1
+Carpal tunnel syndrome is caused by pressure on the | median nerve | ulnar nerve | radial nerve | axillary nerve | Thumb opposition weakens and the lateral fingers go numb. | C E 1
+Foot drop follows injury to the | common fibular nerve | femoral nerve | tibial nerve | obturator nerve | It winds round the neck of the fibula, where a cast can press on it. | C A 2
+An intramuscular injection in the buttock is given in the upper outer quadrant to avoid the | sciatic nerve | femoral artery | hip joint | iliac crest | The ventrogluteal site is safer still. | L P 1
+Abduction of the arm is started by the | supraspinatus | deltoid | trapezius | pectoralis major | Deltoid continues the movement after the first 15 degrees. | C E 2
+The number of carpal bones in the wrist is | 8 | 7 | 5 | 10 | The tarsus of the foot has 7 bones. The carpal bones are arranged in two rows of four. | C E 1
+The brachial pulse is felt in the cubital fossa | medial to the biceps tendon | lateral to the biceps tendon | over the olecranon | on the back of the forearm | It is the artery used for blood pressure measurement. | C A 1
+Injury to the axillary nerve is most likely after | fracture of the surgical neck of the humerus | fracture of the radius | dislocation of the wrist | fracture of the clavicle | Abduction weakens and a patch over the deltoid goes numb. | L A 2
+The dorsalis pedis pulse is felt | on the top of the foot | behind the knee | behind the medial malleolus | in the groin | It is used to assess circulation to the foot. | C A 1
+A claw hand appearance of the ring and little fingers follows injury to the | ulnar nerve | median nerve | radial nerve | femoral nerve | The nerve is exposed behind the medial epicondyle. | C E 2
+@basic-medical-sciences/bch203 pharmacology
+Benedict's reagent gives a brick-red precipitate with | a reducing sugar | starch | protein | a free amino group | Glucose and fructose give it; sucrose does not. | C P 1
+The violet colour of the biuret test is produced by | peptide bonds | free amino acids | reducing sugars | starch | Copper ions in alkali form a complex with the bonds. | C E 1
+To make 100 mL of 0.1 M solution from a 2 M stock you take | 5 mL | 10 mL | 20 mL | 2 mL | C1V1 = C2V2 gives V1 = 0.1 x 100 / 2. | M M 1
+In the Beer-Lambert law A = ecl, absorbance is proportional to | concentration and path length | temperature | volume of the cuvette | the wavelength only | The molar absorptivity is a constant for the substance. | C M 1
+A buffer resists pH change best when the pH is | within about one unit of its pKa | far above its pKa | far below its pKa | exactly 7 | At the pKa the acid and base forms are equal. | L M 2
+Sucrose gives no colour with Benedict's reagent until it is | boiled with acid first | cooled | diluted | filtered | Hydrolysis releases glucose and fructose, which are reducing sugars. | L P 2
+Ninhydrin gives a purple colour with | free amino groups | peptide bonds only | starch | fatty acids | Proline gives a yellow colour instead. | C P 2
+When diluting concentrated sulphuric acid you should add | acid to water, slowly and with stirring | water to acid | both at once | acid to a dry flask | The reaction gives out much heat and can spit. | C P 1
+Electrophoresis separates molecules mainly by | charge and size | colour | solubility in fat | boiling point | An electric field drives them through a gel. | C E 1
+A spectrophotometer is zeroed with a blank that contains | everything except the substance being measured | distilled water only | the undiluted sample | air | The blank removes the absorbance of the reagents. | L P 2
+Iodine solution gives a blue-black colour with | starch | glucose | protein | lipid | The colour disappears on heating and returns on cooling. | C P 1
+A reading that falls above the highest standard on a calibration line should be | diluted and read again | reported as it is | multiplied by two | ignored | Outside the straight part of the line the result is unreliable. | L P 2
+@basic-medical-sciences/pch203 pharmacology
+Old aspirin smells of vinegar because its ester group has been | hydrolysed to ethanoic acid | oxidised | reduced | polymerised | Moisture in the air causes it, so tablets are kept dry. | L E 2
+A violet colour with iron(III) chloride in an aspirin sample shows the presence of | a free phenol, such as salicylic acid | an ester | an amine | a ketone | It is the test for incomplete reaction or breakdown. | C P 2
+Many basic drugs are supplied as hydrochloride salts because the salt | dissolves better in water and is a stable solid | is less potent | tastes better | cannot be absorbed | The free base is often an oil or poorly soluble. | L E 2
+The strained four-membered ring of penicillin is the | beta-lactam ring | pyrrole ring | lactone ring | furan ring | Opening it by beta-lactamase destroys the antibiotic. | C E 1
+Enantiomers of a drug can differ in effect because the receptor is | itself chiral | always negative | made of lipid | too small | S-ibuprofen inhibits cyclooxygenase while the R form is much weaker. | L E 2
+Aspirin is prepared from salicylic acid by reaction with | ethanoic anhydride | ethanol | sodium hydroxide | hydrochloric acid | The reaction forms the ester and releases ethanoic acid. | C P 1
+The form of a drug that crosses a cell membrane most easily is the | uncharged form | ionised form | salt form | hydrated form | Charge keeps a molecule in the aqueous phase. | L E 1
+Paracetamol contains an amide group, which compared with an ester is | hydrolysed more slowly | hydrolysed faster | never hydrolysed | basic | That is one reason it is stable in tablets. | L E 2
+Benzene reacts mainly by substitution rather than addition because substitution | keeps the stable aromatic ring | needs no catalyst | produces less heat | is faster at low temperature | Addition would destroy the delocalised system. | L E 2
+Levodopa rather than its mirror image is used in Parkinson's disease because only levodopa is | carried and converted by the body's enzymes | soluble | stable in air | tasteless | The transporters and enzymes are stereoselective. | L E 2
+A carboxylic acid group such as that of aspirin in plasma at pH 7.4 is mostly | ionised | uncharged | esterified | protonated | Its pKa is about 3.5, well below plasma pH. | M M 2
+Suspensions of amoxicillin are made up with water just before dispensing because the drug | is hydrolysed in water | tastes bitter when fresh | is destroyed by light only | settles out | The reconstituted suspension has a short shelf life. | L P 2
+@basic-medical-sciences/pha203 pharmacology
+Pharmacokinetics is best described as | what the body does to the drug | what the drug does to the body | the study of poisons | the study of drug prices | Pharmacodynamics is the opposite description. | C E 1
+Glyceryl trinitrate is placed under the tongue because this route | avoids first-pass metabolism in the liver | is painless | is slower | needs no swallowing | Swallowed, almost all of it would be destroyed before reaching the circulation. | L E 2
+The abbreviation ADME stands for | absorption, distribution, metabolism and excretion | action, dose, method and effect | affinity, duration, margin and efficacy | agonist, drug, metabolite and enzyme | It describes the journey of a drug through the body. | C E 1
+An agonist is a drug that | binds a receptor and activates it | binds a receptor without activating it | destroys the receptor | blocks an enzyme | An antagonist binds without activating. | C E 1
+Paracetamol is an example of a | generic name | brand name | chemical formula | trade mark | Panadol is one of its brand names. | C E 1
+The route that delivers the whole dose into the circulation is | intravenous | oral | intramuscular | rectal | Its bioavailability is by definition 1. | C E 1
+Penicillin was first obtained from | a mould | a flowering plant | an animal gland | a mineral | Insulin first came from an animal gland and quinine from a plant. | C E 1
+A side effect is best defined as an unwanted effect occurring | at an ordinary therapeutic dose | only in overdose | only in children | only after long use | A toxic effect occurs above the therapeutic range. | C E 2
+Most drugs act on one of four kinds of target, which are receptors, enzymes, ion channels and | transporters | ribosomes | mitochondria | collagen fibres | Each target gives a different time course of action. | C E 2
+The main disadvantage of the intravenous route is that | the dose cannot be taken back | absorption is slow | the drug is destroyed by acid | the effect is weak | An error or a reaction cannot be reversed by stopping the injection. | L P 1
+A drug given by inhalation for asthma acts mainly | directly on the airways, with little in the blood | after absorption from the gut | after metabolism in the liver | in the kidney | This is why inhaled doses are small and side effects fewer. | L E 2
+The first-pass effect refers to loss of a drug | in the gut wall and liver before it reaches the circulation | in the kidney | at the injection site | in the lungs | It is avoided by the sublingual, rectal and parenteral routes. | C E 2
+@basic-medical-sciences/pio305 pharmacology
+The resting membrane potential of a typical nerve cell is about | minus 70 mV | plus 70 mV | zero | minus 20 mV | The membrane at rest is most permeable to potassium. | C E 1
+The upstroke of the action potential is caused by the entry of | sodium ions | potassium ions | chloride ions | calcium ions | Voltage-gated sodium channels open at threshold. | C E 1
+The sodium-potassium pump moves | 3 sodium ions out for 2 potassium ions in | 2 sodium out for 3 potassium in | 1 for 1 | sodium only | It uses one molecule of ATP for each cycle. | C E 1
+Local anaesthetics such as lidocaine stop pain by blocking | voltage-gated sodium channels | potassium channels | calcium pumps | GABA receptors | Without sodium entry no action potential can travel. | L E 2
+Conduction is faster in a myelinated fibre because the impulse | jumps from node to node | travels through the myelin | uses less sodium | has a larger amplitude | This is saltatory conduction. | L E 1
+During the absolute refractory period | no second action potential can be started | a stronger stimulus will work | the cell is at rest | potassium channels are closed | Sodium channels are inactivated. | C E 2
+A rise in extracellular potassium makes the resting potential | less negative, bringing the cell nearer to firing | more negative | unchanged | zero at once | This is why high plasma potassium is dangerous to the heart. | L M 2
+The action potential is described as all or none, which means that | its size does not depend on the strength of the stimulus | it occurs in all cells together | it has no threshold | it cannot be blocked | A stronger stimulus gives more spikes a second, not larger ones. | L E 1
+Release of transmitter at the nerve terminal is triggered by entry of | calcium ions | sodium ions | chloride ions | magnesium ions | The arriving action potential opens voltage-gated calcium channels. | C E 1
+The knee jerk is an example of a reflex with | one synapse | two synapses | three synapses | no synapse | The withdrawal reflex is polysynaptic. | C E 1
+Repolarisation of the nerve membrane is caused mainly by | potassium leaving the cell | sodium leaving the cell | chloride entering | the pump alone | Sodium channels inactivate while potassium channels open. | C E 1
+A large myelinated nerve fibre conducts at about | 100 metres a second | 1 metre a second | 10 kilometres a second | 1 centimetre a second | Unmyelinated fibres conduct near 1 metre a second. | C M 2
+@basic-medical-sciences/pmb201 pharmacology
+Gram-positive bacteria stain purple because they have a | thick peptidoglycan wall | thin wall with an outer membrane | capsule of protein | waxy coat only | Gram-negative cells lose the stain and take up the counterstain. | L E 1
+Sterilisation by autoclave is usually carried out at | 121 degrees Celsius for 15 minutes | 100 degrees for 5 minutes | 80 degrees for an hour | 160 degrees for 2 hours | Dry heat needs 160 degrees for 2 hours. | C P 1
+Boiling at 100 degrees is not reliable for sterilisation because | bacterial spores survive it | it is too slow | water evaporates | it damages glass | Steam under pressure reaches a higher temperature. | L E 1
+A membrane filter used to sterilise a heat-sensitive solution has a pore size of | 0.22 micrometres | 2.2 micrometres | 22 micrometres | 0.022 millimetres | It removes bacteria but may let viruses through. | C P 2
+Starting with 100 bacteria that divide every 20 minutes, the number after 2 hours is | 6400 | 1200 | 600 | 64 000 | Six doublings: 100 x 2 to the power 6. | M M 2
+The four phases of a bacterial growth curve in order are | lag, exponential, stationary, death | exponential, lag, death, stationary | lag, stationary, exponential, death | death, lag, exponential, stationary | Growth stops when nutrients run out and waste builds up. | C E 1
+Disinfection differs from sterilisation in that disinfection | does not reliably kill spores | kills only viruses | needs higher temperatures | is used only on skin | Sterilisation kills all forms of microbial life. | C E 1
+A preservative such as benzalkonium chloride is added to a multi-dose eye drop to | prevent growth of microbes introduced during use | improve the taste | increase potency | dissolve the drug | Single-dose units need no preservative. | L P 2
+Viruses differ from bacteria in that viruses | cannot multiply outside a host cell | have no DNA | are larger | have a peptidoglycan wall | They have no machinery of their own for making proteins. | C E 1
+Gamma irradiation of disposable plastic syringes uses a dose of about | 25 kilograys | 25 grays | 2.5 millions grays | 250 joules | The method suits items that heat would melt. | C P 2
+The fungal cell wall is made largely of | chitin | peptidoglycan | cellulose | keratin | This difference is a target for antifungal drugs. | C E 2
+The commonest source of microbial contamination in a pharmaceutical factory is | water | glass | metal surfaces | nitrogen gas | Water systems are therefore monitored closely. | L P 2
+@basic-medical-sciences/pha202 pharmacology
+A 1 in 1000 solution of adrenaline contains | 1 mg in 1 mL | 1 g in 1 mL | 1 mg in 10 mL | 10 mg in 1 mL | 1 g in 1000 mL is the same as 1 mg in 1 mL. | M M 1
+0.5 mL of a 1 in 1000 adrenaline solution contains | 0.5 mg | 5 mg | 0.05 mg | 1 mg | Half of 1 mg, since a 1 in 1000 solution holds 1 mg in each millilitre. | M M 1
+A 1% solution contains | 10 mg in 1 mL | 1 mg in 1 mL | 100 mg in 1 mL | 1 g in 1 mL | 1 g in 100 mL is 10 mg in 1 mL. | M M 1
+The physiological solution normally used for guinea pig ileum is | Tyrode solution | frog Ringer | distilled water | 50% glucose | Krebs solution is also used for smooth muscle. | C P 1
+The tissue is washed between doses in an organ bath so that | each response starts from the same baseline | the tissue stays warm | the drug is diluted for disposal | the recorder is reset | Residual drug would add to the next dose. | L P 1
+A dose-response curve is plotted with the dose on a | logarithmic scale | linear scale | square-root scale | reciprocal scale | The logarithm turns the hyperbola into an S-shaped curve. | C M 2
+EC50 is read from the curve as the concentration giving | half the maximum response | the maximum response | the threshold response | twice the maximum | A smaller EC50 means greater potency. | C M 1
+The temperature of the organ bath for mammalian smooth muscle is kept near | 37 degrees Celsius | 25 degrees | 45 degrees | 4 degrees | Air or oxygen is bubbled through at the same time. | C P 1
+Before any experiment on animals is started there must be | approval from an ethics committee | a published paper | a new building | a veterinary surgeon present at all times | The three Rs guide the design. | C E 1
+Every solution on the bench must be labelled with its name, strength and | date of preparation | the student's phone number | the supplier's address | the price | Unlabelled solutions are discarded. | C P 1
+Results in a practical should be recorded | as they are obtained | from memory at the end | only if they look correct | after the calculation | Writing later introduces error and is not acceptable practice. | L P 1
+A 1 in 10 000 solution contains | 0.1 mg in 1 mL | 1 mg in 1 mL | 0.01 mg in 1 mL | 10 mg in 1 mL | It is a tenfold dilution of 1 in 1000. | M M 2
+@basic-medical-sciences/pha212 pharmacology
+Before weighing, an analytical balance must be | levelled and zeroed | heated | filled with water | calibrated by the student with any weight | Weighing is done in a vessel, not on the bare pan. | C P 1
+A hot crucible placed on a balance gives a reading that is | too low | too high | correct | zero | Warm air rising from it creates an upward force. | L M 2
+A pipette is read at | the bottom of the meniscus, at eye level | the top of the meniscus | the middle of the liquid | any convenient angle | Reading from above or below causes parallax error. | C P 1
+Used needles should be placed | in a puncture-proof sharps container | in the general waste bin | back in their caps | in a plastic bag | Recapping is the commonest cause of needlestick injury. | C P 1
+If acid splashes on the skin the first action is to | rinse with plenty of running water | apply a neutralising base | cover with a dressing | report it and wait | Report it after rinsing. | L P 1
+Ethanol and ether are labelled as | flammable | corrosive | radioactive | oxidising | Strong acids and sodium hydroxide are corrosive. | C E 1
+A mistake in a laboratory logbook should be | struck through once so it can still be read | erased completely | covered with correction fluid | left and the page torn out | The record must show what was first written. | C P 1
+A standard operating procedure exists so that | the result does not depend on who performed the task | the work goes faster | fewer materials are used | records are shorter | Any change must be approved and recorded. | L E 2
+Chemical waste in a laboratory should be | separated and disposed of by category | poured down the sink | mixed before disposal | left in the fume cupboard | Mixing wastes can cause violent reactions. | C P 1
+A logbook entry should include the date, the task, the method, the observations and | what was learned | the weather | the names of visitors | the cost of reagents | The supervisor signs it regularly. | C P 1
+Protective equipment for ordinary bench work is | a laboratory coat, gloves and goggles | gloves only | a face shield alone | none, if care is taken | The coat is removed before leaving the laboratory. | C P 1
+When diluting a stock solution the student should | add the concentrate to the solvent | add the solvent to the concentrate | mix them in any order | heat first | This matters most with acids, which give out heat. | L P 2
+@basic-medical-sciences/pio210 pharmacology
+Ovulation is triggered by | a surge of luteinising hormone | a fall in oestrogen | a rise in progesterone | a surge of prolactin | High oestrogen for about two days switches feedback from negative to positive. | L E 1
+In primary hypothyroidism the laboratory finding is | low T4 with high TSH | low T4 with low TSH | high T4 with high TSH | normal T4 with high T3 | The fault is in the gland, so the pituitary drives it harder. | L A 2
+Steroid hormones differ from peptide hormones in that steroids | act on receptors inside the cell | act on the cell surface | are stored in granules | cannot cross membranes | Their effects appear over hours because genes are involved. | C E 2
+The hormone of the posterior pituitary that conserves water is | antidiuretic hormone | oxytocin | prolactin | growth hormone | It is made in the hypothalamus and stored in the posterior lobe. | C E 1
+Insulin is secreted by the | beta cells of the islets | alpha cells | delta cells | acinar cells | Alpha cells make glucagon. | C E 1
+The corpus luteum is kept alive in early pregnancy by | human chorionic gonadotrophin | luteinising hormone | prolactin | progesterone | Pregnancy tests detect this hormone. | L E 1
+Parathyroid hormone acts to | raise plasma calcium | lower plasma calcium | lower plasma phosphate only | raise plasma potassium | Calcitonin opposes it. | C E 1
+In a 28-day cycle, ovulation occurs about day | 14 | 7 | 21 | 28 | The luteal phase that follows is about 14 days. | C E 1
+Cortisol released in stress acts to | raise blood glucose and reduce inflammation | lower blood glucose | increase inflammation | lower blood pressure | Its release is driven by ACTH from the anterior pituitary. | C E 1
+Progesterone in the second half of the cycle acts on the endometrium to | make it secretory and ready for implantation | shed it | make it proliferate | thin it | It also holds down FSH and LH. | L E 2
+The anterior pituitary hormone that acts on the thyroid gland is | TSH | ACTH | FSH | ADH | ACTH acts on the adrenal cortex. | C E 1
+Thyroid hormones act mainly to | raise metabolic rate | lower blood glucose | raise plasma calcium | retain sodium | Too much causes weight loss, heat intolerance and a fast pulse. | C E 1

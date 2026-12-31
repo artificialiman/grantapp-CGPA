@@ -1,0 +1,130 @@
+@basic-medical-sciences/pha401 pharmacology
+Rifampicin is never given alone for tuberculosis because | resistant organisms are rapidly selected | it is too weak | it is destroyed in the stomach | it causes deafness | Several drugs together prevent this. | L P 1
+Penicillins kill bacteria by preventing | cross-linking of peptidoglycan in the cell wall | protein synthesis | DNA replication | folate synthesis | The growing cell then bursts. | C E 1
+Gentamicin and the other aminoglycosides act on the | 30S ribosomal subunit | 50S subunit | cell wall | DNA gyrase | Macrolides act on the 50S subunit. | C E 1
+Ciprofloxacin acts by inhibiting | DNA gyrase | RNA polymerase | the ribosome | the cell wall | Rifampicin inhibits bacterial RNA polymerase. | C E 1
+Sulphonamides and trimethoprim act on the folate pathway, which is a safe target because humans | take folate from the diet instead of making it | have no folate | make folate faster | excrete folate quickly | Two steps of one pathway are blocked together. | L E 2
+The initial phase of standard tuberculosis treatment lasts | two months, with four drugs | six months, with two drugs | two weeks | one year | Rifampicin and isoniazid continue for four more months. | C P 1
+Acyclovir acts only in infected cells because it is activated by | a viral enzyme | a human enzyme | stomach acid | plasma esterases | This gives it a wide safety margin. | L E 2
+Beta-lactamase causes resistance by | destroying the antibiotic | changing the target | pumping the drug out | preventing entry | Clavulanic acid inhibits the enzyme. | C E 1
+A vaccine gives active immunity, which is | slow to develop but long lasting | immediate and short | immediate and long lasting | slow and short | A serum gives immediate, short-lived passive immunity. | C E 1
+A person bitten by a venomous snake needs | antivenom, which is ready-made antibody | a vaccine | an antibiotic alone | a toxoid | Passive immunity acts at once. | L P 1
+The tetanus vaccine is an example of a | toxoid | live attenuated vaccine | inactivated whole organism | subunit vaccine | The toxin is altered so that it is no longer harmful. | C E 1
+Amphotericin B and the azole antifungals act on | ergosterol in the fungal membrane | peptidoglycan | the ribosome | DNA gyrase | Human membranes contain cholesterol instead. | C E 2
+@basic-medical-sciences/pha402 pharmacology
+Chemotherapy causes mouth ulcers and low blood counts because these tissues | divide rapidly, like the tumour | store the drug | lack blood supply | cannot repair DNA | Hair follicles are affected for the same reason. | L E 1
+Folinic acid is given after high-dose methotrexate in order to | rescue normal cells | increase the dose that can be given to the tumour only | prevent vomiting | improve absorption | It bypasses the blocked enzyme. | L P 2
+Cyclophosphamide requires plenty of fluid and sometimes mesna to protect the | bladder | liver | heart | kidneys only | Acrolein, a metabolite, causes haemorrhagic cystitis. | C P 2
+Doxorubicin has a cumulative toxic effect on the | heart | lungs | kidneys | nerves | Bleomycin affects the lungs. | C A 2
+Vincristine characteristically causes | peripheral neuropathy | heart failure | lung fibrosis | deafness | It acts on microtubules, including those in nerves. | C A 2
+Cisplatin requires careful hydration because it damages the | kidneys | liver | lungs | bone marrow only | It also causes hearing loss and severe vomiting. | C A 2
+Anticancer drugs are given in combination mainly because this | increases cell kill and delays resistance | reduces the cost | shortens each infusion | avoids the need for antiemetics | Drugs with different toxicities are chosen. | L E 2
+Methotrexate and 5-fluorouracil are classified as | antimetabolites | alkylating agents | plant alkaloids | hormonal agents | They block the synthesis of DNA precursors. | C E 1
+Tamoxifen acts in breast cancer by | blocking the oestrogen receptor | alkylating DNA | inhibiting the spindle | breaking DNA strands | It is used in hormone-receptor-positive tumours. | C E 2
+Courses of chemotherapy are spaced in cycles so that | normal marrow recovers faster than tumour cells | the drug is cheaper | the patient can travel | the tumour grows back evenly | Blood counts are checked before each course. | L E 2
+Cytotoxic drugs are prepared | in a safety cabinet with gloves and gown | on an open bench | by the patient | in the ward sink | Waste is segregated and handled separately. | C P 1
+The log cell kill model states that each course of chemotherapy kills | a constant fraction of the cells present | a constant number of cells | all tumour cells | only resting cells | This is why repeated courses are needed. | C M 2
+@basic-medical-sciences/pha403 pharmacology
+Arachidonic acid is released from membrane phospholipid by | phospholipase A2 | cyclooxygenase | lipoxygenase | thromboxane synthase | Corticosteroids reduce the activity of this enzyme. | C E 1
+NSAIDs cause stomach ulcers because blocking COX-1 reduces | prostaglandins that protect the gastric lining | acid secretion | mucus thickness only | blood flow to the liver | Misoprostol or a proton pump inhibitor can protect. | L E 1
+The first drug given in anaphylaxis is | adrenaline into the thigh muscle | an antihistamine | hydrocortisone | salbutamol | Nothing else is life-saving in the first minutes. | C P 1
+The adult dose of adrenaline in anaphylaxis is | 0.5 mg of 1 in 1000 intramuscularly | 0.5 mg of 1 in 10 000 intravenously | 5 mg intramuscularly | 0.05 mg | It is repeated after 5 minutes if needed. | C P 1
+Aspirin is avoided in children with fever because of the risk of | Reye's syndrome | deafness | kidney stones | gastritis only | Paracetamol is used instead. | C P 1
+Allopurinol lowers uric acid by inhibiting | xanthine oxidase | cyclooxygenase | lipoxygenase | phospholipase A2 | It is not started during an acute attack. | C E 2
+A type I hypersensitivity reaction is mediated by | IgE on mast cells | IgG against cell antigens | immune complexes | T cells | Hay fever and anaphylaxis are examples. | C E 1
+The tuberculin skin test is an example of | type IV delayed hypersensitivity | type I | type II | type III | T cells, not antibody, mediate it. | C E 2
+Corticosteroids are more powerful anti-inflammatory drugs than NSAIDs because they reduce | both the cyclooxygenase and lipoxygenase products | acid only | pain only | fever only | They act on gene transcription. | L E 2
+Leukotrienes, which cause bronchoconstriction, are produced by the | lipoxygenase pathway | cyclooxygenase pathway | phospholipase C pathway | kinin system | Montelukast blocks their receptor. | C E 2
+NSAIDs may impair kidney function particularly when the patient is | dehydrated | well hydrated | young | taking vitamin C | Prostaglandins maintain renal blood flow under stress. | L A 2
+In anaphylaxis, large volumes of intravenous fluid are needed because | plasma leaks from dilated permeable vessels | the heart stops | the kidneys fail | the blood thickens | Fluid is given alongside adrenaline. | L P 2
+@basic-medical-sciences/pha404 pharmacology
+Keeping the observer unaware of which treatment each animal received is called | blinding | randomisation | replication | stratification | Expectation changes what is recorded. | C E 1
+The carrageenan paw oedema test in rats is used to screen for | anti-inflammatory activity | analgesic activity in the brain | antimicrobial activity | sedative activity | Paw volume is measured over several hours. | C P 1
+The hot plate and tail flick tests measure analgesia acting mainly through the | brain and spinal cord | peripheral tissues | liver | kidney | The writhing test detects peripheral analgesia. | C P 2
+The rotarod test in rodents assesses | motor coordination | pain threshold | memory | appetite | It is used to separate sedation from true analgesia. | C P 2
+The minimum inhibitory concentration of an antimicrobial is found by | broth or agar dilution | counting colonies on a blood agar plate only | measuring turbidity of the stock | weighing the drug | A wide clear zone on a disc test suggests sensitivity. | C P 2
+Every screening run should include | both a positive and a negative control | a positive control only | a negative control only | no controls if the method is validated | Without them the result cannot be interpreted. | L E 1
+A humane end point must be agreed | before the experiment begins | when the animal becomes ill | at the end of the study | by the journal | It is part of the ethical approval. | C E 1
+Animals are assigned to treatment groups | at random | by weight order | by the order they are caught | by the observer's choice | Random allotment removes selection bias. | C E 1
+The therapeutic index in whole-animal work is obtained from | the ED50 and the LD50 curves | the ED50 alone | the LD50 alone | body weight | Both are read at the 50% point. | C M 2
+A wide clear zone around a disc on an inoculated agar plate indicates that the organism is | sensitive to that antimicrobial | resistant | dead before incubation | contaminated | The zone diameter is compared with standard tables. | C A 1
+Percentage inhibition of paw swelling is calculated by comparing the treated group with | the vehicle control group | the standard drug group only | the pre-treatment value only | historical data | The standard drug shows that the model worked. | L M 2
+Results from several doses are analysed by | analysis of variance | a single t test | inspection alone | chi-square | A post hoc test then compares individual groups. | C M 2
+@basic-medical-sciences/pha405 pharmacology
+A patient taking lithium must maintain fluid intake because dehydration | raises the lithium level into the toxic range | lowers the level | has no effect | causes kidney stones only | Diuretics and NSAIDs also raise the level. | L A 2
+Sudden withdrawal of alcohol in a dependent person can cause | seizures and delirium tremens | nothing serious | only insomnia | immediate liver failure | Supervised reduction is needed. | L P 1
+Tolerance is best defined as | needing more drug for the same effect | craving the drug | symptoms on stopping | using despite harm | Dependence and addiction are separate ideas. | C E 1
+Most drugs that act on the brain must cross the blood-brain barrier, which favours molecules that are | small and lipid soluble | large and water soluble | highly ionised | protein bound | Efflux pumps remove many others. | L E 2
+Antipsychotic drugs such as haloperidol act mainly by blocking | dopamine D2 receptors | serotonin reuptake | GABA receptors | histamine release | Blocking in the extrapyramidal pathway causes stiffness. | C E 1
+Withdrawal symptoms are usually | opposite in character to the drug's own effects | the same as the drug's effects | unrelated to the drug | always mild | Opioid withdrawal gives diarrhoea and aches. | L E 2
+Codeine-containing cough syrups became a problem of abuse in Nigeria because codeine is converted to | morphine | paracetamol | caffeine | alcohol | Conversion depends on CYP2D6. | L E 2
+Drug doses in older people are usually lower because of | reduced clearance and greater sensitivity | greater body water | faster metabolism | larger liver | Anticholinergic drugs cause confusion in the elderly. | L E 2
+Addiction differs from physical dependence in that addiction involves | continued use despite harm | withdrawal symptoms only | tolerance only | a legal definition | A patient on long-term opioids may be dependent without being addicted. | C E 2
+Naltrexone is used in the management of dependence because it | blocks opioid receptors | sedates the patient | replaces the drug | speeds withdrawal | It is used after detoxification. | C E 2
+Benzodiazepine dependence is managed by | gradual dose reduction, often after switching to a longer-acting drug | stopping suddenly | adding alcohol | increasing the dose | Abrupt withdrawal risks seizures. | L P 2
+Amphetamine acts in the brain mainly by | releasing dopamine and noradrenaline | blocking adenosine receptors | activating GABA | blocking sodium channels | Caffeine blocks adenosine receptors. | C E 2
+@basic-medical-sciences/pha406 pharmacology
+Ethnopharmacology is best described as the study of | medicines used by communities, tested by scientific method | plant taxonomy | drug marketing | hospital prescribing | Traditional use is a lead, not proof. | C E 1
+St John's wort lowers the blood level of many drugs because it | induces metabolising enzymes | binds them in the gut | increases renal excretion | destroys them in the stomach | Patients must be asked about herbal use. | L A 2
+Quinine, long used against malaria, comes from | Cinchona bark | Artemisia annua | neem leaves | bitter leaf | Artemisinin comes from Artemisia annua. | C E 1
+The Nagoya Protocol concerns | sharing benefits with the community whose knowledge was used | drug pricing | clinical trial design | waste disposal | It follows from the Convention on Biological Diversity. | C E 2
+Patients should be asked about herbal remedies before surgery because some | alter clotting or interact with anaesthetic drugs | smell strongly | contain sugar | are expensive | The question should be asked without blame. | L P 1
+The main safety concern with unregulated herbal products is | variable dose and possible contamination with metals or orthodox drugs | unpleasant taste | high cost | short shelf life | Standardisation addresses the first part. | L E 2
+In Nigeria, herbal medicinal products are listed and regulated by | NAFDAC | the NUC | the Nigerian Medical Association | the Ministry of Agriculture | Listing is not the same as full drug registration. | C E 1
+Azadirachta indica, known locally as dogonyaro or neem, is traditionally used for | fever and malaria | fractures | burns only | toothache only | Scientific testing is still needed for most claims. | C E 2
+An ethnobotanical survey should record the plant, the part used, the preparation, the dose and | the condition treated | the price of the plant | the age of the healer only | the season only | Consent and a voucher specimen are also required. | C P 1
+Traditional medicine remains widely used in Nigeria mainly because it is | near, affordable and familiar | proven more effective | free of side effects | required by law | Services are often distant or costly. | L E 1
+The statement that a remedy is natural therefore safe is | false, since many natural substances are toxic | true | true for plants only | true in small doses | Digoxin and atropine are natural and dangerous in excess. | L E 1
+Bioassay-guided fractionation means that | the active fraction is tested at each separation step | all fractions are discarded | only the first fraction is kept | the plant is tested whole only | It leads to the single active compound. | C P 2
+@basic-medical-sciences/pha407 pharmacology
+The section of a scientific paper that decides whether the work can be repeated is the | methods | abstract | introduction | acknowledgements | Read it before accepting the conclusions. | L E 1
+When asked a question you cannot answer during a seminar you should | say so and offer to find out | guess confidently | change the subject | end the seminar | Honesty preserves credibility. | C E 1
+A good seminar slide carries | one message, in large type | as much text as possible | several tables | the full method | Figures are preferred to tables where possible. | C P 1
+A conflict of interest statement in a paper tells the reader | who funded the work and what interests the authors have | how many authors there are | the journal's impact factor | the submission date | It helps in judging possible bias. | C E 2
+Statistical significance at p less than 0.05 | does not by itself mean the effect matters to patients | proves the hypothesis | means the study is large | means the effect is big | Clinical importance must be judged separately. | L M 2
+Rehearsing a seminar aloud against the clock mainly helps to | fit the material into the time allowed | memorise the slides | impress the supervisor | avoid questions | It also reveals awkward wording. | L P 1
+Every figure or table taken from another source must be | credited to that source | redrawn without credit | left unlabelled | avoided entirely | Permission may also be required. | C E 1
+A sample size that is too small usually results in | failure to detect a real difference | a false positive | a larger effect size | better precision | This is a type II error. | L M 2
+In a seminar the presenter should face | the audience | the screen | the supervisor only | the door | Reading from the screen loses the audience. | C P 1
+The abstract of a paper should be read | after the methods and results, not instead of them | first and alone | never | only if the title is unclear | The abstract states the authors' interpretation. | L E 2
+A preprint differs from a peer-reviewed article in that it | has not yet been judged by independent experts | is always wrong | cannot be cited | is published in a journal | It may still be useful if read critically. | C E 2
+Preparing for likely questions before a seminar is | good practice that improves the discussion | unnecessary | a sign of weakness | only for long talks | Three difficult questions are a useful minimum. | C P 1
+@basic-medical-sciences/pha408 pharmacology
+A pilot study is run before the main experiment in order to | test that the method works in your hands | publish early | reduce the ethical requirement | increase the sample size | It saves materials and time. | L P 1
+Unexpected results in a project should be | reported as they are and discussed afterwards | removed from the data | repeated until they change | mentioned only verbally | Removing inconvenient data is misconduct. | L E 1
+The section of a project report that interprets the findings is the | discussion | results | methods | introduction | Results state what was found without interpretation. | C E 1
+A research objective should be | specific and measurable | broad and ambitious | undefined at the start | the same as the title | Two or three specific objectives are usual. | C E 1
+The statistical test to be used in a project should be chosen | when the study is designed | after seeing the results | by the supervisor at the end | only if the result is unclear | Choosing afterwards invites bias. | L M 2
+A project proposal should include a budget and | a week-by-week schedule | a list of friends | the examiner's name | the expected grade | Feasibility is part of the assessment. | C P 1
+The number of animals or samples used must be | stated in the report | kept confidential | rounded up | omitted if small | It is needed to judge the statistics and the ethics. | C E 1
+The literature review in a proposal exists to | show what is known and identify the gap | fill pages | list every paper ever written | prove the student has read widely only | It justifies the study. | L E 2
+A dated laboratory notebook is important because it | provides a contemporaneous record of what was done | satisfies the librarian | replaces the report | is required for publication fees | Entries are made as the work happens. | C P 1
+Data should be analysed | as the work proceeds, not only at the end | only at the end | by someone else entirely | only if the result looks good | Early analysis reveals problems while they can still be fixed. | L P 2
+The appendices of a project report usually contain | raw data and calculations | the main findings | the abstract | the conclusion | The body carries the summarised results. | C E 1
+Narrowing a project question until it can be stated in one sentence is important because it | makes the study feasible within the time and resources | shortens the report | avoids the need for ethics approval | impresses the examiner | A vague question cannot be answered. | L E 1
+@basic-medical-sciences/pha409 pharmacology
+Laboratory rats are usually kept on a light cycle of | 12 hours light and 12 hours dark | continuous light | continuous dark | 6 hours light and 18 dark | Hormones and behaviour follow the light cycle. | C P 1
+Guinea pigs require vitamin C in their diet because they | cannot synthesise it | excrete it rapidly | eat only dry food | have no liver enzymes at all | Deficiency causes scurvy. | L E 1
+New animals arriving in an animal house should be | quarantined before joining the colony | mixed in at once | used immediately | released outdoors first | Quarantine prevents spread of infection. | C P 1
+Inbred strains are used in experiments because they | vary less genetically, so results vary less | are cheaper | live longer | need less food | Outbred stocks are used where variability is wanted. | L E 2
+The usual recommended temperature range for a rodent room is about | 20 to 26 degrees Celsius | 10 to 15 degrees | 30 to 35 degrees | 5 to 10 degrees | Humidity is held near 40 to 70%. | C P 2
+Stress, infection and a disturbed light cycle in laboratory animals | add variation and can make results meaningless | have no effect on results | improve sensitivity | only affect body weight | Conditions are part of the method. | L E 2
+Regular gentle handling of laboratory rats | accustoms them to it and reduces stress during procedures | makes them aggressive | is unnecessary | should be avoided | The least restraint needed for the task is used. | L P 1
+Records of matings and litters are kept in a breeding colony in order to | track pedigree and plan supply | satisfy the cleaners | calculate feed cost only | meet export rules only | Genetic background affects results. | C P 2
+A standard operating procedure in the animal house ensures that | the task is done the same way whoever performs it | records are shorter | fewer staff are needed | animals are cheaper | Any change must be approved and recorded. | L E 2
+Calibration records for laboratory instruments are kept to | show the instrument was reading correctly when a result was produced | prove the instrument was bought | satisfy the manufacturer | allow instruments to be sold | They form part of the quality system. | L P 2
+Body weight of laboratory animals is recorded regularly because | loss of weight is an early sign of illness or distress | it determines the cage size | it is needed for the cleaners | it predicts litter size | Dosing is also calculated from weight. | L P 1
+Ventilation in an animal room is usually set at about | 10 to 15 air changes an hour | 1 air change a day | 100 air changes an hour | none, if windows are open | This controls ammonia, heat and humidity. | C P 2
+@basic-medical-sciences/pha412 pharmacology
+According to occupancy theory, the fraction of receptors occupied equals | [D] divided by (K_D + [D]) | K_D divided by [D] | [D] times K_D | 1 minus [D] | At [D] = K_D half the receptors are occupied. | C M 1
+An antagonist producing a dose ratio of 9 at a concentration of 8 nM has a K_B of | 1 nM | 8 nM | 9 nM | 72 nM | Dose ratio minus 1 equals [B] divided by K_B. | M M 2
+A Schild plot with a slope of 1 indicates | simple competitive antagonism | non-competitive antagonism | partial agonism | irreversible binding | A slope far from 1 means the antagonism is more complex. | C M 2
+The term spare receptors describes the situation where | a maximal response occurs with only part of the receptors occupied | there are too few receptors | receptors are inactive | the drug has no affinity | EC50 is then well below K_D. | L M 2
+Intrinsic activity is 1 for a full agonist, 0 for an antagonist and for a partial agonist it is | between 0 and 1 | greater than 1 | exactly 1 | negative | It measures what the drug does once bound. | C M 1
+Affinity of a drug for its receptor is expressed as | the reciprocal of K_D | K_D itself | the EC50 | the maximum response | A low K_D means high affinity. | C M 2
+pA2 is useful for identifying a receptor because its value is | independent of the agonist used | different for each agonist | dependent on tissue temperature only | the same for all antagonists | It characterises the antagonist at that receptor. | L M 2
+Receptor desensitisation after repeated stimulation involves | phosphorylation, uncoupling and loss of receptors | increased receptor number | increased affinity | irreversible activation | The response falls with continued exposure. | C E 2
+The appropriate test for comparing counts of rare events is the | Poisson distribution | t test | chi-square test for means | ANOVA | It applies when events are rare and independent. | C M 2
+Reporting a result should include the mean, a measure of spread, the number of observations and | the statistical test used | the laboratory address | the supplier of the reagents | the date of purchase | Without n and the test the result cannot be judged. | C P 1
+A competitive antagonist shifts the agonist curve to the right because it | competes for the same binding site | destroys the receptor | lowers the maximum | changes the tissue | Raising the agonist concentration restores the response. | L M 1
+The Gaddum-Schild equation relates the dose ratio to the | antagonist concentration and its K_B | agonist efficacy | tissue temperature | receptor number | It is the basis of the Schild plot. | C M 2

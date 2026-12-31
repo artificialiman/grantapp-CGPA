@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha412",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "According to occupancy theory, the fraction of receptors occupied equals",
+      "options": [
+        {
+          "id": "a",
+          "text": "K_D divided by [D]"
+        },
+        {
+          "id": "b",
+          "text": "[D] times K_D"
+        },
+        {
+          "id": "c",
+          "text": "[D] divided by (K_D + [D])"
+        },
+        {
+          "id": "d",
+          "text": "1 minus [D]"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "At [D] = K_D half the receptors are occupied.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "An antagonist producing a dose ratio of 9 at a concentration of 8 nM has a K_B of",
+      "options": [
+        {
+          "id": "a",
+          "text": "9 nM"
+        },
+        {
+          "id": "b",
+          "text": "8 nM"
+        },
+        {
+          "id": "c",
+          "text": "72 nM"
+        },
+        {
+          "id": "d",
+          "text": "1 nM"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Dose ratio minus 1 equals [B] divided by K_B.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A Schild plot with a slope of 1 indicates",
+      "options": [
+        {
+          "id": "a",
+          "text": "irreversible binding"
+        },
+        {
+          "id": "b",
+          "text": "partial agonism"
+        },
+        {
+          "id": "c",
+          "text": "non-competitive antagonism"
+        },
+        {
+          "id": "d",
+          "text": "simple competitive antagonism"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "A slope far from 1 means the antagonism is more complex.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The term spare receptors describes the situation where",
+      "options": [
+        {
+          "id": "a",
+          "text": "there are too few receptors"
+        },
+        {
+          "id": "b",
+          "text": "receptors are inactive"
+        },
+        {
+          "id": "c",
+          "text": "the drug has no affinity"
+        },
+        {
+          "id": "d",
+          "text": "a maximal response occurs with only part of the receptors occupied"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "EC50 is then well below K_D.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Intrinsic activity is 1 for a full agonist, 0 for an antagonist and for a partial agonist it is",
+      "options": [
+        {
+          "id": "a",
+          "text": "between 0 and 1"
+        },
+        {
+          "id": "b",
+          "text": "exactly 1"
+        },
+        {
+          "id": "c",
+          "text": "greater than 1"
+        },
+        {
+          "id": "d",
+          "text": "negative"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It measures what the drug does once bound.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Affinity of a drug for its receptor is expressed as",
+      "options": [
+        {
+          "id": "a",
+          "text": "the EC50"
+        },
+        {
+          "id": "b",
+          "text": "the reciprocal of K_D"
+        },
+        {
+          "id": "c",
+          "text": "the maximum response"
+        },
+        {
+          "id": "d",
+          "text": "K_D itself"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "A low K_D means high affinity.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "pA2 is useful for identifying a receptor because its value is",
+      "options": [
+        {
+          "id": "a",
+          "text": "the same for all antagonists"
+        },
+        {
+          "id": "b",
+          "text": "independent of the agonist used"
+        },
+        {
+          "id": "c",
+          "text": "dependent on tissue temperature only"
+        },
+        {
+          "id": "d",
+          "text": "different for each agonist"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It characterises the antagonist at that receptor.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Receptor desensitisation after repeated stimulation involves",
+      "options": [
+        {
+          "id": "a",
+          "text": "phosphorylation, uncoupling and loss of receptors"
+        },
+        {
+          "id": "b",
+          "text": "increased receptor number"
+        },
+        {
+          "id": "c",
+          "text": "increased affinity"
+        },
+        {
+          "id": "d",
+          "text": "irreversible activation"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The response falls with continued exposure.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The appropriate test for comparing counts of rare events is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "t test"
+        },
+        {
+          "id": "b",
+          "text": "chi-square test for means"
+        },
+        {
+          "id": "c",
+          "text": "Poisson distribution"
+        },
+        {
+          "id": "d",
+          "text": "ANOVA"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It applies when events are rare and independent.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Reporting a result should include the mean, a measure of spread, the number of observations and",
+      "options": [
+        {
+          "id": "a",
+          "text": "the laboratory address"
+        },
+        {
+          "id": "b",
+          "text": "the statistical test used"
+        },
+        {
+          "id": "c",
+          "text": "the date of purchase"
+        },
+        {
+          "id": "d",
+          "text": "the supplier of the reagents"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Without n and the test the result cannot be judged.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "A competitive antagonist shifts the agonist curve to the right because it",
+      "options": [
+        {
+          "id": "a",
+          "text": "competes for the same binding site"
+        },
+        {
+          "id": "b",
+          "text": "destroys the receptor"
+        },
+        {
+          "id": "c",
+          "text": "changes the tissue"
+        },
+        {
+          "id": "d",
+          "text": "lowers the maximum"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Raising the agonist concentration restores the response.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The Gaddum-Schild equation relates the dose ratio to the",
+      "options": [
+        {
+          "id": "a",
+          "text": "agonist efficacy"
+        },
+        {
+          "id": "b",
+          "text": "tissue temperature"
+        },
+        {
+          "id": "c",
+          "text": "antagonist concentration and its K_B"
+        },
+        {
+          "id": "d",
+          "text": "receptor number"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It is the basis of the Schild plot.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

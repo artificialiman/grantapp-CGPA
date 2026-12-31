@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "ana201",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The nerve most at risk in a fracture of the shaft of the humerus is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "radial nerve"
+        },
+        {
+          "id": "b",
+          "text": "ulnar nerve"
+        },
+        {
+          "id": "c",
+          "text": "median nerve"
+        },
+        {
+          "id": "d",
+          "text": "axillary nerve"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It lies in the spiral groove, and injury gives wrist drop.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Wrist drop follows injury to the",
+      "options": [
+        {
+          "id": "a",
+          "text": "musculocutaneous nerve"
+        },
+        {
+          "id": "b",
+          "text": "radial nerve"
+        },
+        {
+          "id": "c",
+          "text": "ulnar nerve"
+        },
+        {
+          "id": "d",
+          "text": "median nerve"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The extensors of the wrist and fingers lose their supply.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The brachial plexus is formed from the anterior rami of",
+      "options": [
+        {
+          "id": "a",
+          "text": "L1 to L4"
+        },
+        {
+          "id": "b",
+          "text": "C1 to C4"
+        },
+        {
+          "id": "c",
+          "text": "C5 to T1"
+        },
+        {
+          "id": "d",
+          "text": "C7 to T4"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Five roots, three trunks, six divisions, three cords.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Carpal tunnel syndrome is caused by pressure on the",
+      "options": [
+        {
+          "id": "a",
+          "text": "axillary nerve"
+        },
+        {
+          "id": "b",
+          "text": "ulnar nerve"
+        },
+        {
+          "id": "c",
+          "text": "median nerve"
+        },
+        {
+          "id": "d",
+          "text": "radial nerve"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Thumb opposition weakens and the lateral fingers go numb.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Foot drop follows injury to the",
+      "options": [
+        {
+          "id": "a",
+          "text": "obturator nerve"
+        },
+        {
+          "id": "b",
+          "text": "tibial nerve"
+        },
+        {
+          "id": "c",
+          "text": "femoral nerve"
+        },
+        {
+          "id": "d",
+          "text": "common fibular nerve"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It winds round the neck of the fibula, where a cast can press on it.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "An intramuscular injection in the buttock is given in the upper outer quadrant to avoid the",
+      "options": [
+        {
+          "id": "a",
+          "text": "hip joint"
+        },
+        {
+          "id": "b",
+          "text": "femoral artery"
+        },
+        {
+          "id": "c",
+          "text": "iliac crest"
+        },
+        {
+          "id": "d",
+          "text": "sciatic nerve"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The ventrogluteal site is safer still.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Abduction of the arm is started by the",
+      "options": [
+        {
+          "id": "a",
+          "text": "supraspinatus"
+        },
+        {
+          "id": "b",
+          "text": "deltoid"
+        },
+        {
+          "id": "c",
+          "text": "trapezius"
+        },
+        {
+          "id": "d",
+          "text": "pectoralis major"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Deltoid continues the movement after the first 15 degrees.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The number of carpal bones in the wrist is",
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The tarsus of the foot has 7 bones. The carpal bones are arranged in two rows of four.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The brachial pulse is felt in the cubital fossa",
+      "options": [
+        {
+          "id": "a",
+          "text": "over the olecranon"
+        },
+        {
+          "id": "b",
+          "text": "lateral to the biceps tendon"
+        },
+        {
+          "id": "c",
+          "text": "medial to the biceps tendon"
+        },
+        {
+          "id": "d",
+          "text": "on the back of the forearm"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It is the artery used for blood pressure measurement.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Injury to the axillary nerve is most likely after",
+      "options": [
+        {
+          "id": "a",
+          "text": "fracture of the radius"
+        },
+        {
+          "id": "b",
+          "text": "fracture of the surgical neck of the humerus"
+        },
+        {
+          "id": "c",
+          "text": "dislocation of the wrist"
+        },
+        {
+          "id": "d",
+          "text": "fracture of the clavicle"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Abduction weakens and a patch over the deltoid goes numb.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The dorsalis pedis pulse is felt",
+      "options": [
+        {
+          "id": "a",
+          "text": "in the groin"
+        },
+        {
+          "id": "b",
+          "text": "behind the knee"
+        },
+        {
+          "id": "c",
+          "text": "behind the medial malleolus"
+        },
+        {
+          "id": "d",
+          "text": "on the top of the foot"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It is used to assess circulation to the foot.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "A claw hand appearance of the ring and little fingers follows injury to the",
+      "options": [
+        {
+          "id": "a",
+          "text": "ulnar nerve"
+        },
+        {
+          "id": "b",
+          "text": "radial nerve"
+        },
+        {
+          "id": "c",
+          "text": "median nerve"
+        },
+        {
+          "id": "d",
+          "text": "femoral nerve"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The nerve is exposed behind the medial epicondyle.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

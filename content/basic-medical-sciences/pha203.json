@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha203",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Pharmacokinetics is best described as",
+      "options": [
+        {
+          "id": "a",
+          "text": "what the drug does to the body"
+        },
+        {
+          "id": "b",
+          "text": "the study of poisons"
+        },
+        {
+          "id": "c",
+          "text": "the study of drug prices"
+        },
+        {
+          "id": "d",
+          "text": "what the body does to the drug"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Pharmacodynamics is the opposite description.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Glyceryl trinitrate is placed under the tongue because this route",
+      "options": [
+        {
+          "id": "a",
+          "text": "is painless"
+        },
+        {
+          "id": "b",
+          "text": "avoids first-pass metabolism in the liver"
+        },
+        {
+          "id": "c",
+          "text": "is slower"
+        },
+        {
+          "id": "d",
+          "text": "needs no swallowing"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Swallowed, almost all of it would be destroyed before reaching the circulation.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The abbreviation ADME stands for",
+      "options": [
+        {
+          "id": "a",
+          "text": "absorption, distribution, metabolism and excretion"
+        },
+        {
+          "id": "b",
+          "text": "action, dose, method and effect"
+        },
+        {
+          "id": "c",
+          "text": "affinity, duration, margin and efficacy"
+        },
+        {
+          "id": "d",
+          "text": "agonist, drug, metabolite and enzyme"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It describes the journey of a drug through the body.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "An agonist is a drug that",
+      "options": [
+        {
+          "id": "a",
+          "text": "destroys the receptor"
+        },
+        {
+          "id": "b",
+          "text": "blocks an enzyme"
+        },
+        {
+          "id": "c",
+          "text": "binds a receptor and activates it"
+        },
+        {
+          "id": "d",
+          "text": "binds a receptor without activating it"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "An antagonist binds without activating.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Paracetamol is an example of a",
+      "options": [
+        {
+          "id": "a",
+          "text": "brand name"
+        },
+        {
+          "id": "b",
+          "text": "trade mark"
+        },
+        {
+          "id": "c",
+          "text": "chemical formula"
+        },
+        {
+          "id": "d",
+          "text": "generic name"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Panadol is one of its brand names.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The route that delivers the whole dose into the circulation is",
+      "options": [
+        {
+          "id": "a",
+          "text": "oral"
+        },
+        {
+          "id": "b",
+          "text": "rectal"
+        },
+        {
+          "id": "c",
+          "text": "intramuscular"
+        },
+        {
+          "id": "d",
+          "text": "intravenous"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Its bioavailability is by definition 1.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Penicillin was first obtained from",
+      "options": [
+        {
+          "id": "a",
+          "text": "a mould"
+        },
+        {
+          "id": "b",
+          "text": "a flowering plant"
+        },
+        {
+          "id": "c",
+          "text": "a mineral"
+        },
+        {
+          "id": "d",
+          "text": "an animal gland"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Insulin first came from an animal gland and quinine from a plant.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "A side effect is best defined as an unwanted effect occurring",
+      "options": [
+        {
+          "id": "a",
+          "text": "at an ordinary therapeutic dose"
+        },
+        {
+          "id": "b",
+          "text": "only in children"
+        },
+        {
+          "id": "c",
+          "text": "only after long use"
+        },
+        {
+          "id": "d",
+          "text": "only in overdose"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "A toxic effect occurs above the therapeutic range.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Most drugs act on one of four kinds of target, which are receptors, enzymes, ion channels and",
+      "options": [
+        {
+          "id": "a",
+          "text": "ribosomes"
+        },
+        {
+          "id": "b",
+          "text": "collagen fibres"
+        },
+        {
+          "id": "c",
+          "text": "transporters"
+        },
+        {
+          "id": "d",
+          "text": "mitochondria"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Each target gives a different time course of action.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The main disadvantage of the intravenous route is that",
+      "options": [
+        {
+          "id": "a",
+          "text": "the effect is weak"
+        },
+        {
+          "id": "b",
+          "text": "the dose cannot be taken back"
+        },
+        {
+          "id": "c",
+          "text": "the drug is destroyed by acid"
+        },
+        {
+          "id": "d",
+          "text": "absorption is slow"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "An error or a reaction cannot be reversed by stopping the injection.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "A drug given by inhalation for asthma acts mainly",
+      "options": [
+        {
+          "id": "a",
+          "text": "in the kidney"
+        },
+        {
+          "id": "b",
+          "text": "after metabolism in the liver"
+        },
+        {
+          "id": "c",
+          "text": "directly on the airways, with little in the blood"
+        },
+        {
+          "id": "d",
+          "text": "after absorption from the gut"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "This is why inhaled doses are small and side effects fewer.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The first-pass effect refers to loss of a drug",
+      "options": [
+        {
+          "id": "a",
+          "text": "in the lungs"
+        },
+        {
+          "id": "b",
+          "text": "in the gut wall and liver before it reaches the circulation"
+        },
+        {
+          "id": "c",
+          "text": "in the kidney"
+        },
+        {
+          "id": "d",
+          "text": "at the injection site"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It is avoided by the sublingual, rectal and parenteral routes.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

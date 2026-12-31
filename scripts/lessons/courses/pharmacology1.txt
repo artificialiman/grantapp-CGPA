@@ -1,0 +1,484 @@
+# Life-Saving Techniques|First minutes: airway, breathing, circulation|emergency care, laboratory safety|fuhsi
+S In the first minutes, a trained person with no equipment can keep the brain supplied with oxygen until help comes.
+## Before you touch
+l Check that the place is safe for you. Then check whether the person responds and breathes normally.
+s No response and no normal breathing means cardiac arrest. Call for help and start compressions.
+## CPR for an adult
+t Step|What to do
+r Hands|centre of the chest, on the lower half of the breastbone
+r Depth|5 to 6 cm
+r Rate|100 to 120 a minute
+r Ratio|30 compressions to 2 breaths
+r Defibrillator|use it as soon as it arrives and follow its voice
+## Bleeding and shock
+l Press hard and directly on the wound with a clean cloth. Lay the person flat and keep them warm.
+l A tourniquet is for limb bleeding that pressure cannot stop. Write down the time it was put on.
+## Choking and burns
+l An adult who cannot cough or speak: 5 back blows, then 5 abdominal thrusts, and repeat.
+l Cool a burn under cool running water for 20 minutes. Do not put ice, oil or paste on it.
+## Recovery position
+l A person who breathes but does not respond is turned on the side, with the head tilted back so that fluid drains out.
+## Questions
+q Why must the chest come up fully between compressions?
+a The heart fills with blood only while the chest is up.
+q Where do you press on a wound that bleeds heavily?
+a Directly on it, firmly and without letting go.
+E 15|An adult collapses in the laboratory and does not respond. Describe what you would do until an ambulance arrives.
++ 2|Safety|Look for danger such as live wires, spilled chemicals or fumes, and make the place safe before going near.
++ 3|Assess and call|Tap and shout. Look for normal breathing for no more than 10 seconds. Call for help and send for a defibrillator.
++ 5|Compressions|Press the lower half of the breastbone 5 to 6 cm deep, 100 to 120 times a minute, and let the chest rise fully each time.
++ 3|Breaths|After 30 compressions, tilt the head, lift the chin and give 2 breaths. If you are not trained or not willing, give compressions without stopping.
++ 2|Defibrillator and handover|Switch it on, follow its voice and go on until help takes over or the person breathes normally.
+# Fundamentals of Information Literacy and Library Use|Find it, judge it, cite it|research methods, essay writing|fuhsi
+S A good source is one that you can find again, whose author you can name, and whose claims you can check.
+## What a library holds
+t Type|Examples|Use
+r Primary|research article, thesis, patent|first report of a finding
+r Secondary|review, textbook|finding explained or combined
+r Tertiary|encyclopaedia, index|a way in to a subject
+## Finding a book
+l The catalogue gives a call number. It leads to the shelf.
+l Library of Congress numbers begin with letters: R is medicine and RM is therapeutics and pharmacology. Dewey numbers use 615 for pharmacology.
+## Searching a database
+t Operator|Effect
+r AND|narrows: both words must appear
+r OR|widens: either word will do
+r NOT|removes a word
+l PubMed is free. MeSH terms find articles that use different words for one idea.
+## Judging a source
+l Ask who wrote it, when, for what purpose, and on what evidence.
+## Citing
+s Using another person's words or ideas without saying so is plagiarism, even when the words are changed.
+## Questions
+q Which operator would you use for malaria and paracetamol together?
+a AND. Only records with both words come back.
+q Is a review article a primary source?
+a No. It is secondary, since it reports the work of others.
+E 10|Explain how you would find, judge and cite sources for an essay on drug resistance in malaria.
++ 3|Search|Break the question into ideas, list other words for each, join them with AND and OR, and search PubMed and the library catalogue.
++ 3|Judge|Check the author, the date, the journal, the method and any conflict of interest. Prefer peer-reviewed work.
++ 2|Record|Keep the full details of each source as you read, with your notes in your own words.
++ 2|Cite|Mark every borrowed idea in the text and give a full list at the end in one style, such as Vancouver.
+# Pharmaceutical Inorganic Chemistry|Simple salts that are medicines|chemistry, pharmacology of the gut and blood|fuhsi
+S An inorganic medicine works through its ions, so its solubility decides both its use and its danger.
+## Purity
+l A pharmacopoeia sets the identity tests, the limits for impurities and the assay for each substance.
+l Limit tests compare a sample with a standard for chloride, sulphate, iron, arsenic and lead.
+## Antacids
+f \mathrm{Mg(OH)_2 + 2HCl \rightarrow MgCl_2 + 2H_2O}
+t Compound|Common effect on the bowel
+r Magnesium hydroxide|loosens
+r Aluminium hydroxide|constipates
+r Sodium hydrogencarbonate|gives off carbon dioxide; adds sodium
+## Electrolytes
+l Normal saline is 0.9% sodium chloride, 154 mmol of each ion in a litre. It has nearly the same osmotic pressure as plasma.
+s Concentrated potassium chloride must be diluted before it goes into a vein. Undiluted, it can stop the heart.
+## Haematinics and others
+l Iron(II) sulphate treats iron deficiency. The gut takes up iron(II) better than iron(III).
+l Barium sulphate is safe as an X-ray meal because it does not dissolve. Soluble barium salts are poisons.
+## Complexes
+l Cisplatin is a square planar platinum(II) complex. Only the cis form is a useful anticancer drug.
+## Questions
+q Why are magnesium and aluminium hydroxides often given together?
+a Their effects on the bowel are opposite.
+q Find the mass of NaCl in 500 mL of normal saline.
+a 0.9 g in 100 mL, so 4.5 g.
+E 15|Discuss the uses of inorganic compounds in medicine, giving the chemistry behind each use.
++ 3|Antacids|Weak bases such as magnesium and aluminium hydroxides neutralise hydrochloric acid in the stomach.
++ 3|Electrolytes|Sodium chloride, potassium chloride and calcium salts replace lost ions. The concentration must suit the route.
++ 3|Haematinics|Iron(II) salts supply iron for haemoglobin. Ascorbic acid keeps iron in the iron(II) state.
++ 3|Diagnostic agents|Barium sulphate absorbs X-rays strongly and is insoluble, so it outlines the gut without being absorbed.
++ 3|Metal complexes|Cisplatin loses its chlorides inside the cell and binds to DNA. The trans form does not make the same links.
+# Anatomy of Upper and Lower Limbs|Two limbs, one plan|injection sites, clinical examination|fuhsi
+S Each limb has a girdle, one bone, then two bones, and its nerves come from one plexus.
+## Bones
+t Part|Upper limb|Lower limb
+r Girdle|clavicle and scapula|hip bone
+r One bone|humerus|femur
+r Two bones|radius and ulna|tibia and fibula
+r Small bones|8 carpals|7 tarsals
+## Plexuses
+l Brachial plexus: C5 to T1. Lumbar and sacral plexuses: L1 to S4 for the most part.
+## Nerves of the upper limb
+t Nerve|Injury shows as
+r Axillary|weak abduction of the arm; at risk in fracture of the surgical neck of the humerus
+r Radial|wrist drop; at risk in fracture of the shaft
+r Ulnar|claw hand; at risk behind the medial epicondyle
+r Median|loss of thumb opposition; pressed on in the carpal tunnel
+## Nerves of the lower limb
+l The femoral nerve straightens the knee. The common fibular nerve winds round the neck of the fibula, and its injury gives foot drop.
+s The sciatic nerve crosses the lower inner part of the buttock, so injections there are given in the upper outer part or, better, at the ventrogluteal site.
+## Vessels
+l The brachial pulse is felt in the cubital fossa, medial to the biceps tendon. The dorsalis pedis is felt on top of the foot.
+## Questions
+q A plaster cast presses on the neck of the fibula. What will the patient find hard to do?
+a Lift the foot. The common fibular nerve is damaged.
+q Which muscle starts abduction of the arm?
+a Supraspinatus. Deltoid carries it on.
+E 20|Describe the brachial plexus and explain the effects of injury to four of the nerves that arise from it.
++ 4|Formation|The anterior rami of C5 to T1 form three trunks, six divisions, three cords and then the terminal branches.
++ 4|Axillary nerve|From the posterior cord, C5 and C6, to deltoid and teres minor. Injury weakens abduction and numbs a patch over the deltoid.
++ 4|Radial nerve|From the posterior cord. It supplies the extensors of the elbow, wrist and fingers. Injury in the spiral groove gives wrist drop.
++ 4|Median nerve|From the lateral and medial cords. It supplies most forearm flexors and the thenar muscles. Pressure at the wrist weakens the thumb and numbs the lateral fingers.
++ 4|Ulnar nerve|From the medial cord. It supplies most small muscles of the hand. Injury gives a claw shape of the ring and little fingers.
+# General Biochemistry Practical I|Measure, separate, identify|clinical laboratory, drug analysis|fuhsi
+S Most biochemical tests turn an invisible molecule into a colour, and the colour is then measured.
+## Safety and solutions
+l Wear a coat, gloves and goggles. Add acid to water, never water to acid.
+f C_1 V_1 = C_2 V_2
+## Buffers
+f \mathrm{pH} = \mathrm{p}K_a + \log_{10}\frac{[\mathrm{A^-}]}{[\mathrm{HA}]}
+l A buffer works best within about 1 pH unit of its pKa.
+## Colour tests
+t Test|Finds|Positive result
+r Benedict's|reducing sugar|green to brick red
+r Iodine|starch|blue-black
+r Biuret|peptide bonds|violet
+r Ninhydrin|free amino groups|purple; yellow with proline
+## Spectrophotometer
+f A = \varepsilon c l
+l Read known standards first, draw the line, then find the unknown from it.
+## Separation
+l Chromatography separates by how strongly each substance holds to the still and the moving phases. Electrophoresis separates by charge and size.
+## Questions
+q How much 2 M stock makes 100 mL of 0.1 M?
+a 5 mL, made up to 100 mL.
+q Sucrose gives no colour with Benedict's reagent. Why?
+a It is not a reducing sugar. After boiling with acid it gives a positive test.
+E 15|Describe how you would find the concentration of protein in a sample with the biuret method.
++ 3|Principle|Copper ions in alkali form a violet complex with peptide bonds. The colour is in proportion to the protein.
++ 3|Standards|Prepare a series of known concentrations of albumin and treat each in the same way as the sample.
++ 3|Blank and reading|Set zero with a blank that has everything but protein. Read the absorbance near 540 nm.
++ 3|Calibration|Plot absorbance against concentration. Read the unknown from the straight part of the line and allow for dilution.
++ 3|Care|Do each tube in duplicate, use the same time for all, and dilute the sample again if it is above the top standard.
+# Pharmaceutical Organic Chemistry|Functional groups decide what a drug does|medicinal chemistry, metabolism|fuhsi
+S A drug's functional groups decide how it dissolves, what it binds to and how the body changes it.
+## Acids and bases
+l Carboxylic acids, such as aspirin, lose a proton in the plasma. Amines, such as morphine, gain one.
+s The form without charge crosses membranes. The charged form dissolves in water.
+## Groups and reactions
+t Group|Drug example|Reaction to remember
+r Ester|aspirin|hydrolysed by water and esterases
+r Amide|paracetamol|hydrolysed more slowly than an ester
+r Phenol|salicylic acid|violet colour with iron(III) chloride
+r β-lactam|penicillin|the strained ring opens easily
+## Isomers
+l Enantiomers are mirror images. The body can treat them as two different drugs.
+l S-ibuprofen blocks cyclooxygenase. Levodopa is used, not dextrodopa.
+## Making aspirin
+f \text{salicylic acid} + \text{ethanoic anhydride} \rightarrow \text{aspirin} + \text{ethanoic acid}
+l A violet colour with iron(III) chloride shows that salicylic acid is left over or has formed again.
+## Aromatic rings
+l Benzene reacts by substitution, which keeps the ring stable. Groups that give electrons direct to positions 2 and 4.
+## Questions
+q Why does old aspirin smell of vinegar?
+a Moisture has hydrolysed the ester and released ethanoic acid.
+q Why are many basic drugs sold as hydrochloride salts?
+a The salt dissolves better in water and is a stable solid.
+E 15|Explain, with examples, how functional groups affect the solubility, stability and action of drugs.
++ 3|Solubility|Hydroxyl, amine and carboxylate groups form hydrogen bonds or carry charge and raise solubility in water. Alkyl groups and rings raise solubility in fat.
++ 3|Ionisation|The pKa of an acidic or basic group and the pH decide how much is uncharged, and so how much crosses a membrane.
++ 3|Stability|Esters and β-lactams are hydrolysed. They are kept dry, and suspensions of penicillins are made up just before use.
++ 3|Action|The β-lactam ring reacts with the enzyme that builds the bacterial wall. If the ring opens first, the action is lost.
++ 3|Shape|A receptor is chiral, so two enantiomers can differ in strength, effect and harm.
+# Introductory Pharmacology|What the body does to a drug, and the drug to the body|all of pharmacology|fuhsi
+S Pharmacokinetics is what the body does to the drug. Pharmacodynamics is what the drug does to the body.
+## Words to know
+t Word|Meaning
+r Drug|a substance that changes a function of the body
+r Dose|the amount given at one time
+r Generic name|the official name, such as paracetamol
+r Side effect|an effect that was not wanted, at an ordinary dose
+## Sources
+l Plants gave morphine and quinine. Animals gave the first insulin. Moulds gave penicillin. Most drugs now are made by synthesis or by engineered cells.
+## Routes
+t Route|Point to remember
+r Mouth|easy, but some drug is lost in the gut and liver
+r Under the tongue|passes by the liver; fast
+r Into a vein|all of the dose arrives; cannot be taken back
+r Into a muscle|good for depot injections
+r Breathing in|acts directly in the lungs
+## The journey
+l Absorption, distribution, metabolism and excretion: ADME.
+## Action
+l Most drugs act on receptors, enzymes, ion channels or transporters. An agonist switches a receptor on. An antagonist stops the agonist from doing so.
+## Questions
+q Why is glyceryl trinitrate put under the tongue?
+a If it is swallowed, the liver destroys most of it on the first pass.
+q Is paracetamol a generic or a brand name?
+a Generic. Panadol is a brand name.
+E 15|Compare the oral, sublingual and intravenous routes of giving drugs.
++ 4|Oral|It is simple, cheap and safe. It is slow, needs a patient who can swallow, and is subject to food, gut enzymes and first-pass metabolism.
++ 4|Sublingual|The drug enters veins that do not go through the liver, so the effect is fast. It suits only small doses of drugs that dissolve in fat.
++ 4|Intravenous|All of the dose reaches the blood at once, and the rate can be controlled. It needs skill and sterile equipment, and a mistake cannot be undone.
++ 3|Choice|The route depends on how urgent the need is, the state of the patient and the nature of the drug.
+# Neurophysiology I|How a nerve speaks|local anaesthetics, antiepileptic drugs|fuhsi
+S A nerve carries its message as spikes of fixed size, so a stronger message is one with more spikes a second.
+## Resting potential
+f E_K = \frac{61}{z}\log_{10}\frac{[K^+]_o}{[K^+]_i} \approx -90\ \text{mV}
+l At rest the membrane lets potassium through most easily, so the inside stays near −70 mV. The sodium-potassium pump keeps the gradients.
+## Action potential
+t Phase|What moves
+r Upstroke|sodium enters
+r Downstroke|sodium channels close, potassium leaves
+r After-dip|potassium channels are slow to close
+s It is all or none. During the absolute refractory period no second spike can start.
+## Conduction
+l Myelin makes the spike jump from node to node. A large myelinated fibre reaches about 100 m/s, and a fibre without myelin about 1 m/s.
+## Synapse
+l The spike opens calcium channels, calcium releases transmitter, and the transmitter opens channels on the next cell.
+## Sensation and reflexes
+l The knee jerk has one synapse only. The withdrawal reflex has several.
+## Questions
+q What would happen to the resting potential if potassium outside the cell rose?
+a It would become less negative, so the cell would be nearer to firing at first.
+q How does lidocaine stop pain?
+a It blocks voltage-gated sodium channels, so spikes do not travel.
+E 20|Describe the ionic basis of the resting potential and of the action potential in a nerve fibre.
++ 4|Gradients|Potassium is high inside and sodium is high outside. The pump moves 3 sodium ions out and 2 potassium ions in for each ATP.
++ 4|Resting potential|The membrane at rest is most permeable to potassium. Potassium leaves until the electrical pull balances the gradient, near −70 mV.
++ 4|Upstroke|At threshold, about −55 mV, voltage-gated sodium channels open. Sodium rushes in and the inside becomes positive.
++ 4|Repolarisation|Sodium channels inactivate and potassium channels open. Potassium leaves and the potential falls, with a short dip below rest.
++ 4|Refractory periods|While sodium channels are inactivated no spike can start. Later a stronger stimulus is needed. This keeps spikes apart and moving one way.
+# Introduction to Pharmaceutical Microbiology|Keeping medicines free of microbes|antibiotics, sterile products|fuhsi
+S A medicine must not carry harmful microbes, and a sterile one must carry none at all.
+## Microbes
+t Group|Feature
+r Bacteria|no nucleus; cell wall of peptidoglycan
+r Fungi|nucleus; wall of chitin
+r Viruses|no cell; need a host to multiply
+## Gram stain
+l Gram-positive cells have a thick wall and stay purple. Gram-negative cells have a thin wall and an outer membrane and turn pink.
+## Growth
+f N = N_0 \, 2^{n}
+l The four phases are lag, exponential, stationary and death.
+## Sterilisation
+t Method|Usual setting|For
+r Moist heat|121 °C for 15 minutes|water-based fluids, dressings
+r Dry heat|160 °C for 2 hours|glass, oils
+r Filtration|0.22 µm|heat-sensitive solutions
+r Gamma rays|25 kGy|plastic syringes
+s Sterilisation kills all microbes and spores. Disinfection does not kill all spores.
+## Contamination and preservatives
+l Water, raw materials, air and staff bring microbes in. Multi-dose bottles need a preservative such as benzalkonium chloride.
+## Questions
+q Start with 100 bacteria that double every 20 minutes. How many are there after 2 hours?
+a 6 doublings: 100 × 64 = 6400.
+q Why is an autoclave used for spores and not boiling?
+a Spores can live through 100 °C. Steam under pressure reaches 121 °C.
+E 15|Describe the methods of sterilisation used for pharmaceutical products and give the use of each.
++ 4|Moist heat|Steam under pressure at 121 °C for 15 minutes makes proteins coagulate. It is used for aqueous injections and dressings.
++ 3|Dry heat|160 °C for 2 hours oxidises cell parts. It is used for glassware, metal and oils.
++ 3|Filtration|A 0.22 µm membrane holds back bacteria. It is used for solutions that heat destroys. It may let viruses pass.
++ 3|Radiation and gas|Gamma rays and ethylene oxide are used for plastic goods. The gas is toxic and must be removed afterwards.
++ 2|Checking|Spore strips and sterility tests show that the process has worked.
+# Introductory Pharmacology Practical|From weighing to a dose-response curve|experimental pharmacology|fuhsi
+S A pharmacology practical asks one question: how does the size of an effect change with the size of a dose?
+## Bench rules
+l Label every solution with name, strength and date. Record results as they happen, not from memory.
+## Strengths
+t Written as|Means
+r 1%|1 g in 100 mL, or 10 mg in 1 mL
+r 1 in 1000|1 g in 1000 mL, or 1 mg in 1 mL
+r 1 in 10 000|0.1 mg in 1 mL
+## Organ bath
+l A strip of gut is kept in warm salt solution with air bubbled through. Its pull is recorded.
+t Solution|Tissue
+r Tyrode|guinea pig ileum, rabbit jejunum
+r Krebs|smooth muscle and heart in many experiments
+r Frog Ringer|frog tissue
+## Cycle
+l Add the drug, wait for the contact time, record, wash, rest, and repeat with the next dose.
+## Animals
+s Use as few animals as will answer the question, and cause as little pain as possible. Approval comes first.
+## Questions
+q How many milligrams of adrenaline are in 0.5 mL of a 1 in 1000 solution?
+a 0.5 mg.
+q Why is the tissue washed between doses?
+a To remove the drug, so that each response starts from the same baseline.
+E 10|Describe how you would record a dose-response curve for acetylcholine on isolated guinea pig ileum.
++ 3|Preparation|Mount a 2 to 3 cm piece of ileum in Tyrode solution at about 37 °C with air, under a small tension, and leave it to settle.
++ 3|Doses|Add rising doses, each about twice the last, with the same contact time and a wash between them, until the response no longer grows.
++ 2|Plot|Give each response as a percentage of the greatest one and plot it against the logarithm of the concentration.
++ 2|Reading|The curve is S-shaped. Read the EC₅₀ at half of the greatest response.
+# Endocrinology and Reproductive Physiology|Chemical messages and feedback|endocrine drugs, contraception|fuhsi
+S A hormone's level is held steady because its effect usually turns its own release down.
+## Two kinds of hormone
+t Kind|Travels|Acts at
+r Peptides, adrenaline|free in plasma|the cell surface, through second messengers
+r Steroids, thyroid hormones|bound to proteins|inside the cell, on genes
+## Pituitary
+l Anterior: growth hormone, prolactin, TSH, ACTH, LH and FSH. Posterior: ADH and oxytocin, which are made in the hypothalamus.
+## Thyroid, calcium and stress
+l T3 and T4 raise metabolic rate. In primary hypothyroidism TSH is high.
+l Parathyroid hormone raises plasma calcium. Cortisol raises glucose and quiets inflammation.
+## Sugar
+l Insulin, from beta cells, lowers glucose. Glucagon, from alpha cells, raises it.
+## Reproduction
+t Day (28-day cycle)|Main event
+r 1 to 5|menstruation
+r 6 to 13|follicle grows; oestrogen rises
+r 14|LH surge, ovulation
+r 15 to 28|corpus luteum; progesterone rises
+l hCG from the early embryo keeps the corpus luteum alive. Pregnancy tests find it.
+## Questions
+q A woman has a low T4 and a high TSH. Where is the fault?
+a In the thyroid gland itself.
+q What sets off ovulation?
+a The surge of LH, brought on by a high level of oestrogen.
+E 20|Describe the hormonal control of the menstrual cycle.
++ 4|Hypothalamus and pituitary|GnRH is released in pulses and makes the pituitary release FSH and LH.
++ 4|Follicular phase|FSH makes follicles grow. The follicle makes oestrogen, which rebuilds the endometrium.
++ 4|Ovulation|High oestrogen for about two days switches from negative to positive feedback. The LH surge releases the egg, near day 14.
++ 4|Luteal phase|The corpus luteum makes progesterone and oestrogen. Progesterone makes the endometrium secrete and holds down FSH and LH.
++ 4|End of the cycle|With no pregnancy the corpus luteum dies after about 14 days, the hormones fall, and the endometrium is shed.
+# Renal and Body Fluids Physiology|How the kidney keeps the inside constant|diuretics, drug excretion|fuhsi
+S The kidney filters everything small, takes back what the body needs and leaves the rest to go.
+## Body fluids
+t Space|Share of body weight (adult man)
+r Total water|60%
+r Inside cells|40%
+r Outside cells|20%
+r Plasma|about 5%
+## Filtration
+f \text{GFR} = \frac{U \times V}{P} \approx 125\ \text{mL/min}
+l Water and small solutes pass. Cells and most proteins stay.
+## Along the nephron
+t Part|Main job|Diuretic that acts there
+r Proximal tubule|takes back about two thirds of salt and water, all glucose|acetazolamide
+r Thick ascending limb|takes back salt without water|furosemide
+r Distal tubule|takes back salt|thiazides
+r Collecting duct|fine control by aldosterone and ADH|spironolactone, amiloride
+## Hormones
+l ADH puts water channels in the collecting duct. Aldosterone saves sodium and loses potassium.
+## Acid
+l The kidney excretes hydrogen ions as phosphate and ammonium and makes new bicarbonate.
+## Questions
+q U = 60 mg/mL, V = 2 mL/min, P = 1 mg/mL. Find the clearance.
+a 120 mL/min.
+q Why does glucose appear in the urine in diabetes?
+a The filtered load is greater than the carriers can take back.
+E 20|Explain how the kidney forms concentrated urine.
++ 4|Loop of Henle|The descending limb lets water out. The ascending limb pumps salt out and holds water in.
++ 5|Countercurrent multiplier|The opposite flow in the two limbs builds a gradient in the medulla, up to about 1200 mOsm/kg at the tip.
++ 3|Urea|Urea leaves the inner collecting duct and adds to the gradient.
++ 3|Vasa recta|These vessels run beside the loop and exchange solute in both directions, so they do not wash the gradient away.
++ 5|ADH|With ADH, aquaporin-2 channels enter the collecting duct and water is drawn into the medulla. Without it the urine is dilute.
+# Introduction to Cardiovascular and Respiratory Physiology|Pump, pipes and gas exchange|cardiac and lung drugs|fuhsi
+S The heart and lungs do one job together: they bring oxygen to the cells and take carbon dioxide away.
+## Heartbeat
+l The sinoatrial node sets the pace. The impulse waits at the AV node, then passes through the bundle of His and the Purkinje fibres.
+t ECG wave|Event
+r P|atria depolarise
+r QRS|ventricles depolarise
+r T|ventricles repolarise
+## Output and pressure
+f CO = HR \times SV, \qquad MAP = CO \times TPR
+l With 70 beats a minute and 70 mL a beat, the output is 4.9 L/min.
+l Mean arterial pressure is about the diastolic pressure plus one third of the pulse pressure.
+## Control
+l Baroreceptors act within seconds. Renin, angiotensin II and aldosterone act over minutes to days.
+s Starling's law: the more the heart is filled, the harder it beats, within limits.
+## Breathing
+l The diaphragm goes down, pressure in the chest falls and air flows in. Surfactant keeps small alveoli open.
+## Gas transport
+l About 98% of oxygen is carried by haemoglobin. Most carbon dioxide travels as bicarbonate.
+l Heat, acid, carbon dioxide and 2,3-BPG move the oxygen curve to the right, so tissues get more oxygen.
+## Questions
+q Blood pressure is 120/80 mmHg. Estimate the mean arterial pressure.
+a 80 + 40/3 = 93 mmHg.
+q What is the main chemical drive to breathe in health?
+a Carbon dioxide, through the pH around the central chemoreceptors.
+E 20|Explain how arterial blood pressure is kept steady when a person stands up.
++ 4|The problem|Blood pools in the legs, less returns to the heart, and stroke volume and pressure fall.
++ 4|Sensors|Baroreceptors in the carotid sinus and aortic arch are stretched less and send fewer impulses to the medulla.
++ 5|Fast response|Sympathetic activity rises and vagal activity falls. The heart beats faster and harder, and arterioles and veins narrow.
++ 4|Slow response|Renin release leads to angiotensin II and aldosterone, which narrow vessels and save sodium and water.
++ 3|Drugs|Drugs that block these responses, such as α₁ blockers, can cause a fall in pressure on standing.
+# Gastrointestinal Physiology|Break down, take in, move on|gut drugs, oral absorption|fuhsi
+S The gut moves food at a set pace, breaks it to small molecules and takes them in, mostly in the small intestine.
+## Movement
+l Peristalsis pushes food on. Segmentation mixes it. The nerve plexuses in the wall control both.
+## Stomach
+t Cell|Makes
+r Parietal|hydrochloric acid, intrinsic factor
+r Chief|pepsinogen
+r G|gastrin
+r Mucous|mucus and bicarbonate
+s Histamine, acetylcholine and gastrin all drive the parietal cell. The last step for all three is the H⁺/K⁺ pump.
+## Pancreas and bile
+l Secretin brings bicarbonate. CCK brings enzymes and empties the gall bladder.
+## Absorption
+t Nutrient|Where or how
+r Glucose|with sodium, by SGLT1
+r Fat|as micelles, then as chylomicrons in lymph
+r Iron|duodenum
+r Vitamin B12|terminal ileum, with intrinsic factor
+r Water|small intestine for the most part
+## Liver
+l Blood from the gut goes to the liver first. That is why some drugs lose much of their dose by mouth.
+## Questions
+q Why does oral rehydration solution hold both glucose and salt?
+a They enter together on SGLT1, and water follows.
+q Which vitamin is lacking after removal of the terminal ileum?
+a Vitamin B12.
+E 20|Describe the control of gastric acid secretion and show where drugs can reduce it.
++ 4|Phases|The cephalic phase starts with sight and smell through the vagus. The gastric phase, from stretch and protein, is the largest. The intestinal phase mostly slows secretion.
++ 5|Stimulants|Acetylcholine acts on M₃, gastrin on CCK₂ and histamine on H₂ receptors of the parietal cell. Histamine from ECL cells adds to the effect of the other two.
++ 4|Final step|The H⁺/K⁺-ATPase puts hydrogen ions into the lumen in exchange for potassium. Chloride follows.
++ 3|Inhibition|Low pH releases somatostatin, which reduces gastrin. Secretin and prostaglandin E₂ also reduce acid.
++ 4|Drugs|Famotidine blocks H₂ receptors. Omeprazole blocks the pump and is stronger. Antacids only neutralise acid already made.
+# Introduction to Laboratory Physiology|Measuring a living body|clinical examination, research|fuhsi
+S A measurement on a person is useful only if the method, the instrument and the state of the person are written with it.
+## Blood
+t Test|Usual adult value
+r Packed cell volume, men|about 40 to 54%
+r Packed cell volume, women|about 36 to 46%
+r White cells|4 to 11 × 10⁹ in a litre
+r Bleeding time|about 2 to 7 minutes, by method
+## Counting cells
+l Dilute the blood, fill the counting chamber, count set squares, and correct for the dilution and the volume.
+## Blood pressure
+l The cuff width should be about 40% of the arm's circumference. The first Korotkoff sound is the systolic pressure. Their disappearance is the diastolic.
+s The person sits still for 5 minutes, with the arm held at the level of the heart.
+## Lungs
+l A spirometer gives the vital capacity but not the residual volume.
+f \frac{FEV_1}{FVC} < 0.7 \ \text{suggests airflow obstruction in an adult}
+## Reflexes and ECG
+l The knee jerk tests L3 and L4 for the most part. The ankle jerk tests S1.
+## Questions
+q A cuff that is too small gives what kind of error?
+a A reading that is too high.
+q Red cells fill 45 mm of a 100 mm column. What is the PCV?
+a 45%.
+E 10|Describe how to measure arterial blood pressure by auscultation and list the sources of error.
++ 3|Preparation|Seat the person at rest for 5 minutes with back and arm supported at heart level. Choose a cuff of the right size.
++ 3|Measurement|Feel the pulse vanish, pump 20 to 30 mmHg higher, and let the pressure fall 2 to 3 mmHg a second while listening over the brachial artery.
++ 2|Reading|The first sound marks systolic pressure. The point where sounds disappear marks diastolic pressure.
++ 2|Errors|Wrong cuff size, arm too low, talking, recent exercise or coffee, fast release, and rounding to the nearest 10.
+# Student's Work Experience Programme (SWEP)|First weeks at the bench|laboratory practice, industrial training|fuhsi
+S SWEP teaches the habits of a laboratory before the first long placement.
+## What it covers
+l Safety rules, glassware, balances, pipettes, waste, stores and record keeping.
+## Balances and pipettes
+l Level the balance, set zero, and weigh in a vessel and never on the bare pan.
+l A pipette is read at the bottom of the curve, at eye level.
+## Safety signs
+t Hazard|Example
+r Flammable|ethanol, ether
+r Corrosive|strong acids, sodium hydroxide
+r Toxic|sodium cyanide, methanol
+## Waste
+s Sharps go in a puncture-proof box. Needles are not put back in their caps.
+## Logbook
+l Write each day: date, task, method, what you saw, what you learned. The supervisor signs it.
+## Questions
+q Why is a hot vessel not put on a balance?
+a Warm air rises from it and the reading is too low.
+q Acid splashes on the skin. What comes first?
+a Rinse with plenty of running water, then report it.
+E 10|Explain the importance of a laboratory logbook and describe a good entry.
++ 3|Purpose|It is proof of work done, lets others repeat it, and is used for grading the placement.
++ 3|Contents|Date, aim, materials with batch numbers, method, results as read, calculation and remarks.
++ 2|Rules|Write in ink at the time. Strike a mistake through once so that it can still be read. Do not tear out pages.
++ 2|Review|The supervisor reads and signs it regularly, and the student acts on the comments.

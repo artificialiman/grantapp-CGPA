@@ -38,6 +38,26 @@
       ]
     },
     {
+      "slug": "basic-medical-sciences",
+      "name": "Basic Medical Sciences",
+      "departments": [
+        "pharmacology"
+      ],
+      "roster_pending": [
+        "Human Anatomy",
+        "Physiology",
+        "Medical Biochemistry"
+      ],
+      "open": [
+        "Year 4 of Pharmacology comes from the NUC BMAS, not from the university's own page, which prints only years 1 to 3.",
+        "The university's status letters C and R are not defined on its page, so every course is recorded as core."
+      ],
+      "authority": "nuc",
+      "decided": [
+        "The NUC publishes Basic Medical Sciences as its own discipline, and the Federal University of Health Sciences, Ila-Orangun runs it as a faculty, so it becomes a faculty under the founder rule."
+      ]
+    },
+    {
       "slug": "pharmacy",
       "name": "Pharmacy",
       "departments": [

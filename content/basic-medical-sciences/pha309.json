@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha309",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The antidote for paracetamol poisoning is",
+      "options": [
+        {
+          "id": "a",
+          "text": "desferrioxamine"
+        },
+        {
+          "id": "b",
+          "text": "naloxone"
+        },
+        {
+          "id": "c",
+          "text": "atropine"
+        },
+        {
+          "id": "d",
+          "text": "acetylcysteine"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It restores glutathione and removes the toxic metabolite.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The antidote for opioid overdose is",
+      "options": [
+        {
+          "id": "a",
+          "text": "naloxone"
+        },
+        {
+          "id": "b",
+          "text": "pralidoxime"
+        },
+        {
+          "id": "c",
+          "text": "flumazenil"
+        },
+        {
+          "id": "d",
+          "text": "acetylcysteine"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It is a competitive antagonist at the mu receptor.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Ethanol or fomepizole is given in methanol poisoning because it",
+      "options": [
+        {
+          "id": "a",
+          "text": "competes for alcohol dehydrogenase"
+        },
+        {
+          "id": "b",
+          "text": "neutralises formic acid"
+        },
+        {
+          "id": "c",
+          "text": "increases excretion in sweat"
+        },
+        {
+          "id": "d",
+          "text": "binds methanol directly"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Less formic acid is then produced.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Activated charcoal is of no use in poisoning by",
+      "options": [
+        {
+          "id": "a",
+          "text": "carbamazepine"
+        },
+        {
+          "id": "b",
+          "text": "aspirin"
+        },
+        {
+          "id": "c",
+          "text": "iron"
+        },
+        {
+          "id": "d",
+          "text": "paracetamol"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It also fails to bind lithium, alcohols and strong acids and alkalis.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "A drug with an LD50 of 1000 mg/kg and an ED50 of 10 mg/kg has a therapeutic index of",
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "0.01"
+        },
+        {
+          "id": "c",
+          "text": "1000"
+        },
+        {
+          "id": "d",
+          "text": "100"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The index is LD50 divided by ED50.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The first priority in managing any poisoned patient is",
+      "options": [
+        {
+          "id": "a",
+          "text": "gastric lavage"
+        },
+        {
+          "id": "b",
+          "text": "airway, breathing and circulation"
+        },
+        {
+          "id": "c",
+          "text": "giving the antidote"
+        },
+        {
+          "id": "d",
+          "text": "identifying the poison"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "The patient is treated before the poison.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Chronic exposure in toxicology is usually defined as exposure lasting",
+      "options": [
+        {
+          "id": "a",
+          "text": "one day"
+        },
+        {
+          "id": "b",
+          "text": "three months or more"
+        },
+        {
+          "id": "c",
+          "text": "one week"
+        },
+        {
+          "id": "d",
+          "text": "one hour"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Subacute is about a month.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "A teratogen is a substance that",
+      "options": [
+        {
+          "id": "a",
+          "text": "damages DNA directly"
+        },
+        {
+          "id": "b",
+          "text": "causes allergy"
+        },
+        {
+          "id": "c",
+          "text": "causes cancer"
+        },
+        {
+          "id": "d",
+          "text": "harms the developing fetus"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Thalidomide is the best known example.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The antidote used in organophosphate poisoning to reactivate cholinesterase is",
+      "options": [
+        {
+          "id": "a",
+          "text": "atropine"
+        },
+        {
+          "id": "b",
+          "text": "pralidoxime"
+        },
+        {
+          "id": "c",
+          "text": "acetylcysteine"
+        },
+        {
+          "id": "d",
+          "text": "naloxone"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Atropine is given first to control the muscarinic effects.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Activated charcoal is most effective when given within",
+      "options": [
+        {
+          "id": "a",
+          "text": "any time"
+        },
+        {
+          "id": "b",
+          "text": "twelve hours"
+        },
+        {
+          "id": "c",
+          "text": "about one hour of ingestion"
+        },
+        {
+          "id": "d",
+          "text": "six hours"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Later doses may help with modified-release preparations.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Forensic toxicology is chiefly concerned with",
+      "options": [
+        {
+          "id": "a",
+          "text": "licensing medicines"
+        },
+        {
+          "id": "b",
+          "text": "setting workplace limits"
+        },
+        {
+          "id": "c",
+          "text": "answering legal questions about exposure or death"
+        },
+        {
+          "id": "d",
+          "text": "treating poisoned patients"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Clinical toxicology treats the patient.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Cyanide poisoning is treated with",
+      "options": [
+        {
+          "id": "a",
+          "text": "hydroxocobalamin or sodium thiosulphate"
+        },
+        {
+          "id": "b",
+          "text": "naloxone"
+        },
+        {
+          "id": "c",
+          "text": "atropine"
+        },
+        {
+          "id": "d",
+          "text": "activated charcoal"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Cyanide blocks cytochrome oxidase.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

@@ -75,3 +75,10 @@ Every course block in `scripts/lessons/courses`. Read these first, because stude
 ## 2026-12-30: Medical Physics without a second reader
 
 433 questions in 36 banks (`scripts/banks/src/science-year1.txt`, `medical-physics-2.txt`, `medical-physics-3.txt`) and 28 lessons with essays (`scripts/lessons/courses/medical-physics1.txt`, `medical-physics2.txt`). Part of the arithmetic was run by program. No lecturer has read them. Read first, because staff or patients could be affected: Medical Physics Practical, Medical Nuclear Physics, Medical Imaging, Applications Software and Programming.
+
+## 2026-12-30: Pharmacology without a second reader
+
+480 questions in 40 banks (`scripts/banks/src/pharmacology-1.txt` to `-4.txt`) and 41 lessons with marked essays (`scripts/lessons/courses/pharmacology1.txt`, `pharmacology2.txt`). Written by manchi alone from the two published course lists. No pharmacologist, clinician or lecturer has read them.
+
+Read these first, because a student or a patient could be affected by an error:
+Life-Saving Techniques (CPR depths, rates and doses), Toxicology (antidotes and their indications), Immunopharmacology (the adrenaline dose and route in anaphylaxis), Cardiovascular and Respiratory Pharmacology, Endocrine and Reproductive Pharmacology (insulin and magnesium sulphate), Chemotherapy of Microbial Diseases (the tuberculosis regimen), Chemotherapy of Neoplastic Diseases, Renal and GIT Pharmacology, and Neuropharmacology (status epilepticus).

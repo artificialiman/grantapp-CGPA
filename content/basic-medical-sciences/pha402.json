@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha402",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Chemotherapy causes mouth ulcers and low blood counts because these tissues",
+      "options": [
+        {
+          "id": "a",
+          "text": "divide rapidly, like the tumour"
+        },
+        {
+          "id": "b",
+          "text": "store the drug"
+        },
+        {
+          "id": "c",
+          "text": "cannot repair DNA"
+        },
+        {
+          "id": "d",
+          "text": "lack blood supply"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Hair follicles are affected for the same reason.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Folinic acid is given after high-dose methotrexate in order to",
+      "options": [
+        {
+          "id": "a",
+          "text": "improve absorption"
+        },
+        {
+          "id": "b",
+          "text": "rescue normal cells"
+        },
+        {
+          "id": "c",
+          "text": "prevent vomiting"
+        },
+        {
+          "id": "d",
+          "text": "increase the dose that can be given to the tumour only"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It bypasses the blocked enzyme.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Cyclophosphamide requires plenty of fluid and sometimes mesna to protect the",
+      "options": [
+        {
+          "id": "a",
+          "text": "bladder"
+        },
+        {
+          "id": "b",
+          "text": "liver"
+        },
+        {
+          "id": "c",
+          "text": "kidneys only"
+        },
+        {
+          "id": "d",
+          "text": "heart"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Acrolein, a metabolite, causes haemorrhagic cystitis.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "Doxorubicin has a cumulative toxic effect on the",
+      "options": [
+        {
+          "id": "a",
+          "text": "kidneys"
+        },
+        {
+          "id": "b",
+          "text": "nerves"
+        },
+        {
+          "id": "c",
+          "text": "heart"
+        },
+        {
+          "id": "d",
+          "text": "lungs"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Bleomycin affects the lungs.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Vincristine characteristically causes",
+      "options": [
+        {
+          "id": "a",
+          "text": "heart failure"
+        },
+        {
+          "id": "b",
+          "text": "peripheral neuropathy"
+        },
+        {
+          "id": "c",
+          "text": "deafness"
+        },
+        {
+          "id": "d",
+          "text": "lung fibrosis"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It acts on microtubules, including those in nerves.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Cisplatin requires careful hydration because it damages the",
+      "options": [
+        {
+          "id": "a",
+          "text": "liver"
+        },
+        {
+          "id": "b",
+          "text": "kidneys"
+        },
+        {
+          "id": "c",
+          "text": "bone marrow only"
+        },
+        {
+          "id": "d",
+          "text": "lungs"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It also causes hearing loss and severe vomiting.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Anticancer drugs are given in combination mainly because this",
+      "options": [
+        {
+          "id": "a",
+          "text": "avoids the need for antiemetics"
+        },
+        {
+          "id": "b",
+          "text": "reduces the cost"
+        },
+        {
+          "id": "c",
+          "text": "shortens each infusion"
+        },
+        {
+          "id": "d",
+          "text": "increases cell kill and delays resistance"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Drugs with different toxicities are chosen.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Methotrexate and 5-fluorouracil are classified as",
+      "options": [
+        {
+          "id": "a",
+          "text": "plant alkaloids"
+        },
+        {
+          "id": "b",
+          "text": "alkylating agents"
+        },
+        {
+          "id": "c",
+          "text": "antimetabolites"
+        },
+        {
+          "id": "d",
+          "text": "hormonal agents"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "They block the synthesis of DNA precursors.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Tamoxifen acts in breast cancer by",
+      "options": [
+        {
+          "id": "a",
+          "text": "blocking the oestrogen receptor"
+        },
+        {
+          "id": "b",
+          "text": "breaking DNA strands"
+        },
+        {
+          "id": "c",
+          "text": "inhibiting the spindle"
+        },
+        {
+          "id": "d",
+          "text": "alkylating DNA"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It is used in hormone-receptor-positive tumours.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Courses of chemotherapy are spaced in cycles so that",
+      "options": [
+        {
+          "id": "a",
+          "text": "the patient can travel"
+        },
+        {
+          "id": "b",
+          "text": "the tumour grows back evenly"
+        },
+        {
+          "id": "c",
+          "text": "the drug is cheaper"
+        },
+        {
+          "id": "d",
+          "text": "normal marrow recovers faster than tumour cells"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Blood counts are checked before each course.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Cytotoxic drugs are prepared",
+      "options": [
+        {
+          "id": "a",
+          "text": "by the patient"
+        },
+        {
+          "id": "b",
+          "text": "in the ward sink"
+        },
+        {
+          "id": "c",
+          "text": "in a safety cabinet with gloves and gown"
+        },
+        {
+          "id": "d",
+          "text": "on an open bench"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Waste is segregated and handled separately.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The log cell kill model states that each course of chemotherapy kills",
+      "options": [
+        {
+          "id": "a",
+          "text": "all tumour cells"
+        },
+        {
+          "id": "b",
+          "text": "a constant number of cells"
+        },
+        {
+          "id": "c",
+          "text": "only resting cells"
+        },
+        {
+          "id": "d",
+          "text": "a constant fraction of the cells present"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "This is why repeated courses are needed.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

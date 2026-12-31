@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pmb201",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Gram-positive bacteria stain purple because they have a",
+      "options": [
+        {
+          "id": "a",
+          "text": "capsule of protein"
+        },
+        {
+          "id": "b",
+          "text": "thick peptidoglycan wall"
+        },
+        {
+          "id": "c",
+          "text": "waxy coat only"
+        },
+        {
+          "id": "d",
+          "text": "thin wall with an outer membrane"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Gram-negative cells lose the stain and take up the counterstain.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Sterilisation by autoclave is usually carried out at",
+      "options": [
+        {
+          "id": "a",
+          "text": "121 degrees Celsius for 15 minutes"
+        },
+        {
+          "id": "b",
+          "text": "80 degrees for an hour"
+        },
+        {
+          "id": "c",
+          "text": "100 degrees for 5 minutes"
+        },
+        {
+          "id": "d",
+          "text": "160 degrees for 2 hours"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Dry heat needs 160 degrees for 2 hours.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "Boiling at 100 degrees is not reliable for sterilisation because",
+      "options": [
+        {
+          "id": "a",
+          "text": "it damages glass"
+        },
+        {
+          "id": "b",
+          "text": "water evaporates"
+        },
+        {
+          "id": "c",
+          "text": "it is too slow"
+        },
+        {
+          "id": "d",
+          "text": "bacterial spores survive it"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Steam under pressure reaches a higher temperature.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A membrane filter used to sterilise a heat-sensitive solution has a pore size of",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.22 micrometres"
+        },
+        {
+          "id": "b",
+          "text": "0.022 millimetres"
+        },
+        {
+          "id": "c",
+          "text": "2.2 micrometres"
+        },
+        {
+          "id": "d",
+          "text": "22 micrometres"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It removes bacteria but may let viruses through.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Starting with 100 bacteria that divide every 20 minutes, the number after 2 hours is",
+      "options": [
+        {
+          "id": "a",
+          "text": "64 000"
+        },
+        {
+          "id": "b",
+          "text": "6400"
+        },
+        {
+          "id": "c",
+          "text": "1200"
+        },
+        {
+          "id": "d",
+          "text": "600"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Six doublings: 100 x 2 to the power 6.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "The four phases of a bacterial growth curve in order are",
+      "options": [
+        {
+          "id": "a",
+          "text": "exponential, lag, death, stationary"
+        },
+        {
+          "id": "b",
+          "text": "lag, exponential, stationary, death"
+        },
+        {
+          "id": "c",
+          "text": "death, lag, exponential, stationary"
+        },
+        {
+          "id": "d",
+          "text": "lag, stationary, exponential, death"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Growth stops when nutrients run out and waste builds up.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Disinfection differs from sterilisation in that disinfection",
+      "options": [
+        {
+          "id": "a",
+          "text": "needs higher temperatures"
+        },
+        {
+          "id": "b",
+          "text": "is used only on skin"
+        },
+        {
+          "id": "c",
+          "text": "kills only viruses"
+        },
+        {
+          "id": "d",
+          "text": "does not reliably kill spores"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Sterilisation kills all forms of microbial life.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "A preservative such as benzalkonium chloride is added to a multi-dose eye drop to",
+      "options": [
+        {
+          "id": "a",
+          "text": "increase potency"
+        },
+        {
+          "id": "b",
+          "text": "improve the taste"
+        },
+        {
+          "id": "c",
+          "text": "dissolve the drug"
+        },
+        {
+          "id": "d",
+          "text": "prevent growth of microbes introduced during use"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Single-dose units need no preservative.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Viruses differ from bacteria in that viruses",
+      "options": [
+        {
+          "id": "a",
+          "text": "are larger"
+        },
+        {
+          "id": "b",
+          "text": "have no DNA"
+        },
+        {
+          "id": "c",
+          "text": "cannot multiply outside a host cell"
+        },
+        {
+          "id": "d",
+          "text": "have a peptidoglycan wall"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "They have no machinery of their own for making proteins.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Gamma irradiation of disposable plastic syringes uses a dose of about",
+      "options": [
+        {
+          "id": "a",
+          "text": "2.5 millions grays"
+        },
+        {
+          "id": "b",
+          "text": "250 joules"
+        },
+        {
+          "id": "c",
+          "text": "25 kilograys"
+        },
+        {
+          "id": "d",
+          "text": "25 grays"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The method suits items that heat would melt.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "The fungal cell wall is made largely of",
+      "options": [
+        {
+          "id": "a",
+          "text": "chitin"
+        },
+        {
+          "id": "b",
+          "text": "cellulose"
+        },
+        {
+          "id": "c",
+          "text": "keratin"
+        },
+        {
+          "id": "d",
+          "text": "peptidoglycan"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "This difference is a target for antifungal drugs.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The commonest source of microbial contamination in a pharmaceutical factory is",
+      "options": [
+        {
+          "id": "a",
+          "text": "metal surfaces"
+        },
+        {
+          "id": "b",
+          "text": "glass"
+        },
+        {
+          "id": "c",
+          "text": "water"
+        },
+        {
+          "id": "d",
+          "text": "nitrogen gas"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Water systems are therefore monitored closely.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

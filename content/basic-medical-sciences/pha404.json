@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha404",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Keeping the observer unaware of which treatment each animal received is called",
+      "options": [
+        {
+          "id": "a",
+          "text": "replication"
+        },
+        {
+          "id": "b",
+          "text": "blinding"
+        },
+        {
+          "id": "c",
+          "text": "stratification"
+        },
+        {
+          "id": "d",
+          "text": "randomisation"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Expectation changes what is recorded.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "The carrageenan paw oedema test in rats is used to screen for",
+      "options": [
+        {
+          "id": "a",
+          "text": "analgesic activity in the brain"
+        },
+        {
+          "id": "b",
+          "text": "sedative activity"
+        },
+        {
+          "id": "c",
+          "text": "anti-inflammatory activity"
+        },
+        {
+          "id": "d",
+          "text": "antimicrobial activity"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Paw volume is measured over several hours.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The hot plate and tail flick tests measure analgesia acting mainly through the",
+      "options": [
+        {
+          "id": "a",
+          "text": "kidney"
+        },
+        {
+          "id": "b",
+          "text": "liver"
+        },
+        {
+          "id": "c",
+          "text": "brain and spinal cord"
+        },
+        {
+          "id": "d",
+          "text": "peripheral tissues"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "The writhing test detects peripheral analgesia.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The rotarod test in rodents assesses",
+      "options": [
+        {
+          "id": "a",
+          "text": "appetite"
+        },
+        {
+          "id": "b",
+          "text": "memory"
+        },
+        {
+          "id": "c",
+          "text": "pain threshold"
+        },
+        {
+          "id": "d",
+          "text": "motor coordination"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It is used to separate sedation from true analgesia.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The minimum inhibitory concentration of an antimicrobial is found by",
+      "options": [
+        {
+          "id": "a",
+          "text": "broth or agar dilution"
+        },
+        {
+          "id": "b",
+          "text": "weighing the drug"
+        },
+        {
+          "id": "c",
+          "text": "measuring turbidity of the stock"
+        },
+        {
+          "id": "d",
+          "text": "counting colonies on a blood agar plate only"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "A wide clear zone on a disc test suggests sensitivity.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Every screening run should include",
+      "options": [
+        {
+          "id": "a",
+          "text": "a positive control only"
+        },
+        {
+          "id": "b",
+          "text": "no controls if the method is validated"
+        },
+        {
+          "id": "c",
+          "text": "a negative control only"
+        },
+        {
+          "id": "d",
+          "text": "both a positive and a negative control"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Without them the result cannot be interpreted.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "A humane end point must be agreed",
+      "options": [
+        {
+          "id": "a",
+          "text": "by the journal"
+        },
+        {
+          "id": "b",
+          "text": "when the animal becomes ill"
+        },
+        {
+          "id": "c",
+          "text": "before the experiment begins"
+        },
+        {
+          "id": "d",
+          "text": "at the end of the study"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It is part of the ethical approval.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "Animals are assigned to treatment groups",
+      "options": [
+        {
+          "id": "a",
+          "text": "by the observer's choice"
+        },
+        {
+          "id": "b",
+          "text": "at random"
+        },
+        {
+          "id": "c",
+          "text": "by the order they are caught"
+        },
+        {
+          "id": "d",
+          "text": "by weight order"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Random allotment removes selection bias.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "The therapeutic index in whole-animal work is obtained from",
+      "options": [
+        {
+          "id": "a",
+          "text": "the LD50 alone"
+        },
+        {
+          "id": "b",
+          "text": "the ED50 and the LD50 curves"
+        },
+        {
+          "id": "c",
+          "text": "body weight"
+        },
+        {
+          "id": "d",
+          "text": "the ED50 alone"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Both are read at the 50% point.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "A wide clear zone around a disc on an inoculated agar plate indicates that the organism is",
+      "options": [
+        {
+          "id": "a",
+          "text": "sensitive to that antimicrobial"
+        },
+        {
+          "id": "b",
+          "text": "dead before incubation"
+        },
+        {
+          "id": "c",
+          "text": "contaminated"
+        },
+        {
+          "id": "d",
+          "text": "resistant"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The zone diameter is compared with standard tables.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Percentage inhibition of paw swelling is calculated by comparing the treated group with",
+      "options": [
+        {
+          "id": "a",
+          "text": "historical data"
+        },
+        {
+          "id": "b",
+          "text": "the pre-treatment value only"
+        },
+        {
+          "id": "c",
+          "text": "the standard drug group only"
+        },
+        {
+          "id": "d",
+          "text": "the vehicle control group"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The standard drug shows that the model worked.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Results from several doses are analysed by",
+      "options": [
+        {
+          "id": "a",
+          "text": "analysis of variance"
+        },
+        {
+          "id": "b",
+          "text": "inspection alone"
+        },
+        {
+          "id": "c",
+          "text": "chi-square"
+        },
+        {
+          "id": "d",
+          "text": "a single t test"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "A post hoc test then compares individual groups.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

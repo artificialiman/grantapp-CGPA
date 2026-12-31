@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha403",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "Arachidonic acid is released from membrane phospholipid by",
+      "options": [
+        {
+          "id": "a",
+          "text": "thromboxane synthase"
+        },
+        {
+          "id": "b",
+          "text": "phospholipase A2"
+        },
+        {
+          "id": "c",
+          "text": "cyclooxygenase"
+        },
+        {
+          "id": "d",
+          "text": "lipoxygenase"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Corticosteroids reduce the activity of this enzyme.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "NSAIDs cause stomach ulcers because blocking COX-1 reduces",
+      "options": [
+        {
+          "id": "a",
+          "text": "mucus thickness only"
+        },
+        {
+          "id": "b",
+          "text": "prostaglandins that protect the gastric lining"
+        },
+        {
+          "id": "c",
+          "text": "blood flow to the liver"
+        },
+        {
+          "id": "d",
+          "text": "acid secretion"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Misoprostol or a proton pump inhibitor can protect.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "The first drug given in anaphylaxis is",
+      "options": [
+        {
+          "id": "a",
+          "text": "hydrocortisone"
+        },
+        {
+          "id": "b",
+          "text": "an antihistamine"
+        },
+        {
+          "id": "c",
+          "text": "adrenaline into the thigh muscle"
+        },
+        {
+          "id": "d",
+          "text": "salbutamol"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Nothing else is life-saving in the first minutes.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The adult dose of adrenaline in anaphylaxis is",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.5 mg of 1 in 1000 intramuscularly"
+        },
+        {
+          "id": "b",
+          "text": "5 mg intramuscularly"
+        },
+        {
+          "id": "c",
+          "text": "0.05 mg"
+        },
+        {
+          "id": "d",
+          "text": "0.5 mg of 1 in 10 000 intravenously"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It is repeated after 5 minutes if needed.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Aspirin is avoided in children with fever because of the risk of",
+      "options": [
+        {
+          "id": "a",
+          "text": "Reye's syndrome"
+        },
+        {
+          "id": "b",
+          "text": "kidney stones"
+        },
+        {
+          "id": "c",
+          "text": "deafness"
+        },
+        {
+          "id": "d",
+          "text": "gastritis only"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Paracetamol is used instead.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Allopurinol lowers uric acid by inhibiting",
+      "options": [
+        {
+          "id": "a",
+          "text": "cyclooxygenase"
+        },
+        {
+          "id": "b",
+          "text": "lipoxygenase"
+        },
+        {
+          "id": "c",
+          "text": "phospholipase A2"
+        },
+        {
+          "id": "d",
+          "text": "xanthine oxidase"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It is not started during an acute attack.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "A type I hypersensitivity reaction is mediated by",
+      "options": [
+        {
+          "id": "a",
+          "text": "T cells"
+        },
+        {
+          "id": "b",
+          "text": "IgG against cell antigens"
+        },
+        {
+          "id": "c",
+          "text": "immune complexes"
+        },
+        {
+          "id": "d",
+          "text": "IgE on mast cells"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Hay fever and anaphylaxis are examples.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The tuberculin skin test is an example of",
+      "options": [
+        {
+          "id": "a",
+          "text": "type II"
+        },
+        {
+          "id": "b",
+          "text": "type III"
+        },
+        {
+          "id": "c",
+          "text": "type IV delayed hypersensitivity"
+        },
+        {
+          "id": "d",
+          "text": "type I"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "T cells, not antibody, mediate it.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Corticosteroids are more powerful anti-inflammatory drugs than NSAIDs because they reduce",
+      "options": [
+        {
+          "id": "a",
+          "text": "fever only"
+        },
+        {
+          "id": "b",
+          "text": "both the cyclooxygenase and lipoxygenase products"
+        },
+        {
+          "id": "c",
+          "text": "acid only"
+        },
+        {
+          "id": "d",
+          "text": "pain only"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "They act on gene transcription.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Leukotrienes, which cause bronchoconstriction, are produced by the",
+      "options": [
+        {
+          "id": "a",
+          "text": "phospholipase C pathway"
+        },
+        {
+          "id": "b",
+          "text": "kinin system"
+        },
+        {
+          "id": "c",
+          "text": "cyclooxygenase pathway"
+        },
+        {
+          "id": "d",
+          "text": "lipoxygenase pathway"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Montelukast blocks their receptor.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "NSAIDs may impair kidney function particularly when the patient is",
+      "options": [
+        {
+          "id": "a",
+          "text": "young"
+        },
+        {
+          "id": "b",
+          "text": "taking vitamin C"
+        },
+        {
+          "id": "c",
+          "text": "dehydrated"
+        },
+        {
+          "id": "d",
+          "text": "well hydrated"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Prostaglandins maintain renal blood flow under stress.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Abstract / Visual"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "In anaphylaxis, large volumes of intravenous fluid are needed because",
+      "options": [
+        {
+          "id": "a",
+          "text": "plasma leaks from dilated permeable vessels"
+        },
+        {
+          "id": "b",
+          "text": "the kidneys fail"
+        },
+        {
+          "id": "c",
+          "text": "the blood thickens"
+        },
+        {
+          "id": "d",
+          "text": "the heart stops"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Fluid is given alongside adrenaline.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

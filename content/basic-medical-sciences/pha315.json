@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha315",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "A bioassay compares an unknown with a standard on the same tissue because",
+      "options": [
+        {
+          "id": "a",
+          "text": "the law requires it"
+        },
+        {
+          "id": "b",
+          "text": "the tissue itself is the measuring instrument and varies"
+        },
+        {
+          "id": "c",
+          "text": "the standard is cheap"
+        },
+        {
+          "id": "d",
+          "text": "it is quicker"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Alternating doses allows for the tissue changing with time.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "Standard and unknown doses are alternated in a bioassay in order to",
+      "options": [
+        {
+          "id": "a",
+          "text": "avoid washing"
+        },
+        {
+          "id": "b",
+          "text": "save solutions"
+        },
+        {
+          "id": "c",
+          "text": "allow for the tissue tiring or changing with time"
+        },
+        {
+          "id": "d",
+          "text": "shorten the experiment"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Otherwise a drift would be read as a difference in potency.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A blocker that makes four times as much agonist necessary gives a dose ratio of",
+      "options": [
+        {
+          "id": "a",
+          "text": "0.25"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The dose ratio is the factor by which the agonist must rise.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "The frog rectus abdominis preparation is classically used to assay",
+      "options": [
+        {
+          "id": "a",
+          "text": "acetylcholine"
+        },
+        {
+          "id": "b",
+          "text": "oxytocin"
+        },
+        {
+          "id": "c",
+          "text": "histamine"
+        },
+        {
+          "id": "d",
+          "text": "adrenaline"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "The rat uterus is used for oxytocin.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "The rabbit aortic strip responds well to",
+      "options": [
+        {
+          "id": "a",
+          "text": "acetylcholine"
+        },
+        {
+          "id": "b",
+          "text": "oxytocin"
+        },
+        {
+          "id": "c",
+          "text": "insulin"
+        },
+        {
+          "id": "d",
+          "text": "adrenaline and noradrenaline"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "It is used to study alpha-adrenoceptor agonists.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "In the bracketing method of bioassay the unknown is",
+      "options": [
+        {
+          "id": "a",
+          "text": "given first"
+        },
+        {
+          "id": "b",
+          "text": "given at the end"
+        },
+        {
+          "id": "c",
+          "text": "placed between two doses of the standard"
+        },
+        {
+          "id": "d",
+          "text": "compared with one dose only"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Matching finds the standard dose giving the same response.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "pA2 is defined as the negative logarithm of the antagonist concentration giving a dose ratio of",
+      "options": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "100"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "It measures the affinity of a competitive antagonist.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "The response in an organ bath is plotted against",
+      "options": [
+        {
+          "id": "a",
+          "text": "time only"
+        },
+        {
+          "id": "b",
+          "text": "the logarithm of the dose"
+        },
+        {
+          "id": "c",
+          "text": "the dose on a linear scale"
+        },
+        {
+          "id": "d",
+          "text": "the volume added"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "This gives the familiar S-shaped curve.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "Contact time for each dose in an organ bath must be",
+      "options": [
+        {
+          "id": "a",
+          "text": "the same for every dose"
+        },
+        {
+          "id": "b",
+          "text": "as short as possible"
+        },
+        {
+          "id": "c",
+          "text": "decided for each dose"
+        },
+        {
+          "id": "d",
+          "text": "longer for larger doses"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Otherwise responses cannot be compared.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "Experiments on animals may be started only after",
+      "options": [
+        {
+          "id": "a",
+          "text": "the supervisor arrives"
+        },
+        {
+          "id": "b",
+          "text": "the animals are weighed"
+        },
+        {
+          "id": "c",
+          "text": "the reagents are prepared"
+        },
+        {
+          "id": "d",
+          "text": "approval by an ethics committee"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The three Rs guide the design.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "Oxygen or air is bubbled through an organ bath to",
+      "options": [
+        {
+          "id": "a",
+          "text": "keep the tissue alive and responsive"
+        },
+        {
+          "id": "b",
+          "text": "mix the drug"
+        },
+        {
+          "id": "c",
+          "text": "prevent contamination"
+        },
+        {
+          "id": "d",
+          "text": "warm the solution"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Without it responses fade quickly.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "The potency ratio in a matching bioassay is calculated as",
+      "options": [
+        {
+          "id": "a",
+          "text": "the sum of the doses"
+        },
+        {
+          "id": "b",
+          "text": "the standard dose divided by the unknown dose that give equal responses"
+        },
+        {
+          "id": "c",
+          "text": "the unknown dose times the standard dose"
+        },
+        {
+          "id": "d",
+          "text": "the difference of the doses"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Several pairs are used and the mean reported.",
+      "cognitive_patterns": [
+        "Pure Mathematical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    }
+  ]
+}

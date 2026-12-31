@@ -1,0 +1,393 @@
+{
+  "faculty_slug": "basic-medical-sciences",
+  "course_slug": "pha407",
+  "department_slugs": [
+    "pharmacology"
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "prompt": "The section of a scientific paper that decides whether the work can be repeated is the",
+      "options": [
+        {
+          "id": "a",
+          "text": "methods"
+        },
+        {
+          "id": "b",
+          "text": "introduction"
+        },
+        {
+          "id": "c",
+          "text": "acknowledgements"
+        },
+        {
+          "id": "d",
+          "text": "abstract"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Read it before accepting the conclusions.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q002",
+      "prompt": "When asked a question you cannot answer during a seminar you should",
+      "options": [
+        {
+          "id": "a",
+          "text": "change the subject"
+        },
+        {
+          "id": "b",
+          "text": "guess confidently"
+        },
+        {
+          "id": "c",
+          "text": "say so and offer to find out"
+        },
+        {
+          "id": "d",
+          "text": "end the seminar"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Honesty preserves credibility.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q003",
+      "prompt": "A good seminar slide carries",
+      "options": [
+        {
+          "id": "a",
+          "text": "one message, in large type"
+        },
+        {
+          "id": "b",
+          "text": "as much text as possible"
+        },
+        {
+          "id": "c",
+          "text": "several tables"
+        },
+        {
+          "id": "d",
+          "text": "the full method"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "Figures are preferred to tables where possible.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q004",
+      "prompt": "A conflict of interest statement in a paper tells the reader",
+      "options": [
+        {
+          "id": "a",
+          "text": "how many authors there are"
+        },
+        {
+          "id": "b",
+          "text": "who funded the work and what interests the authors have"
+        },
+        {
+          "id": "c",
+          "text": "the journal's impact factor"
+        },
+        {
+          "id": "d",
+          "text": "the submission date"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It helps in judging possible bias.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q005",
+      "prompt": "Statistical significance at p less than 0.05",
+      "options": [
+        {
+          "id": "a",
+          "text": "means the effect is big"
+        },
+        {
+          "id": "b",
+          "text": "does not by itself mean the effect matters to patients"
+        },
+        {
+          "id": "c",
+          "text": "proves the hypothesis"
+        },
+        {
+          "id": "d",
+          "text": "means the study is large"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "Clinical importance must be judged separately.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q006",
+      "prompt": "Rehearsing a seminar aloud against the clock mainly helps to",
+      "options": [
+        {
+          "id": "a",
+          "text": "impress the supervisor"
+        },
+        {
+          "id": "b",
+          "text": "fit the material into the time allowed"
+        },
+        {
+          "id": "c",
+          "text": "memorise the slides"
+        },
+        {
+          "id": "d",
+          "text": "avoid questions"
+        }
+      ],
+      "correct_option_id": "b",
+      "explanation": "It also reveals awkward wording.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q007",
+      "prompt": "Every figure or table taken from another source must be",
+      "options": [
+        {
+          "id": "a",
+          "text": "redrawn without credit"
+        },
+        {
+          "id": "b",
+          "text": "left unlabelled"
+        },
+        {
+          "id": "c",
+          "text": "avoided entirely"
+        },
+        {
+          "id": "d",
+          "text": "credited to that source"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Permission may also be required.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q008",
+      "prompt": "A sample size that is too small usually results in",
+      "options": [
+        {
+          "id": "a",
+          "text": "a false positive"
+        },
+        {
+          "id": "b",
+          "text": "better precision"
+        },
+        {
+          "id": "c",
+          "text": "failure to detect a real difference"
+        },
+        {
+          "id": "d",
+          "text": "a larger effect size"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "This is a type II error.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Mathematical Proofs"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q009",
+      "prompt": "In a seminar the presenter should face",
+      "options": [
+        {
+          "id": "a",
+          "text": "the screen"
+        },
+        {
+          "id": "b",
+          "text": "the door"
+        },
+        {
+          "id": "c",
+          "text": "the audience"
+        },
+        {
+          "id": "d",
+          "text": "the supervisor only"
+        }
+      ],
+      "correct_option_id": "c",
+      "explanation": "Reading from the screen loses the audience.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    },
+    {
+      "id": "q010",
+      "prompt": "The abstract of a paper should be read",
+      "options": [
+        {
+          "id": "a",
+          "text": "never"
+        },
+        {
+          "id": "b",
+          "text": "only if the title is unclear"
+        },
+        {
+          "id": "c",
+          "text": "first and alone"
+        },
+        {
+          "id": "d",
+          "text": "after the methods and results, not instead of them"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "The abstract states the authors' interpretation.",
+      "cognitive_patterns": [
+        "Logical"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q011",
+      "prompt": "A preprint differs from a peer-reviewed article in that it",
+      "options": [
+        {
+          "id": "a",
+          "text": "has not yet been judged by independent experts"
+        },
+        {
+          "id": "b",
+          "text": "is always wrong"
+        },
+        {
+          "id": "c",
+          "text": "cannot be cited"
+        },
+        {
+          "id": "d",
+          "text": "is published in a journal"
+        }
+      ],
+      "correct_option_id": "a",
+      "explanation": "It may still be useful if read critically.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Essential / definitive"
+      ],
+      "difficulty": 2,
+      "status": "approved"
+    },
+    {
+      "id": "q012",
+      "prompt": "Preparing for likely questions before a seminar is",
+      "options": [
+        {
+          "id": "a",
+          "text": "only for long talks"
+        },
+        {
+          "id": "b",
+          "text": "a sign of weakness"
+        },
+        {
+          "id": "c",
+          "text": "unnecessary"
+        },
+        {
+          "id": "d",
+          "text": "good practice that improves the discussion"
+        }
+      ],
+      "correct_option_id": "d",
+      "explanation": "Three difficult questions are a useful minimum.",
+      "cognitive_patterns": [
+        "Canon / Administrative"
+      ],
+      "information_types": [
+        "Procedural / supply chain"
+      ],
+      "difficulty": 1,
+      "status": "approved"
+    }
+  ]
+}
