@@ -1,0 +1,101 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:EB;src:url(fonts/eb-garamond-latin-wght-normal.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:SS;src:url(fonts/source-sans-3-latin-wght-normal.woff2) format('woff2');font-weight:100 900}
+html,body{margin:0;height:100%;background:#0B1230;overflow:hidden}
+#S{position:absolute;inset:0;width:1080px;height:1920px;color:#F7EFE0;
+   font-family:SS,system-ui,sans-serif;font-variant-numeric:lining-nums;
+   display:flex;flex-direction:column;padding:96px 72px 70px;box-sizing:border-box}
+#bub{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#bub .b{position:absolute;display:grid;place-items:center;border-radius:50%;
+        background:rgba(227,185,104,.030);border:1px solid rgba(227,185,104,.07)}
+#bub .b svg{width:58%;height:58%;fill:none;stroke:#E3B968;stroke-width:3.4;
+            stroke-linecap:round;stroke-linejoin:round;opacity:.5}
+#bub .b img{width:56%;opacity:.5}
+#hd{display:flex;justify-content:space-between;align-items:baseline;flex:0 0 auto;position:relative}
+#hd b{font-family:EB;font-weight:700;font-size:40px;letter-spacing:.06em}
+#hd span{font-family:EB;font-weight:700;font-size:40px;color:#E3B968;text-align:right;max-width:560px}
+#rule{position:relative;height:3px;background:#263059;margin:18px 0 0;flex:0 0 auto}
+#tag{margin:34px 0 0;font-size:32px;letter-spacing:.22em;color:#AEB6CE;text-transform:uppercase;position:relative}
+#qt{margin:24px 0 0;font-family:EB;font-weight:700;font-size:70px;line-height:1.1;text-wrap:balance;position:relative}
+#ops{margin:40px 0 0;flex:0 0 auto;position:relative}
+.op{position:relative;overflow:hidden;display:flex;gap:26px;align-items:center;
+    border:2px solid rgba(174,182,206,.22);border-radius:26px;padding:24px 30px;margin-bottom:18px;
+    font-size:42px;line-height:1.22;background:rgba(16,23,56,.72)}
+.op .k{font-weight:700;color:#AEB6CE;min-width:44px;position:relative}
+.op .tx{position:relative}
+.op .mk{position:absolute;right:-26px;top:50%;transform:translateY(-50%);width:170px;height:170px;
+        fill:none;stroke:#AEB6CE;stroke-width:3;opacity:.085;stroke-linecap:round;stroke-linejoin:round}
+.op.hit{border-color:rgba(227,185,104,.85);background:rgba(31,42,87,.85)}
+.op.hit .k{color:#E3B968}
+.op.hit .mk{stroke:#E3B968;opacity:.22}
+.op.dim{opacity:.34}
+#sp{flex:1 1 auto;min-height:10px}
+#bar{height:8px;border-radius:5px;background:rgba(174,182,206,.18);position:relative;overflow:hidden;flex:0 0 auto;margin:24px 0 30px}
+#bar u{position:absolute;left:0;top:0;bottom:0;background:#E3B968;border-radius:5px;opacity:.85}
+#why{position:relative;overflow:hidden;border-radius:26px;padding:26px 30px;
+     background:rgba(16,23,56,.72);border:2px solid rgba(174,182,206,.18);
+     font-size:42px;line-height:1.26;flex:0 0 auto}
+#why .mk{position:absolute;right:-30px;bottom:-40px;width:200px;height:200px;fill:none;
+         stroke:#F0563F;stroke-width:3;opacity:.12;stroke-linecap:round;stroke-linejoin:round}
+#why .tx{position:relative}
+#cta{margin-top:0;font-size:32px;color:#AEB6CE;letter-spacing:.04em;position:relative}
+</style></head><body><div id=S>
+<div id=bub></div>
+<div id=hd><b>GRANT APP CGPA</b><span id=course></span></div>
+<div id=rule></div><div id=tag></div><div id=qt></div><div id=ops></div>
+<div id=bar><u></u></div><div id=why><svg class=mk viewBox="0 0 64 64"></svg><span class=tx></span></div><div id=sp></div><div id=cta></div>
+</div>
+<script src="sym.js"></script>
+<script>
+let Q=null,T={},B=[];
+function ease(x){return x<0?0:x>1?1:1-Math.pow(1-x,3)}
+function fade(el,t,a,b,dy){const k=ease((t-a)/(b-a));el.style.opacity=k;el.style.transform='translateY('+((1-k)*(dy||18))+'px)'}
+function rnd(s){let x=Math.sin(s*9301+49297)*233280;return x-Math.floor(x)}
+function fit(){const S=document.getElementById('S'),qt=document.getElementById('qt'),ops=document.getElementById('ops');
+  let q=70,o=42;
+  for(let i=0;i<40&&S.scrollHeight>1920;i++){
+    if(q>44){q-=2;qt.style.fontSize=q+'px'}
+    if(o>30){o-=1.2;ops.querySelectorAll('.op').forEach(d=>d.style.fontSize=o+'px')}
+    if(q<=44&&o<=30)break}}
+window.load=function(q){Q=q;
+ const sy=symbolsFor(q.code);
+ document.getElementById('course').textContent=q.course;
+ document.getElementById('tag').textContent=q.tag||'Question';
+ document.getElementById('qt').textContent=q.prompt;
+ const ops=document.getElementById('ops');ops.innerHTML='';
+ q.options.forEach((o,i)=>{const d=document.createElement('div');d.className='op';
+  d.innerHTML='<svg class=mk viewBox="0 0 64 64">'+sy[i%sy.length]+'</svg><span class=k></span><span class=tx></span>';
+  d.querySelector('.k').textContent=o.id; d.querySelector('.tx').textContent=o.text; ops.appendChild(d)});
+ const w=document.getElementById('why');
+ w.querySelector('.mk').innerHTML=sy[0]; w.querySelector('.tx').textContent=q.why||'';
+ document.getElementById('cta').textContent=q.cta||'';
+ // logo and symbol bubbles
+ const bub=document.getElementById('bub');bub.innerHTML='';B=[];
+ for(let i=0;i<7;i++){
+   const e=document.createElement('div');e.className='b';
+   const d=90+rnd(i+1)*150;
+   e.style.width=e.style.height=d+'px';
+   const x=rnd(i+7)*(1080-d), spd=16+rnd(i+3)*26, ph=rnd(i+5);
+   e.innerHTML = (i%3===0) ? '<img src="cap-cream.png">' : '<svg viewBox="0 0 64 64">'+sy[i%sy.length]+'</svg>';
+   bub.appendChild(e); B.push({e:e,x:x,d:d,spd:spd,ph:ph});
+ }
+ T=q.T; fit();}
+window.seek=function(t){
+ const q=Q,el=id=>document.getElementById(id);
+ B.forEach(b=>{const span=1920+b.d, y=((b.ph*span)+ (t*b.spd)) % span;
+   b.e.style.transform='translate('+b.x+'px,'+(1920-y)+'px)';
+   b.e.style.opacity=(Math.min(1,ease(t/1.6))*(0.45+0.4*Math.sin(t*0.5+b.ph*6)))*0.55});
+ fade(el('hd'),t,0,.8,10); el('rule').style.opacity=ease((t-.2)/.8);
+ fade(el('tag'),t,.4,1.2,10);
+ fade(el('qt'),t,T.q,T.q+1.1,22);
+ document.querySelectorAll('.op').forEach((d,i)=>{const a=T.o+i*T.step;fade(d,t,a,a+.75,20);
+   d.classList.remove('hit','dim');
+   if(t>=T.rev){ if(q.options[i].id===q.answer) d.classList.add('hit'); else d.classList.add('dim') }});
+ const b=el('bar'),u=b.firstElementChild;
+ const p=Math.max(0,Math.min(1,(t-T.think)/(T.rev-T.think)));
+ b.style.opacity=(t>T.think-.3&&t<T.rev+.25)?1:0; u.style.width=(100*(1-p))+'%';
+ fade(el('why'),t,T.why,T.why+1,20);
+ el('cta').style.opacity=ease((t-T.cta)/1.0);
+}
+</script></body></html>
