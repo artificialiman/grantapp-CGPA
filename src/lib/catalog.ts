@@ -494,6 +494,48 @@ export const CATALOG: CatalogFaculty[] = [
 					{ slug: 'final-year-project', name: 'Final Year Project', code: null, year: 5, kind: 'core' },
 				]
 			},
+			{
+				// NUC CCMAS B.Eng. Systems Engineering (SSG codes), run at the University of Lagos.
+				// Only part of the SSG table could be sourced, so the specialist list here is short:
+				// see curriculum/systems-engineering.txt. It is not a complete programme.
+				slug: 'systems-engineering',
+				name: 'Systems Engineering',
+				courses: [
+					{ slug: 'engineering-mathematics-i', name: 'Engineering Mathematics I', code: null, year: 1, kind: 'core', semester: 1 },
+					{ slug: 'engineering-drawing', name: 'Engineering Drawing', code: null, year: 1, kind: 'core' },
+					{ slug: 'introduction-to-engineering', name: 'Introduction to Engineering', code: null, year: 1, kind: 'core' },
+					{ slug: 'engineering-mathematics-ii', name: 'Engineering Mathematics II', code: null, year: 2, kind: 'core', semester: 2 },
+					{ slug: 'mechanics-of-solids', name: 'Mechanics of Solids', code: null, year: 2, kind: 'core' },
+					{ slug: 'thermodynamics', name: 'Thermodynamics', code: null, year: 2, kind: 'core' },
+					{ slug: 'mechatronics-and-robotics', name: 'Mechatronics and Robotics', code: null, year: 4, kind: 'core' },
+					{ slug: 'design-simulation-analysis-and-optimisation', name: 'Design Simulation, Analysis and Optimisation', code: null, year: 5, kind: 'core' },
+					{ slug: 'final-year-project', name: 'Final Year Project', code: null, year: 5, kind: 'core' },
+				]
+			},
+			{
+				// Specialist courses from the B.Eng. Marine Engineering structure of the University of
+				// Benin (MRE course list, read 2027-01-01), an NUC CCMAS programme.
+				slug: 'marine-engineering',
+				name: 'Marine Engineering',
+				courses: [
+					{ slug: 'engineering-mathematics-i', name: 'Engineering Mathematics I', code: null, year: 1, kind: 'core', semester: 1 },
+					{ slug: 'engineering-drawing', name: 'Engineering Drawing', code: null, year: 1, kind: 'core' },
+					{ slug: 'introduction-to-engineering', name: 'Introduction to Engineering', code: null, year: 1, kind: 'core' },
+					{ slug: 'engineering-mathematics-ii', name: 'Engineering Mathematics II', code: null, year: 2, kind: 'core', semester: 2 },
+					{ slug: 'mechanics-of-solids', name: 'Mechanics of Solids', code: null, year: 2, kind: 'core' },
+					{ slug: 'thermodynamics', name: 'Thermodynamics', code: null, year: 2, kind: 'core' },
+					{ slug: 'marine-engineering-practice', name: 'Marine Engineering Practice', code: null, year: 2, kind: 'core' },
+					{ slug: 'naval-architecture-i', name: 'Naval Architecture I', code: null, year: 3, kind: 'core' },
+					{ slug: 'introduction-to-marine-engineering-technologies', name: 'Introduction to Marine Engineering Technologies', code: null, year: 3, kind: 'core' },
+					{ slug: 'marine-steam-and-gas-turbines', name: 'Marine Steam and Gas Turbines', code: null, year: 3, kind: 'core' },
+					{ slug: 'navigation-and-meteorology', name: 'Navigation and Meteorology', code: null, year: 3, kind: 'core' },
+					{ slug: 'naval-architecture-ii', name: 'Naval Architecture II', code: null, year: 4, kind: 'core' },
+					{ slug: 'ship-design-i', name: 'Ship Design I', code: null, year: 4, kind: 'core' },
+					{ slug: 'ship-structure-and-strength', name: 'Ship Structure and Strength', code: null, year: 4, kind: 'core' },
+					{ slug: 'marine-auxiliary-machinery', name: 'Marine Auxiliary Machinery', code: null, year: 4, kind: 'core' },
+					{ slug: 'final-year-project', name: 'Final Year Project', code: null, year: 5, kind: 'core' },
+				]
+			},
 		]
 	},
 	{

@@ -1,0 +1,21 @@
+# dept: marine-engineering
+# complete_years: 3,4
+# source: B.Eng. Marine Engineering, University of Benin (waeup.uniben.edu, BENGMRE course structure, read 2027-01-01), an NUC CCMAS programme. The Federal Ministry of Education CCMAS course search lists a related programme, B.Eng. Marine and Offshore Engineering, under MAR codes.
+# supersedes: Engineering Mathematics I; Engineering Mathematics II; Engineering Drawing; Introduction to Engineering; Thermodynamics; Mechanics of Solids
+@include gst
+@include engineering-core
+2|MRE212|Marine Engineering Practice|c
+3|MRE321|Naval Architecture I|c
+3|MRE322|Metrology|c
+3|MRE332|Electrical Machines I|c
+3|MRE351|Introduction to Marine Engineering Technologies|c
+3|MRE352|Marine Steam and Gas Turbines|c
+3|MRE372|Navigation and Meteorology|c
+3|MRE381|Technical Report Writing and Communication|c
+4|MRE411|Ship Design I|c
+4|MRE421|Naval Architecture II|c
+4|MRE431|Ship Structure and Strength|c
+4|MRE461|Marine Auxiliary Machinery|c
+5|MRE501|Project|c
+# note: the 500-level list was cut off in the source, so only the project is recorded for year 5.
+# note: the app's catalogue carries a shorter representative list, in the shape the other engineering departments use. This file is the fuller record.

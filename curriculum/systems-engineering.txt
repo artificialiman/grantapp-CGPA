@@ -1,0 +1,16 @@
+# dept: systems-engineering
+# complete_years:
+# source: NUC CCMAS B.Eng. Systems Engineering (SSG codes), from the Federal Ministry of Education CCMAS course search (diaspora-bridge.education.gov.ng, read 2027-01-01). The programme is run at the University of Lagos, accredited by NUC and COREN.
+# supersedes: Engineering Mathematics I; Engineering Mathematics II; Engineering Drawing; Introduction to Engineering; Thermodynamics; Mechanics of Solids
+@include gst
+@include engineering-core
+4|SSG415|Mechatronics and Robotics|c
+5|SSG530|Final Year Project I|c
+5|SSG532|Design Simulation, Analysis and Optimisation|c
+5|SSG560|Final Year Project II|c
+# INCOMPLETE. The CCMAS search returns SSG courses one page at a time and exposes no
+# full SSG table, and the UNILAG department page publishes no course list. Only the four
+# courses above could be read from a source. SSG431 exists as the prerequisite to SSG532
+# but its title was not shown, so it is left out rather than guessed.
+# Before this department is advertised as complete, read the UNILAG Systems Engineering
+# handbook and fill in years 1 to 4.
