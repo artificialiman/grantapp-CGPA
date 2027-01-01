@@ -490,24 +490,7 @@ E 15|Discuss the case for and against privatisation, with Nigerian examples.
 + 3|Against|Jobs may be lost, prices rise, public monopoly may become private, and assets may be sold too cheaply to the well-connected.
 + 4|Examples|Telecommunications opened to private firms after 2001 grew very quickly through competition. Power distribution companies sold in 2013 still show heavy losses, and Ajaokuta Steel was handed over and taken back.
 + 3|Conclusion|Results depend less on ownership than on competition, honest sale and strong regulation. Essential services for the poor need subsidy whatever the owner.
-# Communication in English|Speaking, writing and being understood|study skills, research|general
-S Communication has succeeded only when the listener understands what you meant.
-## The process
-l **Sender, message, channel, receiver, feedback**, with **noise** at any point.
-## Sounds
-t Pair|Difference
-r ship, sheep|short, long vowel
-r three, tree|th, t
-r RE-cord, re-CORD|noun, verb by stress
-## Parts of speech
-l Noun, pronoun, verb, adjective, adverb, preposition, conjunction, interjection.
-## Writing in stages
-l **Plan, draft, revise, edit, proofread.** Revise ideas before you correct commas.
-## Questions
-q "Having eaten the food, the plates were washed." What is wrong?
-a A dangling phrase: the plates did not eat. "Having eaten, we washed the plates."
-q A lecturer speaks clearly but a generator drowns the voice. What is this called?
-a Noise, in the channel.
+# Communication in English|-|-|general
 E 15|Discuss barriers to effective communication and how they can be overcome.
 + 2|Meaning|Communication is the exchange of meaning between a sender and a receiver. A barrier is anything that changes or blocks the message.
 + 3|Physical barriers|Noise, distance, poor network and bad light are reduced by a quiet place, suitable equipment and written support.
