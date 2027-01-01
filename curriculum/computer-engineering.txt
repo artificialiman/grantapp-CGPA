@@ -1,0 +1,30 @@
+# dept: computer-engineering
+# complete_years: 3,4,5
+# source: NUC CCMAS B.Eng. Computer Engineering, as published in the Computer Engineering handbook of Michael Okpara University of Agriculture, Umudike (ceet.mouau.edu.ng, CSE course list, read 2027-01-01). Course codes there are CSE; the Federal Ministry of Education CCMAS course search lists the same programme under CPE. Years 1 and 2 are the shared engineering core, not read from that handbook.
+# supersedes: Engineering Mathematics I; Engineering Mathematics II; Engineering Drawing; Introduction to Engineering; Thermodynamics; Mechanics of Solids
+@include gst
+@include engineering-core
+3|CSE312|Operating System I|c
+3|CSE314|Electronic Circuits and Devices|c
+3|CSE316|Digital System Design and Logic Family|c
+3|CSE317|Assembly Programming Language|c
+3|CSE322|Software Engineering|c
+3|CSE324|Signals and Systems|c
+3|CSE325|Algorithm and Data Structure|c
+3|EEE312|Circuit Theory I|c
+4|CSE411|Structured Programming|c
+4|CSE412|Fundamentals of Microprocessors and Microcontrollers|c
+4|CSE415|Data Communication|c
+4|CSE418|Digital Communication System I|c
+4|CSE400|SIWES|c
+5|CSE510|Computer Modelling and Simulation|c
+5|CSE512|Computer Architecture|c
+5|CSE514|Digital Communication Systems II|c
+5|CSE515|Real Time Computing and Control|c
+5|CSE516|Artificial Intelligence|c
+5|CSE520|Computer Graphics|c
+5|CSE521|Digital Computer Networks|c
+5|CSE527|Digital Signal Processing|c
+5|CSE500|Project|c
+# note: the handbook prints two courses against CSE 326 (Operating System II and Introduction to Robotics) and two against CSE 416 and CSE 519. Those duplicates are left out rather than guessed.
+# note: the app's catalogue carries a shorter representative list for this department, in the shape the other engineering departments use. This file is the fuller record.
