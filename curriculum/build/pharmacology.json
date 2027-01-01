@@ -1,0 +1,2171 @@
+{
+ "department_slug": "pharmacology",
+ "faculty_slug": "basic-medical-sciences",
+ "faculty_name": "Basic Medical Sciences",
+ "source": "Years 1 to 3 are the course table published by the Federal University of Health Sciences, Ila-Orangun (B.Sc. Pharmacology, Faculty of Basic Medical Sciences, CCMAS, Senate-approved; https://fuhsi.edu.ng/academics/programmes/pharmacology/, read 30 December 2026). Four years; the page gives the graduation benchmark as 131 credit units by UTME and 102 by direct entry. That page prints no 400 level table, so year 4 is the national list in the NUC Benchmark Minimum Academic Standards for Basic Medical and Health Sciences, section 3.8 Pharmacology (https://nuc.edu.ng/wp-content/uploads/2015/09/Basic%20Med%20and%20Health%20Sc%20Draft%20BMAS.pdf). The NUC CCMAS volume for Basic Medical Sciences published in 2026 covers only Human Anatomy and Physiology, so it has no Pharmacology table. Course contents for the PHA courses are from the same BMAS section. Status letters C and R on the university's page are not defined there, so every course is recorded as core.",
+ "complete_years": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "supersedes_placeholders": [],
+ "courses": [
+  {
+   "year": 1,
+   "code": "BIO101",
+   "name": "General Biology I",
+   "kind": "core",
+   "slug": "bio101",
+   "known_codes": "BIO101 (2), BIO151",
+   "aliases": [
+    {
+     "code": "BIO101",
+     "units": 2,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "BIO101",
+     "units": null,
+     "source": "nuc.edu.ng"
+    },
+    {
+     "code": "BIO151",
+     "units": null,
+     "source": "studentship.com.ng"
+    },
+    {
+     "code": "BIO101",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    },
+    {
+     "code": "BIO101",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    }
+   ],
+   "shared_with": [
+    "biochemistry",
+    "chemistry",
+    "environmental-management-and-toxicology",
+    "mathematics",
+    "medical-laboratory-science",
+    "medical-physics",
+    "microbiology",
+    "nursing-science",
+    "pharmacy",
+    "physics"
+   ],
+   "general_name": "Introductory Biology I: Cell Biology and Diversity of Life",
+   "summary": "Cell structure and function, biomolecules, genetics and heredity, evolution and the classification of living organisms.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "BIO102",
+   "name": "General Biology II",
+   "kind": "core",
+   "slug": "bio102",
+   "known_codes": "BIO102 (2), BIO152",
+   "aliases": [
+    {
+     "code": "BIO102",
+     "units": 2,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "BIO102",
+     "units": null,
+     "source": "nuc.edu.ng"
+    },
+    {
+     "code": "BIO152",
+     "units": null,
+     "source": "studentship.com.ng"
+    },
+    {
+     "code": "BIO102",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    },
+    {
+     "code": "BIO102",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    }
+   ],
+   "shared_with": [
+    "biochemistry",
+    "chemistry",
+    "environmental-management-and-toxicology",
+    "mathematics",
+    "medical-laboratory-science",
+    "medical-physics",
+    "microbiology",
+    "nursing-science",
+    "pharmacy",
+    "physics"
+   ],
+   "general_name": "Introductory Biology II: Physiology and Ecology",
+   "summary": "Plant and animal physiology, reproduction, ecology, ecosystems and environmental biology.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Fieldwork and survey"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "BIO107",
+   "name": "General Biology Practical I",
+   "kind": "core",
+   "slug": "bio107",
+   "known_codes": "BIO107 (1)",
+   "aliases": [
+    {
+     "code": "BIO107",
+     "units": 1,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "BIO107",
+     "units": null,
+     "source": "nuc.edu.ng"
+    },
+    {
+     "code": "BIO107",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    },
+    {
+     "code": "BIO107",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    }
+   ],
+   "shared_with": [
+    "biochemistry",
+    "chemistry",
+    "environmental-management-and-toxicology",
+    "mathematics",
+    "medical-laboratory-science",
+    "medical-physics",
+    "microbiology",
+    "pharmacy",
+    "physics"
+   ],
+   "general_name": "Introductory Biology Laboratory I",
+   "summary": "Microscopy, cell and tissue observation, dissections and basic biological techniques with drawings.",
+   "psychometric": [
+    "Attention to detail",
+    "Memory and recall"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Safety and regulatory compliance"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "BIO108",
+   "name": "General Biology Practical II",
+   "kind": "core",
+   "slug": "bio108",
+   "known_codes": "BIO108 (1)",
+   "aliases": [
+    {
+     "code": "BIO108",
+     "units": 1,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "BIO108",
+     "units": null,
+     "source": "nuc.edu.ng"
+    },
+    {
+     "code": "BIO108",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    },
+    {
+     "code": "BIO108",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    }
+   ],
+   "shared_with": [
+    "biochemistry",
+    "chemistry",
+    "environmental-management-and-toxicology",
+    "mathematics",
+    "medical-laboratory-science",
+    "medical-physics",
+    "microbiology",
+    "pharmacy",
+    "physics"
+   ],
+   "general_name": "Introductory Biology Laboratory II",
+   "summary": "Practicals on plant and animal physiology, ecology sampling and identification.",
+   "psychometric": [
+    "Attention to detail",
+    "Memory and recall"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Fieldwork and survey"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "BMS101",
+   "name": "Life-Saving Techniques",
+   "kind": "core",
+   "slug": "bms101",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Life-Saving Techniques",
+   "summary": "Basic life support: scene safety, cardiopulmonary resuscitation, choking, bleeding, burns and the recovery position.",
+   "psychometric": [
+    "Memory and recall",
+    "Attention to detail"
+   ],
+   "industrial": [
+    "Clinical practice",
+    "Safety and regulatory compliance"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "CHM101",
+   "name": "General Chemistry I",
+   "kind": "core",
+   "slug": "chm101",
+   "known_codes": "CHM101 (2/3), CHM111, CHM113",
+   "aliases": [
+    {
+     "code": "CHM101",
+     "units": 2,
+     "source": "abe.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "CHM113",
+     "units": null,
+     "source": "ceet.mouau.edu.ng"
+    },
+    {
+     "code": "CHM101",
+     "units": 3,
+     "source": "eee.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "CHM101",
+     "units": 2,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "CHM101",
+     "units": 2,
+     "source": "mme.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "CHM101",
+     "units": null,
+     "source": "nuc.edu.ng"
+    },
+    {
+     "code": "CHM101",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    },
+    {
+     "code": "CHM101",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    },
+    {
+     "code": "CHM111",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    }
+   ],
+   "shared_with": [
+    "agricultural-and-bioresources-engineering",
+    "biochemistry",
+    "chemical-engineering",
+    "chemistry",
+    "civil-engineering",
+    "computer-engineering",
+    "electrical-and-electronic-engineering",
+    "environmental-management-and-toxicology",
+    "human-medicine",
+    "marine-engineering",
+    "mathematics",
+    "mechanical-engineering",
+    "mechatronics-engineering",
+    "medical-laboratory-science",
+    "medical-physics",
+    "metallurgical-and-materials-engineering",
+    "microbiology",
+    "petroleum-engineering",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
+   ],
+   "general_name": "Atomic Structure, Bonding and Physical Chemistry I",
+   "summary": "Atomic structure, periodic table, bonding, stoichiometry, states of matter, gas laws, thermochemistry and chemical equilibrium.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning",
+    "Memory and recall"
+   ],
+   "industrial": [
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "CHM102",
+   "name": "General Chemistry II",
+   "kind": "core",
+   "slug": "chm102",
+   "known_codes": "CHM102 (2/3), CHM121, CHM122",
+   "aliases": [
+    {
+     "code": "CHM102",
+     "units": 2,
+     "source": "abe.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "CHM121",
+     "units": null,
+     "source": "ceet.mouau.edu.ng"
+    },
+    {
+     "code": "CHM102",
+     "units": 3,
+     "source": "eee.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "CHM102",
+     "units": 2,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "CHM102",
+     "units": 2,
+     "source": "mme.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "CHM102",
+     "units": null,
+     "source": "nuc.edu.ng"
+    },
+    {
+     "code": "CHM102",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    },
+    {
+     "code": "CHM102",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    },
+    {
+     "code": "CHM122",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    }
+   ],
+   "shared_with": [
+    "agricultural-and-bioresources-engineering",
+    "biochemistry",
+    "chemical-engineering",
+    "chemistry",
+    "civil-engineering",
+    "computer-engineering",
+    "electrical-and-electronic-engineering",
+    "environmental-management-and-toxicology",
+    "human-medicine",
+    "marine-engineering",
+    "mathematics",
+    "mechanical-engineering",
+    "mechatronics-engineering",
+    "medical-laboratory-science",
+    "medical-physics",
+    "metallurgical-and-materials-engineering",
+    "microbiology",
+    "petroleum-engineering",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
+   ],
+   "general_name": "Introductory Inorganic and Organic Chemistry",
+   "summary": "Kinetics, electrochemistry, acids and bases, periodic trends, main-group chemistry, and introduction to organic compounds and reactions.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning",
+    "Memory and recall"
+   ],
+   "industrial": [
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "CHM107",
+   "name": "General Chemistry Practical I",
+   "kind": "core",
+   "slug": "chm107",
+   "known_codes": "CHM107 (1), CHM114",
+   "aliases": [
+    {
+     "code": "CHM107",
+     "units": 1,
+     "source": "abe.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "CHM114",
+     "units": null,
+     "source": "ceet.mouau.edu.ng"
+    },
+    {
+     "code": "CHM107",
+     "units": 1,
+     "source": "eee.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "CHM107",
+     "units": 1,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "CHM107",
+     "units": 1,
+     "source": "mme.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "CHM107",
+     "units": null,
+     "source": "nuc.edu.ng"
+    },
+    {
+     "code": "CHM107",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    },
+    {
+     "code": "CHM107",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    }
+   ],
+   "shared_with": [
+    "agricultural-and-bioresources-engineering",
+    "biochemistry",
+    "chemical-engineering",
+    "chemistry",
+    "civil-engineering",
+    "computer-engineering",
+    "electrical-and-electronic-engineering",
+    "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
+    "mechanical-engineering",
+    "mechatronics-engineering",
+    "medical-laboratory-science",
+    "medical-physics",
+    "metallurgical-and-materials-engineering",
+    "microbiology",
+    "petroleum-engineering",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
+   ],
+   "general_name": "Introductory Chemistry Laboratory I",
+   "summary": "Safe lab practice, volumetric analysis, titrations, qualitative tests and simple physical-chemistry experiments.",
+   "psychometric": [
+    "Attention to detail",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Safety and regulatory compliance",
+    "Data analysis"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "CHM108",
+   "name": "General Chemistry Practical II",
+   "kind": "core",
+   "slug": "chm108",
+   "known_codes": "CHM108 (1), CHM116 (1), CHM124",
+   "aliases": [
+    {
+     "code": "CHM108",
+     "units": 1,
+     "source": "abe.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "CHM124",
+     "units": null,
+     "source": "ceet.mouau.edu.ng"
+    },
+    {
+     "code": "CHM108",
+     "units": 1,
+     "source": "eee.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "CHM108",
+     "units": 1,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "CHM116",
+     "units": 1,
+     "source": "microbiology.lifesciences.unilorin.edu.ng"
+    },
+    {
+     "code": "CHM108",
+     "units": 1,
+     "source": "mme.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "CHM108",
+     "units": null,
+     "source": "nuc.edu.ng"
+    },
+    {
+     "code": "CHM108",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    },
+    {
+     "code": "CHM108",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    }
+   ],
+   "shared_with": [
+    "agricultural-and-bioresources-engineering",
+    "biochemistry",
+    "chemical-engineering",
+    "chemistry",
+    "civil-engineering",
+    "computer-engineering",
+    "electrical-and-electronic-engineering",
+    "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
+    "mechanical-engineering",
+    "mechatronics-engineering",
+    "medical-laboratory-science",
+    "medical-physics",
+    "metallurgical-and-materials-engineering",
+    "microbiology",
+    "petroleum-engineering",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
+   ],
+   "general_name": "Introductory Chemistry Laboratory II",
+   "summary": "Qualitative inorganic analysis, organic functional-group tests, kinetics and electrochemistry experiments.",
+   "psychometric": [
+    "Attention to detail",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Safety and regulatory compliance",
+    "Data analysis"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "COS101",
+   "name": "Introduction to Computer Science",
+   "kind": "core",
+   "slug": "cos101",
+   "known_codes": "CSC101 (3), CSC111 (2)",
+   "aliases": [
+    {
+     "code": "CSC101",
+     "units": 3,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "CSC111",
+     "units": 2,
+     "source": "microbiology.lifesciences.unilorin.edu.ng"
+    }
+   ],
+   "shared_with": [],
+   "general_name": "Introduction to Computer Science",
+   "summary": "Computer organisation, software, algorithms, problem solving and a first programming language.",
+   "psychometric": [
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Programming"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "GST113",
+   "name": "Fundamentals of Information Literacy and Library Use",
+   "kind": "core",
+   "slug": "gst113",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Fundamentals of Information Literacy and Library Use",
+   "summary": "Finding, judging and citing sources, library catalogues and databases, and avoiding plagiarism.",
+   "psychometric": [
+    "Verbal reasoning",
+    "Critical judgement"
+   ],
+   "industrial": [
+    "Research method",
+    "Professional communication"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "MTH101",
+   "name": "Elementary Mathematics I",
+   "kind": "core",
+   "slug": "mth101",
+   "known_codes": "MTH101 (2), MTH111 (3), MTH112",
+   "aliases": [
+    {
+     "code": "MTH101",
+     "units": 2,
+     "source": "abe.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "MTH112",
+     "units": null,
+     "source": "ceet.mouau.edu.ng"
+    },
+    {
+     "code": "MTH111",
+     "units": null,
+     "source": "civil.unn.edu.ng"
+    },
+    {
+     "code": "MTH101",
+     "units": 2,
+     "source": "computing.ui.edu.ng"
+    },
+    {
+     "code": "MTH101",
+     "units": 2,
+     "source": "eee.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "MTH101",
+     "units": 2,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "MTH101",
+     "units": 2,
+     "source": "mme.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "MTH101",
+     "units": null,
+     "source": "nuc.edu.ng"
+    },
+    {
+     "code": "MTH111",
+     "units": 3,
+     "source": "socialscs.unn.edu.ng"
+    },
+    {
+     "code": "MTH101",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    },
+    {
+     "code": "MTH101",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    }
+   ],
+   "shared_with": [
+    "agricultural-and-bioresources-engineering",
+    "biochemistry",
+    "chemical-engineering",
+    "chemistry",
+    "civil-engineering",
+    "computer-engineering",
+    "computer-science",
+    "cybersecurity",
+    "electrical-and-electronic-engineering",
+    "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
+    "mechanical-engineering",
+    "mechatronics-engineering",
+    "medical-physics",
+    "metallurgical-and-materials-engineering",
+    "microbiology",
+    "petroleum-engineering",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
+   ],
+   "general_name": "Pre-calculus: Algebra, Trigonometry and Coordinate Geometry",
+   "summary": "Sets, number systems, polynomials, inequalities, functions, logarithms, trigonometry, complex numbers and sequences.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Data analysis"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "MTH102",
+   "name": "Elementary Mathematics II",
+   "kind": "core",
+   "slug": "mth102",
+   "known_codes": "MTH102 (2), MTH121 (3), MTH122",
+   "aliases": [
+    {
+     "code": "MTH102",
+     "units": 2,
+     "source": "abe.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "MTH122",
+     "units": null,
+     "source": "ceet.mouau.edu.ng"
+    },
+    {
+     "code": "MTH121",
+     "units": null,
+     "source": "civil.unn.edu.ng"
+    },
+    {
+     "code": "MTH102",
+     "units": 2,
+     "source": "computing.ui.edu.ng"
+    },
+    {
+     "code": "MTH102",
+     "units": 2,
+     "source": "eee.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "MTH102",
+     "units": 2,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "MTH102",
+     "units": 2,
+     "source": "mme.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "MTH102",
+     "units": null,
+     "source": "nuc.edu.ng"
+    },
+    {
+     "code": "MTH121",
+     "units": 3,
+     "source": "socialscs.unn.edu.ng"
+    },
+    {
+     "code": "MTH102",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    },
+    {
+     "code": "MTH102",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    }
+   ],
+   "shared_with": [
+    "agricultural-and-bioresources-engineering",
+    "biochemistry",
+    "chemical-engineering",
+    "chemistry",
+    "civil-engineering",
+    "computer-engineering",
+    "computer-science",
+    "cybersecurity",
+    "electrical-and-electronic-engineering",
+    "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
+    "mechanical-engineering",
+    "mechatronics-engineering",
+    "medical-physics",
+    "metallurgical-and-materials-engineering",
+    "microbiology",
+    "petroleum-engineering",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
+   ],
+   "general_name": "Introductory Calculus",
+   "summary": "Limits, continuity, differentiation, applications of derivatives, integration, areas and volumes, and basic differential equations.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Data analysis"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "PHA102",
+   "name": "Pharmaceutical Inorganic Chemistry",
+   "kind": "core",
+   "slug": "pha102",
+   "known_codes": "PCH201",
+   "aliases": [
+    {
+     "code": "PCH201",
+     "units": null,
+     "source": "nuc.edu.ng"
+    }
+   ],
+   "shared_with": [
+    "pharmacy"
+   ],
+   "general_name": "Inorganic Pharmaceutical Chemistry",
+   "summary": "Inorganic drugs and pharmaceutical ingredients.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "PHY101",
+   "name": "General Physics I",
+   "kind": "core",
+   "slug": "phy101",
+   "known_codes": "PHY101 (2), PHY111",
+   "aliases": [
+    {
+     "code": "PHY101",
+     "units": 2,
+     "source": "abe.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "PHY111",
+     "units": null,
+     "source": "ceet.mouau.edu.ng"
+    },
+    {
+     "code": "PHY101",
+     "units": 2,
+     "source": "computing.ui.edu.ng"
+    },
+    {
+     "code": "PHY101",
+     "units": 2,
+     "source": "eee.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "PHY101",
+     "units": 2,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "PHY101",
+     "units": 2,
+     "source": "mme.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "PHY101",
+     "units": null,
+     "source": "nuc.edu.ng"
+    },
+    {
+     "code": "PHY101",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    },
+    {
+     "code": "PHY101",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    }
+   ],
+   "shared_with": [
+    "agricultural-and-bioresources-engineering",
+    "biochemistry",
+    "chemical-engineering",
+    "chemistry",
+    "civil-engineering",
+    "computer-engineering",
+    "computer-science",
+    "cybersecurity",
+    "electrical-and-electronic-engineering",
+    "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
+    "mechanical-engineering",
+    "mechatronics-engineering",
+    "medical-laboratory-science",
+    "medical-physics",
+    "metallurgical-and-materials-engineering",
+    "microbiology",
+    "petroleum-engineering",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
+   ],
+   "general_name": "Introductory Mechanics and Properties of Matter",
+   "summary": "Units and dimensions, vectors, kinematics, Newton's laws, work, energy, momentum, rotational motion, gravitation, elasticity and fluids.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Mechanical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Data analysis",
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "PHY102",
+   "name": "General Physics II",
+   "kind": "core",
+   "slug": "phy102",
+   "known_codes": "PHY102 (2), PHY122",
+   "aliases": [
+    {
+     "code": "PHY102",
+     "units": 2,
+     "source": "abe.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "PHY122",
+     "units": null,
+     "source": "ceet.mouau.edu.ng"
+    },
+    {
+     "code": "PHY102",
+     "units": 2,
+     "source": "computing.ui.edu.ng"
+    },
+    {
+     "code": "PHY102",
+     "units": 2,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "PHY102",
+     "units": 2,
+     "source": "mme.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "PHY102",
+     "units": null,
+     "source": "nuc.edu.ng"
+    },
+    {
+     "code": "PHY102",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    },
+    {
+     "code": "PHY102",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    }
+   ],
+   "shared_with": [
+    "agricultural-and-bioresources-engineering",
+    "biochemistry",
+    "chemical-engineering",
+    "chemistry",
+    "civil-engineering",
+    "computer-engineering",
+    "computer-science",
+    "cybersecurity",
+    "electrical-and-electronic-engineering",
+    "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
+    "mechanical-engineering",
+    "mechatronics-engineering",
+    "medical-laboratory-science",
+    "medical-physics",
+    "metallurgical-and-materials-engineering",
+    "microbiology",
+    "petroleum-engineering",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
+   ],
+   "general_name": "Introductory Electricity, Magnetism and Waves",
+   "summary": "Electric fields, potential, capacitance, DC circuits, magnetism, induction, AC basics, then waves and optics.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning",
+    "Mechanical reasoning"
+   ],
+   "industrial": [
+    "Data analysis",
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "PHY107",
+   "name": "General Physics Practical I",
+   "kind": "core",
+   "slug": "phy107",
+   "known_codes": "PHY107 (1), PHY117",
+   "aliases": [
+    {
+     "code": "PHY107",
+     "units": 1,
+     "source": "abe.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "PHY117",
+     "units": null,
+     "source": "ceet.mouau.edu.ng"
+    },
+    {
+     "code": "PHY107",
+     "units": 1,
+     "source": "computing.ui.edu.ng"
+    },
+    {
+     "code": "PHY107",
+     "units": 1,
+     "source": "eee.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "PHY107",
+     "units": 1,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "PHY107",
+     "units": null,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "PHY107",
+     "units": 1,
+     "source": "mme.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "PHY107",
+     "units": null,
+     "source": "nuc.edu.ng"
+    },
+    {
+     "code": "PHY107",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    },
+    {
+     "code": "PHY107",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    }
+   ],
+   "shared_with": [
+    "agricultural-and-bioresources-engineering",
+    "biochemistry",
+    "chemical-engineering",
+    "chemistry",
+    "civil-engineering",
+    "computer-engineering",
+    "computer-science",
+    "cybersecurity",
+    "electrical-and-electronic-engineering",
+    "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
+    "mechanical-engineering",
+    "mechatronics-engineering",
+    "medical-laboratory-science",
+    "medical-physics",
+    "metallurgical-and-materials-engineering",
+    "microbiology",
+    "petroleum-engineering",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
+   ],
+   "general_name": "Introductory Physics Laboratory I",
+   "summary": "Measurement, error analysis and experiments in mechanics, heat and properties of matter, with report writing.",
+   "psychometric": [
+    "Attention to detail",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Data analysis",
+    "Professional communication"
+   ]
+  },
+  {
+   "year": 1,
+   "code": "PHY108",
+   "name": "General Physics Practical II",
+   "kind": "core",
+   "slug": "phy108",
+   "known_codes": "PHY108 (1), PHY127",
+   "aliases": [
+    {
+     "code": "PHY108",
+     "units": 1,
+     "source": "abe.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "PHY127",
+     "units": null,
+     "source": "ceet.mouau.edu.ng"
+    },
+    {
+     "code": "PHY108",
+     "units": 1,
+     "source": "computing.ui.edu.ng"
+    },
+    {
+     "code": "PHY108",
+     "units": 1,
+     "source": "eee.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "PHY108",
+     "units": 1,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "PHY108",
+     "units": null,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "PHY108",
+     "units": 1,
+     "source": "mme.engineering.unilorin.edu.ng"
+    },
+    {
+     "code": "PHY108",
+     "units": null,
+     "source": "nuc.edu.ng"
+    },
+    {
+     "code": "PHY108",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    },
+    {
+     "code": "PHY108",
+     "units": null,
+     "source": "waeup.uniben.edu"
+    }
+   ],
+   "shared_with": [
+    "agricultural-and-bioresources-engineering",
+    "biochemistry",
+    "chemical-engineering",
+    "chemistry",
+    "civil-engineering",
+    "computer-engineering",
+    "computer-science",
+    "cybersecurity",
+    "electrical-and-electronic-engineering",
+    "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
+    "mechanical-engineering",
+    "mechatronics-engineering",
+    "medical-laboratory-science",
+    "medical-physics",
+    "metallurgical-and-materials-engineering",
+    "microbiology",
+    "petroleum-engineering",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
+   ],
+   "general_name": "Introductory Physics Laboratory II",
+   "summary": "Experiments in electricity, magnetism, optics and waves, with graph work and error analysis.",
+   "psychometric": [
+    "Attention to detail",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Data analysis",
+    "Professional communication"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "ANA201",
+   "name": "Anatomy of Upper and Lower Limbs",
+   "kind": "core",
+   "slug": "ana201",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Anatomy of Upper and Lower Limbs",
+   "summary": "Bones, joints, muscles, nerves and vessels of the limbs, with the injuries that follow damage to each.",
+   "psychometric": [
+    "Spatial reasoning",
+    "Memory and recall"
+   ],
+   "industrial": [
+    "Clinical practice",
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "ANA210",
+   "name": "Neuroanatomy",
+   "kind": "core",
+   "slug": "ana210",
+   "known_codes": "ANA202",
+   "aliases": [
+    {
+     "code": "ANA202",
+     "units": null,
+     "source": "nuc.edu.ng"
+    }
+   ],
+   "shared_with": [
+    "human-medicine",
+    "medical-physics",
+    "nursing-science",
+    "pharmacy"
+   ],
+   "general_name": "Neuroanatomy: Central and Peripheral Nervous System",
+   "summary": "Brain, spinal cord, cranial and peripheral nerves, tracts and functional localisation with clinical correlations.",
+   "psychometric": [
+    "Memory and recall",
+    "Spatial reasoning",
+    "Attention to detail"
+   ],
+   "industrial": [
+    "Clinical practice"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "BCH201",
+   "name": "General Biochemistry I",
+   "kind": "core",
+   "slug": "bch201",
+   "known_codes": "BCH201 (2)",
+   "aliases": [
+    {
+     "code": "BCH201",
+     "units": 2,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "BCH201",
+     "units": null,
+     "source": "uniosun.edu.ng"
+    }
+   ],
+   "shared_with": [
+    "biochemistry",
+    "medical-laboratory-science",
+    "microbiology"
+   ],
+   "general_name": "Introductory Biochemistry I: Biomolecules and Enzymes",
+   "summary": "Structure and function of carbohydrates, lipids, amino acids, proteins and nucleic acids, plus enzyme basics.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "BCH203",
+   "name": "General Biochemistry Practical I",
+   "kind": "core",
+   "slug": "bch203",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "General Biochemistry Practical I",
+   "summary": "Bench techniques: solutions and dilutions, qualitative tests, spectrophotometry, chromatography and the recording of results.",
+   "psychometric": [
+    "Attention to detail",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "BIO201",
+   "name": "Genetics I",
+   "kind": "core",
+   "slug": "bio201",
+   "known_codes": "BIO201 (2)",
+   "aliases": [
+    {
+     "code": "BIO201",
+     "units": 2,
+     "source": "khairun.edu.ng"
+    }
+   ],
+   "shared_with": [
+    "biochemistry"
+   ],
+   "general_name": "Genetics I",
+   "summary": "Mendelian inheritance, chromosomes, linkage, mutation and population genetics.",
+   "psychometric": [
+    "Abstract and logical reasoning",
+    "Memory and recall"
+   ],
+   "industrial": [
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "BIO208",
+   "name": "Biostatistics",
+   "kind": "core",
+   "slug": "bio208",
+   "known_codes": "PSM301, STA201",
+   "aliases": [
+    {
+     "code": "STA201",
+     "units": null,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "PSM301",
+     "units": null,
+     "source": "nuc.edu.ng"
+    }
+   ],
+   "shared_with": [
+    "medical-laboratory-science",
+    "pharmacy"
+   ],
+   "general_name": "Biostatistics",
+   "summary": "Probability, distributions, estimation, hypothesis testing, chi-square, regression and study design for health and biological data.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Data analysis",
+    "Research method"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PCH203",
+   "name": "Pharmaceutical Organic Chemistry",
+   "kind": "core",
+   "slug": "pch203",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Pharmaceutical Organic Chemistry",
+   "summary": "Functional groups, stereochemistry, reaction mechanisms and the stability of organic drug molecules.",
+   "psychometric": [
+    "Abstract and logical reasoning",
+    "Memory and recall"
+   ],
+   "industrial": [
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PHA202",
+   "name": "Introductory Pharmacology Practical",
+   "kind": "core",
+   "slug": "pha202",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Introductory Pharmacology Practical",
+   "summary": "Organ bath and whole-animal technique, dose-response curves, bioassay and the ethics of animal work.",
+   "psychometric": [
+    "Attention to detail",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Professional ethics and law"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PHA203",
+   "name": "Introductory Pharmacology",
+   "kind": "core",
+   "slug": "pha203",
+   "known_codes": "PHA301",
+   "aliases": [
+    {
+     "code": "PHA301",
+     "units": null,
+     "source": "nuc.edu.ng"
+    }
+   ],
+   "shared_with": [
+    "pharmacy"
+   ],
+   "general_name": "Introductory Pharmacology",
+   "summary": "Principles of drug action.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PHA212",
+   "name": "Student's Work Experience Programme (SWEP)",
+   "kind": "core",
+   "slug": "pha212",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Student's Work Experience Programme (SWEP)",
+   "summary": "Supervised workshop and laboratory placement, with a logbook and an assessed report.",
+   "psychometric": [
+    "Attention to detail",
+    "Verbal reasoning"
+   ],
+   "industrial": [
+    "Workshop and manufacturing",
+    "Professional communication"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PIO201",
+   "name": "Introductory Physiology and Blood",
+   "kind": "core",
+   "slug": "pio201",
+   "known_codes": "PIO201",
+   "aliases": [
+    {
+     "code": "PIO201",
+     "units": null,
+     "source": "khairun.edu.ng"
+    },
+    {
+     "code": "PIO201",
+     "units": null,
+     "source": "nuc.edu.ng"
+    }
+   ],
+   "shared_with": [
+    "medical-laboratory-science",
+    "pharmacy"
+   ],
+   "general_name": "Introductory Physiology and Blood",
+   "summary": "Body fluid compartments, blood composition, haemostasis, immunity and blood groups.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice",
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PIO210",
+   "name": "Endocrinology and Reproductive Physiology",
+   "kind": "core",
+   "slug": "pio210",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Endocrinology and Reproductive Physiology",
+   "summary": "Hormone classes and feedback, the pituitary, thyroid, adrenal and pancreas, and the reproductive cycle.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PIO212",
+   "name": "Renal and Body Fluids Physiology",
+   "kind": "core",
+   "slug": "pio212",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Renal and Body Fluids Physiology",
+   "summary": "Filtration, reabsorption and secretion, clearance, the countercurrent mechanism and fluid and electrolyte balance.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PIO214",
+   "name": "Introduction to Cardiovascular and Respiratory Physiology",
+   "kind": "core",
+   "slug": "pio214",
+   "known_codes": "PIO214",
+   "aliases": [
+    {
+     "code": "PIO214",
+     "units": null,
+     "source": "khairun.edu.ng"
+    }
+   ],
+   "shared_with": [
+    "medical-laboratory-science"
+   ],
+   "general_name": "Introduction to Cardiovascular and Respiratory Physiology",
+   "summary": "Heart, circulation, breathing and gas exchange.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PIO216",
+   "name": "Gastrointestinal Physiology",
+   "kind": "core",
+   "slug": "pio216",
+   "known_codes": "PIO216",
+   "aliases": [
+    {
+     "code": "PIO216",
+     "units": null,
+     "source": "khairun.edu.ng"
+    }
+   ],
+   "shared_with": [
+    "medical-laboratory-science"
+   ],
+   "general_name": "Gastrointestinal Physiology",
+   "summary": "Digestion, absorption and gut motility.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PIO218",
+   "name": "Introduction to Laboratory Physiology",
+   "kind": "core",
+   "slug": "pio218",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Introduction to Laboratory Physiology",
+   "summary": "Measurement of blood pressure, respiratory volumes, blood counts and reflexes, with the conditions of measurement recorded.",
+   "psychometric": [
+    "Attention to detail",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Clinical practice"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PIO305",
+   "name": "Neurophysiology I",
+   "kind": "core",
+   "slug": "pio305",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Neurophysiology I",
+   "summary": "Resting and action potentials, synaptic transmission, reflexes and the organisation of the nervous system.",
+   "psychometric": [
+    "Abstract and logical reasoning",
+    "Memory and recall"
+   ],
+   "industrial": [
+    "Clinical practice",
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 2,
+   "code": "PMB201",
+   "name": "Introduction to Pharmaceutical Microbiology",
+   "kind": "core",
+   "slug": "pmb201",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Introduction to Pharmaceutical Microbiology",
+   "summary": "Microbial structure and growth, sterilisation, disinfection, preservatives and contamination control in manufacture.",
+   "psychometric": [
+    "Memory and recall",
+    "Attention to detail"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Safety and regulatory compliance"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHA301",
+   "name": "General Principles of Pharmacology",
+   "kind": "core",
+   "slug": "pha301",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "General Principles of Pharmacology",
+   "summary": "Affinity and efficacy, agonists and antagonists, dose-response relationships, receptor types and the therapeutic index.",
+   "psychometric": [
+    "Abstract and logical reasoning",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHA302",
+   "name": "Pharmacokinetics and Pharmacogenetics",
+   "kind": "core",
+   "slug": "pha302",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Pharmacokinetics and Pharmacogenetics",
+   "summary": "Absorption, distribution, metabolism and excretion, clearance, half-life, dosing, and inherited differences in drug handling.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice",
+    "Data analysis"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHA303",
+   "name": "Autonomic Pharmacology",
+   "kind": "core",
+   "slug": "pha303",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Autonomic Pharmacology",
+   "summary": "Cholinergic and adrenergic transmission, receptor subtypes, and the drugs that act at each, with their uses.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHA305",
+   "name": "Neuropharmacology (CNS Depressants and Stimulants)",
+   "kind": "core",
+   "slug": "pha305",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Neuropharmacology (CNS Depressants and Stimulants)",
+   "summary": "Sedatives, anaesthetics, anticonvulsants, opioids, antipsychotics and stimulants, and their mechanisms.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHA306",
+   "name": "Cardiovascular and Respiratory Pharmacology",
+   "kind": "core",
+   "slug": "pha306",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Cardiovascular and Respiratory Pharmacology",
+   "summary": "Drugs for hypertension, heart failure, angina, arrhythmia, clotting, asthma and obstructive airway disease.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHA307",
+   "name": "Drug Discovery and Development",
+   "kind": "core",
+   "slug": "pha307",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Drug Discovery and Development",
+   "summary": "Lead discovery and optimisation, preclinical testing, the phases of clinical trial and regulatory approval.",
+   "psychometric": [
+    "Critical judgement",
+    "Verbal reasoning"
+   ],
+   "industrial": [
+    "Research method",
+    "Professional ethics and law"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHA308",
+   "name": "Endocrine and Reproductive Pharmacology",
+   "kind": "core",
+   "slug": "pha308",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Endocrine and Reproductive Pharmacology",
+   "summary": "Insulin and oral hypoglycaemics, thyroid drugs, corticosteroids, sex hormones, contraceptives and uterine drugs.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHA309",
+   "name": "Toxicology",
+   "kind": "core",
+   "slug": "pha309",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [
+    "human-medicine"
+   ],
+   "general_name": "Toxicology",
+   "summary": "Poisons, drug overdose, antidotes and forensic toxicology.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice",
+    "Safety and regulatory compliance"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHA310",
+   "name": "Antiseptics and Disinfectants",
+   "kind": "core",
+   "slug": "pha310",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Antiseptics and Disinfectants",
+   "summary": "Mechanisms, spectrum and proper use of antiseptics and disinfectants, with sterilisation and contact time.",
+   "psychometric": [
+    "Memory and recall",
+    "Attention to detail"
+   ],
+   "industrial": [
+    "Safety and regulatory compliance",
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHA311",
+   "name": "Research Methods, ICT Skills and Ethics in Pharmacology",
+   "kind": "core",
+   "slug": "pha311",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Research Methods, ICT Skills and Ethics in Pharmacology",
+   "summary": "Study design, sampling, statistics, literature searching, data handling and the ethics of research.",
+   "psychometric": [
+    "Critical judgement",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Research method",
+    "Professional ethics and law"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHA312",
+   "name": "Students' Industrial Work Experience",
+   "kind": "core",
+   "slug": "pha312",
+   "known_codes": "PAA399",
+   "aliases": [
+    {
+     "code": "PAA399",
+     "units": null,
+     "source": "nuc.edu.ng"
+    }
+   ],
+   "shared_with": [],
+   "general_name": "Students' Industrial Work Experience",
+   "summary": "Supervised placement in industry or a hospital, with a logbook, a supervisor's assessment and a report.",
+   "psychometric": [
+    "Attention to detail",
+    "Verbal reasoning"
+   ],
+   "industrial": [
+    "Professional communication",
+    "Project management"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHA313",
+   "name": "Renal and GIT Pharmacology",
+   "kind": "core",
+   "slug": "pha313",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Renal and GIT Pharmacology",
+   "summary": "Diuretics, drugs for acid-related disease, antiemetics, laxatives and the management of diarrhoea.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHA314",
+   "name": "Introduction to Pharmacognosy and Phytochemistry",
+   "kind": "core",
+   "slug": "pha314",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Introduction to Pharmacognosy and Phytochemistry",
+   "summary": "Crude drugs of plant origin, classes of secondary metabolite, screening tests, extraction and standardisation.",
+   "psychometric": [
+    "Memory and recall",
+    "Attention to detail"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Research method"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHA315",
+   "name": "Experimental Pharmacology I",
+   "kind": "core",
+   "slug": "pha315",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Experimental Pharmacology I",
+   "summary": "Isolated tissue preparations, bioassay, potency ratios and the recording and analysis of pharmacological data.",
+   "psychometric": [
+    "Attention to detail",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Research method"
+   ]
+  },
+  {
+   "year": 3,
+   "code": "PHA317",
+   "name": "Systemic and Cellular Pathology",
+   "kind": "core",
+   "slug": "pha317",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Systemic and Cellular Pathology",
+   "summary": "Cell injury, inflammation, healing, thrombosis, infarction and neoplasia, with the changes seen in tissues.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice",
+    "Laboratory technique"
+   ]
+  },
+  {
+   "year": 4,
+   "code": "PHA401",
+   "name": "Chemotherapy of Microbial Diseases, Vaccines and Sera",
+   "kind": "core",
+   "slug": "pha401",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Chemotherapy of Microbial Diseases, Vaccines and Sera",
+   "summary": "Antibacterial, antifungal, antiviral and antiparasitic drugs, resistance, and active and passive immunisation.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice"
+   ]
+  },
+  {
+   "year": 4,
+   "code": "PHA402",
+   "name": "Chemotherapy of Neoplastic Diseases",
+   "kind": "core",
+   "slug": "pha402",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Chemotherapy of Neoplastic Diseases",
+   "summary": "Classes of anticancer drug, the cell cycle, combination therapy, resistance and the handling of cytotoxics.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice",
+    "Safety and regulatory compliance"
+   ]
+  },
+  {
+   "year": 4,
+   "code": "PHA403",
+   "name": "Immunopharmacology: Inflammation, Allergy and Anaphylaxis",
+   "kind": "core",
+   "slug": "pha403",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Immunopharmacology: Inflammation, Allergy and Anaphylaxis",
+   "summary": "Mediators of inflammation, NSAIDs, corticosteroids, antihistamines, hypersensitivity and the treatment of anaphylaxis.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice"
+   ]
+  },
+  {
+   "year": 4,
+   "code": "PHA404",
+   "name": "Experimental Pharmacology II",
+   "kind": "core",
+   "slug": "pha404",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Experimental Pharmacology II",
+   "summary": "Whole-animal models, screening for activity, controls, blinding, randomisation and the analysis of results.",
+   "psychometric": [
+    "Attention to detail",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Research method"
+   ]
+  },
+  {
+   "year": 4,
+   "code": "PHA405",
+   "name": "Psychopharmacology",
+   "kind": "core",
+   "slug": "pha405",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Psychopharmacology",
+   "summary": "Drugs used in psychiatry, their actions on neurotransmission, dependence, tolerance and withdrawal.",
+   "psychometric": [
+    "Memory and recall",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Clinical practice",
+    "Professional ethics and law"
+   ]
+  },
+  {
+   "year": 4,
+   "code": "PHA406",
+   "name": "Ethnopharmacology",
+   "kind": "core",
+   "slug": "pha406",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Ethnopharmacology",
+   "summary": "Medicines used by communities, ethnobotanical survey, bioassay-guided fractionation, safety and benefit sharing.",
+   "psychometric": [
+    "Verbal reasoning",
+    "Critical judgement"
+   ],
+   "industrial": [
+    "Research method",
+    "Professional ethics and law"
+   ]
+  },
+  {
+   "year": 4,
+   "code": "PHA407",
+   "name": "Seminars in Pharmacology",
+   "kind": "core",
+   "slug": "pha407",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Seminars in Pharmacology",
+   "summary": "Reading and presenting published pharmacological work, with discussion and a written critique.",
+   "psychometric": [
+    "Verbal reasoning",
+    "Critical judgement"
+   ],
+   "industrial": [
+    "Professional communication",
+    "Research method"
+   ]
+  },
+  {
+   "year": 4,
+   "code": "PHA408",
+   "name": "Projects in Pharmacology",
+   "kind": "core",
+   "slug": "pha408",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Projects in Pharmacology",
+   "summary": "A supervised investigation from proposal and ethical approval through data collection to a written report.",
+   "psychometric": [
+    "Critical judgement",
+    "Numerical reasoning"
+   ],
+   "industrial": [
+    "Research method",
+    "Professional communication"
+   ]
+  },
+  {
+   "year": 4,
+   "code": "PHA409",
+   "name": "Breeding and Care of Laboratory Animals and Laboratory Management",
+   "kind": "core",
+   "slug": "pha409",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Breeding and Care of Laboratory Animals and Laboratory Management",
+   "summary": "Housing, feeding, breeding, health and welfare of laboratory animals, and the running of a laboratory.",
+   "psychometric": [
+    "Attention to detail",
+    "Memory and recall"
+   ],
+   "industrial": [
+    "Laboratory technique",
+    "Professional ethics and law",
+    "Safety and regulatory compliance"
+   ]
+  },
+  {
+   "year": 4,
+   "code": "PHA412",
+   "name": "Quantitative Pharmacology",
+   "kind": "core",
+   "slug": "pha412",
+   "known_codes": "",
+   "aliases": [],
+   "shared_with": [],
+   "general_name": "Quantitative Pharmacology",
+   "summary": "Receptor occupancy theory, Schild analysis, pA2, spare receptors and the statistics of pharmacological data.",
+   "psychometric": [
+    "Numerical reasoning",
+    "Abstract and logical reasoning"
+   ],
+   "industrial": [
+    "Data analysis",
+    "Research method"
+   ]
+  }
+ ]
+}

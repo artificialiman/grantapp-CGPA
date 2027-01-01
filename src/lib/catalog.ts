@@ -96,7 +96,112 @@ export const CATALOG: CatalogFaculty[] = [
 					{ slug: 'csc202', name: 'Digital Logic Design', code: 'CSC202', year: 2, kind: 'elective', semester: 2 },
 				]
 			},
+				{
+				// Upper years from the B.Sc. Mathematics list of the National Open University of
+				// Nigeria (fos.nou.edu.ng, read 2027-01-01). Year 1 is the shared NUC CCMAS
+				// science core that every Science department here carries.
+				slug: 'mathematics',
+				name: 'Mathematics',
+				courses: [
+					{ slug: 'mth101', name: 'Elementary Mathematics I', code: 'MTH101', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'mth102', name: 'Elementary Mathematics II', code: 'MTH102', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'phy101', name: 'General Physics I', code: 'PHY101', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'phy102', name: 'General Physics II', code: 'PHY102', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'phy107', name: 'General Practical Physics I', code: 'PHY107', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'phy108', name: 'General Practical Physics II', code: 'PHY108', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'chm101', name: 'General Chemistry I', code: 'CHM101', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'chm102', name: 'General Chemistry II', code: 'CHM102', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'chm107', name: 'General Practical Chemistry I', code: 'CHM107', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'chm108', name: 'General Practical Chemistry II', code: 'CHM108', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'bio101', name: 'General Biology I', code: 'BIO101', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'bio102', name: 'General Biology II', code: 'BIO102', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'bio107', name: 'General Practical Biology I', code: 'BIO107', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'bio108', name: 'General Practical Biology II', code: 'BIO108', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'cos101', name: 'Introduction to Computing Sciences', code: 'COS101', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'mth201', name: 'Mathematical Methods I', code: 'MTH201', year: 2, kind: 'core', semester: 1 },
+					{ slug: 'mth202', name: 'Elementary Differential Equations', code: 'MTH202', year: 2, kind: 'core', semester: 2 },
+					{ slug: 'mth223', name: 'Number Theory', code: 'MTH223', year: 2, kind: 'core', semester: 1 },
+					{ slug: 'mth209', name: 'Introduction to Numerical Analysis', code: 'MTH209', year: 2, kind: 'core', semester: 1 },
+					{ slug: 'mth309', name: 'Optimization Theory', code: 'MTH309', year: 3, kind: 'core', semester: 1 },
+					{ slug: 'mth315', name: 'Analytical Dynamics I', code: 'MTH315', year: 3, kind: 'core', semester: 1 },
+					{ slug: 'mth341', name: 'Real Analysis', code: 'MTH341', year: 3, kind: 'core', semester: 1 },
+					{ slug: 'mth401', name: 'General Topology I', code: 'MTH401', year: 4, kind: 'core', semester: 1 },
+					{ slug: 'mth411', name: 'Measure Theory and Integration', code: 'MTH411', year: 4, kind: 'core', semester: 1 },
+					{ slug: 'mth422', name: 'Partial Differential Equations', code: 'MTH422', year: 4, kind: 'core', semester: 2 },
+					{ slug: 'mth499', name: 'Project', code: 'MTH499', year: 4, kind: 'core', semester: 1 },
+				]
+			},
 			{
+				// Upper years from the NUC CCMAS B.Sc. Physics courses already recorded in this
+				// repository for Medical Physics (curriculum/medical-physics.txt). Year 1 is the
+				// shared science core.
+				slug: 'physics',
+				name: 'Physics',
+				courses: [
+					{ slug: 'mth101', name: 'Elementary Mathematics I', code: 'MTH101', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'mth102', name: 'Elementary Mathematics II', code: 'MTH102', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'phy101', name: 'General Physics I', code: 'PHY101', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'phy102', name: 'General Physics II', code: 'PHY102', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'phy107', name: 'General Practical Physics I', code: 'PHY107', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'phy108', name: 'General Practical Physics II', code: 'PHY108', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'chm101', name: 'General Chemistry I', code: 'CHM101', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'chm102', name: 'General Chemistry II', code: 'CHM102', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'chm107', name: 'General Practical Chemistry I', code: 'CHM107', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'chm108', name: 'General Practical Chemistry II', code: 'CHM108', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'bio101', name: 'General Biology I', code: 'BIO101', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'bio102', name: 'General Biology II', code: 'BIO102', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'bio107', name: 'General Practical Biology I', code: 'BIO107', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'bio108', name: 'General Practical Biology II', code: 'BIO108', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'cos101', name: 'Introduction to Computing Sciences', code: 'COS101', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'phy201', name: 'Elementary Modern Physics', code: 'PHY201', year: 2, kind: 'core', semester: 1 },
+					{ slug: 'phy207', name: 'Experimental Physics III', code: 'PHY207', year: 2, kind: 'core', semester: 1 },
+					{ slug: 'phy213', name: 'Classical Physics I', code: 'PHY213', year: 2, kind: 'core', semester: 1 },
+					{ slug: 'phy214', name: 'Classical Physics II (Electrodynamics)', code: 'PHY214', year: 2, kind: 'core', semester: 2 },
+					{ slug: 'phy301', name: 'Analytical Mechanics I', code: 'PHY301', year: 3, kind: 'core', semester: 1 },
+					{ slug: 'phy303', name: 'Electromagnetism', code: 'PHY303', year: 3, kind: 'core', semester: 1 },
+					{ slug: 'phy305', name: 'Quantum Physics', code: 'PHY305', year: 3, kind: 'core', semester: 1 },
+					{ slug: 'phy306', name: 'Statistical and Thermal Physics', code: 'PHY306', year: 3, kind: 'core', semester: 2 },
+					{ slug: 'phy401', name: 'Quantum Mechanics I', code: 'PHY401', year: 4, kind: 'core', semester: 1 },
+					{ slug: 'phy403', name: 'Mathematical Methods in Physics I', code: 'PHY403', year: 4, kind: 'core', semester: 1 },
+					{ slug: 'phy499', name: 'Industrial Training (SIWES)', code: 'PHY499', year: 4, kind: 'core', semester: 1 },
+				]
+			},
+			{
+				// Upper years from the B.Sc. Chemistry structure of Osun State University
+				// (uniosun.edu.ng, read 2027-01-01), whose 200-level codes match those already
+				// recorded here. Year 1 is the shared science core.
+				slug: 'chemistry',
+				name: 'Chemistry',
+				courses: [
+					{ slug: 'mth101', name: 'Elementary Mathematics I', code: 'MTH101', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'mth102', name: 'Elementary Mathematics II', code: 'MTH102', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'phy101', name: 'General Physics I', code: 'PHY101', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'phy102', name: 'General Physics II', code: 'PHY102', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'phy107', name: 'General Practical Physics I', code: 'PHY107', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'phy108', name: 'General Practical Physics II', code: 'PHY108', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'chm101', name: 'General Chemistry I', code: 'CHM101', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'chm102', name: 'General Chemistry II', code: 'CHM102', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'chm107', name: 'General Practical Chemistry I', code: 'CHM107', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'chm108', name: 'General Practical Chemistry II', code: 'CHM108', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'bio101', name: 'General Biology I', code: 'BIO101', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'bio102', name: 'General Biology II', code: 'BIO102', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'bio107', name: 'General Practical Biology I', code: 'BIO107', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'bio108', name: 'General Practical Biology II', code: 'BIO108', year: 1, kind: 'core', semester: 2 },
+					{ slug: 'cos101', name: 'Introduction to Computing Sciences', code: 'COS101', year: 1, kind: 'core', semester: 1 },
+					{ slug: 'chm202', name: 'Organic Chemistry I', code: 'CHM202', year: 2, kind: 'core', semester: 2 },
+					{ slug: 'chm205', name: 'Physical Chemistry I', code: 'CHM205', year: 2, kind: 'core', semester: 1 },
+					{ slug: 'chm207', name: 'Inorganic Chemistry I', code: 'CHM207', year: 2, kind: 'core', semester: 1 },
+					{ slug: 'chm291', name: 'Experimental Physical and Inorganic Chemistry', code: 'CHM291', year: 2, kind: 'core', semester: 1 },
+					{ slug: 'chm292', name: 'Experimental Physical and Organic Chemistry', code: 'CHM292', year: 2, kind: 'core', semester: 2 },
+					{ slug: 'chm301', name: 'Inorganic Chemistry II', code: 'CHM301', year: 3, kind: 'core', semester: 1 },
+					{ slug: 'chm303', name: 'Organic Chemistry II', code: 'CHM303', year: 3, kind: 'core', semester: 1 },
+					{ slug: 'chm305', name: 'Atomic and Molecular Structure and Symmetry', code: 'CHM305', year: 3, kind: 'core', semester: 1 },
+					{ slug: 'chm307', name: 'Polymer Chemistry', code: 'CHM307', year: 3, kind: 'core', semester: 1 },
+					{ slug: 'chm401', name: 'Instrumental Analytical Methods', code: 'CHM401', year: 4, kind: 'core', semester: 1 },
+					{ slug: 'chm411', name: 'Research Project', code: 'CHM411', year: 4, kind: 'core', semester: 1 },
+				]
+			},
+		{
 				slug: 'biochemistry',
 				name: 'Biochemistry',
 				courses: [

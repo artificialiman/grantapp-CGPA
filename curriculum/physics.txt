@@ -1,0 +1,18 @@
+# dept: physics
+# complete_years: 1
+# source: NUC CCMAS B.Sc. Physics. The 200 to 400 level courses are those already recorded in curriculum/medical-physics.txt, which came from a CCMAS physics handbook. Year 1 is the shared science core.
+# supersedes:
+@include gst
+@include science-year1
+2|PHY201|Elementary Modern Physics|c
+2|PHY207|Experimental Physics III|c
+2|PHY213|Classical Physics I|c
+2|PHY214|Classical Physics II (Electrodynamics)|c
+3|PHY301|Analytical Mechanics I|c
+3|PHY303|Electromagnetism|c
+3|PHY305|Quantum Physics|c
+3|PHY306|Statistical and Thermal Physics|c
+4|PHY401|Quantum Mechanics I|c
+4|PHY403|Mathematical Methods in Physics I|c
+4|PHY499|Industrial Training (SIWES)|c
+# note: years 2 to 4 list the compulsory spine of the programme, not every elective.

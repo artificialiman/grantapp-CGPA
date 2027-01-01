@@ -96,12 +96,16 @@
     }
    ],
    "shared_with": [
+    "chemistry",
     "environmental-management-and-toxicology",
+    "mathematics",
     "medical-laboratory-science",
     "medical-physics",
     "microbiology",
     "nursing-science",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics"
    ],
    "general_name": "Introductory Biology I: Cell Biology and Diversity of Life",
    "summary": "Cell structure and function, biomolecules, genetics and heredity, evolution and the classification of living organisms.",
@@ -148,12 +152,16 @@
     }
    ],
    "shared_with": [
+    "chemistry",
     "environmental-management-and-toxicology",
+    "mathematics",
     "medical-laboratory-science",
     "medical-physics",
     "microbiology",
     "nursing-science",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics"
    ],
    "general_name": "Introductory Biology II: Physiology and Ecology",
    "summary": "Plant and animal physiology, reproduction, ecology, ecosystems and environmental biology.",
@@ -196,11 +204,15 @@
     }
    ],
    "shared_with": [
+    "chemistry",
     "environmental-management-and-toxicology",
+    "mathematics",
     "medical-laboratory-science",
     "medical-physics",
     "microbiology",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics"
    ],
    "general_name": "Introductory Biology Laboratory I",
    "summary": "Microscopy, cell and tissue observation, dissections and basic biological techniques with drawings.",
@@ -243,11 +255,15 @@
     }
    ],
    "shared_with": [
+    "chemistry",
     "environmental-management-and-toxicology",
+    "mathematics",
     "medical-laboratory-science",
     "medical-physics",
     "microbiology",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics"
    ],
    "general_name": "Introductory Biology Laboratory II",
    "summary": "Practicals on plant and animal physiology, ecology sampling and identification.",
@@ -317,17 +333,25 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
     "human-medicine",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Atomic Structure, Bonding and Physical Chemistry I",
    "summary": "Atomic structure, periodic table, bonding, stoichiometry, states of matter, gas laws, thermochemistry and chemical equilibrium.",
@@ -397,17 +421,25 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
     "human-medicine",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Inorganic and Organic Chemistry",
    "summary": "Kinetics, electrochemistry, acids and bases, periodic trends, main-group chemistry, and introduction to organic compounds and reactions.",
@@ -472,16 +504,24 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Chemistry Laboratory I",
    "summary": "Safe lab practice, volumetric analysis, titrations, qualitative tests and simple physical-chemistry experiments.",
@@ -552,16 +592,24 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Chemistry Laboratory II",
    "summary": "Qualitative inorganic analysis, organic functional-group tests, kinetics and electrochemistry experiments.",
@@ -600,11 +648,14 @@
     }
    ],
    "shared_with": [
+    "chemistry",
     "computer-science",
     "cybersecurity",
+    "mathematics",
     "medical-laboratory-science",
     "medical-physics",
-    "microbiology"
+    "microbiology",
+    "physics"
    ],
    "general_name": "Introduction to Computer Science and Information Technology",
    "summary": "History and generations of computers, hardware, software, operating systems, networks, number systems and the Internet, with productivity tools.",
@@ -684,8 +735,10 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
     "common-law",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "economics",
@@ -693,13 +746,18 @@
     "environmental-management-and-toxicology",
     "general-studies",
     "human-medicine",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "nursing-science",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Academic English: Communication Skills and Writing",
    "summary": "Listening, speaking, reading comprehension, grammar and usage, paragraph and essay writing, summary writing, and formal letters and reports.",
@@ -773,8 +831,10 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
     "common-law",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "economics",
@@ -782,14 +842,19 @@
     "environmental-management-and-toxicology",
     "general-studies",
     "human-medicine",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "nursing-science",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Nigerian Peoples, Cultures and Heritage (African Studies)",
    "summary": "Survey of Nigeria's major ethnic groups, pre-colonial states, colonial rule, religion, family, arts and the cultural values behind national identity and unity.",
@@ -868,17 +933,25 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Pre-calculus: Algebra, Trigonometry and Coordinate Geometry",
    "summary": "Sets, number systems, polynomials, inequalities, functions, logarithms, trigonometry, complex numbers and sequences.",
@@ -957,17 +1030,25 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Calculus",
    "summary": "Limits, continuity, differentiation, applications of derivatives, integration, areas and volumes, and basic differential equations.",
@@ -1036,18 +1117,26 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Mechanics and Properties of Matter",
    "summary": "Units and dimensions, vectors, kinematics, Newton's laws, work, energy, momentum, rotational motion, gravitation, elasticity and fluids.",
@@ -1113,18 +1202,26 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Electricity, Magnetism and Waves",
    "summary": "Electric fields, potential, capacitance, DC circuits, magnetism, induction, AC basics, then waves and optics.",
@@ -1200,18 +1297,26 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Physics Laboratory I",
    "summary": "Measurement, error analysis and experiments in mechanics, heat and properties of matter, with report writing.",
@@ -1287,18 +1392,26 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Physics Laboratory II",
    "summary": "Experiments in electricity, magnetism, optics and waves, with graph work and error analysis.",
@@ -1362,7 +1475,8 @@
    ],
    "shared_with": [
     "medical-laboratory-science",
-    "microbiology"
+    "microbiology",
+    "pharmacology"
    ],
    "general_name": "Introductory Biochemistry I: Biomolecules and Enzymes",
    "summary": "Structure and function of carbohydrates, lipids, amino acids, proteins and nucleic acids, plus enzyme basics.",
@@ -1477,7 +1591,9 @@
      "source": "khairun.edu.ng"
     }
    ],
-   "shared_with": [],
+   "shared_with": [
+    "pharmacology"
+   ],
    "general_name": "Genetics I",
    "summary": "Mendelian inheritance, chromosomes, linkage, mutation and population genetics.",
    "psychometric": [
@@ -1513,6 +1629,7 @@
     }
    ],
    "shared_with": [
+    "chemistry",
     "microbiology"
    ],
    "general_name": "Physical Chemistry I: Thermodynamics and Kinetics",
@@ -1556,6 +1673,7 @@
     }
    ],
    "shared_with": [
+    "chemistry",
     "human-medicine",
     "microbiology"
    ],
@@ -1595,6 +1713,7 @@
     }
    ],
    "shared_with": [
+    "chemistry",
     "microbiology"
    ],
    "general_name": "Inorganic Chemistry I: Structure and Periodicity",
@@ -1664,8 +1783,10 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
     "common-law",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "economics",
@@ -1673,14 +1794,19 @@
     "environmental-management-and-toxicology",
     "general-studies",
     "human-medicine",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "nursing-science",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Entrepreneurship, Innovation and Small-Business Foundations",
    "summary": "Types of enterprise, opportunity spotting, business ideas, innovation, simple business plans, startup financing and the Nigerian small-business environment.",
@@ -1755,8 +1881,10 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
     "common-law",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "economics",
@@ -1765,13 +1893,18 @@
     "general-studies",
     "human-medicine",
     "insurance",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "nursing-science",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introduction to Philosophy, Formal Logic and Ethics",
    "summary": "Branches of philosophy, the nature of knowledge and existence, deductive and inductive reasoning, fallacies and argument analysis, and basic moral theory.",
@@ -2214,6 +2347,7 @@
     }
    ],
    "shared_with": [
+    "chemistry",
     "human-medicine"
    ],
    "general_name": "Intermediate Organic Chemistry: Carbonyls, Aromatics and Synthesis",
@@ -2274,8 +2408,10 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
     "common-law",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "economics",
@@ -2283,14 +2419,19 @@
     "environmental-management-and-toxicology",
     "general-studies",
     "human-medicine",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "nursing-science",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Venture Creation and Start-up Practice",
    "summary": "Turning an idea into a registered business: market research, business model, financing, legal registration, marketing and a start-up plan.",
@@ -2356,8 +2497,10 @@
    "shared_with": [
     "agricultural-and-bioresources-engineering",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
     "common-law",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "economics",
@@ -2365,14 +2508,19 @@
     "environmental-management-and-toxicology",
     "general-studies",
     "human-medicine",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "nursing-science",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Peace Studies and Conflict Resolution",
    "summary": "Causes and types of conflict, Nigerian conflict case studies, negotiation, mediation, arbitration, and peace-building institutions.",
@@ -2541,6 +2689,7 @@
     }
    ],
    "shared_with": [
+    "chemistry",
     "insurance",
     "medical-laboratory-science",
     "medical-physics",

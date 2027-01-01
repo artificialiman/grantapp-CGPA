@@ -102,17 +102,25 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
     "human-medicine",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Atomic Structure, Bonding and Physical Chemistry I",
    "summary": "Atomic structure, periodic table, bonding, stoichiometry, states of matter, gas laws, thermochemistry and chemical equilibrium.",
@@ -182,17 +190,25 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
     "human-medicine",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Inorganic and Organic Chemistry",
    "summary": "Kinetics, electrochemistry, acids and bases, periodic trends, main-group chemistry, and introduction to organic compounds and reactions.",
@@ -257,16 +273,24 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Chemistry Laboratory I",
    "summary": "Safe lab practice, volumetric analysis, titrations, qualitative tests and simple physical-chemistry experiments.",
@@ -337,16 +361,24 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Chemistry Laboratory II",
    "summary": "Qualitative inorganic analysis, organic functional-group tests, kinetics and electrochemistry experiments.",
@@ -397,10 +429,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Introduction to the Engineering Profession and Society",
    "summary": "Engineering disciplines, history, ethics, COREN and professional bodies, safety, sustainability and the engineer's duty to society.",
@@ -441,10 +477,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Engineering Drawing and Computer-Aided Design I",
    "summary": "Drawing instruments, lettering, orthographic projection, sectioning, dimensioning and an introduction to 2D CAD.",
@@ -524,8 +564,10 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
     "common-law",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "economics",
@@ -533,13 +575,18 @@
     "environmental-management-and-toxicology",
     "general-studies",
     "human-medicine",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "nursing-science",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Academic English: Communication Skills and Writing",
    "summary": "Listening, speaking, reading comprehension, grammar and usage, paragraph and essay writing, summary writing, and formal letters and reports.",
@@ -613,8 +660,10 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
     "common-law",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "economics",
@@ -622,14 +671,19 @@
     "environmental-management-and-toxicology",
     "general-studies",
     "human-medicine",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "nursing-science",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Nigerian Peoples, Cultures and Heritage (African Studies)",
    "summary": "Survey of Nigeria's major ethnic groups, pre-colonial states, colonial rule, religion, family, arts and the cultural values behind national identity and unity.",
@@ -708,17 +762,25 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Pre-calculus: Algebra, Trigonometry and Coordinate Geometry",
    "summary": "Sets, number systems, polynomials, inequalities, functions, logarithms, trigonometry, complex numbers and sequences.",
@@ -797,17 +859,25 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Calculus",
    "summary": "Limits, continuity, differentiation, applications of derivatives, integration, areas and volumes, and basic differential equations.",
@@ -861,11 +931,15 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "computer-science",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Vectors, Analytic Geometry and Introductory Mechanics",
    "summary": "Vector algebra, lines and planes in space, conic sections, kinematics, statics and particle dynamics.",
@@ -935,18 +1009,26 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Mechanics and Properties of Matter",
    "summary": "Units and dimensions, vectors, kinematics, Newton's laws, work, energy, momentum, rotational motion, gravitation, elasticity and fluids.",
@@ -1012,18 +1094,26 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Electricity, Magnetism and Waves",
    "summary": "Electric fields, potential, capacitance, DC circuits, magnetism, induction, AC basics, then waves and optics.",
@@ -1069,11 +1159,15 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-physics",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Introductory Heat, Thermodynamics, Waves and Optics",
    "summary": "Temperature, heat transfer, gas laws, laws of thermodynamics, oscillations, wave motion, sound, light and optical instruments.",
@@ -1113,11 +1207,15 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-physics",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Introductory Modern Physics and Electronics",
    "summary": "Atomic structure, quantum ideas, radioactivity, nuclear physics, relativity basics and introductory semiconductor electronics.",
@@ -1191,18 +1289,26 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Physics Laboratory I",
    "summary": "Measurement, error analysis and experiments in mechanics, heat and properties of matter, with report writing.",
@@ -1278,18 +1384,26 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "electrical-and-electronic-engineering",
     "environmental-management-and-toxicology",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacology",
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introductory Physics Laboratory II",
    "summary": "Experiments in electricity, magnetism, optics and waves, with graph work and error analysis.",
@@ -1330,10 +1444,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Introductory Probability Theory",
    "summary": "Sample spaces, counting, conditional probability, Bayes' rule, random variables, expectation and common distributions.",
@@ -1402,8 +1520,10 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
     "common-law",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "economics",
@@ -1411,14 +1531,19 @@
     "environmental-management-and-toxicology",
     "general-studies",
     "human-medicine",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "nursing-science",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Entrepreneurship, Innovation and Small-Business Foundations",
    "summary": "Types of enterprise, opportunity spotting, business ideas, innovation, simple business plans, startup financing and the Nigerian small-business environment.",
@@ -1463,10 +1588,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Basic Electrical Circuits and Machines for Engineers",
    "summary": "DC and AC circuit laws, network theorems, magnetism, transformers and introduction to electrical machines and measurements.",
@@ -1508,10 +1637,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Materials Science for Engineers",
    "summary": "Atomic structure, crystal structures, mechanical properties, metals, polymers, ceramics, composites, corrosion and material selection.",
@@ -1541,10 +1674,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Engineering Drawing and Computer-Aided Design II",
    "summary": "Isometric and auxiliary views, assembly drawings, 3D solid modelling and CAD practice.",
@@ -1584,10 +1721,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Engineering Workshop Technology and Practice",
    "summary": "Hands-on use of hand tools and machines: fitting, welding, machining, carpentry and sheet metal, with workshop safety.",
@@ -1632,10 +1773,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Introductory Fluid Mechanics",
    "summary": "Fluid properties, hydrostatics, continuity, Bernoulli's equation, momentum, pipe flow and dimensional analysis.",
@@ -1675,10 +1820,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Engineering Thermodynamics I",
    "summary": "Energy, first and second laws, properties of pure substances, ideal gases, entropy and basic power and refrigeration cycles.",
@@ -1733,10 +1882,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Engineering Mechanics: Statics and Dynamics",
    "summary": "Force systems, equilibrium, friction, centroids, moments of inertia, kinematics and kinetics of particles and rigid bodies.",
@@ -1781,10 +1934,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Mechanics of Materials",
    "summary": "Stress and strain, axial, torsion and bending loads, shear and moment diagrams, deflection, buckling and combined stresses.",
@@ -1829,10 +1986,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Advanced Calculus and Linear Algebra for Engineers",
    "summary": "Multivariable calculus, series, matrices, determinants, eigenvalues and ordinary differential equations.",
@@ -1882,10 +2043,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Differential Equations and Transforms for Engineers",
    "summary": "Higher-order differential equations, Laplace transforms, Fourier series, vector calculus and complex variables.",
@@ -1930,10 +2095,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Programming and Software Engineering for Engineers",
    "summary": "Algorithms, programming in a high-level language, problem solving with code, basic software life cycle and tools.",
@@ -1983,12 +2152,16 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Industrial Training I (SIWES)",
    "summary": "Supervised short industrial placement (about 9 weeks) after second year: workplace observation, logbook and a placement report.",
@@ -2064,8 +2237,10 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
     "common-law",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "economics",
@@ -2074,13 +2249,18 @@
     "general-studies",
     "human-medicine",
     "insurance",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "nursing-science",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introduction to Philosophy, Formal Logic and Ethics",
    "summary": "Branches of philosophy, the nature of knowledge and existence, deductive and inductive reasoning, fallacies and argument analysis, and basic moral theory.",
@@ -2344,8 +2524,10 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
     "common-law",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "economics",
@@ -2353,14 +2535,19 @@
     "environmental-management-and-toxicology",
     "general-studies",
     "human-medicine",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "nursing-science",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Venture Creation and Start-up Practice",
    "summary": "Turning an idea into a registered business: market research, business model, financing, legal registration, marketing and a start-up plan.",
@@ -2406,10 +2593,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Applied Mathematics for Engineers III",
    "summary": "Partial differential equations, vector analysis, complex analysis and numerical methods used in engineering analysis.",
@@ -2459,10 +2650,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Applied Mathematics for Engineers IV",
    "summary": "Numerical analysis, optimisation, statistics and transform methods applied to engineering problems.",
@@ -2507,10 +2702,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Technical Writing and Professional Communication",
    "summary": "Technical reports, proposals, documentation, presentations, correspondence and referencing.",
@@ -2549,10 +2748,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Statistics and Data Analytics for Engineers",
    "summary": "Descriptive statistics, probability distributions, estimation, hypothesis tests, regression, quality control and data-analysis tools.",
@@ -2586,10 +2789,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Renewable Energy Systems",
    "summary": "Solar, wind, hydro, biomass and geothermal resources, conversion technologies, storage, grid integration and energy policy.",
@@ -2629,10 +2836,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Introduction to AI, Machine Learning and Emerging Technologies",
    "summary": "Concepts of AI and machine learning, data, simple models, ethics, and convergent technologies such as IoT, robotics and blockchain.",
@@ -2673,10 +2884,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Engineering Economics and Cost Analysis",
    "summary": "Time value of money, cash-flow analysis, project appraisal, depreciation, cost-benefit analysis and replacement decisions.",
@@ -2726,12 +2941,16 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Industrial Training II (SIWES)",
    "summary": "Supervised 12-week placement after third year with deeper hands-on work in a firm, a logbook and an assessed report.",
@@ -2797,8 +3016,10 @@
    "shared_with": [
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
     "common-law",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "economics",
@@ -2806,14 +3027,19 @@
     "environmental-management-and-toxicology",
     "general-studies",
     "human-medicine",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "nursing-science",
     "petroleum-engineering",
-    "pharmacy"
+    "pharmacy",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Peace Studies and Conflict Resolution",
    "summary": "Causes and types of conflict, Nigerian conflict case studies, negotiation, mediation, arbitration, and peace-building institutions.",
@@ -3069,10 +3295,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Engineering Project I (Proposal and Design)",
    "summary": "Student chooses a supervised problem, reviews literature, sets objectives and methods, and presents a proposal.",
@@ -3118,10 +3348,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Engineering Valuation, Estimating and Costing",
    "summary": "Cost estimation, bills of quantities, tendering, asset valuation and depreciation for engineering works.",
@@ -3161,10 +3395,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Industrial Training III (SIWES)",
    "summary": "Final 12-week placement after fourth year with project-level duties, supervisor assessment and a report.",
@@ -3541,7 +3779,8 @@
    "shared_with": [
     "computer-science",
     "cybersecurity",
-    "electrical-and-electronic-engineering"
+    "electrical-and-electronic-engineering",
+    "systems-engineering"
    ],
    "general_name": "Final Year Project II (Implementation and Defence)",
    "summary": "Second part: implementation, results, dissertation writing and oral defence.",
@@ -3583,7 +3822,8 @@
    "shared_with": [
     "computer-science",
     "cybersecurity",
-    "electrical-and-electronic-engineering"
+    "electrical-and-electronic-engineering",
+    "systems-engineering"
    ],
    "general_name": "Final Year Project I (Proposal and Design)",
    "summary": "First part of the final-year project: topic selection, literature review, method and preliminary results.",
@@ -3629,10 +3869,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Engineering Project Management",
    "summary": "Project life cycle, scheduling (CPM/PERT), resource planning, risk, quality, procurement and project control.",
@@ -3678,10 +3922,14 @@
    "shared_with": [
     "chemical-engineering",
     "civil-engineering",
+    "computer-engineering",
     "electrical-and-electronic-engineering",
+    "marine-engineering",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "metallurgical-and-materials-engineering",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "systems-engineering"
    ],
    "general_name": "Engineering Law and Contracts",
    "summary": "Law of contract, tort and negligence, professional liability, intellectual property, labour and engineering regulations in Nigeria.",

@@ -564,8 +564,10 @@
     "agricultural-and-bioresources-engineering",
     "biochemistry",
     "chemical-engineering",
+    "chemistry",
     "civil-engineering",
     "common-law",
+    "computer-engineering",
     "computer-science",
     "cybersecurity",
     "economics",
@@ -573,13 +575,18 @@
     "environmental-management-and-toxicology",
     "general-studies",
     "human-medicine",
+    "marine-engineering",
+    "mathematics",
     "mechanical-engineering",
+    "mechatronics-engineering",
     "medical-laboratory-science",
     "medical-physics",
     "metallurgical-and-materials-engineering",
     "microbiology",
     "nursing-science",
-    "petroleum-engineering"
+    "petroleum-engineering",
+    "physics",
+    "systems-engineering"
    ],
    "general_name": "Introduction to Philosophy, Formal Logic and Ethics",
    "summary": "Branches of philosophy, the nature of knowledge and existence, deductive and inductive reasoning, fallacies and argument analysis, and basic moral theory.",
@@ -1686,6 +1693,7 @@
    ],
    "shared_with": [
     "biochemistry",
+    "chemistry",
     "medical-laboratory-science",
     "medical-physics",
     "microbiology"
