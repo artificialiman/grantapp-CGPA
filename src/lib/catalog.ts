@@ -363,6 +363,54 @@ export const CATALOG: CatalogFaculty[] = [
 				]
 			},
 			{
+				// Specialist courses from the NUC CCMAS B.Eng. Computer Engineering programme, as taught at
+				// Michael Okpara University of Agriculture, Umudike (CSE course list, read 2027-01-01).
+				slug: 'computer-engineering',
+				name: 'Computer Engineering',
+				courses: [
+					{ slug: 'engineering-mathematics-i', name: 'Engineering Mathematics I', code: null, year: 1, kind: 'core', semester: 1 },
+					{ slug: 'engineering-drawing', name: 'Engineering Drawing', code: null, year: 1, kind: 'core' },
+					{ slug: 'introduction-to-engineering', name: 'Introduction to Engineering', code: null, year: 1, kind: 'core' },
+					{ slug: 'engineering-mathematics-ii', name: 'Engineering Mathematics II', code: null, year: 2, kind: 'core', semester: 2 },
+					{ slug: 'mechanics-of-solids', name: 'Mechanics of Solids', code: null, year: 2, kind: 'core' },
+					{ slug: 'thermodynamics', name: 'Thermodynamics', code: null, year: 2, kind: 'core' },
+					{ slug: 'circuit-theory', name: 'Circuit Theory', code: null, year: 3, kind: 'core' },
+					{ slug: 'digital-system-design', name: 'Digital System Design', code: null, year: 3, kind: 'core' },
+					{ slug: 'algorithms-and-data-structures', name: 'Algorithms and Data Structures', code: null, year: 3, kind: 'core' },
+					{ slug: 'microprocessors-and-microcontrollers', name: 'Microprocessors and Microcontrollers', code: null, year: 4, kind: 'core' },
+					{ slug: 'operating-systems', name: 'Operating Systems', code: null, year: 4, kind: 'core' },
+					{ slug: 'software-engineering', name: 'Software Engineering', code: null, year: 4, kind: 'core' },
+					{ slug: 'computer-architecture', name: 'Computer Architecture', code: null, year: 5, kind: 'core' },
+					{ slug: 'computer-networks', name: 'Computer Networks', code: null, year: 5, kind: 'core' },
+					{ slug: 'digital-signal-processing', name: 'Digital Signal Processing', code: null, year: 5, kind: 'core' },
+					{ slug: 'final-year-project', name: 'Final Year Project', code: null, year: 5, kind: 'core' },
+				]
+			},
+			{
+				// Specialist courses from the NUC CCMAS B.Eng. Mechatronics Engineering programme, as taught at
+				// the University of Benin (MTE course list, read 2027-01-01).
+				slug: 'mechatronics-engineering',
+				name: 'Mechatronics Engineering',
+				courses: [
+					{ slug: 'engineering-mathematics-i', name: 'Engineering Mathematics I', code: null, year: 1, kind: 'core', semester: 1 },
+					{ slug: 'engineering-drawing', name: 'Engineering Drawing', code: null, year: 1, kind: 'core' },
+					{ slug: 'introduction-to-engineering', name: 'Introduction to Engineering', code: null, year: 1, kind: 'core' },
+					{ slug: 'engineering-mathematics-ii', name: 'Engineering Mathematics II', code: null, year: 2, kind: 'core', semester: 2 },
+					{ slug: 'mechanics-of-solids', name: 'Mechanics of Solids', code: null, year: 2, kind: 'core' },
+					{ slug: 'thermodynamics', name: 'Thermodynamics', code: null, year: 2, kind: 'core' },
+					{ slug: 'circuit-theory', name: 'Circuit Theory', code: null, year: 3, kind: 'core' },
+					{ slug: 'signals-and-systems', name: 'Signals and Systems', code: null, year: 3, kind: 'core' },
+					{ slug: 'electromechanical-devices', name: 'Electromechanical Devices', code: null, year: 3, kind: 'core' },
+					{ slug: 'sensors-and-actuators', name: 'Sensors and Actuators', code: null, year: 4, kind: 'core' },
+					{ slug: 'measurement-and-instrumentation', name: 'Measurement and Instrumentation', code: null, year: 4, kind: 'core' },
+					{ slug: 'control-engineering', name: 'Control Engineering', code: null, year: 4, kind: 'core' },
+					{ slug: 'digital-systems-and-plcs', name: 'Digital Systems and PLCs', code: null, year: 5, kind: 'core' },
+					{ slug: 'introduction-to-robotics', name: 'Introduction to Robotics', code: null, year: 5, kind: 'core' },
+					{ slug: 'computer-aided-manufacturing', name: 'Computer Aided Manufacturing', code: null, year: 5, kind: 'core' },
+					{ slug: 'final-year-project', name: 'Final Year Project', code: null, year: 5, kind: 'core' },
+				]
+			},
+			{
 				slug: 'chemical-engineering',
 				name: 'Chemical Engineering',
 				courses: [
@@ -443,6 +491,48 @@ export const CATALOG: CatalogFaculty[] = [
 					{ slug: 'ceramic-materials', name: 'Ceramic Materials', code: null, year: 4, kind: 'core' },
 					{ slug: 'polymer-engineering', name: 'Polymer Engineering', code: null, year: 5, kind: 'core' },
 					{ slug: 'metal-casting-and-welding', name: 'Metal Casting and Welding', code: null, year: 5, kind: 'core' },
+					{ slug: 'final-year-project', name: 'Final Year Project', code: null, year: 5, kind: 'core' },
+				]
+			},
+			{
+				// NUC CCMAS B.Eng. Systems Engineering (SSG codes), run at the University of Lagos.
+				// Only part of the SSG table could be sourced, so the specialist list here is short:
+				// see curriculum/systems-engineering.txt. It is not a complete programme.
+				slug: 'systems-engineering',
+				name: 'Systems Engineering',
+				courses: [
+					{ slug: 'engineering-mathematics-i', name: 'Engineering Mathematics I', code: null, year: 1, kind: 'core', semester: 1 },
+					{ slug: 'engineering-drawing', name: 'Engineering Drawing', code: null, year: 1, kind: 'core' },
+					{ slug: 'introduction-to-engineering', name: 'Introduction to Engineering', code: null, year: 1, kind: 'core' },
+					{ slug: 'engineering-mathematics-ii', name: 'Engineering Mathematics II', code: null, year: 2, kind: 'core', semester: 2 },
+					{ slug: 'mechanics-of-solids', name: 'Mechanics of Solids', code: null, year: 2, kind: 'core' },
+					{ slug: 'thermodynamics', name: 'Thermodynamics', code: null, year: 2, kind: 'core' },
+					{ slug: 'mechatronics-and-robotics', name: 'Mechatronics and Robotics', code: null, year: 4, kind: 'core' },
+					{ slug: 'design-simulation-analysis-and-optimisation', name: 'Design Simulation, Analysis and Optimisation', code: null, year: 5, kind: 'core' },
+					{ slug: 'final-year-project', name: 'Final Year Project', code: null, year: 5, kind: 'core' },
+				]
+			},
+			{
+				// Specialist courses from the B.Eng. Marine Engineering structure of the University of
+				// Benin (MRE course list, read 2027-01-01), an NUC CCMAS programme.
+				slug: 'marine-engineering',
+				name: 'Marine Engineering',
+				courses: [
+					{ slug: 'engineering-mathematics-i', name: 'Engineering Mathematics I', code: null, year: 1, kind: 'core', semester: 1 },
+					{ slug: 'engineering-drawing', name: 'Engineering Drawing', code: null, year: 1, kind: 'core' },
+					{ slug: 'introduction-to-engineering', name: 'Introduction to Engineering', code: null, year: 1, kind: 'core' },
+					{ slug: 'engineering-mathematics-ii', name: 'Engineering Mathematics II', code: null, year: 2, kind: 'core', semester: 2 },
+					{ slug: 'mechanics-of-solids', name: 'Mechanics of Solids', code: null, year: 2, kind: 'core' },
+					{ slug: 'thermodynamics', name: 'Thermodynamics', code: null, year: 2, kind: 'core' },
+					{ slug: 'marine-engineering-practice', name: 'Marine Engineering Practice', code: null, year: 2, kind: 'core' },
+					{ slug: 'naval-architecture-i', name: 'Naval Architecture I', code: null, year: 3, kind: 'core' },
+					{ slug: 'introduction-to-marine-engineering-technologies', name: 'Introduction to Marine Engineering Technologies', code: null, year: 3, kind: 'core' },
+					{ slug: 'marine-steam-and-gas-turbines', name: 'Marine Steam and Gas Turbines', code: null, year: 3, kind: 'core' },
+					{ slug: 'navigation-and-meteorology', name: 'Navigation and Meteorology', code: null, year: 3, kind: 'core' },
+					{ slug: 'naval-architecture-ii', name: 'Naval Architecture II', code: null, year: 4, kind: 'core' },
+					{ slug: 'ship-design-i', name: 'Ship Design I', code: null, year: 4, kind: 'core' },
+					{ slug: 'ship-structure-and-strength', name: 'Ship Structure and Strength', code: null, year: 4, kind: 'core' },
+					{ slug: 'marine-auxiliary-machinery', name: 'Marine Auxiliary Machinery', code: null, year: 4, kind: 'core' },
 					{ slug: 'final-year-project', name: 'Final Year Project', code: null, year: 5, kind: 'core' },
 				]
 			},

@@ -1,0 +1,34 @@
+# dept: mechatronics-engineering
+# complete_years: 3,4,5
+# source: B.Eng. Mechatronics Engineering, University of Benin (waeup.uniben.edu, BENGMTE course structure, read 2027-01-01). The Federal Ministry of Education CCMAS course search lists the same NUC programme under MCE codes. Years 1 and 2 are the shared engineering core.
+# supersedes: Engineering Mathematics I; Engineering Mathematics II; Engineering Drawing; Introduction to Engineering; Thermodynamics; Mechanics of Solids
+@include gst
+@include engineering-core
+1|MCE101|Introduction to Mechatronics Engineering|c
+2|MTE292|Introduction to Mechatronic Engineering|c
+3|MTE301|Mechatronic Laboratory I|c
+3|MTE311|Electrical Circuit Theory|c
+3|MTE312|Electromagnetic Theory|c
+3|MTE321|Signals and Systems|c
+3|MTE322|Electronics I|c
+3|MTE332|Computer Hardware Engineering|c
+3|MTE341|Computer Software Engineering I|c
+3|MTE342|Electromechanical Devices|c
+3|MTE362|Mechanical Engineering Design|c
+3|MTE372|Heat and Mass Transfer|c
+4|MTE401|CAD/CAM/CNC Laboratory|c
+4|MTE411|Measurement and Instrumentation|c
+4|MTE421|Electronics II|c
+4|MTE431|Control Engineering I|c
+4|MTE441|Digital Systems and PLCs|c
+4|MTE451|Computer Aided Manufacturing|c
+4|MTE461|Sensors and Actuators|c
+4|MTE491|Group Project|c
+5|MTE501|Final Year Project|c
+5|MTE511|Microcomputers and Microprocessor Systems|c
+5|MTE512|Power Electronics and Drives|c
+5|MTE522|Systems Modelling and Simulation|c
+5|MTE531|Control Engineering II|c
+5|MTE551|Introduction to Robotics|c
+5|MTE583|Microcontroller and Embedded Systems|c
+# note: the app's catalogue carries a shorter representative list for this department, in the shape the other engineering departments use. This file is the fuller record.
