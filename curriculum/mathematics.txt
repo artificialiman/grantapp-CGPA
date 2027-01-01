@@ -1,0 +1,18 @@
+# dept: mathematics
+# complete_years: 1
+# source: CCMAS B.Sc. Mathematics, National Open University of Nigeria (fos.nou.edu.ng/b-sc-mathematics, read 2027-01-01). Year 1 is the shared science core.
+# supersedes:
+@include gst
+@include science-year1
+2|MTH201|Mathematical Methods I|c
+2|MTH202|Elementary Differential Equations|c
+2|MTH223|Number Theory|c
+2|MTH209|Introduction to Numerical Analysis|c
+3|MTH309|Optimization Theory|c
+3|MTH315|Analytical Dynamics I|c
+3|MTH341|Real Analysis|c
+4|MTH401|General Topology I|c
+4|MTH411|Measure Theory and Integration|c
+4|MTH422|Partial Differential Equations|c
+4|MTH499|Project|c
+# note: years 2 to 4 list the compulsory spine of the programme, not every elective.

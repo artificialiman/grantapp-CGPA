@@ -1,0 +1,101 @@
+# title | general (composite) name | summary of the course scheme | psychometric tags | industrial tags
+# Added with the Pharmacology, Computer, Mechatronics, Systems, Marine, Mathematics, Physics and Chemistry departments.
+Inorganic Chemistry II||Transition metals, coordination compounds, crystal field theory, organometallics and the chemistry of the main groups in depth.|MEM LOG|LAB
+Atomic and Molecular Structure and Symmetry||Atomic structure, molecular orbitals, point groups, symmetry operations and character tables, and their use in spectroscopy.|LOG SPA|LAB
+Polymer Chemistry||Addition and condensation polymerisation, molecular weight, copolymers, and the structure and properties of plastics, rubbers and fibres.|MEM LOG|LAB MFG
+Instrumental Analytical Methods||Chromatography, spectroscopy, electrochemical and thermal methods, calibration, sampling and the reporting of analytical results.|DET NUM|LAB DAT
+Operating System I||Processes, threads, scheduling, memory management, file systems and the services an operating system offers a program.|LOG MEM|PRG
+Electronic Circuits and Devices||Diodes, bipolar and field-effect transistors, amplifiers, biasing and small-signal analysis of discrete circuits.|MEC NUM|LAB DES
+Digital System Design and Logic Family||Boolean algebra, combinational and sequential logic, flip-flops, counters and the TTL and CMOS logic families.|LOG DET|DES LAB
+Software Engineering||Requirements, design, version control, testing, maintenance and the models by which teams build software to a schedule.|LOG CRT|PRG PM
+Signals and Systems||Continuous and discrete signals, linear time-invariant systems, convolution, Fourier and Laplace transforms.|NUM LOG|DAT DES
+Algorithm and Data Structure||Lists, stacks, queues, trees, graphs and hashing, with sorting and searching and the cost of each in time and space.|LOG NUM|PRG
+Circuit Theory I||Network laws, mesh and nodal analysis, theorems, transients and the steady-state response of AC circuits.|NUM MEC|DES LAB
+Structured Programming||Sequence, selection and iteration, functions, arrays and files, and the habits of readable, testable code.|LOG DET|PRG
+Fundamentals of Microprocessors and Microcontrollers||Processor architecture, instruction sets, assembly, memory and input-output interfacing on a microcontroller.|LOG MEC|PRG DES
+Data Communication||Signals and media, encoding, error detection, protocols, switching and the layered model of a network.|LOG NUM|SEC DAT
+Digital Communication System I||Sampling, quantisation, pulse code modulation, digital modulation schemes and the effect of noise on a channel.|NUM LOG|DES DAT
+Computer Modelling and Simulation||Model building, random number generation, discrete-event and continuous simulation, and the validation of a model against reality.|NUM LOG|DAT RES
+Computer Architecture||Instruction sets, pipelines, cache and memory hierarchy, input-output and the measurement of processor performance.|LOG MEM|DES PRG
+Digital Communication Systems II||Channel coding, error-correcting codes, spread spectrum, multiplexing and the limits set by channel capacity.|NUM LOG|DES DAT
+Real Time Computing and Control||Timing constraints, real-time scheduling, interrupts, feedback control and embedded control software.|LOG DET|PRG DES
+Computer Graphics||Raster and vector graphics, transformations, projection, clipping, hidden-surface removal and shading.|SPA LOG|PRG CAD
+Digital Computer Networks||Topologies, the OSI and TCP/IP layers, routing, addressing, congestion and network security.|LOG DET|SEC DAT
+Marine Engineering Practice||Workshop and shipboard practice: tools, fitting, welding, pipework, safe working and the routines of a marine engine room.|MEC DET|MFG HSE
+Naval Architecture I||Ship geometry, displacement, buoyancy, stability, trim and the hydrostatic curves of a hull.|NUM SPA|DES
+Metrology||Measurement standards, limits and fits, gauges, comparators and the estimation of measurement error.|DET NUM|MFG LAB
+Introduction to Marine Engineering Technologies||The marine engineering field: propulsion plant, auxiliaries, shipboard systems and the work of the marine engineer.|MEC VER|DES
+Marine Steam and Gas Turbines||Steam and gas turbine cycles, blading, condensers, boilers and their performance in marine propulsion.|MEC NUM|DES
+Navigation and Meteorology||Charts, position fixing, tides and currents, weather systems and the instruments used to navigate at sea.|SPA MEM|FLD
+Technical Report Writing and Communication||Structure of a technical report, figures and tables, referencing, and oral presentation of engineering work.|VER DET|COM
+Ship Design I||Design spiral, form coefficients, resistance and powering, general arrangement and the early stages of ship design.|SPA NUM|DES CAD
+Naval Architecture II||Dynamic stability, rolling and seakeeping, launching, damage stability and subdivision.|NUM SPA|DES
+Ship Structure and Strength||Longitudinal and transverse strength, bending moment and shear on a hull girder, plating, framing and structural failure.|MEC NUM|DES
+Marine Auxiliary Machinery||Pumps, compressors, heat exchangers, steering gear, refrigeration and the auxiliary systems of a ship.|MEC DET|DES MFG
+Optimization Theory||Linear and non-linear programming, the simplex method, duality, constrained optimisation and Lagrange multipliers.|NUM LOG|DAT
+Analytical Dynamics I||Generalised coordinates, Lagrange's equations, Hamilton's principle and the motion of rigid bodies.|NUM MEC|DES
+Real Analysis||Sequences and series, limits, continuity, differentiability, the Riemann integral and the completeness of the real line.|LOG NUM|RES
+General Topology I||Topological spaces, open and closed sets, bases, continuity, compactness and connectedness.|LOG|RES
+Measure Theory and Integration||Sigma-algebras, measurable functions, the Lebesgue measure and integral, and the convergence theorems.|LOG NUM|RES
+Partial Differential Equations||First and second order equations, classification, separation of variables, and the wave, heat and Laplace equations.|NUM LOG|DES RES
+Introduction to Mechatronics Engineering||What mechatronics joins together: mechanism, electronics, control and computing in one product.|MEC VER|DES
+Introduction to Mechatronic Engineering||The mechatronic approach to design, with examples of sensing, actuation and embedded control in working machines.|MEC VER|DES
+Mechatronic Laboratory I||Bench work on sensors, actuators, circuits and microcontrollers, with measurement, logging and a written record.|MEC DET|LAB MFG
+Electrical Circuit Theory||Circuit laws, network theorems, transient and steady-state analysis, and resonance in AC circuits.|NUM MEC|DES LAB
+Electromagnetic Theory||Electrostatics, magnetostatics, Maxwell's equations, wave propagation and boundary conditions.|NUM LOG|DES
+Electronics I||Semiconductor devices, rectifiers, amplifier configurations, feedback and the operational amplifier.|MEC NUM|LAB DES
+Computer Hardware Engineering||Logic families, buses, memory, interfacing and the construction and fault-finding of digital hardware.|MEC LOG|DES MFG
+Computer Software Engineering I||Programming for engineering problems: structure, data handling, numerical routines and testing.|LOG DET|PRG
+Electromechanical Devices||Transformers, DC and AC machines, their characteristics and their use as actuators and generators.|MEC NUM|DES LAB
+Mechanical Engineering Design||Design of shafts, gears, bearings, springs and fasteners against stress, fatigue and a factor of safety.|MEC NUM|DES CAD
+CAD/CAM/CNC Laboratory||Modelling a part in CAD, generating tool paths and cutting it on a CNC machine, with tolerances checked.|SPA DET|CAD MFG
+Measurement and Instrumentation||Transducers, signal conditioning, bridges, data acquisition, calibration and the analysis of measurement error.|DET NUM|LAB DAT
+Electronics II||Power electronics, oscillators, filters, analogue-to-digital conversion and integrated circuit applications.|MEC NUM|DES LAB
+Digital Systems and PLCs||Programmable logic controllers, ladder logic, sensors and actuators in industrial sequence control.|LOG DET|MFG DES
+Computer Aided Manufacturing||CNC programming, process planning, robotics in manufacture and the integration of design with production.|SPA LOG|MFG CAD
+Sensors and Actuators||Principles, selection and interfacing of sensors and actuators, with their static and dynamic characteristics.|MEC DET|DES LAB
+Group Project||A design or build problem taken from statement to result by a team, with planning, division of work and a report.|CRT VER|PM COM
+Final Year Project||An individual investigation or design, supervised, written up as a dissertation and defended.|CRT VER|RES COM
+Microcomputers and Microprocessor Systems||Microprocessor architecture, assembly programming, memory and peripheral interfacing in embedded systems.|LOG MEC|PRG DES
+Systems Modelling and Simulation||Mathematical models of physical systems, state-space representation, numerical solution and simulation software.|NUM LOG|DAT DES
+Introduction to Robotics||Robot anatomy, kinematics, workspace, actuation, sensing and the programming of a manipulator.|SPA NUM|DES PRG
+Microcontroller and Embedded Systems||Embedded architecture, peripherals, interrupts, real-time constraints and the firmware of a dedicated device.|LOG MEC|PRG DES
+Life-Saving Techniques||Basic life support: scene safety, cardiopulmonary resuscitation, choking, bleeding, burns and the recovery position.|MEM DET|CLN HSE
+Introduction to Computer Science||Computer organisation, software, algorithms, problem solving and a first programming language.|LOG|PRG
+Fundamentals of Information Literacy and Library Use||Finding, judging and citing sources, library catalogues and databases, and avoiding plagiarism.|VER CRT|RES COM
+Anatomy of Upper and Lower Limbs||Bones, joints, muscles, nerves and vessels of the limbs, with the injuries that follow damage to each.|SPA MEM|CLN LAB
+General Biochemistry Practical I||Bench techniques: solutions and dilutions, qualitative tests, spectrophotometry, chromatography and the recording of results.|DET NUM|LAB
+Pharmaceutical Organic Chemistry||Functional groups, stereochemistry, reaction mechanisms and the stability of organic drug molecules.|LOG MEM|LAB
+Neurophysiology I||Resting and action potentials, synaptic transmission, reflexes and the organisation of the nervous system.|LOG MEM|CLN LAB
+Introduction to Pharmaceutical Microbiology||Microbial structure and growth, sterilisation, disinfection, preservatives and contamination control in manufacture.|MEM DET|LAB HSE
+Introductory Pharmacology Practical||Organ bath and whole-animal technique, dose-response curves, bioassay and the ethics of animal work.|DET NUM|LAB ETH
+Student's Work Experience Programme (SWEP)||Supervised workshop and laboratory placement, with a logbook and an assessed report.|DET VER|MFG COM
+Endocrinology and Reproductive Physiology||Hormone classes and feedback, the pituitary, thyroid, adrenal and pancreas, and the reproductive cycle.|MEM LOG|CLN
+Renal and Body Fluids Physiology||Filtration, reabsorption and secretion, clearance, the countercurrent mechanism and fluid and electrolyte balance.|NUM LOG|CLN
+Introduction to Laboratory Physiology||Measurement of blood pressure, respiratory volumes, blood counts and reflexes, with the conditions of measurement recorded.|DET NUM|LAB CLN
+General Principles of Pharmacology||Affinity and efficacy, agonists and antagonists, dose-response relationships, receptor types and the therapeutic index.|LOG NUM|CLN
+Autonomic Pharmacology||Cholinergic and adrenergic transmission, receptor subtypes, and the drugs that act at each, with their uses.|MEM LOG|CLN
+Neuropharmacology (CNS Depressants and Stimulants)||Sedatives, anaesthetics, anticonvulsants, opioids, antipsychotics and stimulants, and their mechanisms.|MEM LOG|CLN
+Drug Discovery and Development||Lead discovery and optimisation, preclinical testing, the phases of clinical trial and regulatory approval.|CRT VER|RES ETH
+Research Methods, ICT Skills and Ethics in Pharmacology||Study design, sampling, statistics, literature searching, data handling and the ethics of research.|CRT NUM|RES ETH
+Renal and GIT Pharmacology||Diuretics, drugs for acid-related disease, antiemetics, laxatives and the management of diarrhoea.|MEM LOG|CLN
+Experimental Pharmacology I||Isolated tissue preparations, bioassay, potency ratios and the recording and analysis of pharmacological data.|DET NUM|LAB RES
+Systemic and Cellular Pathology||Cell injury, inflammation, healing, thrombosis, infarction and neoplasia, with the changes seen in tissues.|MEM LOG|CLN LAB
+Pharmacokinetics and Pharmacogenetics||Absorption, distribution, metabolism and excretion, clearance, half-life, dosing, and inherited differences in drug handling.|NUM LOG|CLN DAT
+Cardiovascular and Respiratory Pharmacology||Drugs for hypertension, heart failure, angina, arrhythmia, clotting, asthma and obstructive airway disease.|MEM LOG|CLN
+Endocrine and Reproductive Pharmacology||Insulin and oral hypoglycaemics, thyroid drugs, corticosteroids, sex hormones, contraceptives and uterine drugs.|MEM LOG|CLN
+Antiseptics and Disinfectants||Mechanisms, spectrum and proper use of antiseptics and disinfectants, with sterilisation and contact time.|MEM DET|HSE LAB
+Students' Industrial Work Experience||Supervised placement in industry or a hospital, with a logbook, a supervisor's assessment and a report.|DET VER|COM PM
+Introduction to Pharmacognosy and Phytochemistry||Crude drugs of plant origin, classes of secondary metabolite, screening tests, extraction and standardisation.|MEM DET|LAB RES
+Chemotherapy of Microbial Diseases, Vaccines and Sera||Antibacterial, antifungal, antiviral and antiparasitic drugs, resistance, and active and passive immunisation.|MEM LOG|CLN
+Immunopharmacology: Inflammation, Allergy and Anaphylaxis||Mediators of inflammation, NSAIDs, corticosteroids, antihistamines, hypersensitivity and the treatment of anaphylaxis.|MEM LOG|CLN
+Psychopharmacology||Drugs used in psychiatry, their actions on neurotransmission, dependence, tolerance and withdrawal.|MEM LOG|CLN ETH
+Seminars in Pharmacology||Reading and presenting published pharmacological work, with discussion and a written critique.|VER CRT|COM RES
+Breeding and Care of Laboratory Animals and Laboratory Management||Housing, feeding, breeding, health and welfare of laboratory animals, and the running of a laboratory.|DET MEM|LAB ETH HSE
+Chemotherapy of Neoplastic Diseases||Classes of anticancer drug, the cell cycle, combination therapy, resistance and the handling of cytotoxics.|MEM LOG|CLN HSE
+Experimental Pharmacology II||Whole-animal models, screening for activity, controls, blinding, randomisation and the analysis of results.|DET NUM|LAB RES
+Ethnopharmacology||Medicines used by communities, ethnobotanical survey, bioassay-guided fractionation, safety and benefit sharing.|VER CRT|RES ETH
+Projects in Pharmacology||A supervised investigation from proposal and ethical approval through data collection to a written report.|CRT NUM|RES COM
+Quantitative Pharmacology||Receptor occupancy theory, Schild analysis, pA2, spare receptors and the statistics of pharmacological data.|NUM LOG|DAT RES
+Mechatronics and Robotics||Integration of mechanism, sensing, actuation and control, with robot kinematics and automated systems.|MEC SPA|DES PRG
+Design Simulation, Analysis and Optimisation||Modelling a design, simulating its behaviour, analysing the result and optimising against stated criteria.|NUM LOG|DES DAT

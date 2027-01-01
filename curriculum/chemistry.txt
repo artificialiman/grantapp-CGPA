@@ -1,0 +1,18 @@
+# dept: chemistry
+# complete_years: 1
+# source: CCMAS B.Sc. Chemistry, Osun State University (uniosun.edu.ng/index.php/pure-and-applied-chemistry-curriculum.html, read 2027-01-01). Year 1 is the shared science core.
+# supersedes:
+@include gst
+@include science-year1
+2|CHM202|Organic Chemistry I|c
+2|CHM205|Physical Chemistry I|c
+2|CHM207|Inorganic Chemistry I|c
+2|CHM291|Experimental Physical and Inorganic Chemistry|c
+2|CHM292|Experimental Physical and Organic Chemistry|c
+3|CHM301|Inorganic Chemistry II|c
+3|CHM303|Organic Chemistry II|c
+3|CHM305|Atomic and Molecular Structure and Symmetry|c
+3|CHM307|Polymer Chemistry|c
+4|CHM401|Instrumental Analytical Methods|c
+4|CHM411|Research Project|c
+# note: years 2 to 4 list the compulsory spine of the programme, not every elective.
