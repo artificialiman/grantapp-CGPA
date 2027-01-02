@@ -333,3 +333,13 @@ is edited.
 - **Status letters:** the university's page marks courses C or R without defining either, so every course is recorded as core.
 - **Difference between the sources:** the BMAS table gives 3 units for PHA 409 and PHA 412 while their synopses say 2, and it codes the first 300-level autonomic course PCH 303 while the synopsis says PHA 303. The university's own 300-level list is followed where the two differ.
 - **3D models:** Pharmacology is added to `explore/src/content/models.js` and shows 13 models.
+
+## 2027-01-02: Android app
+
+- **Founder:** "make an android app". Source in `android/`, package `online.grantappai.cgpa`, version 1.0.0, about 8 MB, Android 7 and later.
+- **Everything is inside it:** all question banks, lessons, essays and 3D models. A first start with no network goes from sign-up to a marked test. The same screens as the website, from the same code.
+- **The phone does what the web view cannot:** share sheet for the result file, WhatsApp links, saving files, the calendar file, and reminders with the app closed.
+- **Nothing fails in silence:** if the first screen does not come in 25 seconds the app says so and offers a retry, the web view update and the WhatsApp group.
+- **New content comes as a new version,** which the app offers and never downloads by itself (`static/android/latest.json`). Installing it is the yes to the newer banks in it.
+- **Sign-in is frozen in the app as on the website.** Unfreezing needs a new version of the app: `android/README.md`.
+- **Open:** not yet run on a real phone. Google Play needs a different package and a developer account. The sticky widget (INVARIANTS #38) is not in this version.
