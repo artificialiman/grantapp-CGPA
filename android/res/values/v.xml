@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">Grant App CGPA</string>
+	<string name="channel">Deadline reminders</string>
+	<string name="leave">Leave</string>
+	<color name="navy">#0d142e</color>
+	<color name="page">#faf6ec</color>
+	<style name="App" parent="@android:style/Theme.Material.Light.NoActionBar">
+		<item name="android:windowBackground">@color/page</item>
+		<item name="android:colorAccent">#0d142e</item>
+	</style>
+</resources>

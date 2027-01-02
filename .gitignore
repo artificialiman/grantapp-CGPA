@@ -14,3 +14,8 @@ __pycache__/
 # built from explore/ by scripts/build-explore.mjs
 static/explore/
 explore/dist-path/
+
+# the Android app: built files, and signing keys must never be committed
+android/out/
+*.keystore
+*.jks

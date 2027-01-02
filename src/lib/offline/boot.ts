@@ -7,12 +7,16 @@
 import { packsStore } from './db';
 import { applyPlan, fetchManifest, installStarter, syncAttempts } from './sync';
 
+/** In the Android app (android/) every file is inside the app, so nothing here needs a network. */
+const inApp = () => 'GrantPhone' in window;
+const reachable = () => navigator.onLine || inApp();
+
 export function bootOffline(): () => void {
 	let stopped = false;
 
 	async function ensureStarter() {
 		try {
-			if (!navigator.onLine) return;
+			if (!reachable()) return;
 			const stored = await packsStore.getAll();
 			if (stored.length === 0) await installStarter();
 		} catch {
@@ -40,14 +44,15 @@ let working = false;
  * update, and updates ask first (UpdatePrompt).
  */
 export async function saveForDepartment(p: { courses: { packKey: string | null; essays?: { slug: string } | null }[]; lessons: { slug: string }[] }): Promise<void> {
-	if (working || !navigator.onLine) return;
+	if (working || !reachable()) return;
 	working = true;
 	try {
 		const want = new Set(p.courses.map((c) => c.packKey).filter(Boolean));
-		const held = new Set((await packsStore.getAll()).map((x) => x.key));
-		if (Array.from(want).some((k) => !held.has(k as string))) {
+		const held = new Map((await packsStore.getAll()).map((x) => [x.key, x.sha256]));
+		if (inApp() || Array.from(want).some((k) => !held.has(k as string))) {
 			const manifest = await fetchManifest();
-			const download = manifest.packs.filter((m) => want.has(m.key) && !held.has(m.key));
+			// Installing a newer version of the Android app was the yes to the newer banks inside it.
+			const download = manifest.packs.filter((m) => want.has(m.key) && (!held.has(m.key) || (inApp() && held.get(m.key) !== m.sha256)));
 			await applyPlan(manifest, { download, remove: [], bytes: 0, exceedsCeiling: false, upToDate: false });
 		}
 		await saveLessons(p.lessons, essayFiles(p));
